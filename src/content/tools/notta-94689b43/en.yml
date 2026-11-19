@@ -1,0 +1,94 @@
+locale: en
+name: Notta
+slug: notta
+summary: Transcribe meetings and uploaded media across 58 languages, then create
+  summaries, action items and shareable visual outputs.
+factGroups:
+  - id: features
+    label: Features
+    summary: Notta transcribes meetings and uploaded media in 58 languages, then
+      produces summaries, action items, shareable outputs, and
+      connected-workflow results.
+  - id: pricing
+    label: Pricing
+    summary: Notta has Free, Pro, Business, and Enterprise plans. They increase
+      transcription time, upload and AI-summary allowances, integrations, and
+      data controls.
+  - id: limits
+    label: Limits
+    summary: Free allows three minutes per conversation, 50 uploads, and ten AI
+      summaries per month. Pro increases recordings to five hours and provides
+      100 uploads and summaries.
+factLabels:
+  - id: input
+    label: Input
+  - id: capture-setup
+    label: Capture setup
+  - id: output-review
+    label: Output & review
+  - id: platforms-languages
+    label: Platforms & languages
+  - id: integrations
+    label: Integrations
+  - id: access-cost
+    label: Access & cost
+  - id: practical-limit
+    label: Practical limit
+  - id: data-sharing
+    label: Data & sharing
+pricingPlans:
+  - id: free
+    name: Free
+    description: For short recordings and occasional transcription.
+    highlights:
+      - 120 transcription minutes per month
+      - Up to three minutes per conversation
+      - 50 uploads and ten AI summaries per month
+  - id: pro
+    name: Pro
+    description: For individual professionals with longer recordings.
+    billingNote: Billed annually.
+    highlights:
+      - 1,800 transcription minutes per month
+      - Up to five hours per recording
+      - 100 uploads and 100 AI summaries per month
+  - id: business
+    name: Business
+    description: For teams that need collaboration and administration.
+    billingNote: Billed annually.
+    highlights:
+      - Unlimited transcription
+      - 200 uploads and 200 AI summaries per month
+      - CRM, Zapier and advanced data controls
+  - id: enterprise
+    name: Enterprise
+    description: For larger organizations with custom controls.
+    billingNote: Available from 51 seats.
+    highlights:
+      - Customized transcription allowances
+      - SAML SSO and audit logs
+      - Full data access control
+faq:
+  - id: capture
+    question: How does Notta capture meetings and recordings?
+    factIds:
+      - input
+      - capture-setup
+  - id: output
+    question: What does Notta produce?
+    factIds:
+      - output-review
+  - id: plans
+    question: What do Notta Free and Pro include?
+    factIds:
+      - access-cost
+      - practical-limit
+  - id: support
+    question: Which platforms, languages and integrations are supported?
+    factIds:
+      - platforms-languages
+      - integrations
+  - id: governance
+    question: What data and enterprise controls are available?
+    factIds:
+      - data-sharing

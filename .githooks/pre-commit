@@ -1,0 +1,16 @@
+#!/bin/sh
+set -eu
+
+hook_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+node "$hook_dir/../scripts/check-staged-content-status.mjs"
+
+if [ -d src/content-assets ]; then
+  before_count=$(find src/content-assets -type f \( -iname '*.avif' -o -iname '*.gif' -o -iname '*.ico' -o -iname '*.jpeg' -o -iname '*.jpg' -o -iname '*.png' -o -iname '*.svg' -o -iname '*.webp' \) | wc -l | tr -d ' ')
+  CDN_UPLOAD_FROM_HOOK=1 "$hook_dir/../node_modules/.bin/tsx" "$hook_dir/../scripts/cdn-assets.ts"
+  after_count=$(find src/content-assets -type f \( -iname '*.avif' -o -iname '*.gif' -o -iname '*.ico' -o -iname '*.jpeg' -o -iname '*.jpg' -o -iname '*.png' -o -iname '*.svg' -o -iname '*.webp' \) | wc -l | tr -d ' ')
+  if [ "$after_count" -lt "$before_count" ]; then
+    echo 'Configured content images were processed by the pre-commit hook and removed locally.' >&2
+    echo 'Review and stage any generated changes, then commit again.' >&2
+    exit 1
+  fi
+fi

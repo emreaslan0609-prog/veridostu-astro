@@ -1,0 +1,172 @@
+id: gptexcel-53bcb240
+website: https://gptexcel.uk
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Upload files
+    value: Analyze Excel or CSV files and convert photographed tables into editable
+      spreadsheets.
+    source: https://gptexcel.uk/
+    sourceTitle: GPT Excel - AI Powered Excel formula Generator
+    verifiedAt: 2026-09-15
+  - id: formulas
+    groupId: features
+    key: Generate formulas and scripts
+    value: Generate and explain formulas for Excel, Google Sheets, LibreOffice Calc,
+      and Airtable; script tools cover VBA and Apps Script.
+    source: https://gptexcel.uk/
+    sourceTitle: GPT Excel - AI Powered Excel formula Generator
+    verifiedAt: 2026-09-15
+  - id: analysis
+    groupId: features
+    key: Chat with data
+    value: Ask questions about uploaded spreadsheets and request charts, pivot
+      tables, metrics, and reports.
+    source: https://gptexcel.uk/
+    sourceTitle: GPT Excel - AI Powered Excel formula Generator
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: File upload limits
+    value: The pricing cards list a 5 MB per-file limit on Free, 50 MB on Pro, and
+      100 MB on Pro Plus.
+    source: https://gptexcel.uk/
+    sourceTitle: GPT Excel - AI Powered Excel formula Generator
+    verifiedAt: 2026-09-15
+  - id: up-to-five-files-per-chat
+    groupId: features
+    key: Up to five files per chat
+    value: The Free plan includes up to five files per chat.
+    source: https://gptexcel.uk/
+    sourceTitle: GPT Excel - AI Powered Excel formula Generator
+    verifiedAt: 2026-09-16
+  - id: up-to-15-files-per-chat
+    groupId: features
+    key: Up to 15 files per chat
+    value: Up to 15 files per chat is available with the Pro Plus plan.
+    source: https://gptexcel.uk/
+    sourceTitle: GPT Excel - AI Powered Excel formula Generator
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://gptexcel.uk/
+    sourceTitle: GPT Excel - AI Powered Excel formula Generator
+    verifiedAt: 2026-09-15
+  - id: pro-plus
+    price:
+      status: known
+      amount: 12.6
+      currency: USD
+      billingPeriod: month
+    source: https://gptexcel.uk/
+    sourceTitle: GPT Excel - AI Powered Excel formula Generator
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 6.3
+      currency: USD
+      billingPeriod: month
+    source: https://gptexcel.uk/
+    sourceTitle: GPT Excel - AI Powered Excel formula Generator
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: pricing-verification
+    text: Pricing cards and FAQ give conflicting message/request quotas. Upload
+      sizes and annual prices follow the cards; precise request quotas require
+      confirmation.
+    author: Codex
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu474snp-48ab68c3
+    status: complete
+    exitCode: 0
+    url: https://gptexcel.uk
+    finalUrl: https://gptexcel.uk/
+    capturedAt: 2026-09-16T14:28:45.985Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: gptexcel-53bcb240/mu474snp-48ab68c3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52508
+    favicon:
+      path: gptexcel-53bcb240/mu474snp-48ab68c3/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://gptexcel.uk/favicon.ico?favicon.3f5bbd62.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu474snp-48ab68c3
+    status: complete
+    exitCode: 0
+    url: https://gptexcel.uk
+    finalUrl: https://gptexcel.uk/
+    capturedAt: 2026-09-16T14:28:45.985Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: gptexcel-53bcb240/mu474snp-48ab68c3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52508
+    favicon:
+      path: gptexcel-53bcb240/mu474snp-48ab68c3/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://gptexcel.uk/favicon.ico?favicon.3f5bbd62.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: GPTExcel has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.636Z
+publishedAt: 2026-09-17T03:16:18.027Z

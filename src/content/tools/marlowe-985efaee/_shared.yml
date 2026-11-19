@@ -1,0 +1,172 @@
+id: marlowe-985efaee
+website: https://authors.ai
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: plot
+    groupId: features
+    key: Plot analysis
+    value: Map story structure and identify notable plot patterns.
+    source: https://authors.ai/pricing/
+    sourceTitle: Authors.ai Pricing
+    verifiedAt: 2026-09-16
+  - id: pacing
+    groupId: features
+    key: Pacing analysis
+    value: Show how narrative pace changes across a manuscript.
+    source: https://authors.ai/pricing/
+    sourceTitle: Authors.ai Pricing
+    verifiedAt: 2026-09-16
+  - id: beats
+    groupId: features
+    key: Story beats
+    value: Identify major beats and compare their placement with common structures.
+    source: https://authors.ai/pricing/
+    sourceTitle: Authors.ai Pricing
+    verifiedAt: 2026-09-16
+  - id: characters
+    groupId: features
+    key: Character analysis
+    value: Review character presence and relationships across the manuscript.
+    source: https://authors.ai/pricing/
+    sourceTitle: Authors.ai Pricing
+    verifiedAt: 2026-09-16
+  - id: comparison
+    groupId: features
+    key: Genre comparison
+    value: Compare manuscript measures with published fiction benchmarks.
+    source: https://authors.ai/pricing/
+    sourceTitle: Authors.ai Pricing
+    verifiedAt: 2026-09-16
+  - id: report
+    groupId: features
+    key: Developmental report
+    value: Deliver a structured report without generating or rewriting the author's
+      prose.
+    source: https://authors.ai/pricing/
+    sourceTitle: Authors.ai Pricing
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://authors.ai/pricing/
+    sourceTitle: Authors.ai Pricing
+    verifiedAt: 2026-09-16
+  - id: single-report
+    price:
+      status: known
+      amount: 29.95
+      currency: USD
+      billingPeriod: month
+    source: https://authors.ai/pricing/
+    sourceTitle: Authors.ai Pricing
+    verifiedAt: 2026-09-16
+  - id: monthly
+    price:
+      status: known
+      amount: 19.95
+      currency: USD
+      billingPeriod: month
+    source: https://authors.ai/pricing/
+    sourceTitle: Authors.ai Pricing
+    verifiedAt: 2026-09-16
+  - id: annual
+    price:
+      status: known
+      amount: 159
+      currency: USD
+      billingPeriod: year
+    source: https://authors.ai/pricing/
+    sourceTitle: Authors.ai Pricing
+    verifiedAt: 2026-09-16
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu4fu6i1-51cb9cc6
+    status: complete
+    exitCode: 0
+    url: https://authors.ai
+    finalUrl: https://authors.ai/
+    capturedAt: 2026-09-16T18:32:27.243Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: marlowe-985efaee/mu4fu6i1-51cb9cc6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 111108
+    favicon:
+      path: marlowe-985efaee/mu4fu6i1-51cb9cc6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 13202
+      sourceUrl: https://authors.b-cdn.net/wp-content/uploads/2020/02/cropped-site-identity-favicon-1-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4fu6i1-51cb9cc6
+    status: complete
+    exitCode: 0
+    url: https://authors.ai
+    finalUrl: https://authors.ai/
+    capturedAt: 2026-09-16T18:32:27.243Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: marlowe-985efaee/mu4fu6i1-51cb9cc6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 111108
+    favicon:
+      path: marlowe-985efaee/mu4fu6i1-51cb9cc6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 13202
+      sourceUrl: https://authors.b-cdn.net/wp-content/uploads/2020/02/cropped-site-identity-favicon-1-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Marlowe has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.718Z
+publishedAt: 2026-09-17T03:16:26.642Z

@@ -1,0 +1,189 @@
+id: piclumen-78368ba1
+website: https://www.piclumen.com
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: image-models
+    groupId: features
+    key: Image models
+    value: Generate images with PicLumen models and hosted third-party models.
+    source: https://www.piclumen.com/pricing/
+    sourceTitle: PicLumen Pricing
+    verifiedAt: 2026-09-17
+  - id: image-editing
+    groupId: features
+    key: Image editing
+    value: Edit generated and uploaded images with AI tools that consume Lumens.
+    source: https://www.piclumen.com/pricing/
+    sourceTitle: PicLumen Pricing
+    verifiedAt: 2026-09-17
+  - id: canvas
+    groupId: features
+    key: Canvas
+    value: Arrange generation workflows in plan-limited Canvas projects.
+    source: https://www.piclumen.com/pricing/
+    sourceTitle: PicLumen Pricing
+    verifiedAt: 2026-09-17
+  - id: relax-mode
+    groupId: features
+    key: Relax mode
+    value: Eligible plans continue PicLumen-model image generation in lower-priority
+      Relax mode.
+    source: https://www.piclumen.com/pricing/
+    sourceTitle: PicLumen Pricing
+    verifiedAt: 2026-09-17
+  - id: concurrency
+    groupId: features
+    key: Concurrent work
+    value: Paid tiers increase simultaneous tasks and queued generations.
+    source: https://www.piclumen.com/pricing/
+    sourceTitle: PicLumen Pricing
+    verifiedAt: 2026-09-17
+  - id: commercial-rights
+    groupId: features
+    key: Commercial rights
+    value: Commercial licensing expands from limited rights on Lite to full rights
+      on Standard and higher tiers.
+    source: https://www.piclumen.com/pricing/
+    sourceTitle: PicLumen Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: lite
+    price:
+      status: known
+      amount: 7.59
+      currency: USD
+      billingPeriod: month
+    source: https://www.piclumen.com/pricing/
+    sourceTitle: PicLumen Pricing
+    verifiedAt: 2026-09-17
+  - id: standard
+    price:
+      status: known
+      amount: 24.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.piclumen.com/pricing/
+    sourceTitle: PicLumen Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 49.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.piclumen.com/pricing/
+    sourceTitle: PicLumen Pricing
+    verifiedAt: 2026-09-17
+  - id: elite
+    price:
+      status: known
+      amount: 359.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.piclumen.com/pricing/
+    sourceTitle: PicLumen Pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.piclumen.com/pricing/
+    sourceTitle: PicLumen Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5bc4ey-3f3dec2c
+    status: complete
+    exitCode: 0
+    url: https://www.piclumen.com
+    finalUrl: https://www.piclumen.com/
+    capturedAt: 2026-09-17T09:14:12.457Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: piclumen-78368ba1/mu5bc4ey-3f3dec2c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 101844
+    favicon:
+      path: piclumen-78368ba1/mu5bc4ey-3f3dec2c/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 760
+      height: 760
+      bytes: 28758
+      sourceUrl: https://www.piclumen.com/favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5bc4ey-3f3dec2c
+    status: complete
+    exitCode: 0
+    url: https://www.piclumen.com
+    finalUrl: https://www.piclumen.com/
+    capturedAt: 2026-09-17T09:14:12.457Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: piclumen-78368ba1/mu5bc4ey-3f3dec2c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 101844
+    favicon:
+      path: piclumen-78368ba1/mu5bc4ey-3f3dec2c/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 760
+      height: 760
+      bytes: 28758
+      sourceUrl: https://www.piclumen.com/favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: PicLumen has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: PicLumen provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.386Z
+publishedAt: 2026-09-17T13:14:51.958Z

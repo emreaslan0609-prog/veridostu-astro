@@ -1,0 +1,101 @@
+locale: en
+name: Fathom
+slug: fathom
+summary: Record Zoom, Google Meet or Teams calls, then review searchable
+  transcripts, summaries, clips and follow-up actions.
+factGroups:
+  - id: features
+    label: Features
+    summary: Fathom captures Zoom, Google Meet, or Teams calls, then provides
+      searchable transcripts, summaries, clips, action items, and CRM-oriented
+      follow-up tools.
+  - id: pricing
+    label: Pricing
+    summary: Fathom has Free, Premium, Team, Business, and Enterprise plans. Free
+      includes unlimited recordings and transcriptions; Team and Business
+      require at least two users.
+  - id: limits
+    label: Limits
+    summary: Cross-call search, shared playlists, CRM field sync, coaching metrics,
+      and organization controls are plan-dependent. Team and Business have a
+      two-user minimum.
+factLabels:
+  - id: input
+    label: Input
+  - id: capture-setup
+    label: Capture setup
+  - id: output-review
+    label: Output & review
+  - id: platforms-languages
+    label: Meeting platforms
+  - id: integrations
+    label: Integrations
+  - id: access-cost
+    label: Access & cost
+  - id: practical-limit
+    label: Practical limit
+  - id: data-sharing
+    label: Data & sharing
+pricingPlans:
+  - id: free
+    name: Free
+    description: For individuals who need core meeting capture.
+    highlights:
+      - Unlimited recordings and transcriptions
+      - Instant AI summaries
+      - Clips, playlists and meeting search
+  - id: premium
+    name: Premium
+    description: For individuals who need advanced follow-up tools.
+    billingNote: Billed annually.
+    highlights:
+      - Advanced summaries
+      - AI-generated action items
+      - Conversational meeting assistant
+  - id: team
+    name: Team
+    description: For shared meeting libraries and collaboration.
+    billingNote: Billed annually; two-user minimum.
+    highlights:
+      - Global search across calls
+      - Shared highlight playlists
+      - Comments, folders and keyword alerts
+  - id: business
+    name: Business
+    description: For customer-facing teams with CRM and coaching workflows.
+    billingNote: Billed annually; two-user minimum.
+    highlights:
+      - CRM field sync
+      - Coaching metrics and AI scorecards
+      - Custom and advanced summaries
+  - id: enterprise
+    name: Enterprise
+    description: For organization-wide security and support.
+    highlights:
+      - SSO and SCIM
+      - Custom data retention
+      - Dedicated support and onboarding
+faq:
+  - id: capture
+    question: How does Fathom capture meetings?
+    factIds:
+      - input
+      - capture-setup
+      - platforms-languages
+  - id: output
+    question: What does Fathom produce?
+    factIds:
+      - output-review
+  - id: plans
+    question: What do Fathom's Free and Premium plans include?
+    factIds:
+      - access-cost
+      - practical-limit
+  - id: integrations
+    question: Which work tools connect to Fathom?
+    factIds:
+      - integrations
+  - id: teams
+    question: What collaboration and enterprise controls are available?
+    factIds:
+      - data-sharing

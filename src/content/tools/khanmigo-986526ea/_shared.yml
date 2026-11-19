@@ -1,0 +1,180 @@
+id: khanmigo-986526ea
+website: https://khanmigo.ai
+category: Education
+factGroups:
+  - id: features
+  - id: limits
+facts:
+  - id: tutoring
+    groupId: features
+    key: Guided tutoring
+    value: Khanmigo guides learners through questions instead of supplying answers
+      and connects its tutoring to Khan Academy content across math, science,
+      coding, history, and humanities.
+    source: https://www.khanmigo.ai/parents
+    sourceTitle: Khanmigo for Parents | AI-powered tutor by Khan Academy
+    verifiedAt: 2026-09-15
+  - id: learner-tools
+    groupId: features
+    key: Learner tools
+    value: Learners can use guided writing and debate prompts, college and career
+      coaching, coding feedback, and saved chat history.
+    source: https://www.khanmigo.ai/learners
+    sourceTitle: Khanmigo for Learners | Always-available AI tutor
+    verifiedAt: 2026-09-15
+  - id: parent-controls
+    groupId: features
+    key: Parent controls
+    value: A parent subscription can enable Khanmigo for up to 10 children, show
+      their chat history, and surface moderation alerts and learning-support
+      tools in the Parent Dashboard.
+    source: https://www.khanmigo.ai/parents
+    sourceTitle: Khanmigo for Parents | AI-powered tutor by Khan Academy
+    verifiedAt: 2026-09-15
+  - id: teacher-tools
+    groupId: features
+    key: Teacher tools
+    value: Teacher access includes lesson planning, progress summaries, learning
+      objectives, rubrics, exit tickets, classroom activities, and drafts for
+      family communication.
+    source: https://www.khanmigo.ai/teachers
+    sourceTitle: Khanmigo for Teachers | Free AI-powered teaching assistant
+    verifiedAt: 2026-09-15
+  - id: voice
+    groupId: features
+    key: Voice interaction
+    value: Khanmigo supports speech-to-text for spoken questions and text-to-speech
+      for reading responses aloud.
+    source: https://www.khanmigo.ai/parents
+    sourceTitle: Khanmigo for Parents | AI-powered tutor by Khan Academy
+    verifiedAt: 2026-09-15
+  - id: learner-eligibility
+    groupId: limits
+    key: Parent and learner eligibility
+    value: Individual parent and learner subscriptions require an adult account
+      holder, residence and billing address in the United States; a parent or
+      guardian must activate access for anyone under 18.
+    source: https://support.khanacademy.org/hc/en-us/articles/13982227159437-How-do-I-sign-up-for-Khanmigo
+    sourceTitle: How do I sign up for Khanmigo? – Khan Academy Help Center
+    verifiedAt: 2026-09-15
+  - id: classroom-access
+    groupId: limits
+    key: Classroom access
+    value: Free teacher access does not let an individual teacher grant Khanmigo to
+      students. Student classroom access requires a participating school or
+      district implementation.
+    source: https://www.khanmigo.ai/teachers
+    sourceTitle: Khanmigo for Teachers | Free AI-powered teaching assistant
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: learner
+    price:
+      status: known
+      amount: 4
+      currency: USD
+      billingPeriod: month
+    source: https://www.khanmigo.ai/learners
+    sourceTitle: Khanmigo for Learners | Always-available AI tutor
+    verifiedAt: 2026-09-15
+  - id: parent
+    price:
+      status: known
+      amount: 4
+      currency: USD
+      billingPeriod: month
+    source: https://www.khanmigo.ai/parents
+    sourceTitle: Khanmigo for Parents | AI-powered tutor by Khan Academy
+    verifiedAt: 2026-09-15
+  - id: teacher
+    price:
+      status: free
+    source: https://www.khanmigo.ai/teachers
+    sourceTitle: Khanmigo for Teachers | Free AI-powered teaching assistant
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu475xnz-9cd0d1c6
+    status: complete
+    exitCode: 0
+    url: https://khanmigo.ai
+    finalUrl: https://khanmigo.ai/
+    capturedAt: 2026-09-16T14:29:39.133Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: khanmigo-986526ea/mu475xnz-9cd0d1c6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52416
+    favicon:
+      path: khanmigo-986526ea/mu475xnz-9cd0d1c6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 2463
+      sourceUrl: https://cdn.prod.website-files.com/659ee90e075c502b5cc49dae/659ee90e075c502b5cc49e15_KA_Favicon_32x32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu475xnz-9cd0d1c6
+    status: complete
+    exitCode: 0
+    url: https://khanmigo.ai
+    finalUrl: https://khanmigo.ai/
+    capturedAt: 2026-09-16T14:29:39.133Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: khanmigo-986526ea/mu475xnz-9cd0d1c6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52416
+    favicon:
+      path: khanmigo-986526ea/mu475xnz-9cd0d1c6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 2463
+      sourceUrl: https://cdn.prod.website-files.com/659ee90e075c502b5cc49dae/659ee90e075c502b5cc49e15_KA_Favicon_32x32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Khanmigo has product-specific, source-backed summaries for its
+    2 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.685Z
+publishedAt: 2026-09-17T03:16:23.925Z

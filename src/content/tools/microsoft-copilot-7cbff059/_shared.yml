@@ -1,0 +1,206 @@
+id: microsoft-copilot-7cbff059
+website: https://www.microsoft.com/en-us/microsoft-365-copilot/personal
+category: Research
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: research
+    groupId: features
+    key: Researcher reports
+    value: Researcher gathers and summarizes web sources into structured reports
+      with citations, sections, and optional visuals.
+    source: https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-researcher-in-microsoft-365-copilot
+    sourceTitle: Get started with Researcher in Microsoft Copilot
+    verifiedAt: 2026-09-15
+  - id: setup
+    groupId: features
+    key: Researcher entry point
+    value: Sign in to the Microsoft Copilot app and open Researcher under Agents.
+      Specify whether the task uses the web, work sources, or both.
+    source: https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-researcher-in-microsoft-365-copilot
+    sourceTitle: Get started with Researcher in Microsoft Copilot
+    verifiedAt: 2026-09-15
+  - id: access
+    groupId: limits
+    key: Researcher availability
+    value: Researcher is available with Microsoft 365 Premium and Pro, or qualifying
+      business and enterprise subscriptions with the Copilot add-on.
+    source: https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-researcher-in-microsoft-365-copilot
+    sourceTitle: Get started with Researcher in Microsoft Copilot
+    verifiedAt: 2026-09-15
+  - id: retirement
+    groupId: limits
+    key: Deep Research retirement
+    value: Consumer Copilot Deep Research retired starting August 18, 2026.
+      Researcher is the current in-depth research experience; old reports remain
+      accessible.
+    source: https://support.microsoft.com/en-us/microsoft-copilot/deep-research-in-microsoft-copilot
+    sourceTitle: Deep Research in Microsoft Copilot
+    verifiedAt: 2026-09-15
+  - id: apps
+    groupId: features
+    key: Microsoft 365 integration
+    value: Eligible subscriptions include Copilot in Word, Excel, PowerPoint, and
+      Outlook. Shared Family AI benefits apply only to the subscription owner.
+    source: https://www.microsoft.com/en-us/microsoft-365-copilot/personal
+    sourceTitle: Microsoft 365 Copilot Plans for Individuals
+    verifiedAt: 2026-09-15
+  - id: web-and-work-sources
+    groupId: features
+    key: Web and work sources
+    value: Researcher can use the web, connected work sources, or both when
+      preparing a report.
+    source: https://www.microsoft.com/en-us/microsoft-365-copilot/personal
+    sourceTitle: Microsoft 365 Copilot Plans for Individuals
+    verifiedAt: 2026-09-16
+  - id: report-visuals
+    groupId: features
+    key: Report visuals
+    value: Researcher can include optional visuals alongside cited report sections.
+    source: https://www.microsoft.com/en-us/microsoft-365-copilot/personal
+    sourceTitle: Microsoft 365 Copilot Plans for Individuals
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.microsoft.com/en-us/microsoft-365-copilot/personal
+    sourceTitle: Microsoft 365 Copilot Plans for Individuals
+    verifiedAt: 2026-09-15
+  - id: personal
+    price:
+      status: known
+      amount: 9.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.microsoft.com/en-us/microsoft-365-copilot/personal
+    sourceTitle: Microsoft 365 Copilot Plans for Individuals
+    verifiedAt: 2026-09-15
+  - id: family
+    price:
+      status: known
+      amount: 12.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.microsoft.com/en-us/microsoft-365-copilot/personal
+    sourceTitle: Microsoft 365 Copilot Plans for Individuals
+    verifiedAt: 2026-09-15
+  - id: premium
+    price:
+      status: known
+      amount: 19.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.microsoft.com/en-us/microsoft-365-copilot/personal
+    sourceTitle: Microsoft 365 Copilot Plans for Individuals
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 99.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.microsoft.com/en-us/microsoft-365-copilot/personal
+    sourceTitle: Microsoft 365 Copilot Plans for Individuals
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: pricing-verification
+    text: This record covers consumer Copilot and personal Microsoft 365 plans.
+      Business Copilot licensing is a separate organization purchase; Researcher
+      access requires the relevant add-on. Do not confuse current Microsoft 365
+      Pro with the former standalone Copilot Pro subscription.
+    author: Codex
+  - id: website-entry
+    text: The app homepage failed both headless and headed acquisition. The official
+      product marketing page is used as the public website entry; the stable
+      product ID is preserved.
+    author: Codex
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47p9dn-80bf4154
+    status: complete
+    exitCode: 0
+    url: https://www.microsoft.com/en-us/microsoft-365-copilot/personal
+    finalUrl: https://www.microsoft.com/en-us/microsoft-365-copilot/personal
+    capturedAt: 2026-09-16T14:44:40.766Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: microsoft-copilot-7cbff059/mu47p9dn-80bf4154/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 50448
+    favicon:
+      path: microsoft-copilot-7cbff059/mu47p9dn-80bf4154/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 128
+      height: 128
+      bytes: 17174
+      sourceUrl: https://www.microsoft.com/favicon.ico?v2
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47p9dn-80bf4154
+    status: complete
+    exitCode: 0
+    url: https://www.microsoft.com/en-us/microsoft-365-copilot/personal
+    finalUrl: https://www.microsoft.com/en-us/microsoft-365-copilot/personal
+    capturedAt: 2026-09-16T14:44:40.766Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: microsoft-copilot-7cbff059/mu47p9dn-80bf4154/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 50448
+    favicon:
+      path: microsoft-copilot-7cbff059/mu47p9dn-80bf4154/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 128
+      height: 128
+      bytes: 17174
+      sourceUrl: https://www.microsoft.com/favicon.ico?v2
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Microsoft Copilot has product-specific, source-backed
+    summaries for its 3 available decision sections, supplementing the
+    structured facts, plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.731Z
+publishedAt: 2026-09-17T03:16:28.005Z

@@ -1,0 +1,88 @@
+locale: en
+name: Renderforest
+slug: renderforest
+summary: Renderforest combines AI generation with video templates, voiceovers,
+  and scene editing, alongside tools for creating images, branding materials,
+  and websites.
+factGroups:
+  - id: features
+    label: Features
+    summary: Renderforest combines AI generation, video templates, voiceovers, and
+      scene editing with image, branding, and website-creation tools.
+  - id: pricing
+    label: Pricing
+    summary: Renderforest offers Free, Lite, Pro, and Business plans. Paid options
+      scale credits and storage while moving template exports from HD720 to
+      HD1080 or 4K.
+  - id: limits
+    label: Limits
+    summary: Template-export resolution is HD720 on Lite, HD1080 on Pro, and 4K on
+      Business. Credit consumption changes with the chosen model and output
+      type.
+factLabels:
+  - id: script-input
+    label: Script to scenes
+  - id: scene-customization
+    label: Template editing
+  - id: ai-generation
+    label: AI media
+  - id: export-tiers
+    label: Template resolution
+  - id: model-credits
+    label: Credit usage
+  - id: hd720-template-exports
+    label: HD720 template exports
+  - id: hd1080-template-exports
+    label: HD1080 template exports
+pricingPlans:
+  - id: free
+    name: Free
+    description: Explore templates and selected features.
+    highlights:
+      - Free access on web and mobile
+  - id: lite
+    name: Lite
+    description: Create with templates and AI credits.
+    billingNote: Billed annually at $96/year ($8/month). Monthly billing is $12/month.
+    highlights:
+      - 400 credits per month
+      - 10 GB storage
+      - HD720 template exports
+  - id: pro
+    name: Pro
+    description: Use Full HD templates and more storage.
+    billingNote: Billed annually at $228/year ($19/month). Monthly billing is $39/month.
+    highlights:
+      - 1,600 credits per month
+      - 50 GB storage
+      - HD1080 template exports
+  - id: business
+    name: Business
+    description: Create 4K template videos with a team.
+    billingNote: Billed annually at $468/year ($39/month). Monthly billing is
+      $59/month. Base plan starts with one seat.
+    highlights:
+      - 3,000 credits per month
+      - 100 GB storage per seat
+      - 4K template exports
+faq:
+  - id: start
+    question: Can I start from a voiceover script?
+    factIds:
+      - script-input
+  - id: limits
+    question: Which plan exports a 1080p template video?
+    factIds:
+      - export-tiers
+  - id: credits
+    question: What determines the credit cost of a generation?
+    factIds:
+      - model-credits
+  - id: media
+    question: Are the credits limited to video?
+    factIds:
+      - ai-generation
+  - id: question-hd720-template-exports
+    question: Which plan includes hd720 template exports?
+    factIds:
+      - hd720-template-exports

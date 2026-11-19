@@ -1,0 +1,82 @@
+locale: en
+name: Ajelix
+slug: ajelix
+summary: Use an AI analytics workspace to examine spreadsheets and files, create
+  assets, and run resource-backed workflows.
+factGroups:
+  - id: features
+    label: Features
+    summary: Agentic spreadsheet and document analysis with managed compute.
+  - id: pricing
+    label: Pricing
+    summary: Lite, Pro, Max, and custom Enterprise plans.
+factLabels:
+  - id: excel-agent
+    label: Excel AI agent
+  - id: file-analysis
+    label: File analysis
+  - id: visuals
+    label: Data visualization
+  - id: automation
+    label: Workflow execution
+  - id: asset-editor
+    label: AI Asset Editor
+  - id: workspace
+    label: Managed workspace
+pricingPlans:
+  - id: lite
+    name: Lite
+    description: For lighter agentic analysis workloads.
+    billingNote: $39 monthly or $32 per user/month billed yearly.
+    highlights:
+      - 20MB maximum file
+      - 500MB workspace
+      - 1 CPU and 1GB RAM
+  - id: pro
+    name: Pro
+    description: For extended analysis and automation.
+    billingNote: $99 monthly or $82 per user/month billed yearly.
+    highlights:
+      - 100MB maximum file
+      - 2GB workspace
+      - 2 CPUs and 4GB RAM
+  - id: max
+    name: Max
+    description: For large files and demanding analysis.
+    billingNote: $199 monthly or $165 per user/month billed yearly.
+    highlights:
+      - 500MB maximum file
+      - 10GB workspace
+      - 4 CPUs and 8GB RAM
+  - id: enterprise
+    name: Enterprise
+    description: For dedicated compute and custom workflows.
+    highlights:
+      - Dedicated workspace
+      - Dedicated compute
+      - Custom workflows and support
+faq:
+  - id: faq-excel
+    question: Can Ajelix work with spreadsheets?
+    factIds:
+      - excel-agent
+  - id: faq-files
+    question: Can I upload files for analysis?
+    factIds:
+      - file-analysis
+  - id: faq-visuals
+    question: Can Ajelix visualize results?
+    factIds:
+      - visuals
+  - id: faq-workflow
+    question: Can it execute analysis workflows?
+    factIds:
+      - automation
+  - id: faq-assets
+    question: Does it include an asset editor?
+    factIds:
+      - asset-editor
+  - id: faq-storage
+    question: How is workspace storage handled?
+    factIds:
+      - workspace

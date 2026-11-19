@@ -1,0 +1,94 @@
+locale: en
+name: Elicit
+slug: elicit
+summary: Search scholarly literature, compare papers in structured tables, and
+  build source-linked research reports.
+factGroups:
+  - id: features
+    label: Features
+    summary: Elicit supports source-oriented online research with product-specific
+      search, review, and output controls.
+  - id: pricing
+    label: Pricing
+    summary: Elicit offers the plans listed below on its official pricing material.
+  - id: limits
+    label: Limits
+    summary: Coverage, quotas, and advanced controls vary by plan and source
+      availability.
+factLabels:
+  - id: feature-1
+    label: Literature search
+  - id: feature-2
+    label: Paper summaries
+  - id: feature-3
+    label: Research reports
+  - id: feature-4
+    label: Systematic reviews
+  - id: feature-5
+    label: Paper chat
+  - id: feature-6
+    label: Exports
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: For basic access to Elicit.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: plus
+    name: Plus
+    description: For plus access to Elicit.
+    billingNote: Displayed monthly price; billing terms may vary by purchase option.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: pro
+    name: Pro
+    description: For pro access to Elicit.
+    billingNote: Displayed monthly price; billing terms may vary by purchase option.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: scale
+    name: Scale
+    description: For scale access to Elicit.
+    billingNote: Displayed monthly price; billing terms may vary by purchase option.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: enterprise
+    name: Enterprise
+    description: For enterprise access to Elicit.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+faq:
+  - id: faq-1
+    question: How does Elicit handle literature search?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does Elicit handle paper summaries?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does Elicit handle research reports?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does Elicit handle systematic reviews?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does Elicit handle paper chat?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does Elicit handle exports?
+    factIds:
+      - feature-6

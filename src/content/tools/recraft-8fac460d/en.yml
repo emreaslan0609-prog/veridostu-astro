@@ -1,0 +1,81 @@
+locale: en
+name: Recraft
+slug: recraft
+summary: Recraft generates and edits raster images, vectors, and mockups in a
+  design workspace, with plan-specific ownership, privacy, and credit
+  conditions.
+factGroups:
+  - id: features
+    label: Features
+    summary: Recraft creates and edits raster images, vectors, illustrations, and
+      mockups in one workspace, with generative design controls and reusable
+      visual assets.
+  - id: pricing
+    label: Pricing
+    summary: Recraft has Free, Basic, Pro, and Teams plans. Paid plans add private
+      images and commercial rights, while Pro and Teams include top-up credit
+      access.
+  - id: limits
+    label: Limits
+    summary: Free-plan images are public, owned by Recraft, and not commercially
+      licensed. Subscription credits expire at reset, but separately purchased
+      top-up credits do not.
+factLabels:
+  - id: formats
+    label: Raster and vector work
+  - id: editing
+    label: Editing tools
+  - id: free-rights
+    label: Free image rights
+  - id: credit-reset
+    label: Credit reset
+  - id: private-images
+    label: Private images
+  - id: commercial-rights
+    label: Commercial rights
+  - id: public-images
+    label: Public images
+pricingPlans:
+  - id: free
+    name: Free
+    description: Public noncommercial exploration.
+    highlights:
+      - Public images
+  - id: basic
+    name: Basic
+    description: Paid image creation.
+    highlights:
+      - Private images
+      - Commercial rights
+  - id: pro
+    name: Pro
+    description: Paid production work.
+    highlights:
+      - Private images
+      - Top-up access
+  - id: teams
+    name: Teams
+    description: Shared team workspaces.
+    highlights:
+      - Shared top-up credits
+faq:
+  - id: question-formats
+    question: Can I generate both raster images and vectors?
+    factIds:
+      - formats
+  - id: question-editing
+    question: Which cleanup and editing tools are available?
+    factIds:
+      - editing
+  - id: question-free-rights
+    question: Can I use free-plan images commercially?
+    factIds:
+      - free-rights
+  - id: question-credit-reset
+    question: Do subscription credits and top-ups expire together?
+    factIds:
+      - credit-reset
+  - id: question-private-images
+    question: Which plan includes private images?
+    factIds:
+      - private-images

@@ -1,0 +1,20 @@
+---
+import InformationPage from '../components/InformationPage.astro';
+const sections = [
+  {
+    heading: 'Privacy',
+    paragraphs: [
+      'This demo has no accounts, forms, or analytics enabled by default. Search runs in your browser. Your hosting provider may keep access logs. Replace this page with a policy describing your deployment before launch.',
+    ],
+  },
+];
+---
+
+<InformationPage
+  title="Privacy"
+  description="Information about this open-source directory demo and its configuration."
+  intro="Open-source preview"
+  published="2026-11-18"
+  updated="2026-11-18"
+  sections={sections}
+/>

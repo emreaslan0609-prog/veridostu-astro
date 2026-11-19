@@ -1,0 +1,181 @@
+id: jenni-ai-47af9671
+website: https://jenni.ai
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-autocomplete
+    groupId: features
+    key: AI autocomplete
+    value: Continue a draft with AI autocomplete inside the document editor.
+    source: https://jenni.ai/pricing
+    sourceTitle: Jenni AI Pricing & Plans
+    verifiedAt: 2026-09-17
+  - id: feature-editing
+    groupId: features
+    key: AI editing
+    value: Rewrite or revise selected text with AI editing tools.
+    source: https://jenni.ai/pricing
+    sourceTitle: Jenni AI Pricing & Plans
+    verifiedAt: 2026-09-17
+  - id: feature-chat
+    groupId: features
+    key: Document chat
+    value: Ask questions through AI Chat while working with uploaded research and
+      drafts.
+    source: https://jenni.ai/pricing
+    sourceTitle: Jenni AI Pricing & Plans
+    verifiedAt: 2026-09-17
+  - id: feature-pdf-upload
+    groupId: features
+    key: PDF uploads
+    value: Upload PDFs to a research library, subject to the plan's file-size and
+      page limits.
+    source: https://docs.jenni.ai/docs/account/plans-and-billing/
+    sourceTitle: Plans and Billing – Jenni.ai Documentation
+    verifiedAt: 2026-09-17
+  - id: feature-citations
+    groupId: features
+    key: Citations
+    value: Add and format citations using the citation styles available in the editor.
+    source: https://jenni.ai/pricing
+    sourceTitle: Jenni AI Pricing & Plans
+    verifiedAt: 2026-09-17
+  - id: feature-export
+    groupId: features
+    key: Document export
+    value: Export editor content, with full-document and library export options on
+      paid plans.
+    source: https://docs.jenni.ai/docs/account/plans-and-billing/
+    sourceTitle: Plans and Billing – Jenni.ai Documentation
+    verifiedAt: 2026-09-17
+  - id: limit-usage
+    groupId: limits
+    key: Usage limits
+    value: Free and Plus cap autocomplete, edits, chat, and reviews; Pro lists
+      unlimited use for those features.
+    source: https://docs.jenni.ai/docs/account/plans-and-billing/
+    sourceTitle: Plans and Billing – Jenni.ai Documentation
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://jenni.ai/pricing
+    sourceTitle: Jenni AI Pricing & Plans
+    verifiedAt: 2026-09-17
+  - id: plus
+    price:
+      status: known
+      amount: 12
+      currency: USD
+      billingPeriod: month
+    source: https://jenni.ai/pricing
+    sourceTitle: Jenni AI Pricing & Plans
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 29
+      currency: USD
+      billingPeriod: month
+    source: https://jenni.ai/pricing
+    sourceTitle: Jenni AI Pricing & Plans
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5n61jt-29fd81c6
+    status: complete
+    exitCode: 0
+    url: https://jenni.ai
+    finalUrl: https://jenni.ai/
+    capturedAt: 2026-09-17T14:45:24.196Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: jenni-ai-47af9671/mu5n61jt-29fd81c6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 82546
+    favicon:
+      path: jenni-ai-47af9671/mu5n61jt-29fd81c6/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 64
+      height: 64
+      bytes: 573
+      sourceUrl: https://framerusercontent.com/images/qYjbIznnZuv0AsCQzQJcoyhQI.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5n61jt-29fd81c6
+    status: complete
+    exitCode: 0
+    url: https://jenni.ai
+    finalUrl: https://jenni.ai/
+    capturedAt: 2026-09-17T14:45:24.196Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: jenni-ai-47af9671/mu5n61jt-29fd81c6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 82546
+    favicon:
+      path: jenni-ai-47af9671/mu5n61jt-29fd81c6/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 64
+      height: 64
+      bytes: 573
+      sourceUrl: https://framerusercontent.com/images/qYjbIznnZuv0AsCQzQJcoyhQI.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: The page provides a distinct, source-backed Jenni AI profile covering
+      autocomplete, editing, chat, PDF research, citations, export options,
+      pricing, and plan limits.
+  independentValue: Jenni AI has product-specific, source-backed guidance that
+    connects its drafting and research features to PDF constraints, citation
+    workflows, export options, and the usage differences between Free, Plus, and
+    Pro.
+  approvedAt: 2026-09-18T02:17:46.092Z
+publishedAt: 2026-09-18T02:17:48.134Z

@@ -1,0 +1,77 @@
+locale: en
+name: Novarrium
+slug: novarrium
+summary: Novarrium drafts novel chapters from structured story bibles while tracking characters, plot logic, and long-form continuity.
+factGroups:
+  - id: features
+    label: Features
+    summary: Fiction-focused planning, drafting, and revision capabilities.
+  - id: pricing
+    label: Pricing
+    summary: Base plans and the usage limits that affect a full manuscript.
+  - id: limits
+    label: Limits
+    summary: AI allowances, project caps, and export access vary by plan.
+factLabels:
+  - id: story-bible
+    label: Story Bible
+  - id: logic-locking
+    label: Logic-Locking
+  - id: chapter-generation
+    label: Chapter generation
+  - id: series-import
+    label: Series import
+  - id: regeneration
+    label: Chapter regeneration
+  - id: export
+    label: Manuscript export
+pricingPlans:
+  - id: creator
+    name: Creator
+    description: For drafting a novel over time from a structured project.
+    billingNote: Annual billing is $14.99 per month.
+    highlights:
+      - 15 chapter generations per month
+      - Novel-length projects
+      - Story Bible with Logic-Locking
+  - id: author
+    name: Author
+    description: For authors building a larger catalog with faster generation.
+    billingNote: Annual billing is $47.99 per month.
+    highlights:
+      - 50 chapter generations per month
+      - Priority generation queue
+      - 15 free regenerations per month
+  - id: studio
+    name: Studio
+    description: For high-volume production and dedicated support.
+    billingNote: Annual billing is $143.99 per month.
+    highlights:
+      - 150 chapter generations per month
+      - Fastest generation queue
+      - 50 free regenerations per month
+faq:
+  - id: question-1
+    question: How does this tool help plan a novel?
+    factIds:
+      - story-bible
+  - id: question-2
+    question: Can it assist with drafting prose?
+    factIds:
+      - logic-locking
+  - id: question-3
+    question: What revision support does it provide?
+    factIds:
+      - chapter-generation
+  - id: question-4
+    question: How does it handle story context?
+    factIds:
+      - series-import
+  - id: question-5
+    question: Which export options are available?
+    factIds:
+      - regeneration
+  - id: question-6
+    question: What should I check before choosing a plan?
+    factIds:
+      - export

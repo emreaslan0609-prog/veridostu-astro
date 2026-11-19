@@ -1,0 +1,79 @@
+locale: en
+name: Greptile
+slug: greptile
+summary: AI pull request review that indexes repository relationships and
+  applies team-specific context.
+factGroups:
+  - id: features
+    label: Features
+    summary: Greptile builds a repository graph of files, functions, and
+      dependencies so review agents can assess change impact beyond a
+      pull-request diff and apply team rules.
+  - id: pricing
+    label: Pricing
+    summary: Greptile offers Starter, Pro, and Enterprise plans. Pro includes 50
+      credits per seat and custom rules, while Enterprise adds self-hosting and
+      SSO/SAML.
+  - id: limits
+    label: Limits
+    summary: Starter includes 50 monthly credits for one active developer, although
+      it permits unlimited repositories. Standard reviews use one credit and
+      TREX reviews use three.
+factLabels:
+  - id: graph
+    label: Repository context
+  - id: review
+    label: Pull request analysis
+  - id: rules
+    label: Team context
+  - id: credits
+    label: Review credits
+  - id: starter
+    label: Free access limit
+  - id: custom-rules
+    label: Custom rules
+  - id: sso-saml
+    label: SSO/SAML
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Individual review access.
+    highlights:
+      - 50 credits per month
+      - One active developer
+  - id: pro
+    name: Pro
+    description: Team review with custom context.
+    billingNote: Per seat per month; additional credits cost $1 each.
+    highlights:
+      - 50 credits included per seat
+      - Custom rules
+      - External app connections
+  - id: enterprise
+    name: Enterprise
+    description: Enterprise deployment and account controls.
+    highlights:
+      - Self-hosting option
+      - SSO/SAML
+      - GitHub Enterprise support
+faq:
+  - id: graph
+    question: How is repository context represented?
+    factIds:
+      - graph
+  - id: review
+    question: Can review investigate effects beyond the diff?
+    factIds:
+      - review
+  - id: rules
+    question: How can I supply team coding standards?
+    factIds:
+      - rules
+  - id: question-custom-rules
+    question: Which plan includes custom rules?
+    factIds:
+      - custom-rules
+  - id: question-sso-saml
+    question: Which plan includes sso/saml?
+    factIds:
+      - sso-saml

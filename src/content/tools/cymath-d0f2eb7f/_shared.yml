@@ -1,0 +1,161 @@
+id: cymath-d0f2eb7f
+website: https://www.cymath.com
+category: Education
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Typed expressions
+    value: Enter algebra problems directly for Cymath to process.
+    source: https://www.cymath.com/examples
+    sourceTitle: Cymath Features
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Equation solving
+    value: Use supported image or symbolic input to start a solution.
+    source: https://www.cymath.com/examples
+    sourceTitle: Cymath Features
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Step explanations
+    value: Review intermediate reasoning instead of only a final answer.
+    source: https://www.cymath.com/examples
+    sourceTitle: Cymath Features
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Factoring
+    value: Work with equations, expressions, and algebraic transformations.
+    source: https://www.cymath.com/examples
+    sourceTitle: Cymath Features
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Graphing support
+    value: Inspect visual or structured representations when the problem supports
+      them.
+    source: https://www.cymath.com/examples
+    sourceTitle: Cymath Features
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Mobile access
+    value: Use Cymath on its supported web or mobile surfaces.
+    source: https://www.cymath.com/examples
+    sourceTitle: Cymath Features
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.cymath.com/plus
+    sourceTitle: Cymath Pricing
+    verifiedAt: 2026-09-17
+  - id: plus
+    price:
+      status: known
+      amount: 5
+      currency: USD
+      billingPeriod: month
+    source: https://www.cymath.com/plus
+    sourceTitle: Cymath Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5bv777-a9e5f093
+    status: complete
+    exitCode: 0
+    url: https://www.cymath.com
+    finalUrl: https://www.cymath.com/cn/
+    capturedAt: 2026-09-17T09:29:02.527Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: cymath-d0f2eb7f/mu5bv777-a9e5f093/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 38120
+    favicon:
+      path: cymath-d0f2eb7f/mu5bv777-a9e5f093/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 96
+      height: 96
+      bytes: 1082
+      sourceUrl: https://www.cymath.com/img/favicon-96x96.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5bv777-a9e5f093
+    status: complete
+    exitCode: 0
+    url: https://www.cymath.com
+    finalUrl: https://www.cymath.com/cn/
+    capturedAt: 2026-09-17T09:29:02.527Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: cymath-d0f2eb7f/mu5bv777-a9e5f093/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 38120
+    favicon:
+      path: cymath-d0f2eb7f/mu5bv777-a9e5f093/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 96
+      height: 96
+      bytes: 1082
+      sourceUrl: https://www.cymath.com/img/favicon-96x96.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Cymath has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Cymath provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.250Z
+publishedAt: 2026-09-17T13:14:33.103Z

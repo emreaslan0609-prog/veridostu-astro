@@ -1,0 +1,18 @@
+---
+import { contentGraph } from '../../../domain/content-graph';
+import { slugify } from '../../../domain/routes';
+import ToolsDirectory from '../index.astro';
+
+export async function getStaticPaths() {
+  const graph = await contentGraph();
+  const categories = [...new Set(graph.scenarios.map((entry) => entry.shared.category.primary))].map((name) => ({
+    name,
+    slug: slugify(name),
+  }));
+  return categories.map((category) => ({ params: { category: category.slug }, props: { category } }));
+}
+
+const { category } = Astro.props;
+---
+
+<ToolsDirectory initialCategory={category.slug} />

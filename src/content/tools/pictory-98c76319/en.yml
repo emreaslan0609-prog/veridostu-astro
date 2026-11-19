@@ -1,0 +1,90 @@
+locale: en
+name: Pictory
+slug: pictory
+summary: Pictory turns scripts, documents, and existing visuals into videos with
+  editable scenes, voiceovers, and captions, with separate allowances for video
+  production and AI generation.
+factGroups:
+  - id: features
+    label: Features
+    summary: Pictory turns scripts, documents, and existing visuals into editable
+      videos with scene controls, voiceovers, captions, and separate production
+      and AI-generation allowances.
+  - id: pricing
+    label: Pricing
+    summary: Pictory offers Starter, Professional, Team, and Enterprise plans. Their
+      video minutes, storage, user counts, and monthly AI credits increase by
+      tier.
+  - id: limits
+    label: Limits
+    summary: Doc to Video accepts PDFs under 50 MB, not DOC, DOCX, TXT, or RTF.
+      Video minutes, premium voice minutes, and AI credits have separate quotas.
+factLabels:
+  - id: document-input
+    label: Document input
+  - id: storyboard-editing
+    label: Storyboard editing
+  - id: render-output
+    label: Video output
+  - id: script-input
+    label: Script input
+  - id: production-credits
+    label: Separate allowances
+  - id: custom-allowances
+    label: Custom allowances
+  - id: sso
+    label: SSO
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Create videos as one user.
+    billingNote: Monthly billing; video and voice allowances follow the subscription period.
+    highlights:
+      - 200 video minutes
+      - 5 GB storage
+      - 100 AI credits per month
+  - id: professional
+    name: Professional
+    description: Use custom avatars and voice cloning.
+    billingNote: Monthly billing.
+    highlights:
+      - 600 video minutes
+      - 20 GB storage
+      - 500 AI credits per month
+  - id: team
+    name: Team
+    description: Share video projects with a team.
+    billingNote: Monthly billing.
+    highlights:
+      - 3+ users
+      - 1,800 video minutes
+      - 2,400 AI credits per month
+  - id: enterprise
+    name: Enterprise
+    description: Arrange a larger production workspace.
+    highlights:
+      - 10+ users
+      - Custom allowances
+      - SSO
+faq:
+  - id: start
+    question: Can I upload a Word document?
+    factIds:
+      - document-input
+  - id: limits
+    question: Can I revise the visuals before downloading?
+    factIds:
+      - storyboard-editing
+      - render-output
+  - id: script
+    question: Can I start with a script instead of a PDF?
+    factIds:
+      - script-input
+  - id: allowance
+    question: Are video minutes the same as AI credits?
+    factIds:
+      - production-credits
+  - id: question-custom-allowances
+    question: Which plan includes custom allowances?
+    factIds:
+      - custom-allowances

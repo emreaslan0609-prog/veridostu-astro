@@ -1,0 +1,82 @@
+locale: en
+name: StoryLab.ai
+slug: storylab-ai
+summary: A content creation platform for ideas, eBook outlines and drafts, text
+  expansion, editing, and supporting visuals.
+factGroups:
+  - id: features
+    label: Features
+    summary: StoryLab.ai generates starting points for blog, social, video, ad, and
+      campaign content, then lets users edit and save drafts in its platform.
+  - id: pricing
+    label: Pricing
+    summary: StoryLab.ai provides Free with three generator runs monthly, Pro at
+      US$15 with 100 runs, and Unlimited at US$19 with unlimited runs; annual
+      membership cuts 20%.
+  - id: limits
+    label: Limits
+    summary: Free is limited to three generator runs per month. The text editor can
+      store drafts, but generation volume remains plan based.
+factLabels:
+  - id: content-ideas
+    label: Content ideas
+  - id: ebook-outlines
+    label: eBook outlines
+  - id: chapter-drafts
+    label: Chapter drafts
+  - id: sentence-expansion
+    label: Sentence expansion
+  - id: text-editor
+    label: Text editor
+  - id: visual-generation
+    label: Visual generation
+pricingPlans:
+  - id: free
+    name: Free
+    description: Try the generators and keep drafts in the editor.
+    billingNote: Free access; monthly generation limits apply.
+    highlights:
+      - 3 generator runs per month
+      - No payment required
+      - Draft storage in the text editor
+  - id: pro
+    name: Pro
+    description: Use the standalone generators for regular creative work.
+    billingNote: Annual membership is listed with a 20% reduction.
+    highlights:
+      - 100 generator runs per month
+      - USD 15 per month
+      - Access to the content creation toolkit
+  - id: unlimited
+    name: Unlimited
+    description: Remove the monthly generator-run ceiling.
+    billingNote: Annual membership is listed with a 20% reduction.
+    highlights:
+      - Unlimited generator runs
+      - USD 19 per month
+      - Community and course extras
+faq:
+  - id: question-content-ideas
+    question: Can StoryLab.ai help me find a starting idea?
+    factIds:
+      - content-ideas
+  - id: question-ebook-outlines
+    question: Can it outline an eBook?
+    factIds:
+      - ebook-outlines
+  - id: question-chapter-drafts
+    question: What parts of a chapter can it draft?
+    factIds:
+      - chapter-drafts
+  - id: question-sentence-expansion
+    question: Can it expand a short passage?
+    factIds:
+      - sentence-expansion
+  - id: question-text-editor
+    question: Can I save drafts in the platform?
+    factIds:
+      - text-editor
+  - id: question-visual-generation
+    question: Can it create visuals for written content?
+    factIds:
+      - visual-generation

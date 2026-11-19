@@ -1,0 +1,174 @@
+id: viggle-1a732d5d
+website: https://viggle.ai
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: image-to-video
+    groupId: features
+    key: Image to video
+    value: Animate a character image with Viggle video generation.
+    source: https://viggle.ai/developers
+    sourceTitle: Viggle official product information
+    verifiedAt: 2026-09-17
+  - id: motion-transfer
+    groupId: features
+    key: Motion transfer
+    value: Transfer movement from a reference video to a character.
+    source: https://viggle.ai/developers
+    sourceTitle: Viggle official product information
+    verifiedAt: 2026-09-17
+  - id: remix
+    groupId: features
+    key: Remix
+    value: Replace a video subject while retaining source motion.
+    source: https://viggle.ai/developers
+    sourceTitle: Viggle official product information
+    verifiedAt: 2026-09-17
+  - id: backgrounds
+    groupId: features
+    key: Background control
+    value: Generate with selected backgrounds or compositing choices.
+    source: https://viggle.ai/developers
+    sourceTitle: Viggle official product information
+    verifiedAt: 2026-09-17
+  - id: live-animation
+    groupId: features
+    key: Live animation
+    value: Eligible plans include real-time character animation features.
+    source: https://viggle.ai/developers
+    sourceTitle: Viggle official product information
+    verifiedAt: 2026-09-17
+  - id: api-access
+    groupId: features
+    key: API access
+    value: Developer endpoints support automated animation workflows.
+    source: https://viggle.ai/developers
+    sourceTitle: Viggle official product information
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://viggle.ai/pricing
+    sourceTitle: Viggle pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 9.99
+      currency: USD
+      billingPeriod: month
+    source: https://viggle.ai/pricing
+    sourceTitle: Viggle pricing
+    verifiedAt: 2026-09-17
+  - id: live
+    price:
+      status: known
+      amount: 19.99
+      currency: USD
+      billingPeriod: month
+    source: https://viggle.ai/pricing
+    sourceTitle: Viggle pricing
+    verifiedAt: 2026-09-17
+  - id: max
+    price:
+      status: known
+      amount: 79.99
+      currency: USD
+      billingPeriod: month
+    source: https://viggle.ai/pricing
+    sourceTitle: Viggle pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5br3nk-cc36de1b
+    status: complete
+    exitCode: 0
+    url: https://viggle.ai
+    finalUrl: https://viggle.ai/
+    capturedAt: 2026-09-17T09:25:51.303Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: viggle-1a732d5d/mu5br3nk-cc36de1b/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 73262
+    favicon:
+      path: viggle-1a732d5d/mu5br3nk-cc36de1b/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 192
+      height: 192
+      bytes: 1610
+      sourceUrl: https://viggle.ai/icon-192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5br3nk-cc36de1b
+    status: complete
+    exitCode: 0
+    url: https://viggle.ai
+    finalUrl: https://viggle.ai/
+    capturedAt: 2026-09-17T09:25:51.303Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: viggle-1a732d5d/mu5br3nk-cc36de1b/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 73262
+    favicon:
+      path: viggle-1a732d5d/mu5br3nk-cc36de1b/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 192
+      height: 192
+      bytes: 1610
+      sourceUrl: https://viggle.ai/icon-192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Viggle has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Viggle provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.463Z
+publishedAt: 2026-09-17T13:15:02.356Z

@@ -1,0 +1,168 @@
+id: supermaven-e5e2830c
+website: https://supermaven.com
+category: Development
+factGroups:
+  - id: features
+facts:
+  - id: code-suggestions
+    groupId: features
+    key: Code suggestions
+    value: Provides fast AI code suggestions while developers type in a supported
+      editor.
+    source: https://supermaven.com/pricing
+    sourceTitle: Supermaven Pricing
+    verifiedAt: 2026-09-17
+  - id: large-codebases
+    groupId: features
+    key: Large-codebase support
+    value: The completion engine is designed to work with large codebases rather
+      than only the currently open file.
+    source: https://supermaven.com/pricing
+    sourceTitle: Supermaven Pricing
+    verifiedAt: 2026-09-17
+  - id: context-window
+    groupId: features
+    key: Million-token context
+    value: Pro and Team include a one-million-token context window for
+      professional-size repositories.
+    source: https://supermaven.com/pricing
+    sourceTitle: Supermaven Pricing
+    verifiedAt: 2026-09-17
+  - id: style-adaptation
+    groupId: features
+    key: Coding-style adaptation
+    value: Paid plans adapt suggestions to the developer's coding style.
+    source: https://supermaven.com/pricing
+    sourceTitle: Supermaven Pricing
+    verifiedAt: 2026-09-17
+  - id: chat-credits
+    groupId: features
+    key: Chat credits
+    value: Pro includes $5 per month in Supermaven Chat credits, with the same
+      allowance per active user on Team.
+    source: https://supermaven.com/pricing
+    sourceTitle: Supermaven Pricing
+    verifiedAt: 2026-09-17
+  - id: team-billing
+    groupId: features
+    key: Usage-based team billing
+    value: Team billing charges for members who used Supermaven during the month and
+      removes inactive or unaccepted seats from that month's bill.
+    source: https://supermaven.com/team
+    sourceTitle: Supermaven for teams
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://supermaven.com/pricing
+    sourceTitle: Supermaven Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://supermaven.com/pricing
+    sourceTitle: Supermaven Pricing
+    verifiedAt: 2026-09-17
+  - id: team
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://supermaven.com/pricing
+    sourceTitle: Supermaven Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5b1s82-3760335e
+    status: complete
+    exitCode: 0
+    url: https://supermaven.com
+    finalUrl: https://supermaven.com/
+    capturedAt: 2026-09-17T09:06:10.096Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: supermaven-e5e2830c/mu5b1s82-3760335e/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 51092
+    favicon:
+      path: supermaven-e5e2830c/mu5b1s82-3760335e/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 3112
+      sourceUrl: https://supermaven.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5b1s82-3760335e
+    status: complete
+    exitCode: 0
+    url: https://supermaven.com
+    finalUrl: https://supermaven.com/
+    capturedAt: 2026-09-17T09:06:10.096Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: supermaven-e5e2830c/mu5b1s82-3760335e/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 51092
+    favicon:
+      path: supermaven-e5e2830c/mu5b1s82-3760335e/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 3112
+      sourceUrl: https://supermaven.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Supermaven has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Supermaven provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.450Z
+publishedAt: 2026-09-17T13:15:00.768Z

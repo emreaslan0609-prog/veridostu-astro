@@ -1,0 +1,167 @@
+id: numerous-ai-bf9d761e
+website: https://numerous.ai
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: setup
+    groupId: features
+    key: Use an add-on
+    value: Install the spreadsheet add-on and use the =AI function in a cell; an API
+      key is not required.
+    source: https://numerous.ai/
+    sourceTitle: Numerous.ai
+    verifiedAt: 2026-09-15
+  - id: text
+    groupId: features
+    key: Classify text responses
+    value: Summarize, extract, categorize, and normalize text such as survey
+      responses inside a spreadsheet.
+    source: https://numerous.ai/
+    sourceTitle: Numerous.ai
+    verifiedAt: 2026-09-15
+  - id: formulas
+    groupId: features
+    key: Generate formulas
+    value: The service includes spreadsheet formula generation.
+    source: https://numerous.ai/
+    sourceTitle: Numerous.ai
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: Shared plan
+    value: Team members can use the same plan; usage is tied to purchased allowances.
+    source: https://numerous.ai/
+    sourceTitle: Numerous.ai
+    verifiedAt: 2026-09-15
+  - id: spreadsheet-ai-access
+    groupId: features
+    key: Spreadsheet AI access
+    value: The Pro plan includes spreadsheet ai access.
+    source: https://numerous.ai/
+    sourceTitle: Numerous.ai
+    verifiedAt: 2026-09-16
+  - id: text-processing
+    groupId: features
+    key: Text processing
+    value: Text processing is available with the Personal plan.
+    source: https://numerous.ai/
+    sourceTitle: Numerous.ai
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: personal
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://numerous.ai/
+    sourceTitle: Numerous.ai
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: unknown
+    source: https://numerous.ai/
+    sourceTitle: Numerous.ai
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: unknown
+    source: https://numerous.ai/
+    sourceTitle: Numerous.ai
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: pricing-verification
+    text: Dynamic pricing duplicates Personal and Pro values and exposes an
+      ambiguous Enterprise amount. Only the Personal annual offer is stored as
+      known; verify the current tier and allowance before subscribing.
+    author: Codex
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu475kdq-54d7e647
+    status: complete
+    exitCode: 0
+    url: https://numerous.ai
+    finalUrl: https://numerous.ai/
+    capturedAt: 2026-09-16T14:29:21.913Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: numerous-ai-bf9d761e/mu475kdq-54d7e647/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 39194
+    favicon:
+      path: numerous-ai-bf9d761e/mu475kdq-54d7e647/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 1637
+      sourceUrl: https://numerous.ai/gpt3-jasper-flow2/assets/images/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu475kdq-54d7e647
+    status: complete
+    exitCode: 0
+    url: https://numerous.ai
+    finalUrl: https://numerous.ai/
+    capturedAt: 2026-09-16T14:29:21.913Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: numerous-ai-bf9d761e/mu475kdq-54d7e647/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 39194
+    favicon:
+      path: numerous-ai-bf9d761e/mu475kdq-54d7e647/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 1637
+      sourceUrl: https://numerous.ai/gpt3-jasper-flow2/assets/images/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Numerous.ai has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.764Z
+publishedAt: 2026-09-17T03:16:32.222Z

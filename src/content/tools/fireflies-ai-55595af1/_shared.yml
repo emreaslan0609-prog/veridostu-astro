@@ -1,0 +1,195 @@
+id: fireflies-ai-55595af1
+website: https://fireflies.ai
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Input
+    value: Live meetings from Zoom, Google Meet, Microsoft Teams and other supported
+      services, plus uploaded audio or video files.
+    source: https://fireflies.ai/pricing
+    sourceTitle: Fireflies.ai pricing
+    verifiedAt: 2026-09-15
+  - id: capture-setup
+    groupId: features
+    key: Capture setup
+    value: Capture with the Fireflies meeting bot, desktop or mobile apps, or a
+      Chrome extension that can record without the bot.
+    source: https://fireflies.ai/pricing
+    sourceTitle: Fireflies.ai pricing
+    verifiedAt: 2026-09-15
+  - id: output-review
+    groupId: features
+    key: Output & review
+    value: Produces live transcription, editable transcripts, AI summaries, action
+      items, searchable meeting records and shareable soundbites.
+    source: https://fireflies.ai/pricing
+    sourceTitle: Fireflies.ai pricing
+    verifiedAt: 2026-09-15
+  - id: platforms-languages
+    groupId: features
+    key: Platforms & languages
+    value: Available on desktop, iOS, Android and Chrome. Fireflies advertises
+      transcription in more than 100 languages.
+    source: https://fireflies.ai/
+    sourceTitle: Fireflies.ai official product
+    verifiedAt: 2026-09-15
+  - id: integrations
+    groupId: features
+    key: Integrations
+    value: Pro includes unlimited integrations; the product supports meeting
+      platforms, team workspaces and API-based workflows.
+    source: https://fireflies.ai/pricing
+    sourceTitle: Fireflies.ai pricing
+    verifiedAt: 2026-09-15
+  - id: access-cost
+    groupId: pricing
+    key: Access & cost
+    value: Free includes unlimited transcription with limited summaries and storage.
+      Pro is $10 per seat per month when billed annually.
+    source: https://fireflies.ai/pricing
+    sourceTitle: Fireflies.ai pricing
+    verifiedAt: 2026-09-15
+  - id: practical-limit
+    groupId: limits
+    key: Practical limit
+    value: Free includes 400 minutes of team storage and 20 AI credits. Pro includes
+      8,000 storage minutes per seat and 20 AI credits; recording length is
+      capped at three hours.
+    source: https://fireflies.ai/pricing
+    sourceTitle: Fireflies.ai pricing
+    verifiedAt: 2026-09-15
+  - id: data-sharing
+    groupId: limits
+    key: Data & sharing
+    value: Business adds private and public channels and public meeting access.
+      Enterprise adds SSO, SCIM, audit logs, private storage and custom
+      retention.
+    source: https://fireflies.ai/pricing
+    sourceTitle: Fireflies.ai pricing
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://fireflies.ai/pricing
+    sourceTitle: Fireflies.ai pricing
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: seat/month
+    source: https://fireflies.ai/pricing
+    sourceTitle: Fireflies.ai pricing
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 19
+      currency: USD
+      billingPeriod: seat/month
+    source: https://fireflies.ai/pricing
+    sourceTitle: Fireflies.ai pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: seat/month
+    source: https://fireflies.ai/pricing
+    sourceTitle: Fireflies.ai pricing
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu4758b9-c9ed9410
+    status: complete
+    exitCode: 0
+    url: https://fireflies.ai
+    finalUrl: https://fireflies.ai/
+    capturedAt: 2026-09-16T14:29:06.347Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: fireflies-ai-55595af1/mu4758b9-c9ed9410/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 44942
+    favicon:
+      path: fireflies-ai-55595af1/mu4758b9-c9ed9410/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 86298
+      sourceUrl: https://fireflies.ai/icon.png?8ca41d3ade63e552
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4758b9-c9ed9410
+    status: complete
+    exitCode: 0
+    url: https://fireflies.ai
+    finalUrl: https://fireflies.ai/
+    capturedAt: 2026-09-16T14:29:06.347Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: fireflies-ai-55595af1/mu4758b9-c9ed9410/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 44942
+    favicon:
+      path: fireflies-ai-55595af1/mu4758b9-c9ed9410/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 86298
+      sourceUrl: https://fireflies.ai/icon.png?8ca41d3ade63e552
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Fireflies.ai has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.598Z
+publishedAt: 2026-09-17T03:16:13.995Z

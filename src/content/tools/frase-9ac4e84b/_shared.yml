@@ -1,0 +1,185 @@
+id: frase-9ac4e84b
+website: https://www.frase.io
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: opportunities
+    groupId: features
+    key: Opportunity research
+    value: Combine search data, competing pages, existing content, and visitor
+      questions into an opportunity list.
+    source: https://www.frase.io/
+    sourceTitle: Frase
+    verifiedAt: 2026-09-15
+  - id: drafting
+    groupId: features
+    key: Research-led drafting
+    value: Draft against ranking pages and a brand profile, then review the result.
+    source: https://www.frase.io/
+    sourceTitle: Frase
+    verifiedAt: 2026-09-15
+  - id: publishing
+    groupId: features
+    key: CMS connections
+    value: Publish to WordPress, Webflow, Sanity, Wix, or FraseCMS.
+    source: https://www.frase.io/pricing
+    sourceTitle: Frase Plans and pricing
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: Monthly capacity
+    value: Starter stops at its monthly limits. Professional and Scale offer
+      optional pay-as-you-go usage, disabled by default.
+    source: https://www.frase.io/pricing
+    sourceTitle: Frase Plans and pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise-controls
+    groupId: limits
+    key: White-label access
+    value: White-label reports and branded client portals require Enterprise.
+    source: https://www.frase.io/pricing
+    sourceTitle: Frase Plans and pricing
+    verifiedAt: 2026-09-15
+  - id: sso-and-saml
+    groupId: features
+    key: SSO and SAML
+    value: The Enterprise plan includes sso and saml.
+    source: https://www.frase.io/pricing
+    sourceTitle: Frase Plans and pricing
+    verifiedAt: 2026-09-16
+  - id: white-label-reports
+    groupId: features
+    key: White-label reports
+    value: Enterprise supports white-label reports for client-facing content work.
+    source: https://www.frase.io/pricing
+    sourceTitle: Frase Plans and pricing
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: starter
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: month
+    source: https://www.frase.io/pricing
+    sourceTitle: Frase Plans and pricing
+    verifiedAt: 2026-09-15
+  - id: professional
+    price:
+      status: known
+      amount: 103
+      currency: USD
+      billingPeriod: month
+    source: https://www.frase.io/pricing
+    sourceTitle: Frase Plans and pricing
+    verifiedAt: 2026-09-15
+  - id: scale
+    price:
+      status: known
+      amount: 239
+      currency: USD
+      billingPeriod: month
+    source: https://www.frase.io/pricing
+    sourceTitle: Frase Plans and pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.frase.io/pricing
+    sourceTitle: Frase Plans and pricing
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: research-gap-1
+    text: FraseCMS hosting has separate pricing; it is not a replacement for the
+      content-platform subscription.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu475iop-174b3a9f
+    status: complete
+    exitCode: 0
+    url: https://www.frase.io
+    finalUrl: https://www.frase.io/
+    capturedAt: 2026-09-16T14:29:19.772Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: frase-9ac4e84b/mu475iop-174b3a9f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 64504
+    favicon:
+      path: frase-9ac4e84b/mu475iop-174b3a9f/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 5078
+      sourceUrl: https://www.frase.io/favicon-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu475iop-174b3a9f
+    status: complete
+    exitCode: 0
+    url: https://www.frase.io
+    finalUrl: https://www.frase.io/
+    capturedAt: 2026-09-16T14:29:19.772Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: frase-9ac4e84b/mu475iop-174b3a9f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 64504
+    favicon:
+      path: frase-9ac4e84b/mu475iop-174b3a9f/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 5078
+      sourceUrl: https://www.frase.io/favicon-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Frase has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.606Z
+publishedAt: 2026-09-17T03:16:14.829Z

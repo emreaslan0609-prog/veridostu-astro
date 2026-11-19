@@ -1,0 +1,63 @@
+locale: en
+name: Andi
+slug: andi
+summary: Search the web through a conversational interface that summarizes pages
+  and presents direct source links.
+factGroups:
+  - id: features
+    label: Features
+    summary: Andi supports source-oriented online research with product-specific
+      search, review, and output controls.
+  - id: pricing
+    label: Pricing
+    summary: Andi offers the plans listed below on its official pricing material.
+  - id: limits
+    label: Limits
+    summary: Coverage, quotas, and advanced controls vary by plan and source
+      availability.
+factLabels:
+  - id: feature-1
+    label: Conversational search
+  - id: feature-2
+    label: Direct answers
+  - id: feature-3
+    label: Source links
+  - id: feature-4
+    label: Reader view
+  - id: feature-5
+    label: Search commands
+  - id: feature-6
+    label: Private search
+pricingPlans:
+  - id: free
+    name: Free
+    description: For free access to Andi.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+faq:
+  - id: faq-1
+    question: How does Andi handle conversational search?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does Andi handle direct answers?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does Andi handle source links?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does Andi handle reader view?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does Andi handle search commands?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does Andi handle private search?
+    factIds:
+      - feature-6

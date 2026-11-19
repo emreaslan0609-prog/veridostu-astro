@@ -1,0 +1,102 @@
+locale: en
+name: Ahrefs
+slug: ahrefs
+summary: Ahrefs researches search demand, competing pages, and backlinks, with
+  AI keyword suggestions, search-intent analysis, site audits, and rank
+  tracking.
+factGroups:
+  - id: features
+    label: Features
+    summary: Ahrefs turns seed topics into keyword ideas, analyzes intent and search
+      results, and organizes metrics, keyword lists, clusters, and ranking gaps
+      for research.
+  - id: pricing
+    label: Pricing
+    summary: Ahrefs lists Starter, Lite, Standard, Advanced, Enterprise, and Ahrefs
+      Free plans. Standard adds AI suggestions and keyword clusters, while
+      Enterprise adds controls and custom exports.
+  - id: limits
+    label: Limits
+    summary: AI suggestions, keyword clusters, and search intents require Standard
+      or above. Lite, Standard, and Advanced each include one user, with extra
+      users charged separately.
+factLabels:
+  - id: ai-seeds
+    label: AI seed ideas
+  - id: intent
+    label: Search intent
+  - id: lists
+    label: Keyword lists
+  - id: plan-gates
+    label: Research plan access
+  - id: seats
+    label: Included users
+  - id: custom-data-exports
+    label: Custom data exports
+  - id: ai-suggestions-and-keyword-clusters
+    label: AI suggestions and keyword clusters
+pricingPlans:
+  - id: lite
+    name: Lite
+    description: Research a small set of sites.
+    billingNote: Displayed monthly EUR price; annual payment is a separate option.
+    highlights:
+      - 5 projects
+      - 750 tracked keywords
+      - 6 months of historical data
+  - id: standard
+    name: Standard
+    description: Use AI research and deeper competitor tools.
+    billingNote: Displayed monthly EUR price.
+    highlights:
+      - 20 projects
+      - AI suggestions and keyword clusters
+      - SERP comparison
+  - id: advanced
+    name: Advanced
+    description: Expand in-house research capacity.
+    billingNote: Displayed monthly EUR price.
+    highlights:
+      - 50 projects
+      - 5,000 tracked keywords
+      - 5 years of history
+  - id: enterprise
+    name: Enterprise
+    description: Use advanced access controls and customization.
+    billingNote: Annual commitment required; displayed monthly EUR rate.
+    highlights:
+      - SSO
+      - Audit logs
+      - Custom data exports
+  - id: starter
+    name: Starter
+    description: Begin keyword and competitor research.
+    billingNote: Displayed monthly EUR price.
+    highlights:
+      - Entry-level search research
+  - id: free
+    name: Ahrefs Free
+    description: Inspect a website you own.
+    highlights:
+      - Site data and issue checks
+faq:
+  - id: ai-seeds
+    question: Can Ahrefs suggest seed keywords with AI?
+    factIds:
+      - ai-seeds
+  - id: intent
+    question: How can I investigate search intent?
+    factIds:
+      - intent
+  - id: lists
+    question: Where can I organize a keyword shortlist?
+    factIds:
+      - lists
+  - id: question-custom-data-exports
+    question: Which plan includes custom data exports?
+    factIds:
+      - custom-data-exports
+  - id: question-ai-suggestions-and-keyword-clusters
+    question: Which plan includes ai suggestions and keyword clusters?
+    factIds:
+      - ai-suggestions-and-keyword-clusters

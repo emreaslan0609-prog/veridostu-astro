@@ -1,0 +1,82 @@
+id: writing-article-writing
+sourceRecordId: p1-row-2
+category:
+  primary: Writing
+  secondary: Writing
+toolIds:
+  - chatgpt-516c22c5
+  - jasper-81690fdb
+  - writesonic-5e99c936
+  - rytr-4f3dc408
+  - anyword-319b23fb
+  - notion-e5eefade
+  - wordtune-c383a730
+  - grammarly-324c6f2b
+workflow:
+  status: published
+  revision: 9
+cover:
+  candidates:
+    - candidateId: cover-mu2smkj3-364aef9e
+      src: writing-article-writing/cover-mu2smkj3-364aef9e.webp
+      width: 1672
+      height: 941
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen
+        theme: Source notes become an editable article through outlining and review
+        createdAt: 2026-09-15T14:54:54.310Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-15T14:55:01.443Z
+    - candidateId: cover-mu3ly8xe-f54c40d9
+      src: writing-article-writing/cover-mu3ly8xe-f54c40d9.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Compact bookbinding press connecting checked source notes to an editable
+          article draft
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T04:36:08.277Z
+    - candidateId: cover-mu3pk5sd-d0472b1e
+      src: writing-article-writing/cover-mu3pk5sd-d0472b1e.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.48
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A real writer traces highlighted source material through notes into an
+          article draft
+        createdAt: 2026-09-16T08:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T06:17:04.969Z
+  selectedCandidateId: cover-mu3pk5sd-d0472b1e
+review:
+  revision: 9
+  seo:
+    status: index
+    rationale: Turn Source Notes into an Article Draft remains a substantive task
+      guide; this revision adds explicit, schema-backed core-phrase highlighting
+      without changing its search intent.
+  independentValue: Turn Source Notes into an Article Draft provides independently
+    useful, source-backed task guidance, tool comparison, workflow steps,
+    checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.814Z
+publishedAt: 2026-09-16T18:52:01.814Z

@@ -1,0 +1,102 @@
+locale: en
+name: Bito
+slug: bito
+summary: AI code review across Git hosts, editors, and the CLI, with seat and
+  changed-line usage controls.
+factGroups:
+  - id: features
+    label: Features
+    summary: Bito reviews pull requests with line-level suggestions, chat,
+      incremental reviews, and analytics across Git hosts, supported editors,
+      and the CLI.
+  - id: pricing
+    label: Pricing
+    summary: 'Bito separates AI Code Reviews from AI Architect products: code-review
+      access ranges from Free summaries to Team, Professional, and Enterprise,
+      while Architect has its own Professional and Enterprise offers.'
+  - id: limits
+    label: Limits
+    summary: Free provides AI pull-request summaries, while full code review is
+      paid. Team includes 5,000 reviewed changed lines per seat each month and
+      charges for additional usage.
+factLabels:
+  - id: review
+    label: Review workflow
+  - id: surfaces
+    label: Supported workflows
+  - id: free
+    label: Free review scope
+  - id: quota
+    label: Changed-line allowance
+  - id: seats
+    label: Automatic seat purchases
+  - id: custom-integrations
+    label: Custom integrations
+  - id: pr-chat-and-incremental-reviews
+    label: PR chat and incremental reviews
+  - id: custom-review-guidelines
+    label: Custom review guidelines
+pricingPlans:
+  - id: free
+    name: AI Code Reviews Free
+    description: Pull request summaries.
+    highlights:
+      - AI summaries
+      - Supported Git hosts
+  - id: team
+    name: AI Code Reviews Team
+    description: Code review for teams up to 25 seats.
+    billingNote: Per seat per month billed annually; monthly billing is $15.
+    highlights:
+      - 5,000 changed lines per seat per month
+      - PR chat and incremental reviews
+  - id: professional
+    name: AI Code Reviews Professional
+    description: Additional review controls.
+    billingNote: Per seat per month billed annually; monthly billing is $25.
+      Self-hosting adds $5 per seat per month.
+    highlights:
+      - Custom review guidelines
+      - Jira integration
+      - Unlimited seats
+  - id: enterprise
+    name: AI Code Reviews Enterprise
+    description: Organization-wide review with AI Architect.
+    highlights:
+      - Cross-service impact analysis
+      - On-prem or self-hosted deployment
+  - id: architect-professional
+    name: AI Architect Professional
+    description: Separate usage-based architecture product.
+    billingNote: Separate product line from seat-based reviews.
+    highlights:
+      - Codebase knowledge graph
+      - MCP access
+  - id: architect-enterprise
+    name: AI Architect Enterprise
+    description: Enterprise architecture product.
+    billingNote: Separate usage-based product line.
+    highlights:
+      - Custom integrations
+      - On-prem deployment
+faq:
+  - id: review
+    question: What do paid code reviews provide?
+    factIds:
+      - review
+  - id: surfaces
+    question: Which Git hosts and local workflows are supported?
+    factIds:
+      - surfaces
+  - id: free
+    question: What is included in the Free review plan?
+    factIds:
+      - free
+  - id: question-custom-integrations
+    question: Which plan includes custom integrations?
+    factIds:
+      - custom-integrations
+  - id: question-pr-chat-and-incremental-reviews
+    question: Which plan includes pr chat and incremental reviews?
+    factIds:
+      - pr-chat-and-incremental-reviews

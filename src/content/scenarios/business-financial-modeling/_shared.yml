@@ -1,0 +1,74 @@
+id: business-financial-modeling
+sourceRecordId: p1-row-488
+category:
+  primary: Business
+  secondary: Finance
+toolIds:
+  - pigment-81a13f48
+  - drivetrain-ed708fc1
+  - liveflow-95e8a096
+  - forecastr-69c8b52e
+  - modeliks-50d02bb3
+  - projectionhub-f92706a4
+  - equals-b1fd5037
+  - rows-9e1a75e3
+workflow:
+  status: published
+  revision: 3
+cover:
+  candidates:
+    - candidateId: cover-mu5h0prv-73cd4814
+      src: business-financial-modeling/cover-mu5h0prv-73cd4814.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A physical three-statement model branching into forecast scenarios
+        createdAt: 2026-09-17T11:53:17.587Z
+        promptVersion: scenario-cover-v2
+        humanPresence: none
+        finalPrompt: 'Create a premium editorial cover image for an English guide titled
+          “Best AI Tools for Financial Modeling in 2026”. Square 1:1
+          high-resolution master designed to survive center crops at 16:9, 4:3,
+          and 3:2. No people, no hands, no faces, no logos, no product UI
+          screenshots, no readable words, no watermarks. Visual concept: an
+          elegant physical tabletop financial model made from translucent
+          slate-blue and warm ivory sheets arranged as a three-statement model,
+          with precise grid lines, small columns of abstract numbers, a
+          cash-flow ribbon connecting an income statement, balance sheet, and
+          forecast panel, and three branching scenario tabs represented by
+          subtle colored edges. One central focal cluster, generous quiet
+          margins, crisp legible structure at thumbnail size, restrained
+          navy/teal/amber palette, soft studio lighting, refined editorial
+          photography mixed with clean data-visualization geometry. Avoid
+          generic glowing AI brains, robots, coins, dollar symbols, rockets,
+          neon cyberpunk, and busy dashboards.'
+        visualInspection:
+          status: passed
+          checkedAt: 2026-09-17T11:53:17.587Z
+          attempt: 1
+          notes: No people, hands, faces, logos, or watermarks are visible. The central
+            financial sheets and branching scenario panels remain recognizable
+            in the inspected 16:9 and 2:3 center crops.
+      review:
+        status: approved
+        reviewedAt: 2026-09-17T11:53:24.015Z
+  selectedCandidateId: cover-mu5h0prv-73cd4814
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: Best AI Tools for Financial Modeling in 2026 is a complete task guide
+      with eight published Tool choices, original decision guidance, verified
+      references, and no remaining publication gaps.
+  independentValue: Best AI Tools for Financial Modeling in 2026 provides an
+    independently useful, source-backed workflow with eight distinct choices,
+    task-specific comparisons, practical checks, limitations, and a reviewed
+    multi-crop cover.
+  approvedAt: 2026-09-17T13:15:27.205Z
+publishedAt: 2026-09-17T13:15:38.351Z

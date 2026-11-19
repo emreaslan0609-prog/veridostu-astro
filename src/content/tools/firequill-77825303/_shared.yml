@@ -1,0 +1,178 @@
+id: firequill-77825303
+website: https://www.firequill.ai
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: story-chat
+    groupId: features
+    key: Contextual story chat
+    value: Chat with an AI companion that keeps the current story in context.
+    source: https://www.firequill.ai/pricing
+    sourceTitle: FireQuill Pricing
+    verifiedAt: 2026-09-17
+  - id: passage-checks
+    groupId: features
+    key: Passage checks
+    value: Check and rewrite individual passages from the writing workspace.
+    source: https://www.firequill.ai/pricing
+    sourceTitle: FireQuill Pricing
+    verifiedAt: 2026-09-17
+  - id: book-engine
+    groupId: features
+    key: Book-writing engine
+    value: Use dedicated planning and drafting models to architect and write a book.
+    source: https://www.firequill.ai/pricing
+    sourceTitle: FireQuill Pricing
+    verifiedAt: 2026-09-17
+  - id: direction
+    groupId: features
+    key: Director’s Path
+    value: Steer a generated story at decision points with Director’s Path.
+    source: https://www.firequill.ai/pricing
+    sourceTitle: FireQuill Pricing
+    verifiedAt: 2026-09-17
+  - id: research
+    groupId: features
+    key: Research library
+    value: Research real-world topics and retain sources in a project library.
+    source: https://www.firequill.ai/pricing
+    sourceTitle: FireQuill Pricing
+    verifiedAt: 2026-09-17
+  - id: exports
+    groupId: features
+    key: Stable exports
+    value: Export manuscripts as Markdown, Word, and EPUB.
+    source: https://www.firequill.ai/pricing
+    sourceTitle: FireQuill Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.firequill.ai/pricing
+    sourceTitle: FireQuill Pricing
+    verifiedAt: 2026-09-17
+  - id: companion
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://www.firequill.ai/pricing
+    sourceTitle: FireQuill Pricing
+    verifiedAt: 2026-09-17
+  - id: author
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://www.firequill.ai/pricing
+    sourceTitle: FireQuill Pricing
+    verifiedAt: 2026-09-17
+  - id: studio
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://www.firequill.ai/pricing
+    sourceTitle: FireQuill Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5csbyb-2b0bfcbc
+    status: complete
+    exitCode: 0
+    url: https://www.firequill.ai
+    finalUrl: https://www.firequill.ai/
+    capturedAt: 2026-09-17T09:54:48.330Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: firequill-77825303/mu5csbyb-2b0bfcbc/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 71648
+    favicon:
+      path: firequill-77825303/mu5csbyb-2b0bfcbc/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 512
+      height: 512
+      bytes: 13618
+      sourceUrl: https://www.firequill.ai/icon.jpg?f7f10e4d2f4a216e
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5csbyb-2b0bfcbc
+    status: complete
+    exitCode: 0
+    url: https://www.firequill.ai
+    finalUrl: https://www.firequill.ai/
+    capturedAt: 2026-09-17T09:54:48.330Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: firequill-77825303/mu5csbyb-2b0bfcbc/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 71648
+    favicon:
+      path: firequill-77825303/mu5csbyb-2b0bfcbc/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 512
+      height: 512
+      bytes: 13618
+      sourceUrl: https://www.firequill.ai/icon.jpg?f7f10e4d2f4a216e
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: FireQuill has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: FireQuill provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.283Z
+publishedAt: 2026-09-17T13:14:37.790Z

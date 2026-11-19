@@ -1,0 +1,166 @@
+id: seobility-5a203b83
+website: https://www.seobility.net
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: site-audit
+    groupId: features
+    key: Website audit
+    value: Crawl a website and report technical and on-page SEO issues.
+    source: https://www.seobility.net/en/pricing/
+    sourceTitle: Seobility Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: seo-checker
+    groupId: features
+    key: SEO Checker
+    value: Run a standalone page check for on-page optimization guidance.
+    source: https://www.seobility.net/en/pricing/
+    sourceTitle: Seobility Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: rank-tracking
+    groupId: features
+    key: Rank monitoring
+    value: Monitor keyword rankings with plan-based update frequency and depth.
+    source: https://www.seobility.net/en/pricing/
+    sourceTitle: Seobility Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: ai-overviews
+    groupId: features
+    key: AI Overview tracking
+    value: Detect Google AI Overviews and show richer answer and citation data on
+      paid plans.
+    source: https://www.seobility.net/en/pricing/
+    sourceTitle: Seobility Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: backlinks
+    groupId: features
+    key: Backlink monitoring
+    value: Track new, lost, and broken backlinks on paid plans.
+    source: https://www.seobility.net/en/pricing/
+    sourceTitle: Seobility Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: competitors
+    groupId: features
+    key: Competitor monitoring
+    value: Compare keyword rankings with a plan-based number of competitors.
+    source: https://www.seobility.net/en/pricing/
+    sourceTitle: Seobility Plans and Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://www.seobility.net/en/pricing/
+    sourceTitle: Seobility Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: premium
+    price:
+      status: known
+      amount: 49.9
+      currency: EUR
+      billingPeriod: month
+    source: https://www.seobility.net/en/pricing/
+    sourceTitle: Seobility Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: agency
+    price:
+      status: known
+      amount: 179.9
+      currency: EUR
+      billingPeriod: month
+    source: https://www.seobility.net/en/pricing/
+    sourceTitle: Seobility Plans and Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5djzry-f971a29a
+    status: complete
+    exitCode: 0
+    url: https://www.seobility.net
+    finalUrl: https://www.seobility.net/en/
+    capturedAt: 2026-09-17T10:16:18.918Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: seobility-5a203b83/mu5djzry-f971a29a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 60194
+    favicon:
+      path: seobility-5a203b83/mu5djzry-f971a29a/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 512
+      height: 512
+      bytes: 6204
+      sourceUrl: https://www.seobility.net/wp-content/uploads/2025/06/seobility-favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5djzry-f971a29a
+    status: complete
+    exitCode: 0
+    url: https://www.seobility.net
+    finalUrl: https://www.seobility.net/en/
+    capturedAt: 2026-09-17T10:16:18.918Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: seobility-5a203b83/mu5djzry-f971a29a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 60194
+    favicon:
+      path: seobility-5a203b83/mu5djzry-f971a29a/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 512
+      height: 512
+      bytes: 6204
+      sourceUrl: https://www.seobility.net/wp-content/uploads/2025/06/seobility-favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Seobility has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Seobility provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.431Z
+publishedAt: 2026-09-17T13:14:58.400Z

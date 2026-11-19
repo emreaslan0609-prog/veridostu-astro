@@ -1,0 +1,163 @@
+id: grammarly-324c6f2b
+website: https://www.grammarly.com/
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: editing
+    groupId: features
+    key: Sentence revision
+    value: Pro adds full-sentence rewrites and writing-tone adjustments.
+    source: https://www.grammarly.com/plans
+    sourceTitle: Grammarly Prices and Plans | Grammarly
+    verifiedAt: 2026-09-15
+  - id: generation
+    groupId: features
+    key: AI prompts
+    value: Generate text with monthly AI prompts; quotas differ between Free, Pro,
+      and Enterprise.
+    source: https://www.grammarly.com/plans
+    sourceTitle: Grammarly Prices and Plans | Grammarly
+    verifiedAt: 2026-09-15
+  - id: platform
+    groupId: features
+    key: Writing tools
+    value: Grammarly offers desktop and browser tools, including support for Google
+      Docs and Microsoft Office.
+    source: https://support.grammarly.com/hc/en-us/articles/115000090011-How-much-does-Grammarly-Pro-cost
+    sourceTitle: How much does Grammarly Pro cost? – Grammarly Support
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: Paid seats
+    value: Pro supports up to 149 seats; additional members are billed separately.
+    source: https://support.grammarly.com/hc/en-us/articles/115000090011-How-much-does-Grammarly-Pro-cost
+    sourceTitle: How much does Grammarly Pro cost? – Grammarly Support
+    verifiedAt: 2026-09-15
+  - id: spelling-and-grammar-checks
+    groupId: features
+    key: Spelling and grammar checks
+    value: The Free plan includes spelling and grammar checks.
+    source: https://www.grammarly.com/plans
+    sourceTitle: Grammarly Prices and Plans | Grammarly
+    verifiedAt: 2026-09-16
+  - id: custom-roles
+    groupId: features
+    key: Custom roles
+    value: Custom roles is available with the Enterprise plan.
+    source: https://www.grammarly.com/plans
+    sourceTitle: Grammarly Prices and Plans | Grammarly
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.grammarly.com/plans
+    sourceTitle: Grammarly Prices and Plans | Grammarly
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 12
+      currency: USD
+      billingPeriod: member/month
+    source: https://support.grammarly.com/hc/en-us/articles/115000090011-How-much-does-Grammarly-Pro-cost
+    sourceTitle: How much does Grammarly Pro cost? – Grammarly Support
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.grammarly.com/plans
+    sourceTitle: Grammarly Prices and Plans | Grammarly
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu478v6v-f3ebef6d
+    status: complete
+    exitCode: 0
+    url: https://www.grammarly.com/
+    finalUrl: https://www.grammarly.com/
+    capturedAt: 2026-09-16T14:31:55.899Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: grammarly-324c6f2b/mu478v6v-f3ebef6d/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 67990
+    favicon:
+      path: grammarly-324c6f2b/mu478v6v-f3ebef6d/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1762
+      sourceUrl: https://static-web.grammarly.com/cms/master/public/favicon-32x32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu478v6v-f3ebef6d
+    status: complete
+    exitCode: 0
+    url: https://www.grammarly.com/
+    finalUrl: https://www.grammarly.com/
+    capturedAt: 2026-09-16T14:31:55.899Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: grammarly-324c6f2b/mu478v6v-f3ebef6d/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 67990
+    favicon:
+      path: grammarly-324c6f2b/mu478v6v-f3ebef6d/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1762
+      sourceUrl: https://static-web.grammarly.com/cms/master/public/favicon-32x32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Grammarly has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.640Z
+publishedAt: 2026-09-17T03:16:18.472Z

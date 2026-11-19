@@ -1,0 +1,74 @@
+locale: en
+name: Entangled Text
+slug: entangled-text
+summary: Entangled Text turns outlines into chapters, supports revision, and exports finished fiction to common book and document formats.
+factGroups:
+  - id: features
+    label: Features
+    summary: Fiction-focused planning, drafting, and revision capabilities.
+  - id: pricing
+    label: Pricing
+    summary: Base plans and the usage limits that affect a full manuscript.
+  - id: limits
+    label: Limits
+    summary: AI allowances, project caps, and export access vary by plan.
+factLabels:
+  - id: outline-chapters
+    label: Outline to chapters
+  - id: chapter-editing
+    label: Chapter editing
+  - id: genre-presets
+    label: Genre presets
+  - id: long-outlines
+    label: Long outlines
+  - id: exports
+    label: Book export
+  - id: topups
+    label: Word top-ups
+pricingPlans:
+  - id: free
+    name: Free
+    description: For exploring the full studio at a daily drafting pace.
+    highlights:
+      - Outline plus 3 new chapters per day
+      - Books up to 100 chapters
+      - EPUB, DOCX, PDF, and KDP export
+  - id: pro
+    name: Pro
+    description: For drafting roughly one or two novels within a monthly pool.
+    highlights:
+      - Approximately 83,000–153,000 finished words
+      - No shared free queue
+      - $5 word top-ups
+  - id: ultra
+    name: Ultra
+    description: For multiple books or heavier revision workloads.
+    highlights:
+      - Approximately 149,000–273,000 finished words
+      - Larger monthly pool
+      - Clean EPUB and DOCX exports
+faq:
+  - id: question-1
+    question: How does this tool help plan a novel?
+    factIds:
+      - outline-chapters
+  - id: question-2
+    question: Can it assist with drafting prose?
+    factIds:
+      - chapter-editing
+  - id: question-3
+    question: What revision support does it provide?
+    factIds:
+      - genre-presets
+  - id: question-4
+    question: How does it handle story context?
+    factIds:
+      - long-outlines
+  - id: question-5
+    question: Which export options are available?
+    factIds:
+      - exports
+  - id: question-6
+    question: What should I check before choosing a plan?
+    factIds:
+      - topups

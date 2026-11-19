@@ -1,0 +1,83 @@
+locale: en
+name: LivingWriter
+slug: livingwriter
+summary: A cloud writing workspace for outlining, drafting, story organization,
+  collaboration, and AI-assisted revision.
+factGroups:
+  - id: features
+    label: Features
+    summary: LivingWriter manages chapters, notes, research, goals, revision
+      history, and collaboration, with AI tools for outlines, rewrites,
+      analysis, and images.
+  - id: pricing
+    label: Pricing
+    summary: LivingWriter offers Free, Pro at US$15, and Pro + AI at US$30 per
+      month. Each paid tier begins with a 7-day trial.
+  - id: limits
+    label: Limits
+    summary: Free accounts are limited to one 25,000-word manuscript and three AI
+      requests monthly; Pro has 25 requests, while Pro + AI makes AI requests
+      unlimited.
+factLabels:
+  - id: outlines
+    label: Outline templates
+  - id: board
+    label: Story board
+  - id: elements
+    label: Story elements
+  - id: editor
+    label: Cloud editor
+  - id: collaboration
+    label: Collaboration
+  - id: ai
+    label: AI writing tools
+pricingPlans:
+  - id: free
+    name: Free
+    description: Try the workspace before paying.
+    billingNote: Free access; usage limits apply.
+    highlights:
+      - Core editor with limited projects and AI use
+      - No payment required
+      - Includes the core writing workspace
+  - id: pro
+    name: Pro
+    description: Manage regular writing projects.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - Unlimited manuscripts and 25 AI requests
+      - USD 15 per month
+      - Includes the core writing workspace
+  - id: pro-ai
+    name: Pro + AI
+    description: Use AI throughout planning and revision.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - Unlimited AI writing features
+      - USD 30 per month
+      - Includes the core writing workspace
+faq:
+  - id: question-outlines
+    question: How does outline templates work?
+    factIds:
+      - outlines
+  - id: question-board
+    question: How does story board work?
+    factIds:
+      - board
+  - id: question-elements
+    question: How does story elements work?
+    factIds:
+      - elements
+  - id: question-editor
+    question: How does cloud editor work?
+    factIds:
+      - editor
+  - id: question-collaboration
+    question: How does collaboration work?
+    factIds:
+      - collaboration
+  - id: question-ai
+    question: How does ai writing tools work?
+    factIds:
+      - ai

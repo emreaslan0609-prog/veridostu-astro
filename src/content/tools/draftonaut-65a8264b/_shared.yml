@@ -1,0 +1,169 @@
+id: draftonaut-65a8264b
+website: https://draftonaut.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: manuscripts
+    groupId: features
+    key: Manuscript workspace
+    value: Create unlimited manuscripts and organize their scenes.
+    source: https://draftonaut.com/
+    sourceTitle: Draftonaut
+    verifiedAt: 2026-09-17
+  - id: worldbuilding
+    groupId: features
+    key: Worldbuilding
+    value: Track characters, world details, timelines, and story threads.
+    source: https://draftonaut.com/
+    sourceTitle: Draftonaut
+    verifiedAt: 2026-09-17
+  - id: ai-menu
+    groupId: features
+    key: AI editing actions
+    value: Use an AI bubble menu to describe, condense, and revise passages.
+    source: https://draftonaut.com/
+    sourceTitle: Draftonaut
+    verifiedAt: 2026-09-17
+  - id: wizard
+    groupId: features
+    key: Manuscript wizard
+    value: Develop a manuscript through a guided AI-assisted setup.
+    source: https://draftonaut.com/
+    sourceTitle: Draftonaut
+    verifiedAt: 2026-09-17
+  - id: character-chat
+    groupId: features
+    key: Character chat
+    value: Explore story context through character chat.
+    source: https://draftonaut.com/
+    sourceTitle: Draftonaut
+    verifiedAt: 2026-09-17
+  - id: exports
+    groupId: features
+    key: Manuscript export
+    value: Export to DOCX, PDF, EPUB, and Markdown.
+    source: https://draftonaut.com/
+    sourceTitle: Draftonaut
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://draftonaut.com/
+    sourceTitle: Draftonaut
+    verifiedAt: 2026-09-17
+  - id: creator
+    price:
+      status: known
+      amount: 8
+      currency: EUR
+      billingPeriod: month
+    source: https://draftonaut.com/
+    sourceTitle: Draftonaut
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 19
+      currency: EUR
+      billingPeriod: month
+    source: https://draftonaut.com/
+    sourceTitle: Draftonaut
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5cu7nn-4280f461
+    status: complete
+    exitCode: 0
+    url: https://draftonaut.com
+    finalUrl: https://draftonaut.com/
+    capturedAt: 2026-09-17T09:56:16.073Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: draftonaut-65a8264b/mu5cu7nn-4280f461/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 41698
+    favicon:
+      path: draftonaut-65a8264b/mu5cu7nn-4280f461/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 512
+      height: 512
+      bytes: 35850
+      sourceUrl: https://draftonaut.com/icon.png?icon.04ireblhxywj0.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5cu7nn-4280f461
+    status: complete
+    exitCode: 0
+    url: https://draftonaut.com
+    finalUrl: https://draftonaut.com/
+    capturedAt: 2026-09-17T09:56:16.073Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: draftonaut-65a8264b/mu5cu7nn-4280f461/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 41698
+    favicon:
+      path: draftonaut-65a8264b/mu5cu7nn-4280f461/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 512
+      height: 512
+      bytes: 35850
+      sourceUrl: https://draftonaut.com/icon.png?icon.04ireblhxywj0.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Draftonaut has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Draftonaut provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.260Z
+publishedAt: 2026-09-17T13:14:34.660Z

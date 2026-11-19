@@ -1,0 +1,85 @@
+locale: en
+name: getimg.ai
+slug: getimg-ai
+summary: getimg.ai provides AI image generation and editing tools for creating, refining, and exporting visual artwork.
+factGroups:
+  - id: features
+    label: Features
+    summary: getimg.ai combines prompt-based image creation with editing and output controls for iterative visual work.
+  - id: pricing
+    label: Pricing
+    summary: Plans vary by credits, model access, generation speed, privacy, and output controls.
+  - id: limits
+    label: Limits
+    summary: Model access, credits, resolution, privacy, and concurrency depend on the selected plan.
+factLabels:
+  - id: feature-1
+    label: Generate images from text
+  - id: feature-2
+    label: Edit images with model-specific
+  - id: feature-3
+    label: Resize and upscale generated
+  - id: feature-4
+    label: Generate video from text
+  - id: feature-5
+    label: Use commercial rights on
+  - id: feature-6
+    label: Organize work in team
+pricingPlans:
+  - id: entry
+    name: Entry
+    description: Entry access for AI art creation and editing.
+    billingNote: 3,000 credits per month.
+    highlights:
+      - 3,000 credits per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: core
+    name: Core
+    description: Core access for AI art creation and editing.
+    billingNote: 15,000 credits per month per seat.
+    highlights:
+      - 15,000 credits per month per seat
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: plus
+    name: Plus
+    description: Plus access for AI art creation and editing.
+    billingNote: 35,000 credits per month per seat.
+    highlights:
+      - 35,000 credits per month per seat
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: ultra
+    name: Ultra
+    description: Ultra access for AI art creation and editing.
+    billingNote: 100,000 credits per month per seat.
+    highlights:
+      - 100,000 credits per month per seat
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+faq:
+  - id: question-feature-1
+    question: What can I create with getimg.ai?
+    factIds:
+      - feature-1
+  - id: question-feature-2
+    question: Does getimg.ai support edit images with model-specific ai tools?
+    factIds:
+      - feature-2
+  - id: question-feature-3
+    question: Does getimg.ai support resize and upscale generated images?
+    factIds:
+      - feature-3
+  - id: question-feature-4
+    question: Does getimg.ai support generate video from text or images?
+    factIds:
+      - feature-4
+  - id: question-feature-5
+    question: Does getimg.ai support use commercial rights on paid subscriptions?
+    factIds:
+      - feature-5
+  - id: question-feature-6
+    question: Does getimg.ai support organize work in team spaces on eligible plans?
+    factIds:
+      - feature-6

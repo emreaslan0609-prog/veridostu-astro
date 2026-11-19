@@ -1,0 +1,67 @@
+{
+  "generatedAt": "2026-09-14T12:33:55.421Z",
+  "fixture": "isolated synthetic English capacity data; not production content",
+  "cacheGuarantee": false,
+  "cold": {
+    "label": "cold",
+    "entities": {
+      "scenarios": 10000,
+      "tools": 1,
+      "total": 10001
+    },
+    "localeEntries": 10001,
+    "validatedStructuredScenarios": 10000,
+    "staticScenarioRoutes": 10000,
+    "pages": {
+      "scenario": 10000,
+      "tool": 1,
+      "directory": 100,
+      "total": 10101
+    },
+    "files": 20132,
+    "bytes": 7632985,
+    "buildAndIndexMs": 27582,
+    "indexWriteMs": 23916,
+    "searchMs": 93.9,
+    "peakRssMiB": 225.3,
+    "relationEdges": 10000,
+    "directoryPageSize": 100
+  },
+  "hot": {
+    "label": "hot",
+    "entities": {
+      "scenarios": 10000,
+      "tools": 1,
+      "total": 10001
+    },
+    "localeEntries": 10001,
+    "validatedStructuredScenarios": 10000,
+    "staticScenarioRoutes": 10000,
+    "pages": {
+      "scenario": 10000,
+      "tool": 1,
+      "directory": 100,
+      "total": 10101
+    },
+    "files": 20132,
+    "bytes": 7632972,
+    "buildAndIndexMs": 12411,
+    "indexWriteMs": 8475,
+    "searchMs": 85.8,
+    "peakRssMiB": 317,
+    "relationEdges": 10000,
+    "directoryPageSize": 100
+  },
+  "cloudflare": {
+    "planChecked": "free",
+    "fileLimit": 20000,
+    "measuredFiles": 20132,
+    "withinLimit": false,
+    "source": "https://developers.cloudflare.com/pages/platform/limits/"
+  },
+  "budget": {
+    "maxBuildAndIndexMs": 34478,
+    "maxPeakRssMiB": 397,
+    "maxSearchMs": 188
+  }
+}

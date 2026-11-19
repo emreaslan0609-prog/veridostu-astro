@@ -1,0 +1,157 @@
+id: wanderlog-abdcdf60
+website: https://wanderlog.com
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: planning
+    groupId: features
+    key: Itinerary and map
+    value: Organize dates, destinations, reservations, and activities together.
+    source: https://wanderlog.com/
+    sourceTitle: 'Wanderlog travel planner: free vacation planner and itinerary app'
+    verifiedAt: 2026-09-15
+  - id: assistant
+    groupId: features
+    key: AI assistance
+    value: Ask the AI assistant for travel planning help and answers to travel
+      questions.
+    source: https://wanderlog.com/
+    sourceTitle: 'Wanderlog travel planner: free vacation planner and itinerary app'
+    verifiedAt: 2026-09-15
+  - id: group
+    groupId: features
+    key: Shared planning
+    value: Invite trip mates to collaborate; track expenses and split group costs.
+    source: https://wanderlog.com/
+    sourceTitle: 'Wanderlog travel planner: free vacation planner and itinerary app'
+    verifiedAt: 2026-09-15
+  - id: pro-features
+    groupId: limits
+    key: Pro features
+    value: Offline plans, automatic Gmail scanning, flight updates, and route
+      optimization are listed as Pro features.
+    source: https://wanderlog.com/
+    sourceTitle: 'Wanderlog travel planner: free vacation planner and itinerary app'
+    verifiedAt: 2026-09-15
+  - id: offline-access
+    groupId: features
+    key: Offline access
+    value: The Pro plan includes offline access.
+    source: https://wanderlog.com/
+    sourceTitle: 'Wanderlog travel planner: free vacation planner and itinerary app'
+    verifiedAt: 2026-09-16
+  - id: itinerary-planning
+    groupId: features
+    key: Itinerary planning
+    value: Itinerary planning is available with the Free plan.
+    source: https://wanderlog.com/
+    sourceTitle: 'Wanderlog travel planner: free vacation planner and itinerary app'
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://wanderlog.com/
+    sourceTitle: 'Wanderlog travel planner: free vacation planner and itinerary app'
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: unknown
+    source: https://wanderlog.com/
+    sourceTitle: 'Wanderlog travel planner: free vacation planner and itinerary app'
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap-1
+    text: The Pro page returned only navigation and footer content; numeric pricing
+      and AI usage allowances remain unverified.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu477my6-536b3bf8
+    status: complete
+    exitCode: 0
+    url: https://wanderlog.com
+    finalUrl: https://wanderlog.com/
+    capturedAt: 2026-09-16T14:30:58.544Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: wanderlog-abdcdf60/mu477my6-536b3bf8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 69708
+    favicon:
+      path: wanderlog-abdcdf60/mu477my6-536b3bf8/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 2782
+      sourceUrl: https://wanderlog.com/p/images/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu477my6-536b3bf8
+    status: complete
+    exitCode: 0
+    url: https://wanderlog.com
+    finalUrl: https://wanderlog.com/
+    capturedAt: 2026-09-16T14:30:58.544Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: wanderlog-abdcdf60/mu477my6-536b3bf8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 69708
+    favicon:
+      path: wanderlog-abdcdf60/mu477my6-536b3bf8/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 2782
+      sourceUrl: https://wanderlog.com/p/images/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Wanderlog has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.933Z
+publishedAt: 2026-09-17T03:16:49.736Z

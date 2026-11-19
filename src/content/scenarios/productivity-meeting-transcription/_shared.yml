@@ -1,0 +1,50 @@
+id: productivity-meeting-transcription
+sourceRecordId: p1-row-274
+category:
+  primary: Productivity
+  secondary: Meetings
+toolIds:
+  - otter-ai-70fa18e1
+  - notion-e5eefade
+  - fireflies-ai-55595af1
+  - fathom-392468b9
+  - tl-dv-e0598d0c
+  - granola-0dcd884a
+  - read-ai-7aa4dabb
+  - avoma-0ce95022
+  - meetgeek-04c4ef77
+  - notta-94689b43
+workflow:
+  status: published
+  revision: 5
+cover:
+  candidates:
+    - candidateId: cover-mu46tb3q-2ea89c4f
+      src: productivity-meeting-transcription/cover-mu46tb3q-2ea89c4f.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Meeting microphone and speaker-tabbed transcript
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T14:20:17.539Z
+  selectedCandidateId: cover-mu46tb3q-2ea89c4f
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: Turn a Meeting Recording into a Checked Transcript remains a
+      substantive task guide; this revision adds explicit, schema-backed
+      core-phrase highlighting without changing its search intent.
+  independentValue: Turn a Meeting Recording into a Checked Transcript provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.789Z
+publishedAt: 2026-09-16T18:52:01.789Z

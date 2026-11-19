@@ -1,0 +1,192 @@
+id: julius-ai-bf4164a4
+website: https://julius.ai
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Upload spreadsheets
+    value: Upload XLS, XLSX, CSV, or link Google Sheets; refer to named tabs when
+      analyzing a workbook.
+    source: https://julius.ai/home/excel-ai
+    sourceTitle: Excel AI | Generate Formulas & Analyze Data with Julius | Julius AI
+    verifiedAt: 2026-09-15
+  - id: analysis
+    groupId: features
+    key: Ask data questions
+    value: Use natural-language instructions to generate formulas, clean data, build
+      charts, and perform statistical modeling.
+    source: https://julius.ai/home/excel-ai
+    sourceTitle: Excel AI | Generate Formulas & Analyze Data with Julius | Julius AI
+    verifiedAt: 2026-09-15
+  - id: export
+    groupId: features
+    key: Download results
+    value: Download analyzed data as CSV or Excel.
+    source: https://julius.ai/home/excel-ai
+    sourceTitle: Excel AI | Generate Formulas & Analyze Data with Julius | Julius AI
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: Credit allowance
+    value: Free access has daily credits; paid tiers provide larger credit
+      allowances for continued analysis and creation.
+    source: https://julius.ai/pricing
+    sourceTitle: 'Julius AI Pricing: Compare Free and Paid Plans'
+    verifiedAt: 2026-09-15
+  - id: research
+    groupId: features
+    key: Research with sources
+    value: Search for sources, synthesize evidence, and ask follow-up questions with
+      citations. Uploaded files and code-backed calculations can provide
+      additional context.
+    source: https://julius.ai/faq/service-description
+    sourceTitle: Service Description | Julius AI
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://julius.ai/pricing
+    sourceTitle: 'Julius AI Pricing: Compare Free and Paid Plans'
+    verifiedAt: 2026-09-15
+  - id: plus
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://julius.ai/pricing
+    sourceTitle: 'Julius AI Pricing: Compare Free and Paid Plans'
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 45
+      currency: USD
+      billingPeriod: month
+    source: https://julius.ai/pricing
+    sourceTitle: 'Julius AI Pricing: Compare Free and Paid Plans'
+    verifiedAt: 2026-09-15
+  - id: max
+    price:
+      status: known
+      amount: 200
+      currency: USD
+      billingPeriod: month
+    source: https://julius.ai/pricing
+    sourceTitle: 'Julius AI Pricing: Compare Free and Paid Plans'
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 450
+      currency: USD
+      billingPeriod: month
+    source: https://julius.ai/pricing
+    sourceTitle: 'Julius AI Pricing: Compare Free and Paid Plans'
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://julius.ai/pricing
+    sourceTitle: 'Julius AI Pricing: Compare Free and Paid Plans'
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: pricing-verification
+    text: The dedicated pricing page lists Max and Business. The Excel landing page
+      still includes Ultra and conflicting storage descriptions. Plans follow
+      the dedicated pricing page; Ultra availability remains unverified.
+    author: Codex
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47app7-07274f2e
+    status: complete
+    exitCode: 0
+    url: https://julius.ai
+    finalUrl: https://julius.ai/
+    capturedAt: 2026-09-16T14:33:22.085Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: julius-ai-bf4164a4/mu47app7-07274f2e/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 18158
+    favicon:
+      path: julius-ai-bf4164a4/mu47app7-07274f2e/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 196
+      height: 196
+      bytes: 18202
+      sourceUrl: https://julius.ai/favicon.ico?23f30d1c0141030b
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47app7-07274f2e
+    status: complete
+    exitCode: 0
+    url: https://julius.ai
+    finalUrl: https://julius.ai/
+    capturedAt: 2026-09-16T14:33:22.085Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: julius-ai-bf4164a4/mu47app7-07274f2e/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 18158
+    favicon:
+      path: julius-ai-bf4164a4/mu47app7-07274f2e/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 196
+      height: 196
+      bytes: 18202
+      sourceUrl: https://julius.ai/favicon.ico?23f30d1c0141030b
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Julius AI has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.678Z
+publishedAt: 2026-09-17T03:16:23.042Z

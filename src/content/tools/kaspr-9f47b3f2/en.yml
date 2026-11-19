@@ -1,0 +1,81 @@
+locale: en
+name: 'Kaspr'
+slug: kaspr
+summary: 'Reveal and organize B2B contact data from LinkedIn, enrich lists, and export leads to sales tools with Kaspr.'
+factGroups:
+  - id: features
+    label: Features
+    summary: 'Kaspr supports prospect discovery, contact research, and list building through its documented workflow.'
+  - id: pricing
+    label: Pricing
+    summary: "Choose among Kaspr's published plans according to prospect volume and workflow needs."
+  - id: limits
+    label: Limits
+    summary: 'Credit allowances, integrations, and administrative controls vary by plan.'
+factLabels:
+  - id: feature-1
+    label: 'Prospect search'
+  - id: feature-2
+    label: 'Contact data'
+  - id: feature-3
+    label: 'Verification'
+  - id: feature-4
+    label: 'Lead management'
+  - id: feature-5
+    label: 'Export workflow'
+  - id: feature-6
+    label: 'Integrations'
+pricingPlans:
+  - id: free
+    name: 'Free'
+    description: 'For one user testing LinkedIn contact enrichment.'
+    highlights:
+      - '15 B2B email credits'
+      - 'Five phone credits'
+      - 'Chrome extension'
+  - id: starter
+    name: 'Starter'
+    description: 'For prospecting through LinkedIn and Sales Navigator.'
+    highlights:
+      - 'Unlimited B2B email credits'
+      - '100 phone credits'
+      - 'Shared credits'
+  - id: business
+    name: 'Business'
+    description: 'For teams needing more data and administrative controls.'
+    highlights:
+      - '200 phone credits'
+      - '200 direct email credits'
+      - 'Custom member permissions'
+  - id: enterprise
+    name: 'Enterprise'
+    description: 'For larger teams needing tailored credits and controls.'
+    highlights:
+      - 'Unlimited credits'
+      - 'Intent data'
+      - 'Single sign-on'
+faq:
+  - id: faq-1
+    question: 'How can I search for prospects?'
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: 'What contact data can I collect?'
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: 'Can I verify contact information?'
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: 'How can I organize the leads I find?'
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: 'Can I export prospect records?'
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: 'Which integrations support the workflow?'
+    factIds:
+      - feature-6

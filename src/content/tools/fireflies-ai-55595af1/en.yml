@@ -1,0 +1,93 @@
+locale: en
+name: Fireflies.ai
+slug: fireflies-ai
+summary: Capture live meetings or uploaded recordings, then search transcripts,
+  summaries and action items across a team workspace.
+factGroups:
+  - id: features
+    label: Features
+    summary: Fireflies.ai captures live meetings or uploaded recordings, then
+      organizes transcripts, summaries, action items, channels, integrations,
+      and team analytics.
+  - id: pricing
+    label: Pricing
+    summary: Fireflies.ai has Free, Pro, Business, and Enterprise plans. Paid tiers
+      expand storage, summaries, integrations, conversation intelligence, and
+      organization controls.
+  - id: limits
+    label: Limits
+    summary: Free includes 400 team-storage minutes and 20 AI credits. Pro includes
+      8,000 storage minutes per seat and caps recording length at three hours.
+factLabels:
+  - id: input
+    label: Input
+  - id: capture-setup
+    label: Capture setup
+  - id: output-review
+    label: Output & review
+  - id: platforms-languages
+    label: Platforms & languages
+  - id: integrations
+    label: Integrations
+  - id: access-cost
+    label: Access & cost
+  - id: practical-limit
+    label: Practical limit
+  - id: data-sharing
+    label: Data & sharing
+pricingPlans:
+  - id: free
+    name: Free
+    description: For trying transcription and basic meeting workflows.
+    highlights:
+      - Unlimited transcription
+      - Limited AI summaries
+      - 400 minutes of team storage
+  - id: pro
+    name: Pro
+    description: For individuals and small teams.
+    billingNote: Billed annually.
+    highlights:
+      - Unlimited AI summaries
+      - 8,000 storage minutes per seat
+      - Video recording, downloads and unlimited integrations
+  - id: business
+    name: Business
+    description: For teams that need analytics and shared administration.
+    billingNote: Billed annually.
+    highlights:
+      - Unlimited storage
+      - Multi-language mode and conversation intelligence
+      - Team analytics and user groups
+  - id: enterprise
+    name: Enterprise
+    description: For organizations with governance requirements.
+    billingNote: Annual plan only.
+    highlights:
+      - SSO, SCIM and audit logs
+      - Private storage and custom retention
+      - HIPAA compliance options
+faq:
+  - id: capture
+    question: How does Fireflies.ai capture meetings?
+    factIds:
+      - input
+      - capture-setup
+  - id: output
+    question: What does Fireflies.ai produce?
+    factIds:
+      - output-review
+  - id: plans
+    question: What do the Free and Pro plans include?
+    factIds:
+      - access-cost
+      - practical-limit
+  - id: support
+    question: Which platforms, languages and integrations are supported?
+    factIds:
+      - platforms-languages
+      - integrations
+  - id: governance
+    question: What sharing and enterprise controls are available?
+    factIds:
+      - data-sharing

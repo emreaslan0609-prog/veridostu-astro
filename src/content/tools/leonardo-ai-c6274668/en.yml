@@ -1,0 +1,96 @@
+locale: en
+name: Leonardo.Ai
+slug: leonardo-ai
+summary: Leonardo.Ai generates and edits images with selectable models and image
+  guidance, with private generation and larger token allowances on paid plans.
+factGroups:
+  - id: features
+    label: Features
+    summary: Leonardo.Ai provides selectable image and video models, image guidance,
+      editing, personal models, realtime canvas actions, and shared or private
+      creation workflows.
+  - id: pricing
+    label: Pricing
+    summary: Leonardo.Ai has Free, Essential, Premium, Ultimate, team, API, and
+      custom options. Individual paid plans receive monthly Fast Tokens and a
+      larger rollover token bank.
+  - id: limits
+    label: Limits
+    summary: Free creations are public. Unlimited relaxed generation applies only to
+      selected models, so other models and third-party options can still consume
+      tokens.
+factLabels:
+  - id: generation
+    label: Image creation
+  - id: guidance
+    label: Image guidance
+  - id: privacy
+    label: Creation visibility
+  - id: relaxed
+    label: Relaxed model scope
+  - id: selected-relaxed-models
+    label: Selected relaxed models
+  - id: custom-tokens
+    label: Custom tokens
+  - id: 8-500-tokens-month
+    label: 8,500 tokens/month
+pricingPlans:
+  - id: free
+    name: Free
+    description: Public exploration.
+    highlights:
+      - 150 tokens/day
+  - id: essential
+    name: Essential
+    description: Regular private creation.
+    highlights:
+      - 8,500 tokens/month
+  - id: premium
+    name: Premium
+    description: More frequent generation.
+    highlights:
+      - 25,000 tokens/month
+      - Selected relaxed models
+  - id: ultimate
+    name: Ultimate
+    description: Higher-volume creation.
+    highlights:
+      - 60,000 tokens/month
+  - id: starter
+    name: Starter
+    description: Shared team generation.
+    billingNote: Displayed three-seat configuration at $24/seat/month, excluding tax.
+    highlights:
+      - 75,000 shared tokens
+  - id: growth
+    name: Growth
+    description: Larger shared workloads.
+    billingNote: Displayed three-seat configuration at $48/seat/month, excluding tax.
+    highlights:
+      - 180,000 shared tokens
+  - id: custom
+    name: Custom
+    description: Custom team requirements.
+    highlights:
+      - Custom tokens
+faq:
+  - id: question-generation
+    question: Which parts of image creation does Leonardo cover?
+    factIds:
+      - generation
+  - id: question-guidance
+    question: Can I guide a generation with reference images?
+    factIds:
+      - guidance
+  - id: question-privacy
+    question: Are free-plan generations public?
+    factIds:
+      - privacy
+  - id: question-relaxed
+    question: Does relaxed generation cover every model?
+    factIds:
+      - relaxed
+  - id: question-selected-relaxed-models
+    question: Which plan includes selected relaxed models?
+    factIds:
+      - selected-relaxed-models

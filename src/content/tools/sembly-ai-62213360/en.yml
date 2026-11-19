@@ -1,0 +1,61 @@
+locale: en
+name: Sembly AI
+slug: sembly-ai
+summary: Sembly AI captures online and in-person meetings, then turns transcripts into searchable notes, tasks, cross-meeting answers, and automated workflows.
+factGroups:
+  - {
+      id: features,
+      label: Features,
+      summary: 'Meeting capture, multilingual transcripts, structured notes, and automation.',
+    }
+  - {
+      id: pricing,
+      label: Pricing,
+      summary: 'Plans vary by workspace scale, AI credits, history, video quality, and controls.',
+    }
+  - {
+      id: limits,
+      label: Limits,
+      summary: 'Compare user minimums, credits, client capacity, and history before subscribing.',
+    }
+factLabels:
+  [
+    { id: capture, label: Meeting capture },
+    { id: languages, label: Languages },
+    { id: notes, label: Structured notes },
+    { id: chat, label: Meeting chat },
+    { id: analysis, label: Meeting analysis },
+    { id: automation, label: Automations },
+  ]
+pricingPlans:
+  - {
+      id: basic,
+      name: Basic,
+      description: 'For one practitioner managing a client roster.',
+      highlights: [1 user and 25 clients, 2500 credits monthly, Unlimited meeting capture],
+    }
+  - {
+      id: pro,
+      name: Pro,
+      description: 'For teams that need advanced search, templates, and shared automation.',
+      highlights: [Up to 40 users, 3000 credits per user, Two years of history],
+    }
+  - {
+      id: max,
+      name: MAX,
+      description: 'For larger organizations requiring HD capture and administrative controls.',
+      highlights: [3 to 500 users, 3500 credits per user, Unlimited history],
+    }
+  - {
+      id: enterprise,
+      name: Enterprise,
+      description: 'For larger deployments requiring custom capacity and managed rollout.',
+      highlights: [10-user minimum, Custom client capacity, Dedicated success management],
+    }
+faq:
+  - { id: q1, question: Which meeting platforms can Sembly capture?, factIds: [capture] }
+  - { id: q2, question: Can it handle multilingual meetings?, factIds: [languages] }
+  - { id: q3, question: What does Sembly create after a meeting?, factIds: [notes] }
+  - { id: q4, question: Can I ask questions across several meetings?, factIds: [chat] }
+  - { id: q5, question: Does it provide team-level meeting analysis?, factIds: [analysis] }
+  - { id: q6, question: Can meeting outputs trigger other workflows?, factIds: [automation] }

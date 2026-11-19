@@ -1,0 +1,48 @@
+id: media-text-to-video
+sourceRecordId: p1-row-123
+category:
+  primary: Media
+  secondary: Video Generation
+toolIds:
+  - synthesia-2a6b6f09
+  - heygen-8d56c886
+  - vyond-e23236ca
+  - powtoon-add1ba04
+  - animaker-5753b469
+  - renderforest-a8c9e7fd
+  - invideo-7b40e8aa
+  - pictory-98c76319
+workflow:
+  status: published
+  revision: 5
+cover:
+  candidates:
+    - candidateId: cover-mu46t9xl-7bf41d1f
+      src: media-text-to-video/cover-mu46t9xl-7bf41d1f.webp
+      width: 1672
+      height: 941
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Storyboard and camera monitor for a text-to-video draft
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T14:20:16.098Z
+  selectedCandidateId: cover-mu46t9xl-7bf41d1f
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: Turn a Text Brief into a Reviewable Video remains a substantive task
+      guide; this revision adds explicit, schema-backed core-phrase highlighting
+      without changing its search intent.
+  independentValue: Turn a Text Brief into a Reviewable Video provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.761Z
+publishedAt: 2026-09-16T18:52:01.761Z

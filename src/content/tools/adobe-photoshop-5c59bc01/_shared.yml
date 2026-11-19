@@ -1,0 +1,192 @@
+id: adobe-photoshop-5c59bc01
+website: https://www.adobe.com/products/photoshop.html
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: generative-fill
+    groupId: features
+    key: Generative Fill
+    value: Select an image area and describe the replacement, or leave the prompt
+      blank to fill from the surrounding content.
+    source: https://www.adobe.com/products/photoshop/generative-fill.html
+    sourceTitle: 'Photoshop Generative Fill: Use AI to Fill in Images | Adobe'
+    verifiedAt: 2026-09-15
+  - id: generative-layers
+    groupId: features
+    key: Keep edits on layers
+    value: Generated variations appear on a separate Generative Layer for
+      nondestructive editing.
+    source: https://www.adobe.com/products/photoshop/generative-fill.html
+    sourceTitle: 'Photoshop Generative Fill: Use AI to Fill in Images | Adobe'
+    verifiedAt: 2026-09-15
+  - id: reference-image
+    groupId: features
+    key: Guide an edit visually
+    value: Add a reference image to a Generative Fill prompt and use Generate
+      Similar to explore variations.
+    source: https://www.adobe.com/products/photoshop/generative-fill.html
+    sourceTitle: 'Photoshop Generative Fill: Use AI to Fill in Images | Adobe'
+    verifiedAt: 2026-09-15
+  - id: generative-expand
+    groupId: features
+    key: Extend the canvas
+    value: Use the Crop tool beyond the image border, then generate content in the
+      extended area.
+    source: https://www.adobe.com/products/photoshop/generative-fill.html
+    sourceTitle: 'Photoshop Generative Fill: Use AI to Fill in Images | Adobe'
+    verifiedAt: 2026-09-15
+  - id: platforms
+    groupId: features
+    key: Choose a platform
+    value: The Photoshop plan includes desktop, web, and mobile. Firefly Pro
+      includes Photoshop on web and mobile.
+    source: https://www.adobe.com/products/photoshop/plans.html
+    sourceTitle: Adobe Photoshop pricing & membership plans | Adobe
+    verifiedAt: 2026-09-15
+  - id: web-demo-limit
+    groupId: limits
+    key: Website demo limits
+    value: The website demo accepts one JPEG, JPG, or PNG file up to 40 MB and 8,000
+      × 8,000 pixels. These are demo limits, not desktop file limits.
+    source: https://www.adobe.com/products/photoshop/generative-fill.html
+    sourceTitle: 'Photoshop Generative Fill: Use AI to Fill in Images | Adobe'
+    verifiedAt: 2026-09-15
+  - id: generative-access
+    groupId: limits
+    key: Generative access
+    value: Generative-credit allowances and standard AI access differ between
+      Photoshop, Firefly Pro, Photography, and Creative Cloud Pro.
+    source: https://www.adobe.com/products/photoshop/plans.html
+    sourceTitle: Adobe Photoshop pricing & membership plans | Adobe
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: photoshop
+    price:
+      status: known
+      amount: 44.51
+      currency: NZD
+      billingPeriod: month, annual commitment
+    source: https://www.adobe.com/products/photoshop/plans.html
+    sourceTitle: Adobe Photoshop pricing & membership plans | Adobe
+    verifiedAt: 2026-09-15
+  - id: firefly-pro
+    price:
+      status: known
+      amount: 38.76
+      currency: NZD
+      billingPeriod: month, annual commitment
+    source: https://www.adobe.com/products/photoshop/plans.html
+    sourceTitle: Adobe Photoshop pricing & membership plans | Adobe
+    verifiedAt: 2026-09-15
+  - id: photography
+    price:
+      status: known
+      amount: 38.76
+      currency: NZD
+      billingPeriod: month, annual commitment
+    source: https://www.adobe.com/products/photoshop/plans.html
+    sourceTitle: Adobe Photoshop pricing & membership plans | Adobe
+    verifiedAt: 2026-09-15
+  - id: creative-cloud-pro
+    price:
+      status: known
+      amount: 131.68
+      currency: NZD
+      billingPeriod: month, annual commitment
+    source: https://www.adobe.com/products/photoshop/plans.html
+    sourceTitle: Adobe Photoshop pricing & membership plans | Adobe
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47tynn-89500d7a
+    status: complete
+    exitCode: 0
+    url: https://www.adobe.com/products/photoshop.html
+    finalUrl: https://www.adobe.com/products/photoshop.html
+    capturedAt: 2026-09-16T14:48:20.150Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 5000
+    screenshot:
+      path: adobe-photoshop-5c59bc01/mu47tynn-89500d7a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 83552
+    favicon:
+      path: adobe-photoshop-5c59bc01/mu47tynn-89500d7a/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://www.adobe.com/creativecloud/img/favicons/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47tynn-89500d7a
+    status: complete
+    exitCode: 0
+    url: https://www.adobe.com/products/photoshop.html
+    finalUrl: https://www.adobe.com/products/photoshop.html
+    capturedAt: 2026-09-16T14:48:20.150Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 5000
+    screenshot:
+      path: adobe-photoshop-5c59bc01/mu47tynn-89500d7a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 83552
+    favicon:
+      path: adobe-photoshop-5c59bc01/mu47tynn-89500d7a/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://www.adobe.com/creativecloud/img/favicons/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Adobe Photoshop has product-specific, source-backed summaries
+    for its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.485Z
+publishedAt: 2026-09-17T03:16:01.560Z

@@ -1,0 +1,462 @@
+---
+import type { z } from 'zod';
+import { scenarioBlockSchema } from '../domain/scenario';
+import type { toolLocaleSchema } from '../domain/tool';
+import { contentGraph } from '../domain/content-graph';
+import ScenarioCard from './ScenarioCard.astro';
+import ScenarioBlocks from './ScenarioBlocks.astro';
+
+type Block = z.infer<typeof scenarioBlockSchema>;
+type Tool = z.infer<typeof toolLocaleSchema>;
+const {
+  blocks,
+  tools,
+  toolAssets = new Map(),
+  currentScenarioId,
+} = Astro.props as {
+  blocks: Block[];
+  tools: Map<string, Tool>;
+  toolAssets?: Map<string, { icon?: string; screenshot?: string; screenshotWidth?: number; screenshotHeight?: number }>;
+  currentScenarioId: string;
+};
+const graph = await contentGraph();
+const resolveRelated = (block: Extract<Block, { type: 'RelatedScenarios' }>) =>
+  graph.relatedScenariosFor(currentScenarioId, block);
+---
+
+{blocks.map((block) => (
+  <>
+    {block.type === 'Example' && <ScenarioBlocks blocks={[block]} tools={tools} />}
+
+    {block.type === 'Steps' && (
+      <section
+        id={block.id}
+        class="meeting-section meeting-workflow"
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="meeting-section-heading">
+            <h2>{block.title}</h2>
+          </div>
+        )}
+        <ol class="meeting-steps">
+          {block.items.map((step, index) => (
+            <li>
+              <span class="meeting-step-number" aria-hidden="true">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <div>
+                <h3>{step.heading}</h3>
+                <p>{step.body}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
+
+    {block.type === 'Template' && (
+      <section
+        id={block.id}
+        class="meeting-section meeting-template-section meeting-resources"
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        <div class="meeting-section-heading">
+          {block.title && <h2>{block.title}</h2>}
+          {block.helperText && <p>{block.helperText}</p>}
+          <button class="meeting-copy" type="button" data-meeting-copy data-copy-success={block.copy.successMessage}>
+            {block.copy.label}{' '}
+            <svg
+              width="17"
+              height="17"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="8" y="8" width="12" height="12" rx="2" />
+              <path d="M16 8V4H4v12h4" />
+            </svg>
+          </button>
+          <span class="meeting-copy-status" role="status" aria-live="polite"></span>
+        </div>
+        <div class="meeting-resource-body">
+          <pre class="meeting-template"><code>{block.body}</code></pre>
+          {block.checklist && (
+            <div class="meeting-resource-review" aria-labelledby={`${block.id}-check-title`}>
+              <div>
+                <h3 id={`${block.id}-check-title`}>{block.checklist.title}</h3>
+                <output class="meeting-check-count" aria-live="polite">
+                  0 of {block.checklist.items.length} reviewed
+                </output>
+              </div>
+              <fieldset class="meeting-checklist">
+                <legend class="meeting-sr-only">{block.checklist.title}</legend>
+                {block.checklist.items.map((text) => (
+                  <label>
+                    <input type="checkbox" />
+                    <span>{text}</span>
+                  </label>
+                ))}
+              </fieldset>
+            </div>
+          )}
+        </div>
+      </section>
+    )}
+
+    {block.type === 'FAQ' && (
+      <section
+        id={block.id}
+        class="meeting-section meeting-questions"
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="meeting-section-heading">
+            <h2>{block.title}</h2>
+          </div>
+        )}
+        {block.items.map((item) => (
+          <div class="meeting-faq-item">
+            <h3>{item.question}</h3>
+            <p>{item.answer}</p>
+          </div>
+        ))}
+      </section>
+    )}
+
+    {block.type === 'RelatedScenarios' &&
+      (() => {
+        const related = resolveRelated(block);
+        return related.length > 0 ? (
+          <section
+            id={block.id}
+            class="meeting-related"
+            aria-labelledby={`${block.id}-title`}
+            data-structured-scenario-renderer
+            data-structured-scenario-block={block.id}
+            data-pagefind-ignore
+          >
+            {block.title && (
+              <div class="meeting-section-heading">
+                <h2 id={`${block.id}-title`}>{block.title}</h2>
+              </div>
+            )}
+            <div class="meeting-related-grid">
+              {related.map((scenario) => (
+                <ScenarioCard {scenario} tools={graph.tools} ratio={16 / 9} variant="related" headingLevel="h3" />
+              ))}
+            </div>
+          </section>
+        ) : (
+          <template data-structured-scenario-block={block.id} data-related-scenarios-empty></template>
+        );
+      })()}
+
+    {!(
+      block.type === 'Example' ||
+      block.type === 'Steps' ||
+      block.type === 'Template' ||
+      block.type === 'FAQ' ||
+      block.type === 'RelatedScenarios'
+    ) && (
+      <ScenarioBlocks blocks={[block]} tools={tools} toolAssets={toolAssets} currentScenarioId={currentScenarioId} />
+    )}
+  </>
+))}
+
+<style is:global>
+  .meeting-resource-body {
+    min-width: 0;
+  }
+  .meeting-resource-review {
+    margin-top: 36px;
+  }
+  .meeting-resource-review > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .meeting-guide .meeting-resource-review h3 {
+    font-size: 18px;
+  }
+  .meeting-resource-review .meeting-check-count {
+    margin: 0;
+  }
+
+  .meeting-copy {
+    display: inline-flex;
+    align-items: center;
+    gap: 24px;
+    border: 1px solid #ffffff30;
+    border-radius: 999px;
+    padding: 13px 20px;
+    min-height: 46px;
+    font:
+      600 13px/1.4 Manrope,
+      Arial,
+      sans-serif;
+    background: transparent;
+    color: #f7f8fb;
+    cursor: pointer;
+  }
+
+  .meeting-copy:hover {
+    background: #19191d;
+    text-decoration: none !important;
+  }
+
+  .meeting-copy span {
+    display: inline-block;
+  }
+  .meeting-related {
+    padding: 48px 0 28px;
+  }
+  .meeting-related-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px;
+  }
+  @media (max-width: 1100px) {
+    .meeting-related-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-related {
+      padding-top: 36px;
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-related-grid {
+      gap: 32px;
+    }
+  }
+  @media (max-width: 520px) {
+    .meeting-related-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  .meeting-workflow,
+  .meeting-template-section {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 64px;
+  }
+  .meeting-steps {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .meeting-steps li {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    gap: 18px;
+    padding: 0;
+    margin: 0 0 36px;
+  }
+  .meeting-steps li:last-child {
+    margin-bottom: 0;
+  }
+  .meeting-step-number {
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    color: #b5b5b8;
+    padding-top: 3px;
+  }
+  .meeting-steps p {
+    margin-top: 8px;
+  }
+  .meeting-template {
+    margin: 0;
+    background: #111;
+    border: 1px solid var(--meeting-line);
+    border-radius: 24px;
+    padding: 28px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font:
+      13px/1.8 ui-monospace,
+      SFMono-Regular,
+      monospace;
+    color: #d4d4d6;
+  }
+  .meeting-template code {
+    font: inherit;
+    background: none;
+    padding: 0;
+  }
+  .meeting-copy {
+    margin-top: 25px;
+  }
+  .meeting-copy-status {
+    display: block;
+    min-height: 24px;
+    color: #b5b5b8;
+    font-size: 12px;
+    margin-top: 12px;
+  }
+  .meeting-check-section {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 64px;
+    padding: 24px 0;
+  }
+  .meeting-check-section p {
+    margin-top: 14px;
+  }
+  .meeting-check-count {
+    display: block;
+    color: #b5b5b8;
+    font-size: 12px;
+    margin-top: 20px;
+  }
+  .meeting-checklist {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 8px;
+  }
+  .meeting-checklist label {
+    display: flex;
+    gap: 14px;
+    align-items: start;
+    padding: 12px 0;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .meeting-checklist input {
+    appearance: auto;
+    width: 18px;
+    height: 18px;
+    margin: 2px 0 0;
+    flex-shrink: 0;
+    accent-color: #f7f8fb;
+    cursor: pointer;
+  }
+  .meeting-checklist label:has(input:checked) span {
+    color: #b5b5b8;
+  }
+  .meeting-questions {
+    max-width: 800px;
+  }
+  .meeting-questions details {
+    border-bottom: 1px solid var(--meeting-line);
+    padding: 24px 0;
+  }
+  .meeting-questions summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    list-style: none;
+    line-height: 1.6;
+  }
+  .meeting-questions summary::-webkit-details-marker {
+    display: none;
+  }
+  .meeting-questions summary > span {
+    font-size: 20px;
+    font-weight: 400;
+    transition: transform 0.25s ease;
+  }
+  .meeting-questions details[open] summary > span {
+    transform: rotate(45deg);
+  }
+  .meeting-questions details p {
+    margin-top: 14px;
+    padding-right: 35px;
+  }
+  @media (min-width: 781px) and (min-height: 650px) {
+    .meeting-workflow > .meeting-section-heading,
+    .meeting-template-section > .meeting-section-heading {
+      position: sticky;
+      top: 104px;
+      align-self: start;
+    }
+  }
+  .meeting-questions summary > span {
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+  }
+  @media (max-width: 1150px) {
+    .meeting-workflow,
+    .meeting-template-section,
+    .meeting-check-section {
+      gap: 32px;
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-workflow,
+    .meeting-template-section,
+    .meeting-check-section {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-workflow,
+    .meeting-template-section {
+      gap: 12px;
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-check-section {
+      padding-block: 30px;
+    }
+  }
+  @media (max-width: 520px) {
+    .meeting-template {
+      padding: 22px;
+    }
+  }
+  .meeting-guide .meeting-questions {
+    margin-inline: 0;
+    width: 100%;
+    max-width: none;
+  }
+  .meeting-questions > .meeting-section-heading {
+    text-align: left;
+  }
+  .meeting-guide .meeting-faq-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    gap: 48px;
+    padding: 24px 0;
+    align-items: start;
+  }
+  .meeting-guide .meeting-faq-item h3 {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.6;
+    margin: 0;
+  }
+  .meeting-guide .meeting-faq-item p {
+    margin: 0;
+    max-width: 585px;
+    font-size: 15px;
+    line-height: 1.75;
+  }
+  @media (max-width: 780px) {
+    .meeting-guide .meeting-faq-item {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+      padding: 24px 0;
+    }
+  }
+</style>

@@ -1,0 +1,173 @@
+id: docparser-a97c0022
+website: https://docparser.com
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: import
+    groupId: features
+    key: Import channels
+    value: Upload files, email attachments, connect cloud storage, or use the REST
+      API.
+    source: https://docparser.com/
+    sourceTitle: Docparser - Automate Data Extraction from PDFs and Documents
+    verifiedAt: 2026-09-15
+  - id: rules
+    groupId: features
+    key: Extraction controls
+    value: Configure preset rules, zonal OCR, and table columns; DocparserAI
+      provides an additional AI extraction engine.
+    source: https://docparser.com/
+    sourceTitle: Docparser - Automate Data Extraction from PDFs and Documents
+    verifiedAt: 2026-09-15
+  - id: export
+    groupId: features
+    key: Structured exports
+    value: Download Excel, CSV, JSON, or XML and connect data with cloud applications.
+    source: https://docparser.com/
+    sourceTitle: Docparser - Automate Data Extraction from PDFs and Documents
+    verifiedAt: 2026-09-15
+  - id: credits
+    groupId: limits
+    key: Credit definition
+    value: One parsing credit covers one document of up to five pages.
+    source: https://docparser.com/pricing/
+    sourceTitle: Docparser Pricing Plans & Packages
+    verifiedAt: 2026-09-15
+  - id: smart-tables
+    groupId: features
+    key: Smart Tables
+    value: The Professional plan includes smart tables.
+    source: https://docparser.com/pricing/
+    sourceTitle: Docparser Pricing Plans & Packages
+    verifiedAt: 2026-09-16
+  - id: multi-layout-parsers
+    groupId: features
+    key: Multi-layout parsers
+    value: Multi-layout parsers is available with the Business plan.
+    source: https://docparser.com/pricing/
+    sourceTitle: Docparser Pricing Plans & Packages
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: starter
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: month
+    source: https://docparser.com/pricing/
+    sourceTitle: Docparser Pricing Plans & Packages
+    verifiedAt: 2026-09-15
+  - id: professional
+    price:
+      status: known
+      amount: 74
+      currency: USD
+      billingPeriod: month
+    source: https://docparser.com/pricing/
+    sourceTitle: Docparser Pricing Plans & Packages
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 159
+      currency: USD
+      billingPeriod: month
+    source: https://docparser.com/pricing/
+    sourceTitle: Docparser Pricing Plans & Packages
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://docparser.com/pricing/
+    sourceTitle: Docparser Pricing Plans & Packages
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47q3a6-cc8a679f
+    status: complete
+    exitCode: 0
+    url: https://docparser.com
+    finalUrl: https://docparser.com/
+    capturedAt: 2026-09-16T14:45:19.535Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: docparser-a97c0022/mu47q3a6-cc8a679f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 56688
+    favicon:
+      path: docparser-a97c0022/mu47q3a6-cc8a679f/favicon.webp
+      format: jpeg
+      mimeType: image/jpeg
+      width: 300
+      height: 300
+      bytes: 4860
+      sourceUrl: https://docparser.com/wp-content/uploads/2024/12/Favicon-300x300.jpg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47q3a6-cc8a679f
+    status: complete
+    exitCode: 0
+    url: https://docparser.com
+    finalUrl: https://docparser.com/
+    capturedAt: 2026-09-16T14:45:19.535Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: docparser-a97c0022/mu47q3a6-cc8a679f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 56688
+    favicon:
+      path: docparser-a97c0022/mu47q3a6-cc8a679f/favicon.webp
+      format: jpeg
+      mimeType: image/jpeg
+      width: 300
+      height: 300
+      bytes: 4860
+      sourceUrl: https://docparser.com/wp-content/uploads/2024/12/Favicon-300x300.jpg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Docparser has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.566Z
+publishedAt: 2026-09-17T03:16:11.442Z

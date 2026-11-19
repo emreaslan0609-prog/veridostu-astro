@@ -1,0 +1,111 @@
+locale: en
+name: ChatGPT
+slug: chatgpt
+summary: ChatGPT helps draft and edit text, research online sources, analyze
+  uploaded data, and work through questions in a conversation.
+factGroups:
+  - id: features
+    label: Features
+    summary: ChatGPT can draft and revise text, search the web, research sources,
+      analyze uploaded spreadsheets, and guide learners through questions in a
+      conversational workspace.
+  - id: pricing
+    label: Pricing
+    summary: ChatGPT offers Free, Go, Plus, Pro, Business, Enterprise, Edu, and
+      Teacher plans, with higher tiers expanding uploads, research, analysis,
+      administration, and usage.
+  - id: limits
+    label: Limits
+    summary: ChatGPT applies plan-specific usage limits, and its Python
+      data-analysis environment cannot make external web requests, so required
+      data must be uploaded or connected first.
+factLabels:
+  - id: writing
+    label: Draft and revise text
+  - id: editable-drafts
+    label: Edit drafts in chat
+  - id: data-analysis
+    label: Analyze uploaded spreadsheets
+  - id: deep-research
+    label: Research online sources
+  - id: search
+    label: Search the web
+  - id: study
+    label: Learn with guided questions
+  - id: analysis-network
+    label: Data analysis environment
+  - id: study-context
+    label: Study conversation types
+pricingPlans:
+  - id: free
+    name: Free
+    description: For everyday questions.
+    highlights:
+      - Search
+      - Limited analysis and research
+  - id: go
+    name: Go
+    description: For more use of common tools.
+    billingNote: Monthly billing; the retrieved official pages did not expose the
+      current numeric price.
+    highlights:
+      - More uploads
+      - Expanded data analysis
+  - id: plus
+    name: Plus
+    description: For regular research and analysis.
+    billingNote: Billed monthly; API usage is separate.
+    highlights:
+      - Expanded uploads
+      - Deep research
+  - id: pro
+    name: Pro
+    description: For higher individual usage.
+    billingNote: The $200 tier has 20x Plus usage but new purchases and upgrades
+      have been paused since September 10, 2026.
+    highlights:
+      - Pro capabilities
+      - 5x Plus usage
+  - id: business
+    name: Business
+    description: For a shared team workspace.
+    billingNote: 'Standard seat: $20/user/month billed annually. Premium: $125
+      monthly or $100 annually per user/month. Minimum two seats; extra usage
+      credits are separate.'
+    highlights:
+      - Administrative controls
+      - Shared workspace
+  - id: enterprise
+    name: Enterprise
+    description: For larger managed deployments.
+    highlights:
+      - Advanced organization controls
+  - id: edu
+    name: ChatGPT Edu
+    description: For university deployments.
+    highlights:
+      - Campus access
+      - Administrative features
+  - id: teachers
+    name: ChatGPT for Teachers
+    description: For eligible U.S. educators.
+    billingNote: Free through June 2027.
+    highlights:
+      - Verified U.S. K–12 educators
+faq:
+  - id: writing
+    question: Can ChatGPT draft and revise text?
+    factIds:
+      - writing
+  - id: data-analysis
+    question: Can ChatGPT analyze spreadsheet files?
+    factIds:
+      - data-analysis
+  - id: deep-research
+    question: Can ChatGPT research web sources?
+    factIds:
+      - deep-research
+  - id: study
+    question: How does Study mode help me learn?
+    factIds:
+      - study

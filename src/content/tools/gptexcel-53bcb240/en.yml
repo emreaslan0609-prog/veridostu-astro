@@ -1,0 +1,74 @@
+locale: en
+name: GPTExcel
+slug: gptexcel
+summary: GPTExcel generates and explains spreadsheet formulas, analyzes Excel
+  and CSV files, and creates charts, pivot tables, and editable tables from
+  images.
+factGroups:
+  - id: features
+    label: Features
+    summary: GPTExcel analyzes Excel and CSV files, turns photographed tables into
+      editable sheets, and uses prompts to create formulas, scripts, charts,
+      pivots, metrics, and reports.
+  - id: pricing
+    label: Pricing
+    summary: GPTExcel offers Free for small files, Pro for regular spreadsheet work,
+      and Pro Plus for larger uploads and more files in each chat.
+  - id: limits
+    label: Limits
+    summary: Per-file limits are 5 MB on Free, 50 MB on Pro, and 100 MB on Pro Plus.
+factLabels:
+  - id: input
+    label: Upload files
+  - id: formulas
+    label: Generate formulas and scripts
+  - id: analysis
+    label: Chat with data
+  - id: limits
+    label: File upload limits
+  - id: up-to-five-files-per-chat
+    label: Up to five files per chat
+  - id: up-to-15-files-per-chat
+    label: Up to 15 files per chat
+pricingPlans:
+  - id: free
+    name: Free
+    description: For small files.
+    highlights:
+      - 5 MB per file
+      - Up to five files per chat
+  - id: pro-plus
+    name: Pro Plus
+    description: For larger file analysis.
+    billingNote: 'Billed annually: $151.20.'
+    highlights:
+      - 100 MB per file
+      - Up to 15 files per chat
+  - id: pro
+    name: Pro
+    description: For regular spreadsheet work.
+    billingNote: 'Billed annually: $75.60.'
+    highlights:
+      - 50 MB per file
+      - Up to ten files per chat
+faq:
+  - id: input
+    question: What can I upload?
+    factIds:
+      - input
+  - id: formulas
+    question: Can it help with formulas?
+    factIds:
+      - formulas
+  - id: analysis
+    question: How can I analyze my data?
+    factIds:
+      - analysis
+  - id: limits
+    question: What access limits should I check?
+    factIds:
+      - limits
+  - id: question-up-to-five-files-per-chat
+    question: Which plan includes up to five files per chat?
+    factIds:
+      - up-to-five-files-per-chat

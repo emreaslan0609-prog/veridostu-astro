@@ -1,0 +1,160 @@
+id: shyeditor-fffda2b0
+website: https://www.shyeditor.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: story-engine
+    groupId: features
+    key: Story Engine
+    value: Plan fiction with Story Engine, a knowledge base, and a corkboard.
+    source: https://www.shyeditor.com/
+    sourceTitle: ShyEditor
+    verifiedAt: 2026-09-17
+  - id: ai-assistant
+    groupId: features
+    key: AI assistance
+    value: Use monthly AI credits for drafting and targeted writing help.
+    source: https://www.shyeditor.com/
+    sourceTitle: ShyEditor
+    verifiedAt: 2026-09-17
+  - id: grammar
+    groupId: features
+    key: Grammar and style
+    value: Check grammar and style without spending AI credits.
+    source: https://www.shyeditor.com/
+    sourceTitle: ShyEditor
+    verifiedAt: 2026-09-17
+  - id: book-feedback
+    groupId: features
+    key: Full-book feedback
+    value: Review arcs, pacing, and plot holes on Pro.
+    source: https://www.shyeditor.com/
+    sourceTitle: ShyEditor
+    verifiedAt: 2026-09-17
+  - id: goals
+    groupId: features
+    key: Writing goals
+    value: Track writing goals and streaks inside the workspace.
+    source: https://www.shyeditor.com/
+    sourceTitle: ShyEditor
+    verifiedAt: 2026-09-17
+  - id: exports
+    groupId: features
+    key: Document export
+    value: Export TXT on Basic and add DOCX, PDF, and Markdown on Pro.
+    source: https://www.shyeditor.com/
+    sourceTitle: ShyEditor
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://www.shyeditor.com/
+    sourceTitle: ShyEditor
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://www.shyeditor.com/
+    sourceTitle: ShyEditor
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5ct4az-6a7022be
+    status: complete
+    exitCode: 0
+    url: https://www.shyeditor.com
+    finalUrl: https://www.shyeditor.com/
+    capturedAt: 2026-09-17T09:55:25.084Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: shyeditor-fffda2b0/mu5ct4az-6a7022be/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 60050
+    favicon:
+      path: shyeditor-fffda2b0/mu5ct4az-6a7022be/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 48
+      height: 48
+      bytes: 1090
+      sourceUrl: https://www.shyeditor.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5ct4az-6a7022be
+    status: complete
+    exitCode: 0
+    url: https://www.shyeditor.com
+    finalUrl: https://www.shyeditor.com/
+    capturedAt: 2026-09-17T09:55:25.084Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: shyeditor-fffda2b0/mu5ct4az-6a7022be/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 60050
+    favicon:
+      path: shyeditor-fffda2b0/mu5ct4az-6a7022be/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 48
+      height: 48
+      bytes: 1090
+      sourceUrl: https://www.shyeditor.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: ShyEditor has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: ShyEditor provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.437Z
+publishedAt: 2026-09-17T13:14:59.192Z

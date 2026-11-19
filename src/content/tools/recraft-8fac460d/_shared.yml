@@ -1,0 +1,176 @@
+id: recraft-8fac460d
+website: https://www.recraft.ai
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: formats
+    groupId: features
+    key: Raster and vector work
+    value: Generate and edit images, editable vectors, and mockups in Recraft Studio.
+    source: https://www.recraft.ai/
+    sourceTitle: Recraft | AI for designers, creatives, sellers, and teams
+    verifiedAt: 2026-09-15
+  - id: editing
+    groupId: features
+    key: Editing tools
+    value: Use photo editing, image upscaling, background removal, and erasing tools.
+    source: https://www.recraft.ai/
+    sourceTitle: Recraft | AI for designers, creatives, sellers, and teams
+    verifiedAt: 2026-09-15
+  - id: free-rights
+    groupId: limits
+    key: Free image rights
+    value: Free-plan images are public, owned by Recraft, and not licensed for
+      commercial use.
+    source: https://www.recraft.ai/pricing
+    sourceTitle: Pricing and plans - Recraft
+    verifiedAt: 2026-09-15
+  - id: credit-reset
+    groupId: limits
+    key: Credit reset
+    value: Unused subscription credits do not roll over; separately purchased top-up
+      credits do not expire.
+    source: https://www.recraft.ai/pricing
+    sourceTitle: Pricing and plans - Recraft
+    verifiedAt: 2026-09-15
+  - id: private-images
+    groupId: features
+    key: Private images
+    value: The Basic plan includes private images.
+    source: https://www.recraft.ai/pricing
+    sourceTitle: Pricing and plans - Recraft
+    verifiedAt: 2026-09-16
+  - id: commercial-rights
+    groupId: features
+    key: Commercial rights
+    value: Commercial rights is available with the Basic plan.
+    source: https://www.recraft.ai/pricing
+    sourceTitle: Pricing and plans - Recraft
+    verifiedAt: 2026-09-16
+  - id: public-images
+    groupId: features
+    key: Public images
+    value: The Free plan includes public images.
+    source: https://www.recraft.ai/pricing
+    sourceTitle: Pricing and plans - Recraft
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.recraft.ai/pricing
+    sourceTitle: Pricing and plans - Recraft
+    verifiedAt: 2026-09-15
+  - id: basic
+    price:
+      status: unknown
+    source: https://www.recraft.ai/pricing
+    sourceTitle: Pricing and plans - Recraft
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: unknown
+    source: https://www.recraft.ai/pricing
+    sourceTitle: Pricing and plans - Recraft
+    verifiedAt: 2026-09-15
+  - id: teams
+    price:
+      status: unknown
+    source: https://www.recraft.ai/pricing
+    sourceTitle: Pricing and plans - Recraft
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap-1
+    text: The public pricing response exposed plan names in FAQ but not subscription
+      amounts or full quotas; those fields remain unverified.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu475ld4-935d5a60
+    status: complete
+    exitCode: 0
+    url: https://www.recraft.ai
+    finalUrl: https://www.recraft.ai/
+    capturedAt: 2026-09-16T14:29:23.242Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: recraft-8fac460d/mu475ld4-935d5a60/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 153208
+    favicon:
+      path: recraft-8fac460d/mu475ld4-935d5a60/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 414
+      sourceUrl: https://framerusercontent.com/images/id5ZjKRfENkLEfAMrnKLKJfqfE.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu475ld4-935d5a60
+    status: complete
+    exitCode: 0
+    url: https://www.recraft.ai
+    finalUrl: https://www.recraft.ai/
+    capturedAt: 2026-09-16T14:29:23.242Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: recraft-8fac460d/mu475ld4-935d5a60/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 153208
+    favicon:
+      path: recraft-8fac460d/mu475ld4-935d5a60/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 414
+      sourceUrl: https://framerusercontent.com/images/id5ZjKRfENkLEfAMrnKLKJfqfE.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Recraft has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.822Z
+publishedAt: 2026-09-17T03:16:39.388Z

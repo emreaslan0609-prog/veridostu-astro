@@ -1,0 +1,196 @@
+id: notta-94689b43
+website: https://www.notta.ai
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Input
+    value: Online or in-person meetings, phone conversations, uploaded audio or
+      video files, and YouTube links.
+    source: https://www.notta.ai/en
+    sourceTitle: Notta official product
+    verifiedAt: 2026-09-15
+  - id: capture-setup
+    groupId: features
+    key: Capture setup
+    value: Capture with a meeting bot, the bot-free Mac or Windows desktop app, iOS
+      or Android, the web app, or a Chrome extension.
+    source: https://www.notta.ai/en
+    sourceTitle: Notta official product
+    verifiedAt: 2026-09-15
+  - id: output-review
+    groupId: features
+    key: Output & review
+    value: Produces searchable transcripts, AI notes, summaries and action items.
+      Notta Brain can answer questions across meetings and generate slides or
+      infographics.
+    source: https://www.notta.ai/en
+    sourceTitle: Notta official product
+    verifiedAt: 2026-09-15
+  - id: platforms-languages
+    groupId: features
+    key: Platforms & languages
+    value: Available on web, Mac, Windows, iOS, Android and Chrome. Notta lists 58
+      transcription and translation languages.
+    source: https://www.notta.ai/en
+    sourceTitle: Notta official product
+    verifiedAt: 2026-09-15
+  - id: integrations
+    groupId: features
+    key: Integrations
+    value: Supports Zoom, Google Meet, Microsoft Teams and Webex, with connections
+      for Slack, Notion, Salesforce, HubSpot, calendars, Google Drive and
+      Zapier.
+    source: https://www.notta.ai/en
+    sourceTitle: Notta official product
+    verifiedAt: 2026-09-15
+  - id: access-cost
+    groupId: pricing
+    key: Access & cost
+    value: Free includes 120 transcription minutes per month. Pro costs $8.17 per
+      month when billed annually and includes 1,800 monthly minutes.
+    source: https://www.notta.ai/en/pricing
+    sourceTitle: Notta pricing
+    verifiedAt: 2026-09-15
+  - id: practical-limit
+    groupId: limits
+    key: Practical limit
+    value: Free allows up to three minutes per conversation, 50 monthly uploads and
+      ten monthly AI summaries. Pro allows up to five hours per recording, 100
+      uploads and 100 summaries.
+    source: https://www.notta.ai/en/pricing
+    sourceTitle: Notta pricing
+    verifiedAt: 2026-09-15
+  - id: data-sharing
+    groupId: limits
+    key: Data & sharing
+    value: Business adds administration and advanced data controls. Enterprise adds
+      SAML SSO, audit logs and full data access control; Notta lists SOC 2, ISO
+      27001, GDPR and HIPAA coverage.
+    source: https://www.notta.ai/en/pricing
+    sourceTitle: Notta pricing
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.notta.ai/en/pricing
+    sourceTitle: Notta pricing
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 8.17
+      currency: USD
+      billingPeriod: account/month
+    source: https://www.notta.ai/en/pricing
+    sourceTitle: Notta pricing
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 16.67
+      currency: USD
+      billingPeriod: seat/month
+    source: https://www.notta.ai/en/pricing
+    sourceTitle: Notta pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.notta.ai/en/pricing
+    sourceTitle: Notta pricing
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47athd-fcdbb4d4
+    status: complete
+    exitCode: 0
+    url: https://www.notta.ai
+    finalUrl: https://www.notta.ai/en
+    capturedAt: 2026-09-16T14:33:26.984Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: notta-94689b43/mu47athd-fcdbb4d4/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 78706
+    favicon:
+      path: notta-94689b43/mu47athd-fcdbb4d4/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 18526
+      sourceUrl: https://www.notta.ai/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47athd-fcdbb4d4
+    status: complete
+    exitCode: 0
+    url: https://www.notta.ai
+    finalUrl: https://www.notta.ai/en
+    capturedAt: 2026-09-16T14:33:26.984Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: notta-94689b43/mu47athd-fcdbb4d4/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 78706
+    favicon:
+      path: notta-94689b43/mu47athd-fcdbb4d4/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 18526
+      sourceUrl: https://www.notta.ai/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Notta has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.750Z
+publishedAt: 2026-09-17T03:16:30.269Z

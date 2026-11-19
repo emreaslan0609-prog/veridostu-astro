@@ -1,0 +1,76 @@
+locale: en
+name: Numerous.ai
+slug: numerous-ai
+summary: Numerous.ai adds AI functions to Google Sheets and Excel for
+  classifying, cleaning, summarizing, and generating text in cells.
+factGroups:
+  - id: features
+    label: Features
+    summary: Numerous.ai adds AI functions to spreadsheets so users can summarize,
+      extract, categorize, normalize text, and generate formulas without
+      supplying an API key.
+  - id: pricing
+    label: Pricing
+    summary: Numerous.ai lists Personal, Pro, and Enterprise plans, but the
+      accessible public page repeats Personal terms for Pro and does not expose
+      a distinct Pro offer clearly.
+  - id: limits
+    label: Limits
+    summary: Team members can share a purchased plan, and usage is tied to the plan
+      allowance rather than an unlimited per-user quota.
+factLabels:
+  - id: setup
+    label: Use an add-on
+  - id: text
+    label: Classify text responses
+  - id: formulas
+    label: Generate formulas
+  - id: limits
+    label: Shared plan
+  - id: spreadsheet-ai-access
+    label: Spreadsheet AI access
+  - id: text-processing
+    label: Text processing
+pricingPlans:
+  - id: personal
+    name: Personal
+    description: For small projects.
+    billingNote: Billed annually; seven-day trial advertised.
+    highlights:
+      - Formula generation
+      - Text processing
+  - id: pro
+    name: Pro
+    description: For additional spreadsheet usage.
+    billingNote: The public page repeats Personal pricing and quotas for Pro; a
+      distinct offer could not be verified.
+    highlights:
+      - Spreadsheet AI access
+  - id: enterprise
+    name: Enterprise
+    description: For teams sharing a plan.
+    billingNote: Seat-dependent pricing was not reliably exposed.
+    highlights:
+      - Google Sheets and Excel
+      - Priority email support
+faq:
+  - id: setup
+    question: How do I use it in a spreadsheet?
+    factIds:
+      - setup
+  - id: text
+    question: Can it classify text responses?
+    factIds:
+      - text
+  - id: formulas
+    question: Can it help with formulas?
+    factIds:
+      - formulas
+  - id: limits
+    question: What access limits should I check?
+    factIds:
+      - limits
+  - id: question-spreadsheet-ai-access
+    question: Which plan includes spreadsheet ai access?
+    factIds:
+      - spreadsheet-ai-access

@@ -1,0 +1,177 @@
+id: midjourney-f4fe9a3f
+website: https://www.midjourney.com
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: prompt
+    groupId: features
+    key: Text prompts
+    value: Create an image from a written description after subscribing and signing
+      in.
+    source: https://docs.midjourney.com/hc/en-us/articles/33329261836941-Getting-Started-Guide
+    sourceTitle: Getting Started Guide
+    verifiedAt: 2026-09-15
+  - id: access
+    groupId: features
+    key: Access
+    value: Use Midjourney through its website or Discord.
+    source: https://docs.midjourney.com/hc/en-us/articles/33329261836941-Getting-Started-Guide
+    sourceTitle: Getting Started Guide
+    verifiedAt: 2026-09-15
+  - id: relax
+    groupId: features
+    key: Relaxed generation
+    value: Standard, Pro, and Mega include unlimited image generation in Relax Mode.
+    source: https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+    sourceTitle: Comparing Midjourney Plans
+    verifiedAt: 2026-09-15
+  - id: privacy
+    groupId: limits
+    key: Private generation
+    value: Stealth Mode is available only on Pro and Mega.
+    source: https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+    sourceTitle: Comparing Midjourney Plans
+    verifiedAt: 2026-09-15
+  - id: relax-images
+    groupId: features
+    key: Relax images
+    value: The Standard plan includes relax images.
+    source: https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+    sourceTitle: Comparing Midjourney Plans
+    verifiedAt: 2026-09-16
+  - id: 3-3-fast-gpu-hours-month
+    groupId: features
+    key: 3.3 Fast GPU hours/month
+    value: 3.3 Fast GPU hours/month is available with the Basic plan.
+    source: https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+    sourceTitle: Comparing Midjourney Plans
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: basic
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+    sourceTitle: Comparing Midjourney Plans
+    verifiedAt: 2026-09-15
+  - id: standard
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+    sourceTitle: Comparing Midjourney Plans
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 60
+      currency: USD
+      billingPeriod: month
+    source: https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+    sourceTitle: Comparing Midjourney Plans
+    verifiedAt: 2026-09-15
+  - id: mega
+    price:
+      status: known
+      amount: 120
+      currency: USD
+      billingPeriod: month
+    source: https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans
+    sourceTitle: Comparing Midjourney Plans
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu478y2s-23f75e55
+    status: complete
+    exitCode: 0
+    url: https://www.midjourney.com
+    finalUrl: https://www.midjourney.com/home
+    capturedAt: 2026-09-16T14:31:59.651Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: midjourney-f4fe9a3f/mu478y2s-23f75e55/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 244658
+    favicon:
+      path: midjourney-f4fe9a3f/mu478y2s-23f75e55/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 990
+      sourceUrl: data:image (inline)
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu478y2s-23f75e55
+    status: complete
+    exitCode: 0
+    url: https://www.midjourney.com
+    finalUrl: https://www.midjourney.com/home
+    capturedAt: 2026-09-16T14:31:59.651Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: midjourney-f4fe9a3f/mu478y2s-23f75e55/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 244658
+    favicon:
+      path: midjourney-f4fe9a3f/mu478y2s-23f75e55/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 990
+      sourceUrl: data:image (inline)
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Midjourney has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.734Z
+publishedAt: 2026-09-17T03:16:28.407Z

@@ -1,0 +1,61 @@
+locale: en
+name: LiveFlow
+slug: liveflow
+summary: Build forecasts, scenarios, budgets, and finance reports with LiveFlow.
+factGroups:
+  - id: features
+    label: Features
+    summary: LiveFlow supports connected financial planning and analysis workflows.
+  - id: pricing
+    label: Pricing
+    summary: LiveFlow provides pricing through a sales conversation.
+  - id: limits
+    label: Limits
+    summary: Implementation scope, integrations, model scale, and access controls
+      depend on the selected deployment.
+factLabels:
+  - id: feature-1
+    label: Financial modeling
+  - id: feature-2
+    label: Budgeting
+  - id: feature-3
+    label: Forecasting
+  - id: feature-4
+    label: Scenario planning
+  - id: feature-5
+    label: Reporting
+  - id: feature-6
+    label: Data connections
+pricingPlans:
+  - id: business
+    name: Business
+    description: For finance teams evaluating LiveFlow.
+    highlights:
+      - Financial modeling and forecasting
+      - Reporting and collaboration
+      - Implementation scoped with the vendor
+faq:
+  - id: faq-1
+    question: How does LiveFlow handle financial modeling?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does LiveFlow handle budgeting?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does LiveFlow handle forecasting?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does LiveFlow handle scenario planning?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does LiveFlow handle reporting?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does LiveFlow handle data connections?
+    factIds:
+      - feature-6

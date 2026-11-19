@@ -1,0 +1,80 @@
+locale: en
+name: Supermaven
+slug: supermaven
+summary: An AI code completion extension for large codebases with fast
+  suggestions, a million-token context window on paid plans, and optional chat
+  credits.
+factGroups:
+  - id: features
+    label: Features
+    summary: Supermaven focuses on responsive code suggestions and large-codebase
+      context, with paid personalization and team administration.
+factLabels:
+  - id: code-suggestions
+    label: Code suggestions
+  - id: large-codebases
+    label: Large-codebase support
+  - id: context-window
+    label: Million-token context
+  - id: style-adaptation
+    label: Coding-style adaptation
+  - id: chat-credits
+    label: Chat credits
+  - id: team-billing
+    label: Usage-based team billing
+pricingPlans:
+  - id: free
+    name: Free Tier
+    description: For individual developers trying code suggestions on personal or
+      smaller codebases.
+    highlights:
+      - Code suggestions
+      - Large-codebase support
+      - Seven-day data retention
+      - No payment required
+  - id: pro
+    name: Pro
+    description: For individual developers who need the largest model, long context,
+      personalization, and chat credits.
+    billingNote: $10 per month; includes a 30-day free trial.
+    highlights:
+      - One-million-token context
+      - Coding-style adaptation
+      - Largest model
+      - $5 monthly chat credits
+  - id: team
+    name: Team
+    description: For companies that need Pro capabilities with centralized user
+      management and billing.
+    billingNote: $10 per active user per month.
+    highlights:
+      - All Pro features
+      - Unlimited invited users
+      - Centralized management
+      - Billing for active users
+faq:
+  - id: free
+    question: Can I use Supermaven for free?
+    factIds:
+      - code-suggestions
+  - id: large-repositories
+    question: Does Supermaven work with large repositories?
+    factIds:
+      - large-codebases
+      - context-window
+  - id: context
+    question: Which plans include the million-token context window?
+    factIds:
+      - context-window
+  - id: personalization
+    question: Does Supermaven adapt to my coding style?
+    factIds:
+      - style-adaptation
+  - id: chat
+    question: Does the subscription include chat usage?
+    factIds:
+      - chat-credits
+  - id: team-charges
+    question: How does Team billing handle inactive members?
+    factIds:
+      - team-billing

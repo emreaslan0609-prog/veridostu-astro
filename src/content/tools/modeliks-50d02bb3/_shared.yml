@@ -1,0 +1,147 @@
+id: modeliks-50d02bb3
+website: https://www.modeliks.com
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Financial modeling
+    value: Build connected financial and operating models.
+    source: https://www.modeliks.com
+    sourceTitle: Modeliks official website
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Budgeting
+    value: Organize annual and periodic budgets.
+    source: https://www.modeliks.com
+    sourceTitle: Modeliks official website
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Forecasting
+    value: Update forecasts as assumptions and actuals change.
+    source: https://www.modeliks.com
+    sourceTitle: Modeliks official website
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Scenario planning
+    value: Compare alternative cases and business drivers.
+    source: https://www.modeliks.com
+    sourceTitle: Modeliks official website
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Reporting
+    value: Turn model results into stakeholder-ready reports.
+    source: https://www.modeliks.com
+    sourceTitle: Modeliks official website
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Data connections
+    value: Bring finance and operating data into the planning workflow.
+    source: https://www.modeliks.com
+    sourceTitle: Modeliks official website
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: business
+    price:
+      status: custom
+    source: https://www.modeliks.com/pricing
+    sourceTitle: Modeliks pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5dvqa3-dc1ab921
+    status: complete
+    exitCode: 0
+    url: https://www.modeliks.com
+    finalUrl: https://www.modeliks.com/
+    capturedAt: 2026-09-17T10:25:26.482Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: modeliks-50d02bb3/mu5dvqa3-dc1ab921/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 110702
+    favicon:
+      path: modeliks-50d02bb3/mu5dvqa3-dc1ab921/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 86
+      height: 78
+      bytes: 2269
+      sourceUrl: https://www.modeliks.com/images/website-icon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5dvqa3-dc1ab921
+    status: complete
+    exitCode: 0
+    url: https://www.modeliks.com
+    finalUrl: https://www.modeliks.com/
+    capturedAt: 2026-09-17T10:25:26.482Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: modeliks-50d02bb3/mu5dvqa3-dc1ab921/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 110702
+    favicon:
+      path: modeliks-50d02bb3/mu5dvqa3-dc1ab921/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 86
+      height: 78
+      bytes: 2269
+      sourceUrl: https://www.modeliks.com/images/website-icon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Modeliks has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Modeliks provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.354Z
+publishedAt: 2026-09-17T13:14:47.630Z

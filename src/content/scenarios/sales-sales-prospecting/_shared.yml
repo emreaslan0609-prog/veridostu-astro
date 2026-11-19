@@ -1,0 +1,48 @@
+id: sales-sales-prospecting
+sourceRecordId: p1-row-234
+category:
+  primary: Sales
+  secondary: Prospecting
+toolIds:
+  - clay-259e54c4
+  - humantic-ai-faf15596
+  - zoominfo-7a3ed149
+  - chatgpt-516c22c5
+  - demandbase-e8f787da
+  - usergems-3050e8ba
+  - regie-ai-44445677
+  - common-room-ad5062ff
+workflow:
+  status: published
+  revision: 6
+cover:
+  candidates:
+    - candidateId: cover-mu46tapw-35a39253
+      src: sales-sales-prospecting/cover-mu46tapw-35a39253.webp
+      width: 1672
+      height: 941
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Contact cards sorted into approved and review trays
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T14:20:17.064Z
+  selectedCandidateId: cover-mu46tapw-35a39253
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: Build a Prospect List You Can Verify remains a substantive task
+      guide; this revision adds explicit, schema-backed core-phrase highlighting
+      without changing its search intent.
+  independentValue: Build a Prospect List You Can Verify provides independently
+    useful, source-backed task guidance, tool comparison, workflow steps,
+    checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.809Z
+publishedAt: 2026-09-16T18:52:01.809Z

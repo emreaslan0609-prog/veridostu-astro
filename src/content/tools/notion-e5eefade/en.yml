@@ -1,0 +1,107 @@
+locale: en
+name: Notion
+slug: notion
+summary: Notion organizes documents, project databases, and meeting notes in a
+  shared workspace, with AI for drafting, editing, and finding information
+  across connected sources.
+factGroups:
+  - id: features
+    label: Features
+    summary: Notion keeps documents, project databases, and meeting notes in a
+      shared workspace, with AI for drafting, editing, search, and meeting
+      follow-up.
+  - id: pricing
+    label: Pricing
+    summary: Notion offers Free, Plus, Business, and Enterprise plans. Business and
+      Enterprise include Notion AI and AI Meeting Notes, while Enterprise adds
+      SCIM and advanced controls.
+  - id: limits
+    label: Limits
+    summary: A meeting recording needs at least one minute of audio for a summary.
+      Audio uploads work, but MOV, MP4, and Loom files do not; AI use is limited
+      on Free and Plus.
+factLabels:
+  - id: input
+    label: Input
+  - id: capture-setup
+    label: Capture setup
+  - id: ai-meeting-notes
+    label: AI Meeting Notes
+  - id: platforms-languages
+    label: Platforms
+  - id: integrations
+    label: Workflow integration
+  - id: access-cost
+    label: Access & cost
+  - id: practical-limit
+    label: Practical limit
+  - id: data-sharing
+    label: Data & sharing
+  - id: writing
+    label: Writing and editing
+  - id: agent-context
+    label: Workspace context
+  - id: ai-access
+    label: AI access
+pricingPlans:
+  - id: free
+    name: Free
+    description: Organize individual notes and documents.
+    billingNote: UK-region pricing page basis. These workspace plans include limited
+      AI responses; Business and Enterprise include ongoing AI access.
+    highlights:
+      - Pages and blocks for individuals
+      - Limited complimentary AI responses
+  - id: plus
+    name: Plus
+    description: Collaborate on pages in a small workspace.
+    billingNote: UK-region pricing page basis. These workspace plans include limited
+      AI responses; Business and Enterprise include ongoing AI access.
+    highlights:
+      - Unlimited collaborative blocks
+      - Limited complimentary AI responses
+  - id: business
+    name: Business
+    description: The standard workspace plan that includes AI Meeting Notes.
+    billingNote: Price shown on the current UK-region pricing page; regional pricing
+      may differ.
+    highlights:
+      - AI Meeting Notes included
+      - Notion Agent and Enterprise Search
+      - SAML SSO and granular database permissions
+  - id: enterprise
+    name: Enterprise
+    description: For organizations that need advanced administration and compliance.
+    highlights:
+      - AI Meeting Notes included
+      - SCIM, audit logs and advanced security controls
+      - Zero data retention with LLM providers
+faq:
+  - id: capture
+    question: How does Notion capture a meeting?
+    factIds:
+      - input
+      - capture-setup
+  - id: output
+    question: What does Notion AI Meeting Notes produce?
+    factIds:
+      - ai-meeting-notes
+  - id: plans
+    question: Which Notion plan includes AI Meeting Notes?
+    factIds:
+      - access-cost
+  - id: requirements
+    question: What devices and file types can I use?
+    factIds:
+      - platforms-languages
+      - practical-limit
+  - id: sharing
+    question: Who can see a Notion meeting note?
+    factIds:
+      - integrations
+      - data-sharing
+  - id: writing
+    question: Can I draft and edit articles in a page?
+    factIds:
+      - writing
+      - ai-access

@@ -1,0 +1,199 @@
+id: canva-237372fb
+website: https://www.canva.com
+category: Design
+factGroups:
+  - id: features
+  - id: limits
+facts:
+  - id: ai-presentations
+    groupId: features
+    key: AI presentations
+    value: Magic Design for Presentations turns a text prompt into draft slides with
+      an outline, content, formatting, and layout.
+    source: https://www.canva.com/create/ai-presentations/
+    sourceTitle: 'AI Presentation Maker: Create presentations with AI | Canva'
+    verifiedAt: 2026-09-15
+  - id: presentation-editing
+    groupId: features
+    key: Presentation editing
+    value: Edit the generated draft in Canva, apply branding, add media, and invite
+      other people to design together.
+    source: https://www.canva.com/create/ai-presentations/
+    sourceTitle: 'AI Presentation Maker: Create presentations with AI | Canva'
+    verifiedAt: 2026-09-15
+  - id: presentation-export
+    groupId: features
+    key: Presentation export
+    value: Download a Canva presentation as PNG, JPEG, PDF, or PPTX, send it to
+      Google Slides, or present directly from the editor.
+    source: https://www.canva.com/create/powerpoint-alternative/
+    sourceTitle: Canva Presentations - Free PowerPoint Alternative | Canva
+    verifiedAt: 2026-09-15
+  - id: ai-background
+    groupId: features
+    key: AI Background
+    value: Upload a photo and describe a setting to generate a custom background
+      around the subject.
+    source: https://www.canva.com/create/ai-background/
+    sourceTitle: Free Online AI Background Generator | Canva
+    verifiedAt: 2026-09-15
+  - id: background-removal
+    groupId: features
+    key: Background removal
+    value: Remove a photo background, refine the cutout manually, and download the
+      edited image as a PNG.
+    source: https://www.canva.com/features/background-remover/
+    sourceTitle: 'Background Remover: Remove an image background | Canva'
+    verifiedAt: 2026-09-15
+  - id: design-editor
+    groupId: features
+    key: Design editor
+    value: After generating a background, add text and illustrations or apply Brand
+      Kit elements in the same design editor.
+    source: https://www.canva.com/create/ai-background/
+    sourceTitle: Free Online AI Background Generator | Canva
+    verifiedAt: 2026-09-15
+  - id: ai-allowance
+    groupId: limits
+    key: AI allowance
+    value: AI tools draw from a shared monthly allowance that varies by plan and by
+      the type and complexity of the task.
+    source: https://www.canva.com/pricing/
+    sourceTitle: 'Canva Pricing: Compare Free, Pro, Business and Enterprise plans'
+    verifiedAt: 2026-09-15
+  - id: text-to-image
+    groupId: features
+    key: Text to image
+    value: Describe a subject, setting, and mood, then choose a style and aspect
+      ratio for image generation.
+    source: https://www.canva.com/ai-image-generator/
+    sourceTitle: 'Free AI Image Generator: Text to Image | Canva'
+    verifiedAt: 2026-09-15
+  - id: image-export
+    groupId: features
+    key: Image export
+    value: Download generated images as PNG, JPG, or PDF, or open them in the editor
+      to add text, layers, and effects.
+    source: https://www.canva.com/ai-image-generator/
+    sourceTitle: 'Free AI Image Generator: Text to Image | Canva'
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.canva.com/pricing/
+    sourceTitle: 'Canva Pricing: Compare Free, Pro, Business and Enterprise plans'
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 144
+      currency: USD
+      billingPeriod: year
+    source: https://www.canva.com/pricing/
+    sourceTitle: 'Canva Pricing: Compare Free, Pro, Business and Enterprise plans'
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 250
+      currency: USD
+      billingPeriod: year per person
+    source: https://www.canva.com/pricing/
+    sourceTitle: 'Canva Pricing: Compare Free, Pro, Business and Enterprise plans'
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.canva.com/pricing/
+    sourceTitle: 'Canva Pricing: Compare Free, Pro, Business and Enterprise plans'
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 7
+assets:
+  candidate:
+    captureId: mu47amve-0a5f6258
+    status: complete
+    exitCode: 0
+    url: https://www.canva.com
+    finalUrl: https://www.canva.com/zh_cn/
+    capturedAt: 2026-09-16T14:33:18.434Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: canva-237372fb/mu47amve-0a5f6258/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 47526
+    favicon:
+      path: canva-237372fb/mu47amve-0a5f6258/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 193
+      height: 192
+      bytes: 22539
+      sourceUrl: https://static.canva.com/domain-assets/canva/static/images/android-192x192-2.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47amve-0a5f6258
+    status: complete
+    exitCode: 0
+    url: https://www.canva.com
+    finalUrl: https://www.canva.com/zh_cn/
+    capturedAt: 2026-09-16T14:33:18.434Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: canva-237372fb/mu47amve-0a5f6258/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 47526
+    favicon:
+      path: canva-237372fb/mu47amve-0a5f6258/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 193
+      height: 192
+      bytes: 22539
+      sourceUrl: https://static.canva.com/domain-assets/canva/static/images/android-192x192-2.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 7
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Canva has product-specific, source-backed summaries for its 2
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.523Z
+publishedAt: 2026-09-17T03:16:05.488Z

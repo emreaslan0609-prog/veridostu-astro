@@ -1,0 +1,182 @@
+id: pictory-98c76319
+website: https://pictory.ai
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: document-input
+    groupId: limits
+    key: Document input
+    value: Doc to Video accepts PDF files under 50 MB; DOC, DOCX, TXT, and RTF are
+      not supported by this entry point.
+    source: https://kb.pictory.ai/en/articles/15137793-turn-a-document-into-a-video-doc-to-video
+    sourceTitle: Turn a document into a video (Doc to Video)
+    verifiedAt: 2026-09-15
+  - id: storyboard-editing
+    groupId: features
+    key: Storyboard editing
+    value: Edit each scene’s text, visuals, voiceover, layout, and duration in the
+      storyboard.
+    source: https://kb.pictory.ai/en/articles/15137793-turn-a-document-into-a-video-doc-to-video
+    sourceTitle: Turn a document into a video (Doc to Video)
+    verifiedAt: 2026-09-15
+  - id: render-output
+    groupId: features
+    key: Video output
+    value: Generate the finished video from the storyboard, then download or share it.
+    source: https://kb.pictory.ai/en/articles/15137793-turn-a-document-into-a-video-doc-to-video
+    sourceTitle: Turn a document into a video (Doc to Video)
+    verifiedAt: 2026-09-15
+  - id: script-input
+    groupId: features
+    key: Script input
+    value: Start from an idea or pasted script, refine the text, and generate a
+      storyboard.
+    source: https://kb.pictory.ai/en/articles/10971729-how-to-turn-your-ideas-or-script-into-a-video-with-pictory
+    sourceTitle: How to turn your ideas or script into a video with Pictory
+    verifiedAt: 2026-09-15
+  - id: production-credits
+    groupId: limits
+    key: Separate allowances
+    value: Video minutes, premium voice minutes, and generative AI credits are
+      separate allowances.
+    source: https://pictory.ai/pricing/
+    sourceTitle: Pictory Pricing | From $25 per Month
+    verifiedAt: 2026-09-15
+  - id: custom-allowances
+    groupId: features
+    key: Custom allowances
+    value: The Enterprise plan includes custom allowances.
+    source: https://pictory.ai/pricing/
+    sourceTitle: Pictory Pricing | From $25 per Month
+    verifiedAt: 2026-09-16
+  - id: sso
+    groupId: features
+    key: SSO
+    value: SSO is available with the Enterprise plan.
+    source: https://pictory.ai/pricing/
+    sourceTitle: Pictory Pricing | From $25 per Month
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: starter
+    price:
+      status: known
+      amount: 29
+      currency: USD
+      billingPeriod: month
+    source: https://pictory.ai/pricing/
+    sourceTitle: Pictory Pricing | From $25 per Month
+    verifiedAt: 2026-09-15
+  - id: professional
+    price:
+      status: known
+      amount: 59
+      currency: USD
+      billingPeriod: month
+    source: https://pictory.ai/pricing/
+    sourceTitle: Pictory Pricing | From $25 per Month
+    verifiedAt: 2026-09-15
+  - id: team
+    price:
+      status: known
+      amount: 199
+      currency: USD
+      billingPeriod: month
+    source: https://pictory.ai/pricing/
+    sourceTitle: Pictory Pricing | From $25 per Month
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://pictory.ai/pricing/
+    sourceTitle: Pictory Pricing | From $25 per Month
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu476tfh-9792b7f3
+    status: complete
+    exitCode: 0
+    url: https://pictory.ai
+    finalUrl: https://pictory.ai/
+    capturedAt: 2026-09-16T14:30:20.300Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: pictory-98c76319/mu476tfh-9792b7f3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 53000
+    favicon:
+      path: pictory-98c76319/mu476tfh-9792b7f3/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 512
+      height: 512
+      bytes: 42096
+      sourceUrl: https://pictory.ai/wp-content/uploads/2022/03/cropped-Just-Octopus-with-oct-1.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu476tfh-9792b7f3
+    status: complete
+    exitCode: 0
+    url: https://pictory.ai
+    finalUrl: https://pictory.ai/
+    capturedAt: 2026-09-16T14:30:20.300Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: pictory-98c76319/mu476tfh-9792b7f3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 53000
+    favicon:
+      path: pictory-98c76319/mu476tfh-9792b7f3/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 512
+      height: 512
+      bytes: 42096
+      sourceUrl: https://pictory.ai/wp-content/uploads/2022/03/cropped-Just-Octopus-with-oct-1.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Pictory has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.785Z
+publishedAt: 2026-09-17T03:16:35.211Z

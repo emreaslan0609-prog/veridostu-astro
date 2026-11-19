@@ -1,0 +1,149 @@
+id: akkio-1690ffbf
+website: https://www.akkio.com
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+facts:
+  - id: agents
+    groupId: features
+    key: Analytics agents
+    value: Build domain-specific AI analytics agents around an organization's data
+      and workflows.
+    source: https://www.akkio.com/product
+    sourceTitle: Akkio Product
+    verifiedAt: 2026-09-17
+  - id: chat
+    groupId: features
+    key: Conversational analysis
+    value: Ask natural-language questions and receive analytical answers from
+      connected data.
+    source: https://www.akkio.com/product
+    sourceTitle: Akkio Product
+    verifiedAt: 2026-09-17
+  - id: reports
+    groupId: features
+    key: Reports
+    value: Generate reports and visual explanations from analyzed data.
+    source: https://www.akkio.com/product
+    sourceTitle: Akkio Product
+    verifiedAt: 2026-09-17
+  - id: customization
+    groupId: features
+    key: Customization
+    value: Customize analytics agents for a business domain, terminology, and
+      workflow.
+    source: https://www.akkio.com/pricing
+    sourceTitle: Akkio Pricing
+    verifiedAt: 2026-09-17
+  - id: integrations
+    groupId: features
+    key: Integrations
+    value: Connect the platform with organization-specific data sources and systems.
+    source: https://www.akkio.com/pricing
+    sourceTitle: Akkio Pricing
+    verifiedAt: 2026-09-17
+  - id: deployment
+    groupId: features
+    key: Flexible deployment
+    value: Use Akkio as a SaaS workspace or embed analytics into another product.
+    source: https://www.akkio.com/pricing
+    sourceTitle: Akkio Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: enterprise-platform
+    price:
+      status: custom
+    source: https://www.akkio.com/pricing
+    sourceTitle: Akkio Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5iy2ej-97b77147
+    status: complete
+    exitCode: 0
+    url: https://www.akkio.com
+    finalUrl: https://www.akkio.com/
+    capturedAt: 2026-09-17T12:47:13.587Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: akkio-1690ffbf/mu5iy2ej-97b77147/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 32304
+    favicon:
+      path: akkio-1690ffbf/mu5iy2ej-97b77147/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1831
+      sourceUrl: https://cdn.prod.website-files.com/5c97e8c9de94e8a3480419a5/5efe550a1f34ac815c1775aa_favicon32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5iy2ej-97b77147
+    status: complete
+    exitCode: 0
+    url: https://www.akkio.com
+    finalUrl: https://www.akkio.com/
+    capturedAt: 2026-09-17T12:47:13.587Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: akkio-1690ffbf/mu5iy2ej-97b77147/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 32304
+    favicon:
+      path: akkio-1690ffbf/mu5iy2ej-97b77147/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1831
+      sourceUrl: https://cdn.prod.website-files.com/5c97e8c9de94e8a3480419a5/5efe550a1f34ac815c1775aa_favicon32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Akkio has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Akkio provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.210Z
+publishedAt: 2026-09-17T13:14:27.963Z

@@ -1,0 +1,135 @@
+locale: en
+name: Adobe Express
+slug: adobe-express
+summary: A browser and mobile design editor that generates presentations from
+  prompts or source files, then supports slide editing, visual assets, and
+  common export formats.
+factGroups:
+  - id: features
+    label: Features
+    summary: Adobe Express turns prompts or supported source documents into
+      presentations, and lets you edit outlines, slides, layouts, images, and
+      backgrounds before export.
+  - id: limits
+    label: Limits
+    summary: AI presentation generation is limited to English and French and
+      unavailable for K–12 accounts. It accepts up to 10 source documents
+      totaling 150 pages, and PPTX export omits videos, animations, audio, and
+      speaker notes.
+factLabels:
+  - id: presentation-inputs
+    label: Add a prompt or source files
+  - id: outline-and-editor
+    label: Review the outline and slides
+  - id: presentation-export
+    label: Export or present
+  - id: presentation-language
+    label: Check language and account access
+  - id: source-file-limit
+    label: Stay within source limits
+  - id: pptx-export-limit
+    label: Review the PowerPoint export
+  - id: background-changer
+    label: Replace a background
+  - id: generated-background
+    label: Describe a new scene
+  - id: design-editor
+    label: Finish the design
+  - id: upload-limit
+    label: Use a clear subject
+pricingPlans:
+  - id: free
+    name: Free
+    description: For basic content creation with limited generative AI credits and assets.
+    billingNote: Free to use with no credit card required.
+    highlights:
+      - Basic photo, video, and document editing
+      - Limited generative AI credits
+      - 100,000+ static and video templates
+      - 5 GB storage
+  - id: premium
+    name: Premium
+    description: For individuals who need premium assets, brand tools, resizing, and
+      a larger generative AI allowance.
+    billingNote: Adobe displays regional prices on the official page; the amount
+      depends on the visitor's market.
+    highlights:
+      - 250 generative credits per month per user
+      - Premium templates and Adobe Stock assets
+      - One-click Resize
+      - Brand kits
+      - 100 GB storage
+  - id: firefly-pro
+    name: Adobe Firefly Pro
+    description: For Express design work plus generative image, video, and audio tools.
+    billingNote: Regional pricing applies; confirm the currency and billing terms
+      for your market.
+    highlights:
+      - Adobe Express Premium
+      - 4,000 monthly generative credits
+      - Unlimited standard image generations
+  - id: creative-cloud-pro
+    name: Creative Cloud Pro
+    description: For individuals who need Adobe Express Premium with Adobe's broader
+      set of creative applications.
+    billingNote: Adobe displays regional prices on the official page; the amount
+      depends on the visitor's market.
+    highlights:
+      - Adobe Express Premium features
+      - 4,000 generative credits per month
+      - More than 20 Creative Cloud applications
+      - Acrobat Pro and advanced PDF features
+  - id: teams
+    name: Adobe Express Teams
+    description: For organizations that need shared brand assets, co-editing, and
+      centralized license management.
+    billingNote: Adobe routes purchases through a regional commerce page, so a
+      stable public amount was not verified.
+    highlights:
+      - 250 generative credits per month
+      - Shared brand templates and libraries
+      - 1 TB pooled storage per user
+      - 180-day version history
+  - id: enterprise
+    name: Adobe Express Enterprise
+    description: For larger organizations that need enterprise controls, managed
+      access, and sales-assisted purchasing.
+    highlights:
+      - Generative credits starting at 250 per month
+      - Enterprise administration and asset controls
+      - 1 TB pooled storage per user
+      - Contact sales for purchasing
+faq:
+  - id: generate-presentation
+    question: Can Adobe Express build a presentation from my files?
+    factIds:
+      - presentation-inputs
+  - id: review-outline
+    question: Can I change the outline before slides are generated?
+    factIds:
+      - outline-and-editor
+  - id: presentation-languages
+    question: Which languages are supported for presentation generation?
+    factIds:
+      - presentation-language
+  - id: presentation-source-limits
+    question: How much source material can I add?
+    factIds:
+      - source-file-limit
+  - id: powerpoint-fidelity
+    question: What should I check after exporting to PowerPoint?
+    factIds:
+      - pptx-export-limit
+  - id: background-options
+    question: What can replace the original background?
+    factIds:
+      - background-changer
+      - generated-background
+  - id: finish-design
+    question: Can I turn the edited photo into a listing graphic?
+    factIds:
+      - design-editor
+  - id: uploads
+    question: Which image files can I upload?
+    factIds:
+      - upload-limit

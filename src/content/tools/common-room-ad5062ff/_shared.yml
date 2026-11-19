@@ -1,0 +1,170 @@
+id: common-room-ad5062ff
+website: https://www.commonroom.io
+category: Sales
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: research
+    groupId: features
+    key: Account and contact research
+    value: RoomieAI supports account and contact research using a continuously
+      updated buyer context.
+    source: https://www.commonroom.io/
+    sourceTitle: Complete Buyer Intelligence That Turns Intent Into Pipeline
+    verifiedAt: 2026-09-15
+  - id: scoring
+    groupId: features
+    key: Research and scoring
+    value: The platform combines RoomieAI research, buying-committee context, and AI
+      scoring.
+    source: https://www.commonroom.io/pricing/
+    sourceTitle: Pricing | Common Room
+    verifiedAt: 2026-09-15
+  - id: integrations
+    groupId: features
+    key: CRM and assistant connections
+    value: Every plan connects to CRM, sales engagement platforms, Slack, and the
+      Common Room MCP server.
+    source: https://www.commonroom.io/pricing/
+    sourceTitle: Pricing | Common Room
+    verifiedAt: 2026-09-15
+  - id: credits
+    groupId: limits
+    key: Research allowance
+    value: Plans include different RoomieAI research and Prospector credit allowances.
+    source: https://www.commonroom.io/pricing/
+    sourceTitle: Pricing | Common Room
+    verifiedAt: 2026-09-15
+  - id: addons
+    groupId: limits
+    key: Optional data services
+    value: Additional Prospector credits, DataAgent actions, and product-signal
+      integration can require add-ons.
+    source: https://www.commonroom.io/pricing/
+    sourceTitle: Pricing | Common Room
+    verifiedAt: 2026-09-15
+  - id: product-signal-context
+    groupId: features
+    key: Product-signal context
+    value: Product-signal integrations can add usage activity to the buyer context.
+    source: https://www.commonroom.io/pricing/
+    sourceTitle: Pricing | Common Room
+    verifiedAt: 2026-09-16
+  - id: prospector-data
+    groupId: features
+    key: Prospector data
+    value: Prospector credits unlock contact data for account and contact research.
+    source: https://www.commonroom.io/pricing/
+    sourceTitle: Pricing | Common Room
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: essential
+    price:
+      status: known
+      amount: 2500
+      currency: USD
+      billingPeriod: month
+    source: https://www.commonroom.io/pricing/
+    sourceTitle: Pricing | Common Room
+    verifiedAt: 2026-09-15
+  - id: advanced
+    price:
+      status: custom
+    source: https://www.commonroom.io/pricing/
+    sourceTitle: Pricing | Common Room
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.commonroom.io/pricing/
+    sourceTitle: Pricing | Common Room
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu474yd1-8c7cbc12
+    status: complete
+    exitCode: 0
+    url: https://www.commonroom.io
+    finalUrl: https://www.commonroom.io/
+    capturedAt: 2026-09-16T14:28:53.385Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: common-room-ad5062ff/mu474yd1-8c7cbc12/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 47612
+    favicon:
+      path: common-room-ad5062ff/mu474yd1-8c7cbc12/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 647
+      sourceUrl: https://www.commonroom.io/static/meta/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu474yd1-8c7cbc12
+    status: complete
+    exitCode: 0
+    url: https://www.commonroom.io
+    finalUrl: https://www.commonroom.io/
+    capturedAt: 2026-09-16T14:28:53.385Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: common-room-ad5062ff/mu474yd1-8c7cbc12/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 47612
+    favicon:
+      path: common-room-ad5062ff/mu474yd1-8c7cbc12/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 647
+      sourceUrl: https://www.commonroom.io/static/meta/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Common Room has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.546Z
+publishedAt: 2026-09-17T03:16:08.327Z

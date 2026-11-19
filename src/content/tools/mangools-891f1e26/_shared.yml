@@ -1,0 +1,174 @@
+id: mangools-891f1e26
+website: https://mangools.com
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: chat-research
+    groupId: features
+    key: Keyword research from chat
+    value: Ask a compatible AI assistant for keyword ideas, volumes, and SEO
+      difficulty through the Mangools MCP server.
+    source: https://mangools.com/mcp
+    sourceTitle: Mangools MCP Server — Connect Claude, Cursor and AI assistants to SEO data
+    verifiedAt: 2026-09-15
+  - id: serp
+    groupId: features
+    key: Search-result analysis
+    value: AI agents can query search results and compare competing pages through MCP.
+    source: https://mangools.com/mcp
+    sourceTitle: Mangools MCP Server — Connect Claude, Cursor and AI assistants to SEO data
+    verifiedAt: 2026-09-15
+  - id: connection
+    groupId: features
+    key: Client connection
+    value: Connect an MCP-compatible client using the server URL and authorize the
+      Mangools account.
+    source: https://mangools.com/mcp
+    sourceTitle: Mangools MCP Server — Connect Claude, Cursor and AI assistants to SEO data
+    verifiedAt: 2026-09-15
+  - id: authentication
+    groupId: limits
+    key: Authentication
+    value: MCP access requires account authorization; API tokens provide a fallback
+      for clients without OAuth support.
+    source: https://mangools.com/mcp
+    sourceTitle: Mangools MCP Server — Connect Claude, Cursor and AI assistants to SEO data
+    verifiedAt: 2026-09-15
+  - id: renewal
+    groupId: limits
+    key: Subscription renewal
+    value: Subscriptions renew monthly or annually until disabled; paid access
+      remains until the prepaid period ends.
+    source: https://mangools.com/plans-and-pricing/
+    sourceTitle: Plans & Pricing | Mangools
+    verifiedAt: 2026-09-15
+  - id: serp-analysis
+    groupId: features
+    key: SERP analysis
+    value: The Mangools Basic plan includes serp analysis.
+    source: https://mangools.com/plans-and-pricing/
+    sourceTitle: Plans & Pricing | Mangools
+    verifiedAt: 2026-09-16
+  - id: backlink-research
+    groupId: features
+    key: Backlink research
+    value: Backlink research is available with the Mangools Basic plan.
+    source: https://mangools.com/plans-and-pricing/
+    sourceTitle: Plans & Pricing | Mangools
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: basic
+    price:
+      status: unknown
+    source: https://mangools.com/plans-and-pricing/
+    sourceTitle: Plans & Pricing | Mangools
+    verifiedAt: 2026-09-15
+  - id: premium
+    price:
+      status: unknown
+    source: https://mangools.com/plans-and-pricing/
+    sourceTitle: Plans & Pricing | Mangools
+    verifiedAt: 2026-09-15
+  - id: agency
+    price:
+      status: unknown
+    source: https://mangools.com/plans-and-pricing/
+    sourceTitle: Plans & Pricing | Mangools
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: research-gap-1
+    text: The official pricing page exposed plan names but omitted numeric amounts
+      and quotas. Do not infer current prices from older articles.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47912f-33b7cfa6
+    status: complete
+    exitCode: 0
+    url: https://mangools.com
+    finalUrl: https://mangools.com/
+    capturedAt: 2026-09-16T14:32:03.504Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: mangools-891f1e26/mu47912f-33b7cfa6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 59280
+    favicon:
+      path: mangools-891f1e26/mu47912f-33b7cfa6/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 64
+      height: 64
+      bytes: 34494
+      sourceUrl: https://mangools.com/assets/favicon-6342da3a449ee0b19d7ebce289df47b67e93ba255ee58b8e5c02fa28d6a058b6.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47912f-33b7cfa6
+    status: complete
+    exitCode: 0
+    url: https://mangools.com
+    finalUrl: https://mangools.com/
+    capturedAt: 2026-09-16T14:32:03.504Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: mangools-891f1e26/mu47912f-33b7cfa6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 59280
+    favicon:
+      path: mangools-891f1e26/mu47912f-33b7cfa6/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 64
+      height: 64
+      bytes: 34494
+      sourceUrl: https://mangools.com/assets/favicon-6342da3a449ee0b19d7ebce289df47b67e93ba255ee58b8e5c02fa28d6a058b6.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Mangools has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.712Z
+publishedAt: 2026-09-17T03:16:26.165Z

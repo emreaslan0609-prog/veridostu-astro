@@ -1,0 +1,99 @@
+locale: en
+name: Adobe Firefly
+slug: adobe-firefly
+summary: Adobe Firefly generates and edits images, video, and audio with Adobe
+  and partner models, including image expansion, object removal, and visual
+  ideation tools.
+factGroups:
+  - id: features
+    label: Features
+    summary: Adobe Firefly combines Adobe and partner models to generate images,
+      video, and audio, then lets you remove objects, extend canvases, or create
+      backgrounds.
+  - id: pricing
+    label: Pricing
+    summary: Free includes limited daily generations. Paid Firefly plans range from
+      Standard's 2,000 monthly credits to Premium's 50,000, with team licenses
+      also available.
+  - id: limits
+    label: Limits
+    summary: Free generation is capped daily, while premium video, audio, and
+      partner-model work draws from the plan's generative-credit allowance.
+factLabels:
+  - id: generation
+    label: Image generation
+  - id: editing
+    label: Image editing
+  - id: models
+    label: Model choice
+  - id: allowances
+    label: Generation allowances
+  - id: video-generation
+    label: Video generation
+  - id: audio-generation
+    label: Audio generation
+pricingPlans:
+  - id: free
+    name: Free
+    description: Limited image exploration.
+    highlights:
+      - Daily generation limits
+  - id: firefly-standard
+    name: Firefly Standard
+    description: Standard image work.
+    highlights:
+      - 2,000 credits/month
+  - id: firefly-pro
+    name: Firefly Pro
+    description: More frequent generation.
+    highlights:
+      - 4,000 credits/month
+  - id: firefly-pro-plus
+    name: Firefly Pro Plus
+    description: Larger creative workloads.
+    highlights:
+      - 10,000 credits/month
+  - id: firefly-premium
+    name: Firefly Premium
+    description: High-volume creation.
+    highlights:
+      - 50,000 credits/month
+  - id: firefly-pro-for-teams
+    name: Firefly Pro for teams
+    description: Team-managed licenses.
+    billingNote: Per license; annual commitment billed monthly.
+    highlights:
+      - 4,000 credits/month
+  - id: firefly-pro-plus-for-teams
+    name: Firefly Pro Plus for teams
+    description: Higher-volume team licenses.
+    billingNote: Per license; annual commitment billed monthly.
+    highlights:
+      - 10,000 credits/month
+  - id: firefly-premium-for-teams
+    name: Firefly Premium for teams
+    description: High-volume team licenses.
+    billingNote: Per license; annual commitment billed monthly.
+    highlights:
+      - 50,000 credits/month
+faq:
+  - id: question-generation
+    question: Can I generate from text and reference material?
+    factIds:
+      - generation
+  - id: question-editing
+    question: Which image edits does Firefly support?
+    factIds:
+      - editing
+  - id: question-models
+    question: Can I choose models from other providers?
+    factIds:
+      - models
+  - id: question-allowances
+    question: How do generation allowances differ by plan?
+    factIds:
+      - allowances
+  - id: question-video-generation
+    question: Can Firefly generate video from text or an image?
+    factIds:
+      - video-generation

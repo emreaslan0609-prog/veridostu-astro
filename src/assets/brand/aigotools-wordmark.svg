@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 40" fill="none">
+  <title>aigotools</title>
+  <g stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 15v16M17 23c0-11-14-11-14 0s14 11 14 0M25 16v15"/>
+    <path d="M47 16v17c0 7-11 7-13 3M47 23c0-11-14-11-14 0s14 11 14 0"/>
+    <ellipse cx="62" cy="23" rx="7" ry="9"/>
+    <path d="M79 9v17q0 7 7 4M74 16h12"/>
+    <ellipse cx="100" cy="23" rx="7" ry="9"/>
+    <ellipse cx="122" cy="23" rx="7" ry="9"/>
+    <path d="M139 7v19q0 6 5 5"/>
+    <path d="M169 17Q166 14 162 14C158 14 155 16 155 19C155 24 170 22 170 27Q170 32 163 32Q158 32 155 29"/>
+  </g>
+  <circle cx="25" cy="9" r="2" fill="#ffffff"/>
+</svg>

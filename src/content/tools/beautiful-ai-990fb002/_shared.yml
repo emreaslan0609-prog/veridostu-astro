@@ -1,0 +1,160 @@
+id: beautiful-ai-990fb002
+website: https://www.beautiful.ai
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: starting-material
+    groupId: features
+    key: Starting material
+    value: Start with a topic prompt, paste a full outline, or add files and links
+      as source material.
+    source: https://www.beautiful.ai/ai-presentations
+    sourceTitle: AI Presentation Maker | Create Slides & Decks in Minutes
+    verifiedAt: 2026-09-15
+  - id: outline-review
+    groupId: features
+    key: Outline review
+    value: Review and revise a slide-by-slide outline before Beautiful.ai generates
+      the designed presentation.
+    source: https://www.beautiful.ai/ai-presentations
+    sourceTitle: AI Presentation Maker | Create Slides & Decks in Minutes
+    verifiedAt: 2026-09-15
+  - id: smart-slide-editing
+    groupId: features
+    key: Smart Slide editing
+    value: Try different Smart Slide layouts while preserving the exact copy and
+      numbers already approved for the slide.
+    source: https://www.beautiful.ai/ai-presentations
+    sourceTitle: AI Presentation Maker | Create Slides & Decks in Minutes
+    verifiedAt: 2026-09-15
+  - id: export-formats
+    groupId: features
+    key: Export formats
+    value: Export presentations to PDF or an editable PowerPoint file on Pro, Team,
+      and Enterprise plans.
+    source: https://www.beautiful.ai/pricing
+    sourceTitle: Beautiful.ai Pricing and Plans
+    verifiedAt: 2026-09-15
+  - id: trial-billing
+    groupId: limits
+    key: Trial billing
+    value: The 14-day Pro trial requires a credit card and converts to a paid
+      subscription unless it is canceled before the trial ends.
+    source: https://www.beautiful.ai/pricing
+    sourceTitle: Beautiful.ai Pricing and Plans
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: pro
+    price:
+      status: known
+      amount: 14.5
+      currency: USD
+      billingPeriod: month
+    source: https://www.beautiful.ai/pricing
+    sourceTitle: Beautiful.ai Pricing and Plans
+    verifiedAt: 2026-09-15
+  - id: teams
+    price:
+      status: known
+      amount: 40
+      currency: USD
+      billingPeriod: month
+    source: https://www.beautiful.ai/pricing
+    sourceTitle: Beautiful.ai Pricing and Plans
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.beautiful.ai/pricing
+    sourceTitle: Beautiful.ai Pricing and Plans
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47psor-cee5982a
+    status: complete
+    exitCode: 0
+    url: https://www.beautiful.ai
+    finalUrl: https://www.beautiful.ai/
+    capturedAt: 2026-09-16T14:45:05.825Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: beautiful-ai-990fb002/mu47psor-cee5982a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 53408
+    favicon:
+      path: beautiful-ai-990fb002/mu47psor-cee5982a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 613
+      sourceUrl: https://cdn.prod.website-files.com/59deb588800ae30001ec19c9/691b4ac8c1ffe0a062a23de7_BAI%20Favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47psor-cee5982a
+    status: complete
+    exitCode: 0
+    url: https://www.beautiful.ai
+    finalUrl: https://www.beautiful.ai/
+    capturedAt: 2026-09-16T14:45:05.825Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: beautiful-ai-990fb002/mu47psor-cee5982a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 53408
+    favicon:
+      path: beautiful-ai-990fb002/mu47psor-cee5982a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 613
+      sourceUrl: https://cdn.prod.website-files.com/59deb588800ae30001ec19c9/691b4ac8c1ffe0a062a23de7_BAI%20Favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Beautiful.ai has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.510Z
+publishedAt: 2026-09-17T03:16:04.149Z

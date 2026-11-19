@@ -1,0 +1,193 @@
+id: getprospect-30139478
+website: https://getprospect.com
+category: Sales
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Prospect search
+    value: Search contacts with job, industry, location, and company filters.
+    source: https://getprospect.com/pricing
+    sourceTitle: GetProspect pricing and plans
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Contact data
+    value: Find and verify business email addresses.
+    source: https://getprospect.com/pricing
+    sourceTitle: GetProspect pricing and plans
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Verification
+    value: Enrich uploaded CSV files with contact and company data.
+    source: https://getprospect.com/pricing
+    sourceTitle: GetProspect pricing and plans
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Lead management
+    value: Use the browser extension on LinkedIn and Sales Navigator.
+    source: https://getprospect.com/pricing
+    sourceTitle: GetProspect pricing and plans
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Export workflow
+    value: Export lead lists as CSV or XLSX files.
+    source: https://getprospect.com/pricing
+    sourceTitle: GetProspect pricing and plans
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Integrations
+    value: Push records to CRM systems, Google Sheets, or the REST API.
+    source: https://getprospect.com/pricing
+    sourceTitle: GetProspect pricing and plans
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://getprospect.com/pricing
+    sourceTitle: GetProspect pricing and plans
+    verifiedAt: 2026-09-17
+  - id: starter
+    price:
+      status: known
+      amount: 49
+      currency: USD
+      billingPeriod: month
+    source: https://getprospect.com/pricing
+    sourceTitle: GetProspect pricing and plans
+    verifiedAt: 2026-09-17
+  - id: growth-5k
+    price:
+      status: known
+      amount: 99
+      currency: USD
+      billingPeriod: month
+    source: https://getprospect.com/pricing
+    sourceTitle: GetProspect pricing and plans
+    verifiedAt: 2026-09-17
+  - id: growth-20k
+    price:
+      status: known
+      amount: 199
+      currency: USD
+      billingPeriod: month
+    source: https://getprospect.com/pricing
+    sourceTitle: GetProspect pricing and plans
+    verifiedAt: 2026-09-17
+  - id: growth-50k
+    price:
+      status: known
+      amount: 399
+      currency: USD
+      billingPeriod: month
+    source: https://getprospect.com/pricing
+    sourceTitle: GetProspect pricing and plans
+    verifiedAt: 2026-09-17
+  - id: custom
+    price:
+      status: custom
+    source: https://getprospect.com/pricing
+    sourceTitle: GetProspect pricing and plans
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5j8yhw-a6347ff5
+    status: complete
+    exitCode: 0
+    url: https://getprospect.com
+    finalUrl: https://getprospect.com/
+    capturedAt: 2026-09-17T12:55:41.742Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: getprospect-30139478/mu5j8yhw-a6347ff5/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 29810
+    favicon:
+      path: getprospect-30139478/mu5j8yhw-a6347ff5/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 7422
+      sourceUrl: https://getprospect.com/apple-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5j8yhw-a6347ff5
+    status: complete
+    exitCode: 0
+    url: https://getprospect.com
+    finalUrl: https://getprospect.com/
+    capturedAt: 2026-09-17T12:55:41.742Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: getprospect-30139478/mu5j8yhw-a6347ff5/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 29810
+    favicon:
+      path: getprospect-30139478/mu5j8yhw-a6347ff5/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 7422
+      sourceUrl: https://getprospect.com/apple-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: GetProspect has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: GetProspect provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.297Z
+publishedAt: 2026-09-17T13:14:39.744Z

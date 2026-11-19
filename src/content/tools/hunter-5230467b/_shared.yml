@@ -1,0 +1,184 @@
+id: hunter-5230467b
+website: https://hunter.io
+category: Sales
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Prospect search
+    value: Search a B2B database with company and contact filters.
+    source: https://hunter.io/pricing
+    sourceTitle: Hunter plans and pricing
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Contact data
+    value: Find professional email addresses by person or company domain.
+    source: https://hunter.io/pricing
+    sourceTitle: Hunter plans and pricing
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Verification
+    value: Verify email addresses before adding them to outreach lists.
+    source: https://hunter.io/pricing
+    sourceTitle: Hunter plans and pricing
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Lead management
+    value: Enrich saved leads and export them as CSV files.
+    source: https://hunter.io/pricing
+    sourceTitle: Hunter plans and pricing
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Export workflow
+    value: Run email sequences from connected sending accounts.
+    source: https://hunter.io/pricing
+    sourceTitle: Hunter plans and pricing
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Integrations
+    value: Use browser extensions, Google Sheets, CRM, API, and MCP integrations.
+    source: https://hunter.io/pricing
+    sourceTitle: Hunter plans and pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://hunter.io/pricing
+    sourceTitle: Hunter plans and pricing
+    verifiedAt: 2026-09-17
+  - id: starter
+    price:
+      status: known
+      amount: 34
+      currency: EUR
+      billingPeriod: month
+    source: https://hunter.io/pricing
+    sourceTitle: Hunter plans and pricing
+    verifiedAt: 2026-09-17
+  - id: growth
+    price:
+      status: known
+      amount: 104
+      currency: EUR
+      billingPeriod: month
+    source: https://hunter.io/pricing
+    sourceTitle: Hunter plans and pricing
+    verifiedAt: 2026-09-17
+  - id: scale
+    price:
+      status: known
+      amount: 209
+      currency: EUR
+      billingPeriod: month
+    source: https://hunter.io/pricing
+    sourceTitle: Hunter plans and pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://hunter.io/pricing
+    sourceTitle: Hunter plans and pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5j8hfm-0ec824c8
+    status: complete
+    exitCode: 0
+    url: https://hunter.io
+    finalUrl: https://hunter.io/
+    capturedAt: 2026-09-17T12:55:19.624Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: hunter-5230467b/mu5j8hfm-0ec824c8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 72710
+    favicon:
+      path: hunter-5230467b/mu5j8hfm-0ec824c8/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 2264
+      sourceUrl: https://hunter.io/assets/touch-icon-iphone-retina-toekunmu.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5j8hfm-0ec824c8
+    status: complete
+    exitCode: 0
+    url: https://hunter.io
+    finalUrl: https://hunter.io/
+    capturedAt: 2026-09-17T12:55:19.624Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: hunter-5230467b/mu5j8hfm-0ec824c8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 72710
+    favicon:
+      path: hunter-5230467b/mu5j8hfm-0ec824c8/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 2264
+      sourceUrl: https://hunter.io/assets/touch-icon-iphone-retina-toekunmu.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Hunter has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Hunter provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.308Z
+publishedAt: 2026-09-17T13:14:41.306Z

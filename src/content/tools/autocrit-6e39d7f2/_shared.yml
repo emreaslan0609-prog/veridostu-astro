@@ -1,0 +1,154 @@
+id: autocrit-6e39d7f2
+website: https://www.autocrit.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: genre-analysis
+    groupId: features
+    key: Genre analysis
+    value: Compare manuscript patterns with published fiction in a selected genre.
+    source: https://www.autocrit.com/best-prowritingaid-alternative/
+    sourceTitle: AutoCrit Plans and Comparison
+    verifiedAt: 2026-09-16
+  - id: story-analyzer
+    groupId: features
+    key: Story Analyzer
+    value: Evaluate plot, characters, pacing, and narrative development.
+    source: https://www.autocrit.com/best-prowritingaid-alternative/
+    sourceTitle: AutoCrit Plans and Comparison
+    verifiedAt: 2026-09-16
+  - id: line-editing
+    groupId: features
+    key: Line editing reports
+    value: Identify sentence-level issues such as repetition, filler, and weak
+      wording.
+    source: https://www.autocrit.com/best-prowritingaid-alternative/
+    sourceTitle: AutoCrit Plans and Comparison
+    verifiedAt: 2026-09-16
+  - id: planning
+    groupId: features
+    key: Story planning
+    value: Develop characters, worlds, and plot material before drafting.
+    source: https://www.autocrit.com/best-prowritingaid-alternative/
+    sourceTitle: AutoCrit Plans and Comparison
+    verifiedAt: 2026-09-16
+  - id: inspiration
+    groupId: features
+    key: AI inspiration
+    value: Generate ideas and alternatives during a writing project.
+    source: https://www.autocrit.com/best-prowritingaid-alternative/
+    sourceTitle: AutoCrit Plans and Comparison
+    verifiedAt: 2026-09-16
+  - id: offline
+    groupId: features
+    key: Offline editing
+    value: Use non-AI editing functions without a live connection after setup.
+    source: https://www.autocrit.com/best-prowritingaid-alternative/
+    sourceTitle: AutoCrit Plans and Comparison
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.autocrit.com/best-prowritingaid-alternative/
+    sourceTitle: AutoCrit Plans and Comparison
+    verifiedAt: 2026-09-16
+  - id: pro
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://www.autocrit.com/best-prowritingaid-alternative/
+    sourceTitle: AutoCrit Plans and Comparison
+    verifiedAt: 2026-09-16
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu4fu4mi-0d95f44d
+    status: complete
+    exitCode: 0
+    url: https://www.autocrit.com
+    finalUrl: https://www.autocrit.com/
+    capturedAt: 2026-09-16T18:32:24.812Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: autocrit-6e39d7f2/mu4fu4mi-0d95f44d/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 45264
+    favicon:
+      path: autocrit-6e39d7f2/mu4fu4mi-0d95f44d/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 1203
+      sourceUrl: https://www.autocrit.com/wp-content/uploads/2019/06/cropped-favicon-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4fu4mi-0d95f44d
+    status: complete
+    exitCode: 0
+    url: https://www.autocrit.com
+    finalUrl: https://www.autocrit.com/
+    capturedAt: 2026-09-16T18:32:24.812Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: autocrit-6e39d7f2/mu4fu4mi-0d95f44d/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 45264
+    favicon:
+      path: autocrit-6e39d7f2/mu4fu4mi-0d95f44d/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 1203
+      sourceUrl: https://www.autocrit.com/wp-content/uploads/2019/06/cropped-favicon-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: AutoCrit has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.502Z
+publishedAt: 2026-09-17T03:16:03.256Z

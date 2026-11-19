@@ -1,0 +1,66 @@
+id: media-explainer-video
+sourceRecordId: p1-row-127
+category:
+  primary: Media
+  secondary: Video Generation
+toolIds:
+  - synthesia-2a6b6f09
+  - heygen-8d56c886
+  - vyond-e23236ca
+  - powtoon-add1ba04
+  - animaker-5753b469
+  - renderforest-a8c9e7fd
+  - invideo-7b40e8aa
+  - pictory-98c76319
+workflow:
+  status: published
+  revision: 8
+cover:
+  candidates:
+    - candidateId: cover-mu2qh3dw-2a4e1685
+      src: media-explainer-video/cover-mu2qh3dw-2a4e1685.webp
+      width: 1672
+      height: 941
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen
+        theme: A reviewed script becomes storyboard scenes and a narrated explainer
+          video
+        createdAt: 2026-09-15T13:54:14.582Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-15T13:55:06.334Z
+    - candidateId: cover-mu3lrj6d-d1c11690
+      src: media-explainer-video/cover-mu3lrj6d-d1c11690.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.48
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A script becomes a synchronized storyboard, narration, and finished
+          explainer inside a bright miniature video theatre
+        createdAt: 2026-09-16T12:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T04:30:47.217Z
+  selectedCandidateId: cover-mu3lrj6d-d1c11690
+review:
+  revision: 8
+  seo:
+    status: index
+    rationale: Turn a Script into an Explainer Video remains a substantive task
+      guide; this revision adds explicit, schema-backed core-phrase highlighting
+      without changing its search intent.
+  independentValue: Turn a Script into an Explainer Video provides independently
+    useful, source-backed task guidance, tool comparison, workflow steps,
+    checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.755Z
+publishedAt: 2026-09-16T18:52:01.755Z

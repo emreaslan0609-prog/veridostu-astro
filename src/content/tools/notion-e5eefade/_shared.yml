@@ -1,0 +1,217 @@
+id: notion-e5eefade
+website: https://www.notion.com
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Input
+    value: Live conversations captured in Notion and uploaded AAC, M4A, MP3 or WAV
+      audio files.
+    source: https://www.notion.com/help/ai-meeting-notes
+    sourceTitle: Take AI Meeting Notes in Notion
+    verifiedAt: 2026-09-15
+  - id: capture-setup
+    groupId: features
+    key: Capture setup
+    value: The desktop app captures system audio and microphone input. Browser and
+      mobile recording use microphone input only, so they are better suited to
+      in-person meetings.
+    source: https://www.notion.com/help/ai-meeting-notes
+    sourceTitle: Take AI Meeting Notes in Notion
+    verifiedAt: 2026-09-15
+  - id: ai-meeting-notes
+    groupId: features
+    key: AI Meeting Notes
+    value: Creates a transcript, key points and action items inside a Notion page,
+      with citations that jump from the summary to transcript lines.
+    source: https://www.notion.com/help/ai-meeting-notes
+    sourceTitle: Take AI Meeting Notes in Notion
+    verifiedAt: 2026-09-15
+  - id: platforms-languages
+    groupId: features
+    key: Platforms
+    value: Available in the Notion desktop app, browser and mobile app. Desktop
+      requires Notion 4.7 or later; Mac users need macOS 13 or later.
+    source: https://www.notion.com/help/ai-meeting-notes
+    sourceTitle: Take AI Meeting Notes in Notion
+    verifiedAt: 2026-09-15
+  - id: integrations
+    groupId: features
+    key: Workflow integration
+    value: Connects to Notion Calendar, can store notes in a chosen Notion database,
+      and offers a desktop Chrome add-on for speaker labels in Google Meet.
+    source: https://www.notion.com/help/ai-meeting-notes
+    sourceTitle: Take AI Meeting Notes in Notion
+    verifiedAt: 2026-09-15
+  - id: access-cost
+    groupId: pricing
+    key: Access & cost
+    value: AI Meeting Notes requires a Business or Enterprise plan, or an eligible
+      mobile subscription that includes Notion AI. The current UK pricing page
+      lists Business at £16.50 per member per month.
+    source: https://www.notion.com/pricing
+    sourceTitle: Notion pricing
+    verifiedAt: 2026-09-15
+  - id: practical-limit
+    groupId: limits
+    key: Practical limit
+    value: A recording must contain at least one minute of audio to generate a
+      summary. Audio upload is supported, but MOV, MP4 and Loom files are not.
+    source: https://www.notion.com/help/ai-meeting-notes
+    sourceTitle: Take AI Meeting Notes in Notion
+    verifiedAt: 2026-09-15
+  - id: data-sharing
+    groupId: limits
+    key: Data & sharing
+    value: Meeting notes are private by default. You can share them manually or
+      enable automatic sharing with internal participants from a Notion Calendar
+      event.
+    source: https://www.notion.com/help/ai-meeting-notes
+    sourceTitle: Take AI Meeting Notes in Notion
+    verifiedAt: 2026-09-15
+  - id: writing
+    groupId: features
+    key: Writing and editing
+    value: Draft or revise text inline on a Notion page, using AI blocks for custom
+      outputs.
+    source: https://www.notion.com/help/notion-ai-faqs
+    sourceTitle: What is Notion AI? FAQs | Notion Help
+    verifiedAt: 2026-09-15
+  - id: agent-context
+    groupId: features
+    key: Workspace context
+    value: Notion Agent uses workspace and connected-app context to create and edit
+      pages.
+    source: https://www.notion.com/help/notion-ai-faqs
+    sourceTitle: What is Notion AI? FAQs | Notion Help
+    verifiedAt: 2026-09-15
+  - id: ai-access
+    groupId: limits
+    key: AI access
+    value: Business and Enterprise include Notion AI with usage allowances. Free and
+      Plus offer limited complimentary AI responses.
+    source: https://www.notion.com/help/notion-ai-faqs
+    sourceTitle: What is Notion AI? FAQs | Notion Help
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.notion.com/pricing
+    sourceTitle: 'Notion Pricing Plans: Free, Plus, Business, & Enterprise.'
+    verifiedAt: 2026-09-15
+  - id: plus
+    price:
+      status: known
+      amount: 8.5
+      currency: GBP
+      billingPeriod: member/month
+    source: https://www.notion.com/pricing
+    sourceTitle: 'Notion Pricing Plans: Free, Plus, Business, & Enterprise.'
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 16.5
+      currency: GBP
+      billingPeriod: member/month
+    source: https://www.notion.com/pricing
+    sourceTitle: Notion pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.notion.com/pricing
+    sourceTitle: Notion pricing
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 8
+assets:
+  candidate:
+    captureId: mu476nlv-d6f5bf19
+    status: complete
+    exitCode: 0
+    url: https://www.notion.com
+    finalUrl: https://www.notion.com/
+    capturedAt: 2026-09-16T14:30:12.753Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: notion-e5eefade/mu476nlv-d6f5bf19/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 56496
+    favicon:
+      path: notion-e5eefade/mu476nlv-d6f5bf19/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 64
+      height: 64
+      bytes: 32038
+      sourceUrl: https://www.notion.com/front-static/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu476nlv-d6f5bf19
+    status: complete
+    exitCode: 0
+    url: https://www.notion.com
+    finalUrl: https://www.notion.com/
+    capturedAt: 2026-09-16T14:30:12.753Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: notion-e5eefade/mu476nlv-d6f5bf19/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 56496
+    favicon:
+      path: notion-e5eefade/mu476nlv-d6f5bf19/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 64
+      height: 64
+      bytes: 32038
+      sourceUrl: https://www.notion.com/front-static/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 8
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Notion has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.746Z
+publishedAt: 2026-09-17T03:16:29.819Z

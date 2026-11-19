@@ -1,0 +1,445 @@
+locale: en
+format: structured
+title: Best AI Tools for Financial Analysis in 2026
+slug: ai-financial-analysis
+summary: Compare 8 AI tools for financial analysis, choose a workable path, and
+  produce a checked analysis with assumptions, sensitivities and source cells.
+seo:
+  description: Compare 8 AI tools for financial analysis. Prepare a clean
+    financial model, reporting period and decision question, follow a reviewable
+    workflow, and check the result before using it.
+hero:
+  title:
+    - parts:
+        - text: 'Best AI Tools for '
+        - text: Financial Analysis
+          highlight: true
+        - text: ' in 2026'
+  summary: Compare 8 tools and produce a checked analysis with assumptions,
+    sensitivities and source cells.
+  cta:
+    label: Explore the guide
+    target: '#example'
+audience: People who need a checked analysis with assumptions, sensitivities and
+  source cells and are prepared to review the evidence, constraints and final
+  output.
+inputPreparation:
+  - Prepare a clean financial model, reporting period and decision question.
+  - Remove or mask sensitive material that the selected service does not need.
+  - Write down the acceptance checks before generating or analyzing anything.
+primaryApproach:
+  toolIds:
+    - julius-ai-bf4164a4
+  steps:
+    - Define the task, constraints and required output.
+    - Run a small representative input before committing the full dataset or
+      brief.
+    - Check the result against the original source and acceptance criteria.
+    - Save the reviewed result separately from the generated draft.
+  resultChecks:
+    - The result answers the stated task without adding unsupported facts.
+    - Names, numbers, dates, units and source references match the input.
+    - Uncertainty, missing evidence and manual follow-up remain visible.
+recommendations:
+  - toolId: julius-ai-bf4164a4
+    choiceReason: Start here for a question that needs cleaning, aggregation, and a
+      chart from the same file.
+    applicability: An analyst working from CSV or Excel exports.
+    limitation: Ask to see the filters and calculation; a plausible summary can
+      conceal excluded rows.
+    workflowRole: Whole-file analysis
+    startingCheck: Name the relevant sheets and ask for a row-count audit first.
+    comparisonValues:
+      fit:
+        value: Whole-file analysis
+      input:
+        value: XLS, XLSX, CSV, or Google Sheets
+        source: https://julius.ai/home/excel-ai
+      output:
+        value: Analysis, charts, and CSV or Excel downloads
+        source: https://julius.ai/home/excel-ai
+      access:
+        value: Free daily credits; Plus $20/month
+        source: https://julius.ai/pricing
+      review:
+        value: Ask to see the filters and calculation; a plausible summary can conceal
+          excluded rows.
+  - toolId: bricks-d166d665
+    choiceReason: Choose this when the deliverable is a dashboard colleagues can explore.
+    applicability: A team turning recurring reports into visual summaries.
+    limitation: Check every filter and total before refreshing the dashboard with a
+      new file.
+    workflowRole: Dashboard from a table
+    startingCheck: Prepare a tidy table and decide which metric each chart should answer.
+    comparisonValues:
+      fit:
+        value: Dashboard from a table
+      input:
+        value: Uploaded financial model data
+        source: https://www.thebricks.com/
+      output:
+        value: Editable dashboards and reports
+        source: https://www.thebricks.com/
+      access:
+        value: Free 20 AI messages/month; exports on paid plans
+        source: https://www.thebricks.com/pricing
+      review:
+        value: Check every filter and total before refreshing the dashboard with a new
+          file.
+  - toolId: numerous-ai-bf9d761e
+    choiceReason: Use for row-by-row categorization of comments, labels, and messy
+      text while staying in Sheets or Excel.
+    applicability: A financial model user labeling open-text responses.
+    limitation: Review a varied sample of labels before applying a prompt across the
+      full column.
+    workflowRole: Text cleanup in cells
+    startingCheck: Install the add-on and define allowed labels, including an
+      uncertain category.
+    comparisonValues:
+      fit:
+        value: Text cleanup in cells
+      input:
+        value: Cell text in Google Sheets or Excel
+        source: https://numerous.ai/
+      output:
+        value: AI-generated cell values and formulas
+        source: https://numerous.ai/
+      access:
+        value: Personal shown at $10/month with annual billing
+        source: https://numerous.ai/
+      review:
+        value: Review a varied sample of labels before applying a prompt across the full
+          column.
+  - toolId: gptexcel-53bcb240
+    choiceReason: Choose this for a specific formula, regex, or query you need to
+      understand and test.
+    applicability: A user maintaining an existing financial model.
+    limitation: Test formulas on blanks, zero values, and edge cases before filling down.
+    workflowRole: Formula and query assistance
+    startingCheck: State the financial model application, column names, and expected
+      sample result.
+    comparisonValues:
+      fit:
+        value: Formula and query assistance
+      input:
+        value: Formula description or uploaded XLSX/CSV
+        source: https://gptexcel.uk/
+      output:
+        value: Formulas, data chat, charts, and tables
+        source: https://gptexcel.uk/
+      access:
+        value: Free; paid tiers increase file size limits
+        source: https://gptexcel.uk/
+      review:
+        value: Test formulas on blanks, zero values, and edge cases before filling down.
+  - toolId: genspark-3f2102e5
+    choiceReason: Use when you want an AI-assisted financial model editor and an
+      XLSX handoff.
+    applicability: A user combining file data with a small amount of external research.
+    limitation: VBA execution, Power Query, and legacy Excel data connections are
+      unsupported.
+    workflowRole: Editable financial model workflow
+    startingCheck: Confirm financial model compatibility and use a desktop browser.
+    comparisonValues:
+      fit:
+        value: Editable financial model workflow
+      input:
+        value: Excel files and other source documents
+        source: https://www.genspark.ai/helpcenter/ai-sheets
+      output:
+        value: Cell references, formulas, charts, XLSX export
+        source: https://www.genspark.ai/helpcenter/ai-sheets
+      access:
+        value: Free credits; paid amounts require checkout
+        source: https://www.genspark.ai/helpcenter/membership-plans
+      review:
+        value: VBA execution, Power Query, and legacy Excel data connections are
+          unsupported.
+  - toolId: chatgpt-516c22c5
+    choiceReason: Use when the business question needs discussion and you want to
+      review the analysis code.
+    applicability: A user exploring trends in a well-structured table.
+    limitation: Its analysis environment cannot make external web requests; supply
+      the needed data.
+    workflowRole: Explain and inspect analysis
+    startingCheck: Upload the file and ask it to explain the schema before calculating.
+    comparisonValues:
+      fit:
+        value: Explain and inspect analysis
+      input:
+        value: Excel or CSV files
+        source: https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt
+      output:
+        value: Python-backed analysis and charts
+        source: https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt
+      access:
+        value: Free and paid plans with different limits
+        source: https://chatgpt.com/pricing/
+      review:
+        value: Its analysis environment cannot make external web requests; supply the
+          needed data.
+  - toolId: claude-5502a6be
+    choiceReason: Choose this when you need a calculated financial model alongside a
+      written explanation.
+    applicability: A user preparing an XLSX handoff for further editing.
+    limitation: Open the downloaded financial model and check formulas; file
+      creation shares chat usage limits.
+    workflowRole: Analysis to an editable file
+    startingCheck: Confirm file creation is enabled and keep individual files within
+      the stated limit.
+    comparisonValues:
+      fit:
+        value: Analysis to an editable file
+      input:
+        value: CSV, TSV, and other uploaded data
+        source: https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude
+      output:
+        value: Charts and downloadable XLSX with formulas
+        source: https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude
+      access:
+        value: File creation on all plans; 30 MB per file
+        source: https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude
+      review:
+        value: Open the downloaded financial model and check formulas; file creation
+          shares chat usage limits.
+  - toolId: gemini-cb2468ce
+    choiceReason: Use when a financial model question can be resolved through a few
+      chart and explanation revisions.
+    applicability: A user reviewing a table in a conversational workflow.
+    limitation: Large files can lose detail; check that every relevant sheet and
+      column was read.
+    workflowRole: Chart discussion from files
+    startingCheck: Name the sheet and request a small summary before asking for charts.
+    comparisonValues:
+      fit:
+        value: Chart discussion from files
+      input:
+        value: Uploaded financial models
+        source: https://support.google.com/gemini/answer/14903178?hl=en
+      output:
+        value: Data explanations and editable chart instructions
+        source: https://support.google.com/gemini/answer/14903178?hl=en
+      access:
+        value: Sign-in required; upload and usage limits apply
+        source: https://support.google.com/gemini/answer/14903178?hl=en
+      review:
+        value: Large files can lose detail; check that every relevant sheet and column
+          was read.
+limitations:
+  - AI output for financial analysis can be incomplete or confidently wrong;
+    verify it against the original material.
+  - Plan limits, data handling and feature availability can change. Confirm them
+    on the official site before choosing.
+layout: comparison
+blocks:
+  - id: example
+    type: Example
+    variant: before-after
+    title: From a clean financial model to a reviewable result.
+    navLabel: Example
+    inputLabel: Sample order rows
+    inputItems:
+      - speaker: Row 1
+        body: 'Order A: East, revenue 100, cost 60.'
+      - speaker: Row 2
+        body: 'Order B: East, revenue 200, cost blank.'
+      - speaker: Row 3
+        body: 'Order C: West, revenue 150, cost 90.'
+      - speaker: Question
+        body: What is the overall gross margin? Do not treat a blank cost as zero.
+    outputLabel: Reviewable findings
+    results:
+      - type: Revenue
+        body: 'Total revenue: 450.'
+        supplementary: 100 + 200 + 150.
+        status: confirmed
+      - type: Known costs
+        body: 'Recorded costs: 150 across two orders.'
+        supplementary: Order B has no cost value.
+        status: confirmed
+      - type: Subset margin
+        body: Known-cost orders have a 40% gross margin.
+        supplementary: (250 − 150) / 250 = 40%; this excludes Order B.
+        status: confirmed
+      - type: Overall margin
+        body: The complete margin cannot yet be calculated.
+        supplementary: Obtain the missing cost for Order B.
+        status: pending
+        pending: Missing cost
+    explanation: Using 450 as revenue and 150 as total cost would silently count the
+      blank as zero. Keep the valid subset separate from the incomplete total.
+    disclosure: Illustrative example, not a product run or measured result.
+  - id: choose
+    type: QuickPicks
+    variant: grouped
+    title: 8 tools. Find your starting point.
+    navLabel: Choose a tool
+    groups:
+      - id: analyze
+        title: Explore a whole file
+        toolIds:
+          - julius-ai-bf4164a4
+          - chatgpt-516c22c5
+          - claude-5502a6be
+          - gemini-cb2468ce
+      - id: cells
+        title: Work on formulas or text columns
+        toolIds:
+          - gptexcel-53bcb240
+          - numerous-ai-bf9d761e
+      - id: present
+        title: Build an editable report
+        toolIds:
+          - bricks-d166d665
+          - genspark-3f2102e5
+  - id: compare
+    type: ComparisonTable
+    variant: decision
+    title: Compare what changes your decision.
+    navLabel: Compare
+    toolIds: &a1
+      - julius-ai-bf4164a4
+      - bricks-d166d665
+      - numerous-ai-bf9d761e
+      - gptexcel-53bcb240
+      - genspark-3f2102e5
+      - chatgpt-516c22c5
+      - claude-5502a6be
+      - gemini-cb2468ce
+    dimensions:
+      - id: fit
+        label: Workflow fit
+      - id: input
+        label: Starting input
+      - id: output
+        label: Working output
+      - id: access
+        label: Access
+      - id: review
+        label: Review needed
+    views:
+      - id: workflow
+        label: Input and output
+        dimensionIds:
+          - fit
+          - input
+          - output
+      - id: limits
+        label: Access and review
+        dimensionIds:
+          - fit
+          - access
+          - review
+    caption: 8 tools for financial analysis · official sources rechecked September
+      16, 2026
+  - id: tool-details
+    type: ToolDetails
+    variant: showcase
+    title: A closer look at 8 tools.
+    navLabel: Tool details
+    toolIds: *a1
+  - id: workflow
+    type: Steps
+    variant: editorial
+    title: From raw rows to a checked answer.
+    navLabel: Workflow
+    items:
+      - heading: Define the calculation
+        body: Write the question in measurable terms. For margin, state whether to use
+          gross or net revenue, which costs count, and how to handle refunds and
+          missing values.
+      - heading: Inspect the file
+        body: In Julius, upload the financial model and identify the sheets. Ask for row
+          counts, column types, duplicate keys, missing values, and date
+          coverage. Resolve these issues before requesting a chart.
+      - heading: Calculate in stages
+        body: Approve the cleaning rules, then ask for the grouped table, calculation,
+          and chart. Request the numerator, denominator, and excluded-row count
+          for each percentage.
+      - heading: Check against the original
+        body: Recalculate a small sample in the original financial model. Compare totals
+          before and after joins or deduplication. Investigate any difference
+          before accepting the explanation.
+      - heading: Export and reopen
+        body: Download the result and open it in the destination financial model app.
+          Check formulas, date types, filters, and chart labels. Record the
+          source file version and cleaning rules beside the output.
+  - id: template
+    type: Template
+    variant: review
+    title: Give the analysis a precise brief.
+    navLabel: Template
+    body: |-
+      QUESTION
+      [One decision or question]
+
+      DATA
+      File and sheets: [names]
+      One row represents: [unit]
+      Date range and currency: [definitions]
+      Key columns: [names and meanings]
+
+      RULES
+      Missing values: [leave unknown / exclude with counts / other]
+      Duplicates: [key and keep rule]
+      Refunds and cancellations: [treatment]
+
+      PROCESS
+      First report row counts, types, missing values, and duplicate keys.
+      Propose cleaning rules and wait before changing data.
+      Show the calculation and the rows excluded.
+      Return a grouped result table and a chart with units.
+      Keep observations separate from explanations of causes.
+      Provide an export and a short audit of changes.
+    helperText: Use a small, non-sensitive sample to check that the fields are
+      understood before uploading the full file.
+    copy:
+      label: Copy instructions
+      successMessage: Instructions copied.
+    checklist:
+      title: Before using the result
+      items:
+        - Row counts reconcile before and after cleaning.
+        - Units, dates, and currency are consistent.
+        - Missing values are visible and handled by an agreed rule.
+        - Joins and duplicates have not multiplied records.
+        - Sample calculations match the original financial model.
+        - The downloaded file opens and retains required formulas.
+  - id: questions
+    type: FAQ
+    variant: flat
+    title: Questions before uploading.
+    navLabel: FAQ
+    items:
+      - question: Should I upload a screenshot of the table?
+        answer: Use the underlying CSV or financial model when you have it. A screenshot
+          can hide rows, cut off labels, and make precise values harder to read.
+      - question: Which tool should I use for survey comments?
+        answer: Numerous fits cell-level labeling in Excel or Sheets. Define the label
+          set and review ambiguous responses before applying the same
+          instruction to the whole column.
+      - question: Can I use an AI-generated formula immediately?
+        answer: Try it on a small set with a known answer, including blanks and zero
+          values. Check references and syntax in your actual financial model
+          application.
+      - question: Why do I need a row-count check?
+        answer: Filtering, joining, and deduplication can change which records
+          contribute to a total. A row-count audit helps you locate a mismatch
+          before interpreting the result.
+      - question: Were the tools run on this example?
+        answer: No. Product capabilities were checked against official sources. The
+          three-order example is an authored calculation for explaining the
+          review process.
+alternatives: []
+cover:
+  alts:
+    cover-mu2t7ga8-f2f6fed9: A financial model with a highlighted empty cell beside
+      a calculator, pencil, and checked chart.
+    cover-mu3lbn8o-64c6c3a4: A bright physical data-quality workbench separates
+      financial model anomalies before producing a verified table and chart
+    cover-mu3nzg15-b1088df7: A tactile financial model grid highlights a missing
+      value beside checked data and a clear result chart.
+    cover-mu3pk987-142f267e: An analyst checks a highlighted financial model cell
+      against a source ledger and calculator.
+    cover-mu46td01-5f5579d3: A financial model, calculator, and colored assumption
+      tabs are reviewed at a desk.

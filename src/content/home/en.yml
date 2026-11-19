@@ -1,0 +1,93 @@
+hero:
+  eyebrow: Practical AI workflows
+  title: Find an AI workflow that holds up in real use
+  summary: Start with a task, compare tested approaches, and see the limitations
+    before choosing a tool.
+featuredScenarioIds: []
+categories:
+  - primary: Business
+    description: Support repeatable finance and operations workflows.
+    seo: index
+    secondary:
+      - name: Accounting
+        description: Turn financial documents into structured records that can be checked.
+      - name: Finance
+        description: Analyze financial inputs, assumptions, and outputs with reviewable
+          steps.
+  - primary: Data
+    description: Structure, inspect, and communicate data with confidence.
+    seo: index
+    secondary:
+      - name: Data Analysis
+        description: Inspect datasets, test calculations, and communicate findings.
+  - primary: Design
+    description: Plan and produce visual concepts, assets, and layouts.
+    seo: index
+    secondary:
+      - name: Image Generation
+        description: Create and revise visual assets from text or image inputs.
+  - primary: Development
+    description: Review, explain, and improve software delivery work.
+    seo: index
+    secondary:
+      - name: Code Review
+        description: Inspect code changes for defects, risks, and maintainability.
+      - name: Coding
+        description: Generate implementation drafts against explicit requirements and tests.
+  - primary: Education
+    description: Explain concepts and create focused learning paths.
+    seo: index
+    secondary:
+      - name: Math
+        description: Solve and explain math problems with verifiable intermediate steps.
+  - primary: Lifestyle
+    description: Plan personal projects, travel, and everyday choices.
+    seo: index
+    secondary:
+      - name: Travel
+        description: Research destinations and build practical, checkable travel plans.
+  - primary: Marketing
+    description: Research demand and turn insights into campaigns.
+    seo: index
+    secondary:
+      - name: SEO
+        description: Research search demand and create source-aware search content.
+  - primary: Media
+    description: Build practical workflows for audio, video, and storytelling.
+    seo: index
+    secondary:
+      - name: Video Generation
+        description: Turn scripts and briefs into editable, reviewable video drafts.
+  - primary: Productivity
+    description: Organize meetings, notes, tasks, and everyday work.
+    seo: index
+    secondary:
+      - name: Meetings
+        description: Capture conversations and turn them into checked notes and actions.
+  - primary: Research
+    description: Find sources, map evidence, and synthesize findings.
+    seo: index
+    secondary:
+      - name: Web Research
+        description: Gather sources, compare evidence, and produce traceable research
+          briefs.
+  - primary: Sales
+    description: Prepare account research, outreach, and sales decisions.
+    seo: index
+    secondary:
+      - name: Prospecting
+        description: Research accounts and build prospect lists with verifiable evidence.
+  - primary: Writing
+    description: Draft, rewrite, and shape ideas into clear language.
+    seo: index
+    secondary:
+      - name: Creative Writing
+        description: Develop fiction drafts while preserving narrative constraints and
+          author intent.
+      - name: Presentation
+        description: Turn outlines into structured, editable presentations.
+      - name: Writing
+        description: Plan and draft factual content from clear briefs and source notes.
+locale: en
+revision: 2
+status: candidate

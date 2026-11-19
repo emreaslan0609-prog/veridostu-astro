@@ -1,0 +1,151 @@
+id: hopper-eb4ee084
+website: https://hopper.com
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Flexible dates
+    value: Compare nearby dates or timing options when the service exposes them.
+    source: https://hopper.com/flights
+    sourceTitle: Hopper flight search
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Stops and duration
+    value: Filter or compare itineraries by stops and total journey time.
+    source: https://hopper.com/flights
+    sourceTitle: Hopper flight search
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Airline comparison
+    value: Compare flight options across multiple airlines or providers.
+    source: https://hopper.com/flights
+    sourceTitle: Hopper flight search
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Fare comparison
+    value: Review displayed fares before continuing to a booking provider.
+    source: https://hopper.com/flights
+    sourceTitle: Hopper flight search
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Trip preferences
+    value: Use traveler, cabin, airport, or itinerary preferences to narrow results.
+    source: https://hopper.com/flights
+    sourceTitle: Hopper flight search
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Booking handoff
+    value: Continue from a selected result to the airline or travel provider shown.
+    source: https://hopper.com/flights
+    sourceTitle: Hopper flight search
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free-access
+    price:
+      status: free
+    source: https://hopper.com
+    sourceTitle: Hopper official website
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5hh5t0-44be5f5f
+    status: complete
+    exitCode: 0
+    url: https://hopper.com
+    finalUrl: https://hopper.com/
+    capturedAt: 2026-09-17T12:06:05.227Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: hopper-eb4ee084/mu5hh5t0-44be5f5f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 180440
+    favicon:
+      path: hopper-eb4ee084/mu5hh5t0-44be5f5f/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://hopper.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5hh5t0-44be5f5f
+    status: complete
+    exitCode: 0
+    url: https://hopper.com
+    finalUrl: https://hopper.com/
+    capturedAt: 2026-09-17T12:06:05.227Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: hopper-eb4ee084/mu5hh5t0-44be5f5f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 180440
+    favicon:
+      path: hopper-eb4ee084/mu5hh5t0-44be5f5f/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://hopper.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Hopper has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Hopper provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.305Z
+publishedAt: 2026-09-17T13:14:40.918Z

@@ -1,0 +1,171 @@
+id: felo-c449d938
+website: https://felo.ai
+category: Research
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: research
+    groupId: features
+    key: Research workflow
+    value: Felo breaks a research topic into subquestions, gathers sources, and
+      prepares a report with citations.
+    source: https://felo.ai/tools/research
+    sourceTitle: Felo AI Research - AI Research Assistant & Reports
+    verifiedAt: 2026-09-15
+  - id: languages
+    groupId: features
+    key: Cross-language search
+    value: Search queries can be translated across languages and findings presented
+      in the language of the question.
+    source: https://felo.ai/tools/research
+    sourceTitle: Felo AI Research - AI Research Assistant & Reports
+    verifiedAt: 2026-09-15
+  - id: export
+    groupId: features
+    key: Research formats
+    value: Research findings can be used in reports, presentations, and mind maps.
+    source: https://felo.ai/tools/research
+    sourceTitle: Felo AI Research - AI Research Assistant & Reports
+    verifiedAt: 2026-09-15
+  - id: credits
+    groupId: limits
+    key: Shared credits
+    value: Supported Felo tools, Playground, and API calls draw on the same account
+      credits. Insufficient credits can stop a request.
+    source: https://openapi.felo.ai/pricing
+    sourceTitle: AI Model and Agent API Pricing | Felo API Platform
+    verifiedAt: 2026-09-15
+  - id: custom-allocation
+    groupId: features
+    key: Custom allocation
+    value: The Enterprise plan includes custom allocation.
+    source: https://openapi.felo.ai/pricing
+    sourceTitle: AI Model and Agent API Pricing | Felo API Platform
+    verifiedAt: 2026-09-16
+  - id: team-access
+    groupId: features
+    key: Team access
+    value: Team access is available with the Enterprise plan.
+    source: https://openapi.felo.ai/pricing
+    sourceTitle: AI Model and Agent API Pricing | Felo API Platform
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: standard
+    price:
+      status: free
+    source: https://openapi.felo.ai/pricing
+    sourceTitle: AI Model and Agent API Pricing | Felo API Platform
+    verifiedAt: 2026-09-15
+  - id: subscription
+    price:
+      status: known
+      amount: 14.99
+      currency: USD
+      billingPeriod: month
+    source: https://openapi.felo.ai/pricing
+    sourceTitle: AI Model and Agent API Pricing | Felo API Platform
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://openapi.felo.ai/pricing
+    sourceTitle: AI Model and Agent API Pricing | Felo API Platform
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: pricing-verification
+    text: Consumer pricing route rendered without text. Official Felo API pricing
+      explicitly states that the same subscription credits cover supported Felo
+      product workflows and checkout occurs on felo.ai. These are the confirmed
+      Standard/Subscription/Enterprise names from that shared-credit page;
+      consumer checkout naming remains to be confirmed. API task rates are not
+      assumed to equal browser task rates.
+    author: Codex
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu4743pr-e3eea449
+    status: complete
+    exitCode: 0
+    url: https://felo.ai
+    finalUrl: https://felo.ai/search
+    capturedAt: 2026-09-16T14:28:13.653Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: felo-c449d938/mu4743pr-e3eea449/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 23372
+    favicon:
+      path: felo-c449d938/mu4743pr-e3eea449/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 9662
+      sourceUrl: https://felo.ai/icon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4743pr-e3eea449
+    status: complete
+    exitCode: 0
+    url: https://felo.ai
+    finalUrl: https://felo.ai/search
+    capturedAt: 2026-09-16T14:28:13.653Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: felo-c449d938/mu4743pr-e3eea449/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 23372
+    favicon:
+      path: felo-c449d938/mu4743pr-e3eea449/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 9662
+      sourceUrl: https://felo.ai/icon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Felo has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.592Z
+publishedAt: 2026-09-17T03:16:13.583Z

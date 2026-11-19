@@ -1,0 +1,223 @@
+id: gemini-cb2468ce
+website: https://gemini.google.com
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: writing
+    groupId: features
+    key: Draft written material
+    value: Gemini can help write and work on tasks from prompts.
+    source: https://gemini.google/subscriptions/
+    sourceTitle: Google AI Pro & Ultra — get access to Gemini 3.1 Pro & more
+    verifiedAt: 2026-09-15
+  - id: access
+    groupId: features
+    key: Account access
+    value: File uploads require a signed-in account; organization administrators can
+      control connected-app access.
+    source: https://support.google.com/gemini/answer/14903178?hl=en
+    sourceTitle: Upload & analyze files in Gemini Apps
+    verifiedAt: 2026-09-15
+  - id: data-analysis
+    groupId: features
+    key: Analyze files and charts
+    value: Upload spreadsheets and ask questions about the data. The web app can
+      create charts and change chart types and labels.
+    source: https://support.google.com/gemini/answer/14903178?hl=en
+    sourceTitle: Upload & analyze files in Gemini Apps
+    verifiedAt: 2026-09-15
+  - id: deep-research
+    groupId: features
+    key: Plan web research
+    value: Deep Research uses Google Search by default, with optional files and
+      connected sources. Users can review the plan and export a report.
+    source: https://support.google.com/gemini/answer/15719111?hl=en
+    sourceTitle: Use Deep Research in Gemini Apps
+    verifiedAt: 2026-09-15
+  - id: image-generation
+    groupId: features
+    key: Generate images from text
+    value: Generate images from a written prompt with Nano Banana 2; paid Google AI
+      plans can redo images with Nano Banana Pro.
+    source: https://support.google.com/gemini/answer/14286560?hl=en
+    sourceTitle: Generate & edit images with Gemini Apps
+    verifiedAt: 2026-09-15
+  - id: image-editing
+    groupId: features
+    key: Edit images in conversation
+    value: Edit a generated or uploaded image, or combine multiple reference images
+      through a follow-up prompt.
+    source: https://support.google.com/gemini/answer/14286560?hl=en
+    sourceTitle: Generate & edit images with Gemini Apps
+    verifiedAt: 2026-09-15
+  - id: image-download
+    groupId: features
+    key: Download images
+    value: Download at 1K without an AI plan or 2K with a Google AI plan.
+    source: https://support.google.com/gemini/answer/14286560?hl=en
+    sourceTitle: Generate & edit images with Gemini Apps
+    verifiedAt: 2026-09-15
+  - id: image-access
+    groupId: limits
+    key: Image access requirements
+    value: Sign-in and supported regions and languages are required. Image editing
+      requires age 18 or older; generation follows the applicable minimum age.
+      Daily quotas also apply to Pro redos.
+    source: https://support.google.com/gemini/answer/14286560?hl=en
+    sourceTitle: Generate & edit images with Gemini Apps
+    verifiedAt: 2026-09-15
+  - id: file-limits
+    groupId: limits
+    key: File limits
+    value: Up to 10 supported files can be added to one prompt, subject to
+      availability. Most non-video files have a 100 MB per-file limit.
+    source: https://support.google.com/gemini/answer/14903178?hl=en
+    sourceTitle: Upload & analyze files in Gemini Apps
+    verifiedAt: 2026-09-15
+  - id: research-access
+    groupId: limits
+    key: Research access
+    value: Deep Research requires a signed-in user age 18 or older and has daily and
+      concurrent-request limits.
+    source: https://support.google.com/gemini/answer/15719111?hl=en
+    sourceTitle: Use Deep Research in Gemini Apps
+    verifiedAt: 2026-09-15
+  - id: guided-learning
+    groupId: features
+    key: Learn with guided prompts
+    value: Guided Learning accepts a learning question with optional files or
+      images. Responses can include visual explanations and educational
+      resources. Sign-in is required.
+    source: https://support.google.com/gemini/answer/16448384?hl=en
+    sourceTitle: Use learning tools in Gemini Apps
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://gemini.google/subscriptions/
+    sourceTitle: Google AI Pro & Ultra — get access to Gemini 3.1 Pro & more
+    verifiedAt: 2026-09-15
+  - id: ai-plus
+    price:
+      status: known
+      amount: 4.99
+      currency: USD
+      billingPeriod: month
+    source: https://gemini.google/subscriptions/
+    sourceTitle: Google AI Pro & Ultra — get access to Gemini 3.1 Pro & more
+    verifiedAt: 2026-09-15
+  - id: ai-pro
+    price:
+      status: known
+      amount: 19.99
+      currency: USD
+      billingPeriod: month
+    source: https://gemini.google/subscriptions/
+    sourceTitle: Google AI Pro & Ultra — get access to Gemini 3.1 Pro & more
+    verifiedAt: 2026-09-15
+  - id: ai-ultra
+    price:
+      status: known
+      amount: 99.99
+      currency: USD
+      billingPeriod: month
+    source: https://gemini.google/subscriptions/
+    sourceTitle: Google AI Pro & Ultra — get access to Gemini 3.1 Pro & more
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap
+    text: Prices follow the directly fetched U.S.-dollar personal-plan page. Gemini
+      Enterprise is a separate business platform and is not treated as a Gemini
+      Apps personal subscription.
+    author: Codex
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47chu3-cc362d54
+    status: complete
+    exitCode: 0
+    url: https://gemini.google.com
+    finalUrl: https://gemini.google.com/app
+    capturedAt: 2026-09-16T14:34:45.202Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: gemini-cb2468ce/mu47chu3-cc362d54/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 20306
+    favicon:
+      path: gemini-cb2468ce/mu47chu3-cc362d54/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 192
+      height: 192
+      bytes: 27794
+      sourceUrl: https://www.gstatic.com/lamda/images/gemini_sparkle_aurora_33f86dc0c0257da337c63.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47chu3-cc362d54
+    status: complete
+    exitCode: 0
+    url: https://gemini.google.com
+    finalUrl: https://gemini.google.com/app
+    capturedAt: 2026-09-16T14:34:45.202Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: gemini-cb2468ce/mu47chu3-cc362d54/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 20306
+    favicon:
+      path: gemini-cb2468ce/mu47chu3-cc362d54/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 192
+      height: 192
+      bytes: 27794
+      sourceUrl: https://www.gstatic.com/lamda/images/gemini_sparkle_aurora_33f86dc0c0257da337c63.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Gemini has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.618Z
+publishedAt: 2026-09-17T03:16:16.227Z

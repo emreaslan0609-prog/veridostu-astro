@@ -1,0 +1,85 @@
+locale: en
+name: StudyX
+slug: studyx
+summary: StudyX turns questions and study materials into explanations, notes,
+  flashcards, and quizzes, with a tutor chat for follow-up questions about
+  solution steps.
+factGroups:
+  - id: features
+    label: Features
+    summary: StudyX accepts typed questions, images, and PDFs for AI tutor chat,
+      then turns supplied materials into notes, flashcards, and quizzes.
+  - id: pricing
+    label: Pricing
+    summary: StudyX offers Basic plus Plus, Pro, and Max tiers. The public pricing
+      page exposes relative usage levels but not readable prices or monthly
+      credit totals for paid plans.
+  - id: limits
+    label: Limits
+    summary: Plan limits scale from Plus to Max, and the public pricing view leaves
+      paid prices and monthly credits unverified.
+factLabels:
+  - id: input
+    label: Question input
+  - id: followup
+    label: Follow-up explanations
+  - id: materials
+    label: Study materials
+  - id: limits
+    label: Usage tiers
+  - id: models
+    label: Tutor models
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: Try basic homework help.
+    highlights:
+      - Free access to basic AI Tutor features
+  - id: plus
+    name: Plus
+    description: Use the study tools with the first paid allowance.
+    billingNote: Price and monthly credit total were not readable on the public
+      pricing page.
+    highlights:
+      - In-depth homework help
+      - Notes, flashcards, and quizzes
+      - 3× higher limits
+  - id: pro
+    name: Pro
+    description: Increase study and writing allowances.
+    billingNote: Price and monthly credit total were not readable on the public
+      pricing page.
+    highlights:
+      - In-depth homework help
+      - Notes, flashcards, and quizzes
+      - 6× higher limits
+  - id: max
+    name: Max
+    description: Use the largest listed study allowance.
+    billingNote: Price and monthly credit total were not readable on the public
+      pricing page.
+    highlights:
+      - In-depth homework help
+      - Notes, flashcards, and quizzes
+      - 20× higher limits
+faq:
+  - id: pdf
+    question: Can I submit a PDF instead of typing a question?
+    factIds:
+      - input
+  - id: followup
+    question: Can I ask why a step works?
+    factIds:
+      - followup
+  - id: materials
+    question: Can I turn study materials into practice questions?
+    factIds:
+      - materials
+  - id: plans
+    question: Are StudyX AI Pro and the Pro subscription the same label?
+    factIds:
+      - models
+      - limits
+    answer: StudyX AI Pro is a model choice in the tutor. The subscription cards
+      separately list Plus, Pro, and Max; check the allowance attached to your
+      subscription.

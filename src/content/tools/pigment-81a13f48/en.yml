@@ -1,0 +1,63 @@
+locale: en
+name: Pigment
+slug: pigment
+summary: Build connected financial models, forecasts, and management reports
+  with Pigment.
+factGroups:
+  - id: features
+    label: Features
+    summary: Pigment connects assumptions, actuals, forecasts, and reporting for
+      finance teams.
+  - id: pricing
+    label: Pricing
+    summary: Pigment provides quote-based business pricing.
+  - id: limits
+    label: Limits
+    summary: Implementation, integrations, model scale, and access controls depend
+      on the contracted deployment.
+factLabels:
+  - id: feature-1
+    label: Model connections
+  - id: feature-2
+    label: Scenario planning
+  - id: feature-3
+    label: Forecast updates
+  - id: feature-4
+    label: Reporting
+  - id: feature-5
+    label: Collaboration
+  - id: feature-6
+    label: Spreadsheet workflow
+pricingPlans:
+  - id: business
+    name: Business
+    description: For finance teams evaluating Pigment.
+    highlights:
+      - Financial modeling and forecasting
+      - Reporting and collaboration controls
+      - Implementation scoped with the vendor
+faq:
+  - id: faq-1
+    question: How does Pigment handle model connections?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does Pigment handle scenario planning?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does Pigment handle forecast updates?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does Pigment handle reporting?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does Pigment handle collaboration?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does Pigment handle spreadsheet workflow?
+    factIds:
+      - feature-6

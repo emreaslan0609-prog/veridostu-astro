@@ -1,0 +1,200 @@
+id: fathom-392468b9
+website: https://www.fathom.ai
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Input
+    value: Live meetings on Zoom, Google Meet and Microsoft Teams.
+    source: https://www.fathom.ai/
+    sourceTitle: Fathom official product
+    verifiedAt: 2026-09-15
+  - id: capture-setup
+    groupId: features
+    key: Capture setup
+    value: The Free plan supports bot capture and a bot-free Mac capture option that
+      is currently in beta.
+    source: https://www.fathom.ai/pricing
+    sourceTitle: Fathom pricing
+    verifiedAt: 2026-09-15
+  - id: output-review
+    groupId: features
+    key: Output & review
+    value: Free includes transcripts, instant summaries, clips, playlists and
+      search. Premium adds advanced summaries, action items and a conversational
+      meeting assistant.
+    source: https://www.fathom.ai/pricing
+    sourceTitle: Fathom pricing
+    verifiedAt: 2026-09-15
+  - id: platforms-languages
+    groupId: features
+    key: Meeting platforms
+    value: Captures Google Meet, Zoom and Microsoft Teams calls.
+    source: https://www.fathom.ai/
+    sourceTitle: Fathom official product
+    verifiedAt: 2026-09-15
+  - id: integrations
+    groupId: features
+    key: Integrations
+    value: Lists Slack, Salesforce, HubSpot, Notion, Asana, Zapier, a public API and
+      MCP, plus ChatGPT and Claude connections.
+    source: https://www.fathom.ai/
+    sourceTitle: Fathom official product
+    verifiedAt: 2026-09-15
+  - id: access-cost
+    groupId: pricing
+    key: Access & cost
+    value: The individual Free plan includes unlimited recordings and
+      transcriptions. Premium is $16 per user per month when billed annually.
+    source: https://www.fathom.ai/pricing
+    sourceTitle: Fathom pricing
+    verifiedAt: 2026-09-15
+  - id: practical-limit
+    groupId: limits
+    key: Practical limit
+    value: Team and Business plans require at least two users. Some AI and
+      cross-call search features are limited on lower plans.
+    source: https://www.fathom.ai/pricing
+    sourceTitle: Fathom pricing
+    verifiedAt: 2026-09-15
+  - id: data-sharing
+    groupId: limits
+    key: Data & sharing
+    value: Team plans add shared search, folders, comments and playlists. Enterprise
+      adds organization controls, SSO, SCIM and custom retention.
+    source: https://www.fathom.ai/pricing
+    sourceTitle: Fathom pricing
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.fathom.ai/pricing
+    sourceTitle: Fathom pricing
+    verifiedAt: 2026-09-15
+  - id: premium
+    price:
+      status: known
+      amount: 16
+      currency: USD
+      billingPeriod: user/month
+    source: https://www.fathom.ai/pricing
+    sourceTitle: Fathom pricing
+    verifiedAt: 2026-09-15
+  - id: team
+    price:
+      status: known
+      amount: 15
+      currency: USD
+      billingPeriod: user/month
+    source: https://www.fathom.ai/pricing
+    sourceTitle: Fathom pricing
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 25
+      currency: USD
+      billingPeriod: user/month
+    source: https://www.fathom.ai/pricing
+    sourceTitle: Fathom pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.fathom.ai/pricing
+    sourceTitle: Fathom pricing
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu479wqx-7842bc68
+    status: complete
+    exitCode: 0
+    url: https://www.fathom.ai
+    finalUrl: https://www.fathom.ai/
+    capturedAt: 2026-09-16T14:32:44.558Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: fathom-392468b9/mu479wqx-7842bc68/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 79158
+    favicon:
+      path: fathom-392468b9/mu479wqx-7842bc68/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 11979
+      sourceUrl: https://cdn.prod.website-files.com/6899da9beccbdbe92be49b5d/6a4282cf5eaacfd4a9c45526_fathom_favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu479wqx-7842bc68
+    status: complete
+    exitCode: 0
+    url: https://www.fathom.ai
+    finalUrl: https://www.fathom.ai/
+    capturedAt: 2026-09-16T14:32:44.558Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: fathom-392468b9/mu479wqx-7842bc68/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 79158
+    favicon:
+      path: fathom-392468b9/mu479wqx-7842bc68/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 11979
+      sourceUrl: https://cdn.prod.website-files.com/6899da9beccbdbe92be49b5d/6a4282cf5eaacfd4a9c45526_fathom_favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Fathom has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.587Z
+publishedAt: 2026-09-17T03:16:13.182Z

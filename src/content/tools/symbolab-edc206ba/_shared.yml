@@ -1,0 +1,164 @@
+id: symbolab-edc206ba
+website: https://www.symbolab.com
+category: Education
+factGroups:
+  - id: features
+  - id: limits
+facts:
+  - id: math-solutions
+    groupId: features
+    key: Math solutions
+    value: Enter a math problem with the scientific keypad to receive a result and a
+      worked, step-by-step solution across supported math topics.
+    source: https://www.symbolab.com/help
+    sourceTitle: Symbolab Help
+    verifiedAt: 2026-09-15
+  - id: calculator-range
+    groupId: features
+    key: Calculator range
+    value: Symbolab provides dedicated tools for algebra, calculus, matrices,
+      geometry, word problems, and additional STEM and everyday calculations.
+    source: https://www.symbolab.com/help
+    sourceTitle: Symbolab Help
+    verifiedAt: 2026-09-15
+  - id: graphing
+    groupId: features
+    key: Graphing
+    value: The graphing calculator plots functions, conics, equations, and
+      inequalities, with controls for parameters, tables, grids, and function
+      properties.
+    source: https://www.symbolab.com/help
+    sourceTitle: Symbolab Help
+    verifiedAt: 2026-09-15
+  - id: practice
+    groupId: features
+    key: Practice and quizzes
+    value: Practice covers thousands of problems with hints, quizzes, progress
+      checks, and personalized exercises across topics from pre-algebra through
+      calculus and word problems.
+    source: https://www.symbolab.com/practice
+    sourceTitle: Personalized practice problems | Symbolab
+    verifiedAt: 2026-09-15
+  - id: notebook
+    groupId: features
+    key: Notebook
+    value: The Notebook saves math problems and notes, supports tags and filters,
+      and lets users share their saved work.
+    source: https://www.symbolab.com/help
+    sourceTitle: Symbolab Help
+    verifiedAt: 2026-09-15
+  - id: pro-access
+    groupId: limits
+    key: Pro-gated access
+    value: Full solution steps, full AI Chat access, ad-free use, and unlimited
+      storage require Symbolab Pro.
+    source: https://www.symbolab.com/registration
+    sourceTitle: Registration - Symbolab
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.symbolab.com/
+    sourceTitle: Math Solver - Trusted Online AI Math Calculator | Symbolab
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 9.95
+      currency: USD
+      billingPeriod: month
+    source: https://www.symbolab.com/registration
+    sourceTitle: Registration - Symbolab
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu482hoe-e38267c3
+    status: complete
+    exitCode: 0
+    url: https://www.symbolab.com
+    finalUrl: https://www.symbolab.com/
+    capturedAt: 2026-09-16T14:54:58.057Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        timeout: 60000
+    screenshot:
+      path: symbolab-edc206ba/mu482hoe-e38267c3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 31894
+    favicon:
+      path: symbolab-edc206ba/mu482hoe-e38267c3/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 512
+      height: 512
+      bytes: 4008
+      sourceUrl: https://www.symbolab.com/public/favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu482hoe-e38267c3
+    status: complete
+    exitCode: 0
+    url: https://www.symbolab.com
+    finalUrl: https://www.symbolab.com/
+    capturedAt: 2026-09-16T14:54:58.057Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        timeout: 60000
+    screenshot:
+      path: symbolab-edc206ba/mu482hoe-e38267c3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 31894
+    favicon:
+      path: symbolab-edc206ba/mu482hoe-e38267c3/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 512
+      height: 512
+      bytes: 4008
+      sourceUrl: https://www.symbolab.com/public/favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Symbolab has product-specific, source-backed summaries for its
+    2 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.896Z
+publishedAt: 2026-09-17T03:16:46.256Z

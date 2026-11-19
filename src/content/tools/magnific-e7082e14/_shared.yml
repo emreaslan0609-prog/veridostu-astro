@@ -1,0 +1,175 @@
+id: magnific-e7082e14
+website: https://www.magnific.com
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: identity
+    groupId: features
+    key: Current product
+    value: Freepik is now Magnific at magnific.com; the legacy magnific.ai upscaler
+      remains a separate service.
+    source: https://www.magnific.com/
+    sourceTitle: Magnific (formerly Freepik) | The AI Creative Platform
+    verifiedAt: 2026-09-15
+  - id: image-tools
+    groupId: features
+    key: Image workflow
+    value: Generate, edit, resize, and upscale images in one creative platform.
+    source: https://www.magnific.com/
+    sourceTitle: Magnific (formerly Freepik) | The AI Creative Platform
+    verifiedAt: 2026-09-15
+  - id: spaces
+    groupId: features
+    key: Shared workflows
+    value: Build reusable visual workflows on the Spaces node-based canvas.
+    source: https://www.magnific.com/
+    sourceTitle: Magnific (formerly Freepik) | The AI Creative Platform
+    verifiedAt: 2026-09-15
+  - id: metering
+    groupId: limits
+    key: Model usage
+    value: Credit costs vary by model and output; unlimited offers apply to named
+      models and settings.
+    source: https://www.magnific.com/pricing
+    sourceTitle: Pricing plans | Magnific (formerly Freepik)
+    verifiedAt: 2026-09-15
+  - id: video-workflow
+    groupId: features
+    key: Video workflow
+    value: Generate video from text or images, edit clips, and upscale finished
+      footage.
+    source: https://www.magnific.com/
+    sourceTitle: Magnific (formerly Freepik) | The AI Creative Platform
+    verifiedAt: 2026-09-16
+  - id: audio-workflow
+    groupId: features
+    key: Audio workflow
+    value: Create voices, music, and sound effects alongside image and video work.
+    source: https://www.magnific.com/
+    sourceTitle: Magnific (formerly Freepik) | The AI Creative Platform
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: premium
+    price:
+      status: known
+      amount: 14.5
+      currency: USD
+      billingPeriod: month
+    source: https://www.magnific.com/pricing
+    sourceTitle: Pricing plans | Magnific (formerly Freepik)
+    verifiedAt: 2026-09-15
+  - id: premium-plus
+    price:
+      status: known
+      amount: 33.75
+      currency: USD
+      billingPeriod: month
+    source: https://www.magnific.com/pricing
+    sourceTitle: Pricing plans | Magnific (formerly Freepik)
+    verifiedAt: 2026-09-15
+  - id: pro-starter
+    price:
+      status: known
+      amount: 82.5
+      currency: USD
+      billingPeriod: month
+    source: https://www.magnific.com/pricing
+    sourceTitle: Pricing plans | Magnific (formerly Freepik)
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap-1
+    text: Pricing response varies by region. Values here use the USD response. Team
+      and enterprise packages require separate verification.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47aizj-0285b549
+    status: complete
+    exitCode: 0
+    url: https://www.magnific.com
+    finalUrl: https://www.magnific.com/
+    capturedAt: 2026-09-16T14:33:13.401Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: magnific-e7082e14/mu47aizj-0285b549/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 64464
+    favicon:
+      path: magnific-e7082e14/mu47aizj-0285b549/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 1743
+      sourceUrl: https://media.magnific.com/magnific-favicons/apple-touch-icon.png?w=180&v=2
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47aizj-0285b549
+    status: complete
+    exitCode: 0
+    url: https://www.magnific.com
+    finalUrl: https://www.magnific.com/
+    capturedAt: 2026-09-16T14:33:13.401Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: magnific-e7082e14/mu47aizj-0285b549/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 64464
+    favicon:
+      path: magnific-e7082e14/mu47aizj-0285b549/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 1743
+      sourceUrl: https://media.magnific.com/magnific-favicons/apple-touch-icon.png?w=180&v=2
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Magnific has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.706Z
+publishedAt: 2026-09-17T03:16:25.734Z

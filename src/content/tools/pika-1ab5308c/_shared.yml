@@ -1,0 +1,174 @@
+id: pika-1ab5308c
+website: https://pika.art
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: image-to-video
+    groupId: features
+    key: Image to video
+    value: Animate still images into short generated clips.
+    source: https://pika.art
+    sourceTitle: Pika official product information
+    verifiedAt: 2026-09-17
+  - id: pikaframes
+    groupId: features
+    key: Pikaframes
+    value: Create keyframe-guided transitions between images.
+    source: https://pika.art
+    sourceTitle: Pika official product information
+    verifiedAt: 2026-09-17
+  - id: pikascenes
+    groupId: features
+    key: Pikascenes
+    value: Combine people, objects, and environments into generated scenes.
+    source: https://pika.art
+    sourceTitle: Pika official product information
+    verifiedAt: 2026-09-17
+  - id: pikadditions
+    groupId: features
+    key: Pikadditions
+    value: Insert new subjects or objects into an existing video.
+    source: https://pika.art
+    sourceTitle: Pika official product information
+    verifiedAt: 2026-09-17
+  - id: pikaswaps
+    groupId: features
+    key: Pikaswaps
+    value: Replace selected video elements with prompted alternatives.
+    source: https://pika.art
+    sourceTitle: Pika official product information
+    verifiedAt: 2026-09-17
+  - id: pikaffects
+    groupId: features
+    key: Pikaffects
+    value: Apply preset generative transformations and effects.
+    source: https://pika.art
+    sourceTitle: Pika official product information
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://pika.art/pricing?interval=month
+    sourceTitle: Pika pricing
+    verifiedAt: 2026-09-17
+  - id: standard
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://pika.art/pricing?interval=month
+    sourceTitle: Pika pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 35
+      currency: USD
+      billingPeriod: month
+    source: https://pika.art/pricing?interval=month
+    sourceTitle: Pika pricing
+    verifiedAt: 2026-09-17
+  - id: fancy
+    price:
+      status: known
+      amount: 95
+      currency: USD
+      billingPeriod: month
+    source: https://pika.art/pricing?interval=month
+    sourceTitle: Pika pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5br392-dd80b0bc
+    status: complete
+    exitCode: 0
+    url: https://pika.art
+    finalUrl: https://pika.art/
+    capturedAt: 2026-09-17T09:25:50.779Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: pika-1ab5308c/mu5br392-dd80b0bc/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 4936
+    favicon:
+      path: pika-1ab5308c/mu5br392-dd80b0bc/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 278
+      sourceUrl: https://pika.art/favicon.ico?favicon.03qzqgaru0by8.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5br392-dd80b0bc
+    status: complete
+    exitCode: 0
+    url: https://pika.art
+    finalUrl: https://pika.art/
+    capturedAt: 2026-09-17T09:25:50.779Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: pika-1ab5308c/mu5br392-dd80b0bc/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 4936
+    favicon:
+      path: pika-1ab5308c/mu5br392-dd80b0bc/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 278
+      sourceUrl: https://pika.art/favicon.ico?favicon.03qzqgaru0by8.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Pika has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Pika provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.391Z
+publishedAt: 2026-09-17T13:14:52.752Z

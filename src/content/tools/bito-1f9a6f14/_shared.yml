@@ -1,0 +1,206 @@
+id: bito-1f9a6f14
+website: https://bito.ai
+category: Development
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: review
+    groupId: features
+    key: Review workflow
+    value: Paid code-review plans provide line-level suggestions, pull request chat,
+      incremental reviews, and review analytics.
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-15
+  - id: surfaces
+    groupId: features
+    key: Supported workflows
+    value: Supports GitHub, GitLab, Bitbucket, supported editors, and the CLI.
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-15
+  - id: free
+    groupId: limits
+    key: Free review scope
+    value: The Free plan provides AI pull request summaries; full code reviews are a
+      paid capability.
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-15
+  - id: quota
+    groupId: pricing
+    key: Changed-line allowance
+    value: Team includes 5,000 reviewed changed lines per seat per month in a shared
+      workspace quota. Additional usage costs $5 per 1,000 lines.
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-15
+  - id: seats
+    groupId: limits
+    key: Automatic seat purchases
+    value: New workspaces default to automatic seat assignment and purchase.
+      Administrators can use assignment-only or manual modes.
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-15
+  - id: custom-integrations
+    groupId: features
+    key: Custom integrations
+    value: The AI Architect Enterprise plan includes custom integrations.
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-16
+  - id: pr-chat-and-incremental-reviews
+    groupId: features
+    key: PR chat and incremental reviews
+    value: PR chat and incremental reviews is available with the AI Code Reviews
+      Team plan.
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-16
+  - id: custom-review-guidelines
+    groupId: features
+    key: Custom review guidelines
+    value: The AI Code Reviews Professional plan includes custom review guidelines.
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-15
+  - id: team
+    price:
+      status: known
+      amount: 12
+      currency: USD
+      billingPeriod: month
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-15
+  - id: professional
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-15
+  - id: architect-professional
+    price:
+      status: custom
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-15
+  - id: architect-enterprise
+    price:
+      status: custom
+    source: https://docs.bito.ai/help/billing-and-plans/overview
+    sourceTitle: Guide to Billing and Paid Plans | Bito Docs
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: research-gap-1
+    text: Main pricing page returned an interstitial. Current official billing
+      documentation supplied code-review plan names and rates. The homepage now
+      emphasizes a model router; the code-review product and documentation
+      remain accessible.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu4755m8-02f648e6
+    status: complete
+    exitCode: 0
+    url: https://bito.ai
+    finalUrl: https://bito.ai/
+    capturedAt: 2026-09-16T14:29:02.801Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: bito-1f9a6f14/mu4755m8-02f648e6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 41346
+    favicon:
+      path: bito-1f9a6f14/mu4755m8-02f648e6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 965
+      sourceUrl: https://bito.ai/wp-content/uploads/2022/03/cropped-android-icon-192x192-1-32x32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4755m8-02f648e6
+    status: complete
+    exitCode: 0
+    url: https://bito.ai
+    finalUrl: https://bito.ai/
+    capturedAt: 2026-09-16T14:29:02.801Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: bito-1f9a6f14/mu4755m8-02f648e6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 41346
+    favicon:
+      path: bito-1f9a6f14/mu4755m8-02f648e6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 965
+      sourceUrl: https://bito.ai/wp-content/uploads/2022/03/cropped-android-icon-192x192-1-32x32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Bito has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.514Z
+publishedAt: 2026-09-17T03:16:04.591Z

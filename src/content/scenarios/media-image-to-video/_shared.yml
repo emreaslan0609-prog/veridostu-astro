@@ -1,0 +1,74 @@
+id: media-image-to-video
+sourceRecordId: p1-row-124
+category:
+  primary: Media
+  secondary: Video Generation
+toolIds:
+  - pixverse-408ed4d2
+  - pika-1ab5308c
+  - luma-37bdfd1b
+  - runway-45039f99
+  - domoai-1ef2e097
+  - viggle-1a732d5d
+  - neural-frames-5c23b6cc
+  - deevid-50e3cc0a
+workflow:
+  status: published
+  revision: 3
+cover:
+  candidates:
+    - candidateId: cover-mu5c4nik-2b36b78e
+      src: media-image-to-video/cover-mu5c4nik-2b36b78e.webp
+      width: 1659
+      height: 948
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A still ocean photograph becoming a film sequence on a bright editing
+          desk
+        createdAt: 2026-09-17T09:33:00.000Z
+        promptVersion: scenario-cover-v2
+        humanPresence: none
+        finalPrompt: 'Create a premium editorial hero image for a directory guide about
+          turning a still image into video. Bright, optimistic natural daylight.
+          A real animation/editing desk seen at a gentle three-quarter angle:
+          one central printed photograph of an ocean wave mounted upright in a
+          simple clear acrylic holder, beside it a short curling strip of real
+          photographic film and a subtle beam of projected light creating
+          natural motion blur across the tabletop. No people, no hands, no
+          screens, no software UI, no logos, no readable text, no icons, no
+          diagram, no grid of equal objects. One clear central subject with
+          generous clean negative space around it. Modern tactile materials,
+          soft teal and coral accents, cream background, realistic photography,
+          refined magazine art direction. Compose the key subject fully inside
+          the central 55% so both square and 16:9 center crops remain strong.
+          1792x1024 landscape master.'
+        visualInspection:
+          status: passed
+          checkedAt: 2026-09-17T09:34:00.000Z
+          attempt: 1
+          notes: No people, faces, bodies, hands, silhouettes, or reflections are present.
+            The central photograph remains intact in both square and 16:9 center
+            crops; the film strip and projector are supporting context and may
+            crop without losing the subject.
+      review:
+        status: approved
+        reviewedAt: 2026-09-17T09:37:00.776Z
+  selectedCandidateId: cover-mu5c4nik-2b36b78e
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: Best AI Tools for Image to Video in 2026 is a complete task guide
+      with eight published Tool choices, original decision guidance, verified
+      references, and no remaining publication gaps.
+  independentValue: Best AI Tools for Image to Video in 2026 provides an
+    independently useful, source-backed workflow with eight distinct choices,
+    task-specific comparisons, practical checks, limitations, and a reviewed
+    multi-crop cover.
+  approvedAt: 2026-09-17T13:15:27.039Z
+publishedAt: 2026-09-17T13:15:34.917Z

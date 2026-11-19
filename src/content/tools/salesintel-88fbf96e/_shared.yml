@@ -1,0 +1,151 @@
+id: salesintel-88fbf96e
+website: https://salesintel.io
+category: Sales
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Prospect search
+    value: Search contacts with business emails and mobile phone numbers.
+    source: https://salesintel.io/pricing/
+    sourceTitle: SalesIntel pricing
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Contact data
+    value: Filter accounts with firmographic and technographic data.
+    source: https://salesintel.io/pricing/
+    sourceTitle: SalesIntel pricing
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Verification
+    value: Use company news and intent signals to prioritize accounts.
+    source: https://salesintel.io/pricing/
+    sourceTitle: SalesIntel pricing
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Lead management
+    value: Enrich contact, account, and inbound lead records.
+    source: https://salesintel.io/pricing/
+    sourceTitle: SalesIntel pricing
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Export workflow
+    value: Export data through CSV and connected CRM or engagement systems.
+    source: https://salesintel.io/pricing/
+    sourceTitle: SalesIntel pricing
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Integrations
+    value: Use the RevDriver browser extension while prospecting.
+    source: https://salesintel.io/pricing/
+    sourceTitle: SalesIntel pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: platform
+    price:
+      status: custom
+    source: https://salesintel.io/pricing/
+    sourceTitle: SalesIntel pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5j8izg-c8ebcbde
+    status: complete
+    exitCode: 0
+    url: https://salesintel.io
+    finalUrl: https://salesintel.io/
+    capturedAt: 2026-09-17T12:55:21.633Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: salesintel-88fbf96e/mu5j8izg-c8ebcbde/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 95210
+    favicon:
+      path: salesintel-88fbf96e/mu5j8izg-c8ebcbde/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 3358
+      sourceUrl: https://salesintel.io/wp-content/uploads/2025/09/si-favicon-192x192-1.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5j8izg-c8ebcbde
+    status: complete
+    exitCode: 0
+    url: https://salesintel.io
+    finalUrl: https://salesintel.io/
+    capturedAt: 2026-09-17T12:55:21.633Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: salesintel-88fbf96e/mu5j8izg-c8ebcbde/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 95210
+    favicon:
+      path: salesintel-88fbf96e/mu5j8izg-c8ebcbde/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 3358
+      sourceUrl: https://salesintel.io/wp-content/uploads/2025/09/si-favicon-192x192-1.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: SalesIntel has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: SalesIntel provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.422Z
+publishedAt: 2026-09-17T13:14:57.209Z

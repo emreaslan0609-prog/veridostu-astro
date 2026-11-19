@@ -1,0 +1,86 @@
+locale: en
+name: Jamie
+slug: jamie
+summary: Jamie records online or in-person meetings without a bot, then produces multilingual notes, transcripts, tasks, and searchable meeting answers.
+factGroups:
+  - {
+      id: features,
+      label: Features,
+      summary: 'Bot-free capture produces multilingual notes, transcripts, tasks, and reusable meeting knowledge.',
+    }
+  - {
+      id: pricing,
+      label: Pricing,
+      summary: 'Usage, meeting duration, integrations, templates, and team controls expand across five plans.',
+    }
+  - {
+      id: limits,
+      label: Limits,
+      summary: 'Free and Plus cap monthly meetings and meeting length; listed paid rates use annual billing.',
+    }
+factLabels:
+  - { id: desktop-capture, label: Desktop and mobile capture }
+  - { id: notes-transcripts, label: Notes and transcripts }
+  - { id: languages, label: Language support }
+  - { id: ask-jamie, label: Ask Jamie }
+  - { id: exports, label: Note destinations }
+  - { id: templates-teams, label: Templates and teams }
+pricingPlans:
+  - id: free
+    name: Free
+    description: For occasional meetings and a short evaluation workflow.
+    highlights:
+      - 10 meetings per month
+      - 30-minute meeting limit
+      - Google Docs, Notion, and OneNote
+  - id: plus
+    name: Plus
+    description: For individuals with a regular but bounded meeting schedule.
+    billingNote: €21 per month when billed annually; €25 on monthly billing.
+    highlights: [20 meetings per month, Two-hour meeting limit, Three custom templates]
+  - id: pro
+    name: Pro
+    description: For high-volume individual use and advanced integrations.
+    billingNote: €39 per month when billed annually; €47 on monthly billing.
+    highlights: [Unlimited meetings, Five-hour meeting limit, Unlimited custom templates]
+  - id: team
+    name: Team
+    description: For teams of 2 to 10 seats that need a shared workspace and administration.
+    billingNote: €33 per seat per month when billed annually, plus applicable VAT; €39 with monthly billing.
+    highlights: [Unlimited meetings, Shared workspace and templates, Centralized billing]
+  - id: enterprise
+    name: Enterprise
+    description: For organizations with more than 10 seats and negotiated security controls.
+    billingNote: Billed annually at a custom price.
+    highlights: [SAML SSO and SCIM, Audit logs and retention controls, Dedicated account manager]
+faq:
+  - {
+      id: q1,
+      question: Does Jamie join meetings as a bot?,
+      answer: 'No. Jamie captures system audio through its apps, so it can work across online platforms and in-person meetings without a bot participant.',
+    }
+  - {
+      id: q2,
+      question: How many languages does Jamie support?,
+      answer: 'The pricing comparison lists notes and transcripts in more than 99 languages.',
+    }
+  - {
+      id: q3,
+      question: Can Jamie identify speakers and tasks?,
+      answer: 'Yes. Speaker recognition and task detection are included in the meeting-note feature set.',
+    }
+  - {
+      id: q4,
+      question: Where can Jamie send meeting notes?,
+      answer: 'All plans list Google Docs, Notion, and OneNote; higher tiers add tools such as Asana, Salesforce, and HubSpot.',
+    }
+  - {
+      id: q5,
+      question: What are the Free plan limits?,
+      answer: 'Free includes 10 meetings per month, with each meeting limited to 30 minutes.',
+    }
+  - {
+      id: q6,
+      question: Which plan removes the monthly meeting cap?,
+      answer: 'Pro, Team, and Enterprise list unlimited meetings, with a five-hour limit per meeting.',
+    }

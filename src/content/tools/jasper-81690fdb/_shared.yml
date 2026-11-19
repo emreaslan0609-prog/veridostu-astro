@@ -1,0 +1,156 @@
+id: jasper-81690fdb
+website: https://www.jasper.ai/
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: drafting
+    groupId: features
+    key: Article drafting
+    value: Create long-form blog content with a marketing-focused agent.
+    source: https://www.jasper.ai/
+    sourceTitle: Put AI agents to work for marketing | Jasper
+    verifiedAt: 2026-09-15
+  - id: voice
+    groupId: features
+    key: Brand context
+    value: Apply stored brand voices, style guidelines, and product knowledge to
+      generated content.
+    source: https://www.jasper.ai/
+    sourceTitle: Put AI agents to work for marketing | Jasper
+    verifiedAt: 2026-09-15
+  - id: context
+    groupId: features
+    key: Knowledge assets
+    value: Upload text, image, audio, video, or data assets for Jasper to reference.
+    source: https://www.jasper.ai/pricing
+    sourceTitle: Plans & Pricing | Jasper
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: Team access
+    value: Pro includes one seat. Additional users require a Business arrangement.
+    source: https://www.jasper.ai/pricing
+    sourceTitle: Plans & Pricing | Jasper
+    verifiedAt: 2026-09-15
+  - id: custom-agents
+    groupId: features
+    key: Custom agents
+    value: The Business plan includes custom agents.
+    source: https://www.jasper.ai/pricing
+    sourceTitle: Plans & Pricing | Jasper
+    verifiedAt: 2026-09-16
+  - id: jasper-grid-and-api-access
+    groupId: features
+    key: Jasper Grid and API access
+    value: Jasper Grid and API access is available with the Business plan.
+    source: https://www.jasper.ai/pricing
+    sourceTitle: Plans & Pricing | Jasper
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: pro
+    price:
+      status: known
+      amount: 69
+      currency: USD
+      billingPeriod: seat/month
+    source: https://www.jasper.ai/pricing
+    sourceTitle: Plans & Pricing | Jasper
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: custom
+    source: https://www.jasper.ai/pricing
+    sourceTitle: Plans & Pricing | Jasper
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47931y-f2699660
+    status: complete
+    exitCode: 0
+    url: https://www.jasper.ai/
+    finalUrl: https://www.jasper.ai/
+    capturedAt: 2026-09-16T14:32:06.081Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: jasper-81690fdb/mu47931y-f2699660/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 72470
+    favicon:
+      path: jasper-81690fdb/mu47931y-f2699660/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 490
+      sourceUrl: https://cdn.prod.website-files.com/6807ee8d73c233fb82842313/681e121b52f97ed0b2098aab_Favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47931y-f2699660
+    status: complete
+    exitCode: 0
+    url: https://www.jasper.ai/
+    finalUrl: https://www.jasper.ai/
+    capturedAt: 2026-09-16T14:32:06.081Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: jasper-81690fdb/mu47931y-f2699660/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 72470
+    favicon:
+      path: jasper-81690fdb/mu47931y-f2699660/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 490
+      sourceUrl: https://cdn.prod.website-files.com/6807ee8d73c233fb82842313/681e121b52f97ed0b2098aab_Favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Jasper has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.675Z
+publishedAt: 2026-09-17T03:16:22.415Z

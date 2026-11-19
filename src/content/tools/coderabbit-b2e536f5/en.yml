@@ -1,0 +1,90 @@
+locale: en
+name: CodeRabbit
+slug: coderabbit
+summary: AI pull request and CLI reviews with repository context, configurable
+  checks, and suggested fixes.
+factGroups:
+  - id: features
+    label: Features
+    summary: CodeRabbit reviews pull requests and CLI changes, suggests fixes,
+      supports follow-up chat, and adds learnings, MCP connections, and
+      pre-merge checks.
+  - id: pricing
+    label: Pricing
+    summary: CodeRabbit offers Essentials, Team, Advanced, and Enterprise plans,
+      plus free review for eligible public GitHub or GitLab repositories.
+  - id: limits
+    label: Limits
+    summary: 'Review throughput is capped per developer per hour: 5 PRs on
+      Essentials, 8 on Team, 10 on Advanced, and 12 on Enterprise. Eligible
+      overage use is billed per reviewed file.'
+factLabels:
+  - id: reviews
+    label: Review surfaces
+  - id: rules
+    label: Review configuration
+  - id: security
+    label: Security review access
+  - id: rates
+    label: Hourly review allowances
+  - id: overage
+    label: Optional additional usage
+  - id: custom-pre-merge-checks
+    label: Custom pre-merge checks
+  - id: built-in-checks
+    label: Built-in checks
+pricingPlans:
+  - id: essentials
+    name: Essentials
+    description: Core pull request and CLI review.
+    billingNote: Per developer per month, billed annually; monthly billing is $30.
+    highlights:
+      - Built-in checks
+      - Suggested fixes
+  - id: team
+    name: Team
+    description: Additional review controls and context.
+    billingNote: Per developer per month, billed annually; monthly billing is $60.
+    highlights:
+      - Custom pre-merge checks
+      - Multi-repository analysis
+  - id: advanced
+    name: Advanced
+    description: Review with continuous security monitoring.
+    billingNote: Per developer per month, billed annually.
+    highlights:
+      - Security review on each PR
+      - Architectural impact
+  - id: enterprise
+    name: Enterprise
+    description: Organizational controls and deployment options.
+    billingNote: Billed annually.
+    highlights:
+      - SSO and audit logging
+      - Self-hosting option
+  - id: open-source
+    name: Open source
+    description: Reviews for public repositories.
+    highlights:
+      - GitHub or GitLab public repositories
+faq:
+  - id: reviews
+    question: Where can I request a code review?
+    factIds:
+      - reviews
+  - id: rules
+    question: Can I configure project-specific checks?
+    factIds:
+      - rules
+  - id: security
+    question: Which plans include security review on each pull request?
+    factIds:
+      - security
+  - id: question-custom-pre-merge-checks
+    question: Which plan includes custom pre-merge checks?
+    factIds:
+      - custom-pre-merge-checks
+  - id: question-built-in-checks
+    question: Which plan includes built-in checks?
+    factIds:
+      - built-in-checks

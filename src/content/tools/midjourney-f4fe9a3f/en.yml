@@ -1,0 +1,79 @@
+locale: en
+name: Midjourney
+slug: midjourney
+summary: Midjourney generates images from text descriptions through its website
+  and Discord, with subscription tiers based on generation time, concurrency,
+  and privacy controls.
+factGroups:
+  - id: features
+    label: Features
+    summary: Midjourney generates images from text through its website and Discord,
+      with subscriptions that add Relax mode, more Fast GPU time, and privacy
+      controls.
+  - id: pricing
+    label: Pricing
+    summary: Basic, Standard, Pro, and Mega plans include 3.3, 15, 30, and 60
+      monthly Fast GPU hours respectively; Standard and above add Relax image
+      generation.
+  - id: limits
+    label: Limits
+    summary: Generation capacity is measured in GPU time and concurrency. Stealth
+      Mode for private generation is available only on Pro and Mega.
+factLabels:
+  - id: prompt
+    label: Text prompts
+  - id: access
+    label: Access
+  - id: relax
+    label: Relaxed generation
+  - id: privacy
+    label: Private generation
+  - id: relax-images
+    label: Relax images
+  - id: 3-3-fast-gpu-hours-month
+    label: 3.3 Fast GPU hours/month
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: Occasional generation.
+    highlights:
+      - 3.3 Fast GPU hours/month
+  - id: standard
+    name: Standard
+    description: Regular image creation.
+    highlights:
+      - 15 Fast GPU hours/month
+      - Relax images
+  - id: pro
+    name: Pro
+    description: Private or concurrent work.
+    highlights:
+      - 30 Fast GPU hours/month
+      - Stealth Mode
+  - id: mega
+    name: Mega
+    description: Larger generation workloads.
+    highlights:
+      - 60 Fast GPU hours/month
+      - Stealth Mode
+faq:
+  - id: question-prompt
+    question: How do I start an image from text?
+    factIds:
+      - prompt
+  - id: question-access
+    question: Do I need a subscription?
+    factIds:
+      - access
+  - id: question-relax
+    question: Which plans include relaxed image generation?
+    factIds:
+      - relax
+  - id: question-privacy
+    question: Which plans offer Stealth mode?
+    factIds:
+      - privacy
+  - id: question-relax-images
+    question: Which plan includes relax images?
+    factIds:
+      - relax-images

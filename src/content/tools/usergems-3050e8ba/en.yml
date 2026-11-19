@@ -1,0 +1,85 @@
+locale: en
+name: UserGems
+slug: usergems
+summary: UserGems combines company and contact signals, custom AI research, and
+  account scoring with CRM-connected workflows for outbound and account-based
+  marketing.
+factGroups:
+  - id: features
+    label: Features
+    summary: UserGems combines job changes, hiring, company activity, and Research
+      Agent signals with existing data, then uses Gem-E to build editable
+      account and contact scoring.
+  - id: pricing
+    label: Pricing
+    summary: UserGems offers Core, Advanced, Elite, and Enterprise plans, with
+      unlimited users and increasing credit allowances across the published
+      annual packages.
+  - id: limits
+    label: Limits
+    summary: Pricing distinguishes between credits consumed for data actions and
+      those consumed for AI actions.
+factLabels:
+  - id: signals
+    label: Buying signals
+  - id: scoring
+    label: AI scoring
+  - id: crm-context
+    label: Existing-workflow context
+  - id: credits
+    label: Data and AI actions
+  - id: research-agent
+    label: Research Agent
+  - id: data-enrichment
+    label: Data enrichment
+pricingPlans:
+  - id: core
+    name: Core
+    description: Research and prioritize an initial account portfolio.
+    billingNote: Displayed monthly equivalent; the page states $40,000 per year.
+    highlights:
+      - Research Agent
+      - Account and contact scoring
+      - Unlimited users
+  - id: advanced
+    name: Advanced
+    description: Increase research and action capacity.
+    billingNote: $75,000 per year.
+    highlights:
+      - Research Agent
+      - Higher credit allowance
+      - Unlimited users
+  - id: elite
+    name: Elite
+    description: Run a larger account portfolio.
+    billingNote: $150,000 per year.
+    highlights:
+      - Research Agent
+      - Highest listed credit allowance
+      - Unlimited users
+  - id: enterprise
+    name: Enterprise
+    description: Arrange enterprise pricing.
+    highlights:
+      - Contact sales for configuration
+faq:
+  - id: signals
+    question: Which signals can inform account research?
+    factIds:
+      - signals
+  - id: scoring
+    question: Can the account scoring model be adjusted?
+    factIds:
+      - scoring
+  - id: crm-context
+    question: Where can a team see the account insights?
+    factIds:
+      - crm-context
+  - id: question-research-agent
+    question: Can UserGems research accounts and contacts?
+    factIds:
+      - research-agent
+  - id: question-data-enrichment
+    question: Can UserGems enrich sales records?
+    factIds:
+      - data-enrichment

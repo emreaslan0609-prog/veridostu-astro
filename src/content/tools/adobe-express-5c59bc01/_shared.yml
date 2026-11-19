@@ -1,0 +1,216 @@
+id: adobe-express-5c59bc01
+website: https://www.adobe.com/express/
+category: Writing
+factGroups:
+  - id: features
+  - id: limits
+facts:
+  - id: presentation-inputs
+    groupId: features
+    key: Presentation inputs
+    value: Generate a presentation from a topic or idea and add source material in
+      PDF, DOCX, PPTX, TXT, RTF, XLS, VTT, or web-link format.
+    source: https://helpx.adobe.com/sg/express/web/documents-and-presentations/create-presentations-with-generative-ai.html
+    sourceTitle: Generate presentations | Adobe Express
+    verifiedAt: 2026-09-15
+  - id: outline-and-editor
+    groupId: features
+    key: Outline and editor
+    value: Review, edit, and reorder the generated outline before creating slides,
+      then change the content, design, and layout in Adobe Express.
+    source: https://helpx.adobe.com/sg/express/web/documents-and-presentations/create-presentations-with-generative-ai.html
+    sourceTitle: Generate presentations | Adobe Express
+    verifiedAt: 2026-09-15
+  - id: presentation-export
+    groupId: features
+    key: Presentation export
+    value: Download a presentation as PDF, JPG, or PowerPoint, or present it
+      directly from Adobe Express.
+    source: https://www.adobe.com/express/create/presentation
+    sourceTitle: Free Online Presentation Maker | Adobe Express
+    verifiedAt: 2026-09-15
+  - id: presentation-language
+    groupId: limits
+    key: Generation language
+    value: Generate presentation is available in English and French and is
+      unavailable for K–12 accounts.
+    source: https://helpx.adobe.com/sg/express/web/documents-and-presentations/create-presentations-with-generative-ai.html
+    sourceTitle: Generate presentations | Adobe Express
+    verifiedAt: 2026-09-15
+  - id: source-file-limit
+    groupId: limits
+    key: Source file limit
+    value: A generation can use up to 10 source documents with a combined limit of
+      150 pages.
+    source: https://helpx.adobe.com/sg/express/web/documents-and-presentations/create-presentations-with-generative-ai.html
+    sourceTitle: Generate presentations | Adobe Express
+    verifiedAt: 2026-09-15
+  - id: pptx-export-limit
+    groupId: limits
+    key: PowerPoint export
+    value: PowerPoint export can change fonts and omits videos, animations, audio,
+      and presenter notes from the Adobe Express presentation.
+    source: https://helpx.adobe.com/in/express/web/print-and-export/export-pptx.html
+    sourceTitle: Export presentations as Microsoft PowerPoint files in Adobe Express
+    verifiedAt: 2026-09-15
+  - id: background-changer
+    groupId: features
+    key: Background changer
+    value: Remove the background from an uploaded image, then add a free Adobe
+      Express background, an Adobe Stock image, a solid color, or your own
+      image.
+    source: https://www.adobe.com/express/feature/ai/image/change-background
+    sourceTitle: Free AI Background Changer | Adobe Express
+    verifiedAt: 2026-09-15
+  - id: generated-background
+    groupId: features
+    key: Generated background
+    value: The Generate Image tool can create a new background from a text
+      description after the original background is removed.
+    source: https://www.adobe.com/express/feature/ai/image/change-background
+    sourceTitle: Free AI Background Changer | Adobe Express
+    verifiedAt: 2026-09-15
+  - id: design-editor
+    groupId: features
+    key: Design editor
+    value: Continue in the Adobe Express editor to add templates, fonts, icons,
+      logos, colors, and other design elements before downloading.
+    source: https://www.adobe.com/express/feature/ai/image/change-background
+    sourceTitle: Free AI Background Changer | Adobe Express
+    verifiedAt: 2026-09-15
+  - id: upload-limit
+    groupId: limits
+    key: Upload limit
+    value: The background changer accepts JPEG, JPG, PNG, or WebP files up to 40 MB
+      and works best when the uploaded image has a clear, unobstructed subject.
+    source: https://www.adobe.com/express/feature/ai/image/change-background
+    sourceTitle: Free AI Background Changer | Adobe Express
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.adobe.com/express/pricing
+    sourceTitle: 'Pricing: Compare Free & Premium Plans | Adobe Express'
+    verifiedAt: 2026-09-15
+  - id: premium
+    price:
+      status: unknown
+    source: https://www.adobe.com/express/pricing
+    sourceTitle: 'Pricing: Compare Free & Premium Plans | Adobe Express'
+    verifiedAt: 2026-09-15
+  - id: firefly-pro
+    price:
+      status: unknown
+    source: https://www.adobe.com/express/pricing
+    sourceTitle: 'Pricing: Compare Free & Premium Plans | Adobe Express'
+    verifiedAt: 2026-09-15
+  - id: creative-cloud-pro
+    price:
+      status: unknown
+    source: https://www.adobe.com/express/pricing
+    sourceTitle: 'Pricing: Compare Free & Premium Plans | Adobe Express'
+    verifiedAt: 2026-09-15
+  - id: teams
+    price:
+      status: unknown
+    source: https://www.adobe.com/express/pricing
+    sourceTitle: 'Pricing: Compare Free & Premium Plans | Adobe Express'
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.adobe.com/express/pricing
+    sourceTitle: 'Pricing: Compare Free & Premium Plans | Adobe Express'
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 8
+assets:
+  candidate:
+    captureId: mu47txs0-c4974a9d
+    status: complete
+    exitCode: 0
+    url: https://www.adobe.com/express/
+    finalUrl: https://www.adobe.com/express/
+    capturedAt: 2026-09-16T14:48:19.013Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 5000
+    screenshot:
+      path: adobe-express-5c59bc01/mu47txs0-c4974a9d/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 88572
+    favicon:
+      path: adobe-express-5c59bc01/mu47txs0-c4974a9d/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 48
+      height: 48
+      bytes: 3520
+      sourceUrl: https://www.adobe.com/express/code/img/favicons/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47txs0-c4974a9d
+    status: complete
+    exitCode: 0
+    url: https://www.adobe.com/express/
+    finalUrl: https://www.adobe.com/express/
+    capturedAt: 2026-09-16T14:48:19.013Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 5000
+    screenshot:
+      path: adobe-express-5c59bc01/mu47txs0-c4974a9d/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 88572
+    favicon:
+      path: adobe-express-5c59bc01/mu47txs0-c4974a9d/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 48
+      height: 48
+      bytes: 3520
+      sourceUrl: https://www.adobe.com/express/code/img/favicons/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 8
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Adobe Express has product-specific, source-backed summaries
+    for its 2 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.472Z
+publishedAt: 2026-09-17T03:16:00.678Z

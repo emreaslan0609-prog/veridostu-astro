@@ -1,0 +1,169 @@
+id: pendraic-140abf1f
+website: https://www.pendraic.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: long-form
+    groupId: features
+    key: Long-form projects
+    value: Organize novels and other long-form fiction as structured book projects.
+    source: https://www.pendraic.com/
+    sourceTitle: Pendraic
+    verifiedAt: 2026-09-17
+  - id: byok-ai
+    groupId: features
+    key: Bring-your-own AI
+    value: Connect your own AI account for optional writing assistance on paid plans.
+    source: https://www.pendraic.com/
+    sourceTitle: Pendraic
+    verifiedAt: 2026-09-17
+  - id: rewrite-tools
+    groupId: features
+    key: Editor actions
+    value: Continue, rewrite, and tighten passages from inside the editor.
+    source: https://www.pendraic.com/
+    sourceTitle: Pendraic
+    verifiedAt: 2026-09-17
+  - id: continuity
+    groupId: features
+    key: Continuity review
+    value: Run voice consistency checks and continuity reviews.
+    source: https://www.pendraic.com/
+    sourceTitle: Pendraic
+    verifiedAt: 2026-09-17
+  - id: assistant-access
+    groupId: features
+    key: Assistant access
+    value: Use Pendraic from Claude or ChatGPT on Premium.
+    source: https://www.pendraic.com/
+    sourceTitle: Pendraic
+    verifiedAt: 2026-09-17
+  - id: export
+    groupId: features
+    key: Manuscript export
+    value: Export a book to Word, Markdown, and plain text.
+    source: https://www.pendraic.com/
+    sourceTitle: Pendraic
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.pendraic.com/
+    sourceTitle: Pendraic
+    verifiedAt: 2026-09-17
+  - id: essentials
+    price:
+      status: known
+      amount: 14.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.pendraic.com/
+    sourceTitle: Pendraic
+    verifiedAt: 2026-09-17
+  - id: premium
+    price:
+      status: known
+      amount: 24.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.pendraic.com/
+    sourceTitle: Pendraic
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5ctwk0-3a89ca36
+    status: complete
+    exitCode: 0
+    url: https://www.pendraic.com
+    finalUrl: https://www.pendraic.com/
+    capturedAt: 2026-09-17T09:56:01.697Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: pendraic-140abf1f/mu5ctwk0-3a89ca36/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 187152
+    favicon:
+      path: pendraic-140abf1f/mu5ctwk0-3a89ca36/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 3924
+      sourceUrl: https://www.pendraic.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5ctwk0-3a89ca36
+    status: complete
+    exitCode: 0
+    url: https://www.pendraic.com
+    finalUrl: https://www.pendraic.com/
+    capturedAt: 2026-09-17T09:56:01.697Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: pendraic-140abf1f/mu5ctwk0-3a89ca36/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 187152
+    favicon:
+      path: pendraic-140abf1f/mu5ctwk0-3a89ca36/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 3924
+      sourceUrl: https://www.pendraic.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Pendraic has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Pendraic provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.383Z
+publishedAt: 2026-09-17T13:14:51.560Z

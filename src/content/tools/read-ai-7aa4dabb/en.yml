@@ -1,0 +1,94 @@
+locale: en
+name: Read AI
+slug: read-ai
+summary: Create searchable meeting reports with summaries, action items,
+  transcripts and participation metrics across supported calls and uploads.
+factGroups:
+  - id: features
+    label: Features
+    summary: Read AI creates searchable meeting reports with summaries, transcripts,
+      action items, participation metrics, workspace access, and selected audio
+      or video playback.
+  - id: pricing
+    label: Pricing
+    summary: Read AI offers Free, Pro, Enterprise, and Enterprise+ plans. Paid tiers
+      add unlimited transcripts, file-upload credits, playback, and enterprise
+      administration.
+  - id: limits
+    label: Limits
+    summary: Pro includes 100 file-upload credits a month; Enterprise includes 200
+      and is required for audio and video playback. Every workspace member needs
+      the same paid plan.
+factLabels:
+  - id: input
+    label: Input
+  - id: capture-setup
+    label: Capture setup
+  - id: output-review
+    label: Output & review
+  - id: platforms-languages
+    label: Platforms & languages
+  - id: integrations
+    label: Integrations
+  - id: access-cost
+    label: Access & cost
+  - id: practical-limit
+    label: Practical limit
+  - id: data-sharing
+    label: Data & sharing
+pricingPlans:
+  - id: free
+    name: Free
+    description: For occasional individual meetings.
+    highlights:
+      - Five meetings per month
+      - Meeting reports in more than 20 languages
+      - Core summaries, transcripts and metrics
+  - id: pro
+    name: Pro
+    description: For regular meeting reports and connected workflows.
+    billingNote: Billed annually.
+    highlights:
+      - Unlimited meeting transcripts and storage
+      - 100 file-upload credits per month
+      - Premium integrations and workspace access
+  - id: enterprise
+    name: Enterprise
+    description: For teams that need playback and richer review.
+    billingNote: Billed annually.
+    highlights:
+      - Audio and video playback
+      - Video highlights
+      - 200 file-upload credits per month
+  - id: enterprise-plus
+    name: Enterprise+
+    description: For larger managed deployments.
+    billingNote: Billed annually; minimum license requirements may apply.
+    highlights:
+      - SAML and SCIM
+      - Custom retention controls
+      - Expanded enterprise administration
+faq:
+  - id: capture
+    question: How does Read AI capture meetings?
+    factIds:
+      - input
+      - capture-setup
+  - id: output
+    question: What is included in a Read AI meeting report?
+    factIds:
+      - output-review
+  - id: plans
+    question: What do Read AI's Free and Pro plans include?
+    factIds:
+      - access-cost
+      - practical-limit
+  - id: support
+    question: Which platforms, languages and integrations are supported?
+    factIds:
+      - platforms-languages
+      - integrations
+  - id: workspace
+    question: How does Read AI workspace licensing work?
+    factIds:
+      - data-sharing

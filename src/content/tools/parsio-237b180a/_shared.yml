@@ -1,0 +1,187 @@
+id: parsio-237b180a
+website: https://parsio.io
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: invoice-model
+    groupId: features
+    key: Invoice models
+    value: Prebuilt models extract invoices and tables with varying row counts.
+    source: https://parsio.io/
+    sourceTitle: Parsio — AI-Powered Document & Email Parser
+    verifiedAt: 2026-09-15
+  - id: imports
+    groupId: features
+    key: Email and files
+    value: Parse emails and attachments including PDF, HTML, XLSX, CSV, DOCX, XML,
+      and TXT.
+    source: https://parsio.io/
+    sourceTitle: Parsio — AI-Powered Document & Email Parser
+    verifiedAt: 2026-09-15
+  - id: exports
+    groupId: features
+    key: Export destinations
+    value: Export parsed data to Excel, CSV, JSON, or Google Sheets and connect
+      workflows through APIs and webhooks.
+    source: https://parsio.io/pricing/
+    sourceTitle: Pricing and Free Trial | Parsio
+    verifiedAt: 2026-09-15
+  - id: credits
+    groupId: limits
+    key: Parser credits
+    value: Parsed pages consume one to three credits depending on parser type;
+      allowances renew monthly.
+    source: https://parsio.io/pricing/
+    sourceTitle: Pricing and Free Trial | Parsio
+    verifiedAt: 2026-09-15
+  - id: parser-engines
+    groupId: features
+    key: Four parser engines
+    value: Choose template-based, pre-trained AI, GPT-powered, or OCR parsing
+      according to the document structure.
+    source: https://help.parsio.io/getting-started/what-is-parsio
+    sourceTitle: What is Parsio
+    verifiedAt: 2026-09-16
+  - id: data-exports
+    groupId: features
+    key: Exports and integrations
+    value: Download parsed data as CSV, Excel, or JSON, send it to Google Sheets, or
+      connect through webhooks and automation tools.
+    source: https://help.parsio.io/getting-started/what-is-parsio
+    sourceTitle: What is Parsio
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://parsio.io/pricing/
+    sourceTitle: Pricing and Free Trial | Parsio
+    verifiedAt: 2026-09-15
+  - id: starter
+    price:
+      status: known
+      amount: 24
+      currency: USD
+      billingPeriod: month
+    source: https://parsio.io/pricing/
+    sourceTitle: Pricing and Free Trial | Parsio
+    verifiedAt: 2026-09-15
+  - id: growth
+    price:
+      status: known
+      amount: 124
+      currency: USD
+      billingPeriod: month
+    source: https://parsio.io/pricing/
+    sourceTitle: Pricing and Free Trial | Parsio
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 249
+      currency: USD
+      billingPeriod: month
+    source: https://parsio.io/pricing/
+    sourceTitle: Pricing and Free Trial | Parsio
+    verifiedAt: 2026-09-15
+  - id: custom
+    price:
+      status: custom
+    source: https://parsio.io/pricing/
+    sourceTitle: Pricing and Free Trial | Parsio
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap-1
+    text: Pricing cards and comparison matrix differ on team-member allowances; no
+      team-member quota is asserted.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47qz03-20b37124
+    status: complete
+    exitCode: 0
+    url: https://parsio.io
+    finalUrl: https://parsio.io/zh/
+    capturedAt: 2026-09-16T14:46:00.633Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: parsio-237b180a/mu47qz03-20b37124/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 59428
+    favicon:
+      path: parsio-237b180a/mu47qz03-20b37124/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 5790
+      sourceUrl: https://parsio.io/i/android-chrome-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47qz03-20b37124
+    status: complete
+    exitCode: 0
+    url: https://parsio.io
+    finalUrl: https://parsio.io/zh/
+    capturedAt: 2026-09-16T14:46:00.633Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: parsio-237b180a/mu47qz03-20b37124/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 59428
+    favicon:
+      path: parsio-237b180a/mu47qz03-20b37124/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 5790
+      sourceUrl: https://parsio.io/i/android-chrome-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Parsio has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.772Z
+publishedAt: 2026-09-17T03:16:33.423Z

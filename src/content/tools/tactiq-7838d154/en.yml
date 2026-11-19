@@ -1,0 +1,64 @@
+locale: en
+name: Tactiq
+slug: tactiq
+summary: Tactiq transcribes browser-based meetings live and turns the transcript into summaries, action items, follow-up messages, and searchable team knowledge.
+factGroups:
+  - id: features
+    label: Features
+    summary: Live transcription feeds AI summaries, transcript search, exports, and follow-up workflows.
+  - id: pricing
+    label: Pricing
+    summary: Plans scale from limited individual transcription to team administration and enterprise controls.
+  - id: limits
+    label: Limits
+    summary: Free and Pro users have monthly AI-credit limits, while annual billing determines the listed paid rates.
+factLabels:
+  - { id: live-transcription, label: Live transcription }
+  - { id: ai-insights, label: AI insights }
+  - { id: transcript-controls, label: Transcript controls }
+  - { id: sharing-export, label: Sharing and export }
+  - { id: ai-workflows, label: AI workflows }
+  - { id: team-spaces, label: Team collaboration }
+pricingPlans:
+  - id: free
+    name: Free
+    description: For one person with a light meeting schedule.
+    highlights: [10 transcripts per month, 5 AI credits per month, Transcript sharing and export]
+  - id: pro
+    name: Pro
+    description: For one professional who needs unlimited transcripts.
+    billingNote: $8 per user per month with annual billing; monthly billing is $12.
+    highlights: [Unlimited transcripts, 10 AI credits per month, Pause automatic transcription]
+  - id: team
+    name: Team
+    description: For teams of up to 20 people that need shared meeting knowledge.
+    billingNote: $16.67 per user per month with annual billing; monthly billing is $20.
+    highlights: [Unlimited AI credits, Automatic team sharing, Priority support]
+  - id: business
+    name: Business
+    description: For organizations of 20 to 200 users that need administration and retention controls.
+    billingNote: $29.17 per user per month with annual billing; monthly billing is $40.
+    highlights: [Advanced data retention, SAML SSO, Customer success manager]
+  - id: enterprise
+    name: Enterprise
+    description: For organizations with more than 200 users and negotiated controls.
+    highlights: [Custom data processing agreement, Customizable SAML SSO, Dedicated account manager]
+faq:
+  - id: q1
+    question: Does Tactiq add a bot to the meeting?
+    answer: No. Its Chrome extension transcribes supported browser meetings without a bot joining the call.
+  - id: q2
+    question: Which meeting services does Tactiq support?
+    answer: The official pricing page lists Google Meet, Zoom, and Microsoft Teams transcription through the Chrome extension.
+  - id: q3
+    question: What can Tactiq generate from a transcript?
+    answer: It can produce summaries, action items, decisions, follow-up emails, and answers to questions about the meeting.
+  - id: q4
+    question: What does one AI credit cover?
+    answer: For most users, one credit covers the AI actions run on one meeting, including prompts, summaries, questions, and AI workflow steps.
+  - id: q5
+    question: What happens after the AI-credit allowance runs out?
+    answer: Transcription and existing transcripts remain available, but AI features pause until the allowance resets or the plan is upgraded.
+  - id: q6
+    question: Is there a permanent free plan?
+    answer: Yes. Free has no time limit and includes 10 transcripts and 5 AI credits each month.

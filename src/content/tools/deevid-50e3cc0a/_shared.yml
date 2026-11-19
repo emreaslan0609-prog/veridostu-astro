@@ -1,0 +1,172 @@
+id: deevid-50e3cc0a
+website: https://deevid.ai
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: image-to-video
+    groupId: features
+    key: Image to video
+    value: Animate an uploaded image with a text prompt.
+    source: https://deevid.ai/image-to-video
+    sourceTitle: Deevid Image to Video
+    verifiedAt: 2026-09-17
+  - id: model-access
+    groupId: features
+    key: Video models
+    value: Access multiple hosted AI video models from one workspace.
+    source: https://deevid.ai/pricing
+    sourceTitle: Deevid Pricing
+    verifiedAt: 2026-09-17
+  - id: templates
+    groupId: features
+    key: Templates and effects
+    value: Apply more than 100 video templates and effects.
+    source: https://deevid.ai/pricing
+    sourceTitle: Deevid Pricing
+    verifiedAt: 2026-09-17
+  - id: character-consistency
+    groupId: features
+    key: Character consistency
+    value: Maintain a character across generated clips with consistency tools.
+    source: https://deevid.ai/pricing
+    sourceTitle: Deevid Pricing
+    verifiedAt: 2026-09-17
+  - id: fast-mode
+    groupId: features
+    key: Fast mode
+    value: Paid plans include a faster generation mode.
+    source: https://deevid.ai/pricing
+    sourceTitle: Deevid Pricing
+    verifiedAt: 2026-09-17
+  - id: commercial-use
+    groupId: features
+    key: Commercial use
+    value: Paid plans include private creation, no watermark, and commercial use.
+    source: https://deevid.ai/pricing
+    sourceTitle: Deevid Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: lite
+    price:
+      status: known
+      amount: 14
+      currency: USD
+      billingPeriod: month
+    source: https://deevid.ai/pricing
+    sourceTitle: Deevid Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 35
+      currency: USD
+      billingPeriod: month
+    source: https://deevid.ai/pricing
+    sourceTitle: Deevid Pricing
+    verifiedAt: 2026-09-17
+  - id: premium
+    price:
+      status: known
+      amount: 159
+      currency: USD
+      billingPeriod: month
+    source: https://deevid.ai/pricing
+    sourceTitle: Deevid Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5bzk7z-74b36bb1
+    status: complete
+    exitCode: 0
+    url: https://deevid.ai
+    finalUrl: https://deevid.ai/
+    capturedAt: 2026-09-17T09:32:26.020Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: deevid-50e3cc0a/mu5bzk7z-74b36bb1/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 45274
+    favicon:
+      path: deevid-50e3cc0a/mu5bzk7z-74b36bb1/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 64
+      height: 64
+      bytes: 1090
+      sourceUrl: https://deevid.ai/app/favicon.svg?v=1
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5bzk7z-74b36bb1
+    status: complete
+    exitCode: 0
+    url: https://deevid.ai
+    finalUrl: https://deevid.ai/
+    capturedAt: 2026-09-17T09:32:26.020Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: deevid-50e3cc0a/mu5bzk7z-74b36bb1/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 45274
+    favicon:
+      path: deevid-50e3cc0a/mu5bzk7z-74b36bb1/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 64
+      height: 64
+      bytes: 1090
+      sourceUrl: https://deevid.ai/app/favicon.svg?v=1
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Deevid has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Deevid provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.255Z
+publishedAt: 2026-09-17T13:14:33.884Z

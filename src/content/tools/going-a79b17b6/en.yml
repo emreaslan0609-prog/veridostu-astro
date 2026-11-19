@@ -1,0 +1,60 @@
+locale: en
+name: Going
+slug: going
+summary: Find flight deals, routes, and itinerary options with Going.
+factGroups:
+  - id: features
+    label: Features
+    summary: Going helps travelers discover practical flight options.
+  - id: pricing
+    label: Pricing
+    summary: Going provides a free way to begin exploring flights.
+  - id: limits
+    label: Limits
+    summary: Fare availability and booking terms can change after the search result.
+factLabels:
+  - id: feature-1
+    label: Price tracking
+  - id: feature-2
+    label: Deal discovery
+  - id: feature-3
+    label: Route options
+  - id: feature-4
+    label: Airport coverage
+  - id: feature-5
+    label: Travel filters
+  - id: feature-6
+    label: Booking handoff
+pricingPlans:
+  - id: free-access
+    name: Free access
+    description: For travelers beginning a flight search.
+    highlights:
+      - Explore routes or deals
+      - Apply available filters
+      - Continue to a booking provider
+faq:
+  - id: faq-1
+    question: How does Going handle price tracking?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does Going handle deal discovery?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does Going handle route options?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does Going handle airport coverage?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does Going handle travel filters?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does Going handle booking handoff?
+    factIds:
+      - feature-6

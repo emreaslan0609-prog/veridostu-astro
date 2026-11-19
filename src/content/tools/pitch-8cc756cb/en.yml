@@ -1,0 +1,105 @@
+locale: en
+name: Pitch
+slug: pitch
+summary: Create an editable, template-based presentation from a prompt and
+  source files, then revise it with AI or teammates in the Pitch workspace.
+factGroups:
+  - id: features
+    label: Features
+    summary: Pitch Agent creates editable decks from prompts, files, and templates,
+      then lets teams revise text, images, layouts, and sharing settings in the
+      workspace.
+  - id: pricing
+    label: Pricing
+    summary: Pitch offers Free, Plus, Team, Business, and Enterprise plans. Annual
+      Plus, Team, and Business billing starts at €10, €15, and €20 per seat
+      monthly.
+  - id: limits
+    label: Limits
+    summary: Free includes 100 one-time AI credits, while paid plans receive
+      recurring workspace credits. PowerPoint export cannot preserve uploaded
+      videos, recordings, or animations.
+factLabels:
+  - id: starting-material
+    label: Start with context and a template
+  - id: agent-editing
+    label: Revise slides through chat
+  - id: workspace-editing
+    label: Continue in the editor
+  - id: powerpoint-export
+    label: Export on paid plans
+  - id: export-boundaries
+    label: Check PowerPoint fidelity
+  - id: ai-credit-model
+    label: Track workspace credits
+pricingPlans:
+  - id: free
+    name: Free
+    description: For individuals trying Pitch Agent and creating presentations in a
+      small workspace.
+    highlights:
+      - 100 one-time AI credits
+      - Unlimited presentations
+      - Custom templates
+      - Up to five workspace members
+  - id: plus
+    name: Plus
+    description: For one person who needs recurring AI credits, custom fonts, and
+      PowerPoint export.
+    billingNote: €10 per month when paid yearly.
+    highlights:
+      - 500 AI credits per month
+      - Custom fonts and video uploads
+      - Unbranded PowerPoint exports
+      - Five external guests
+  - id: team
+    name: Team
+    description: For small teams that need managed roles, shared workspaces, and
+      engagement links.
+    billingNote: €15 per member per month when paid yearly.
+    highlights:
+      - 500 AI credits per month per seat
+      - Up to 25 members
+      - Three teamspaces
+      - 30-day version history
+  - id: business
+    name: Business
+    description: For larger teams that need more AI use, unlimited teamspaces, and
+      broader external sharing.
+    billingNote: €20 per member per month when paid yearly.
+    highlights:
+      - 750 AI credits per month
+      - Unlimited teamspaces and advanced links
+      - Unlimited external guests
+      - Unlimited version history
+  - id: enterprise
+    name: Enterprise
+    description: For larger organizations that need identity management, invoiced
+      billing, and guided rollout.
+    highlights:
+      - SAML SSO and SCIM
+      - Invoiced billing
+      - Dedicated success manager
+      - Tailored onboarding and training
+faq:
+  - id: source-files
+    question: Can Pitch Agent use my source files?
+    factIds:
+      - starting-material
+  - id: edit-generated-deck
+    question: Can I edit a generated deck?
+    factIds:
+      - agent-editing
+      - workspace-editing
+  - id: export-plan
+    question: Which plans include PowerPoint export?
+    factIds:
+      - powerpoint-export
+  - id: export-loss
+    question: What can change in a PowerPoint export?
+    factIds:
+      - export-boundaries
+  - id: free-credits
+    question: Do Free AI credits renew?
+    factIds:
+      - ai-credit-model

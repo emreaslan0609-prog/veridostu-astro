@@ -1,0 +1,182 @@
+id: hyperwrite-2781ddeb
+website: https://www.hyperwriteai.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-writing-tools
+    groupId: features
+    key: Writing tools
+    value: Draft, edit, and polish text with a library of purpose-built AI writing
+      tools.
+    source: https://www.hyperwriteai.com/pricing
+    sourceTitle: Pricing | HyperWrite AI Assistant
+    verifiedAt: 2026-09-17
+  - id: feature-typeahead
+    groupId: features
+    key: TypeAhead suggestions
+    value: Receive writing suggestions while typing through HyperWrite's TypeAhead
+      feature and browser extension.
+    source: https://www.hyperwriteai.com/pricing
+    sourceTitle: Pricing | HyperWrite AI Assistant
+    verifiedAt: 2026-09-17
+  - id: feature-personas
+    groupId: features
+    key: Custom personas
+    value: Create personas that guide writing style and assistant behavior for
+      different projects.
+    source: https://www.hyperwriteai.com/pricing
+    sourceTitle: Pricing | HyperWrite AI Assistant
+    verifiedAt: 2026-09-17
+  - id: feature-research
+    groupId: features
+    key: Real-time research
+    value: Research current information and return links that can support a draft.
+    source: https://www.hyperwriteai.com/pricing
+    sourceTitle: Pricing | HyperWrite AI Assistant
+    verifiedAt: 2026-09-17
+  - id: feature-citations
+    groupId: features
+    key: Citation support
+    value: Add citations to research-backed writing when the selected workflow uses
+      current sources.
+    source: https://www.hyperwriteai.com/pricing
+    sourceTitle: Pricing | HyperWrite AI Assistant
+    verifiedAt: 2026-09-17
+  - id: feature-extension
+    groupId: features
+    key: Browser extension
+    value: Use writing suggestions in browser-based text fields through the
+      HyperWrite extension.
+    source: https://www.hyperwriteai.com/pricing
+    sourceTitle: Pricing | HyperWrite AI Assistant
+    verifiedAt: 2026-09-17
+  - id: limit-message-allowance
+    groupId: limits
+    key: Message allowance
+    value: Premium includes 250 AI messages per month, while Ultra lists unlimited
+      AI messages.
+    source: https://www.hyperwriteai.com/pricing
+    sourceTitle: Pricing | HyperWrite AI Assistant
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.hyperwriteai.com/pricing
+    sourceTitle: Pricing | HyperWrite AI Assistant
+    verifiedAt: 2026-09-17
+  - id: premium
+    price:
+      status: known
+      amount: 19.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.hyperwriteai.com/pricing
+    sourceTitle: Pricing | HyperWrite AI Assistant
+    verifiedAt: 2026-09-17
+  - id: ultra
+    price:
+      status: known
+      amount: 44.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.hyperwriteai.com/pricing
+    sourceTitle: Pricing | HyperWrite AI Assistant
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5n2u93-713d64db
+    status: complete
+    exitCode: 0
+    url: https://www.hyperwriteai.com
+    finalUrl: https://www.hyperwriteai.com/
+    capturedAt: 2026-09-17T14:42:54.762Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: hyperwrite-2781ddeb/mu5n2u93-713d64db/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 40744
+    favicon:
+      path: hyperwrite-2781ddeb/mu5n2u93-713d64db/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 32
+      height: 32
+      bytes: 706
+      sourceUrl: https://cdn.prod.website-files.com/63fcd79d410b22ddf397e1b8/6542726d6291ac92d1a4c737_%27Otherside%20Favicon.webp
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5n2u93-713d64db
+    status: complete
+    exitCode: 0
+    url: https://www.hyperwriteai.com
+    finalUrl: https://www.hyperwriteai.com/
+    capturedAt: 2026-09-17T14:42:54.762Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: hyperwrite-2781ddeb/mu5n2u93-713d64db/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 40744
+    favicon:
+      path: hyperwrite-2781ddeb/mu5n2u93-713d64db/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 32
+      height: 32
+      bytes: 706
+      sourceUrl: https://cdn.prod.website-files.com/63fcd79d410b22ddf397e1b8/6542726d6291ac92d1a4c737_%27Otherside%20Favicon.webp
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: The page provides a distinct, source-backed HyperWrite profile
+      covering writing tools, TypeAhead, personas, research, citations, browser
+      use, pricing, and message limits.
+  independentValue: HyperWrite has product-specific, source-backed guidance that
+    distinguishes its editor tools, browser suggestions, reusable personas,
+    current-source research, citations, and plan-level message allowances.
+  approvedAt: 2026-09-18T02:17:46.082Z
+publishedAt: 2026-09-18T02:17:47.351Z

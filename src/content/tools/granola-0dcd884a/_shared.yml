@@ -1,0 +1,187 @@
+id: granola-0dcd884a
+website: https://www.granola.ai
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Input
+    value: Computer or phone audio, optional notes typed during the meeting, and
+      connected calendar context.
+    source: https://www.granola.ai/
+    sourceTitle: Granola official product
+    verifiedAt: 2026-09-15
+  - id: capture-setup
+    groupId: features
+    key: Capture setup
+    value: Uses device audio without inviting a meeting bot. Desktop covers online
+      calls; mobile supports in-person meetings and phone calls.
+    source: https://www.granola.ai/
+    sourceTitle: Granola official product
+    verifiedAt: 2026-09-15
+  - id: output-review
+    groupId: features
+    key: Output & review
+    value: Enhances personal notes with meeting context and produces notes, action
+      items, follow-up emails and chat-based answers across meetings.
+    source: https://www.granola.ai/
+    sourceTitle: Granola official product
+    verifiedAt: 2026-09-15
+  - id: platforms-languages
+    groupId: features
+    key: Platforms
+    value: Available for macOS, Windows, iOS, Android and Apple Watch. It works with
+      Zoom, Google Meet, Microsoft Teams and other meeting apps.
+    source: https://www.granola.ai/
+    sourceTitle: Granola official product
+    verifiedAt: 2026-09-15
+  - id: integrations
+    groupId: features
+    key: Integrations
+    value: Syncs with calendars and offers Slack on Basic; Business adds
+      integrations such as Zapier, Notion, Slack and Attio. An MCP connector
+      exposes notes to supported AI tools.
+    source: https://docs.granola.ai/help-center/managing-your-account/subscriptions-and-billing
+    sourceTitle: Granola subscriptions and billing
+    verifiedAt: 2026-09-15
+  - id: access-cost
+    groupId: pricing
+    key: Access & cost
+    value: Basic is free. Business costs $14 per active member per month and enables
+      unlimited note history and broader integrations.
+    source: https://docs.granola.ai/help-center/managing-your-account/subscriptions-and-billing
+    sourceTitle: Granola subscriptions and billing
+    verifiedAt: 2026-09-15
+  - id: practical-limit
+    groupId: limits
+    key: Practical limit
+    value: Basic has no daily transcription cap, but only the last 30 days of notes
+      are accessible in the app. Older notes remain stored until you upgrade.
+    source: https://docs.granola.ai/help-center/managing-your-account/subscriptions-and-billing
+    sourceTitle: Granola subscriptions and billing
+    verifiedAt: 2026-09-15
+  - id: data-sharing
+    groupId: limits
+    key: Data & sharing
+    value: Notes are private by default and shared only when you choose. Enterprise
+      adds admin controls, policy management and SSO for eligible teams.
+    source: https://www.granola.ai/
+    sourceTitle: Granola official product
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://docs.granola.ai/help-center/managing-your-account/subscriptions-and-billing
+    sourceTitle: Granola subscriptions and billing
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 14
+      currency: USD
+      billingPeriod: active member/month
+    source: https://docs.granola.ai/help-center/managing-your-account/subscriptions-and-billing
+    sourceTitle: Granola subscriptions and billing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: known
+      amount: 35
+      currency: USD
+      billingPeriod: active member/month
+    source: https://docs.granola.ai/help-center/managing-your-account/subscriptions-and-billing
+    sourceTitle: Granola subscriptions and billing
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu478tk3-ae29e693
+    status: complete
+    exitCode: 0
+    url: https://www.granola.ai
+    finalUrl: https://www.granola.ai/
+    capturedAt: 2026-09-16T14:31:53.772Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: granola-0dcd884a/mu478tk3-ae29e693/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49536
+    favicon:
+      path: granola-0dcd884a/mu478tk3-ae29e693/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://www.granola.ai/favicon/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu478tk3-ae29e693
+    status: complete
+    exitCode: 0
+    url: https://www.granola.ai
+    finalUrl: https://www.granola.ai/
+    capturedAt: 2026-09-16T14:31:53.772Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: granola-0dcd884a/mu478tk3-ae29e693/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49536
+    favicon:
+      path: granola-0dcd884a/mu478tk3-ae29e693/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://www.granola.ai/favicon/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Granola has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.643Z
+publishedAt: 2026-09-17T03:16:18.919Z

@@ -1,0 +1,171 @@
+id: deepfiction-0c85dcea
+website: https://www.deepfiction.ai
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: stories
+    groupId: features
+    key: Story generation
+    value: Create fiction from a premise, genre, and creative direction.
+    source: https://www.deepfiction.ai/pricing
+    sourceTitle: DeepFiction Pricing
+    verifiedAt: 2026-09-16
+  - id: roleplay
+    groupId: features
+    key: Character role-play
+    value: Continue interactive conversations with generated characters.
+    source: https://www.deepfiction.ai/pricing
+    sourceTitle: DeepFiction Pricing
+    verifiedAt: 2026-09-16
+  - id: characters
+    groupId: features
+    key: Persistent characters
+    value: Reuse character identities and details across eligible experiences.
+    source: https://www.deepfiction.ai/pricing
+    sourceTitle: DeepFiction Pricing
+    verifiedAt: 2026-09-16
+  - id: images
+    groupId: features
+    key: Story images
+    value: Generate visual companions for fictional scenes.
+    source: https://www.deepfiction.ai/pricing
+    sourceTitle: DeepFiction Pricing
+    verifiedAt: 2026-09-16
+  - id: video
+    groupId: features
+    key: Story video
+    value: Create video outputs where the selected workflow supports them.
+    source: https://www.deepfiction.ai/pricing
+    sourceTitle: DeepFiction Pricing
+    verifiedAt: 2026-09-16
+  - id: library
+    groupId: features
+    key: Private library
+    value: Save generated stories and media to an account library.
+    source: https://www.deepfiction.ai/pricing
+    sourceTitle: DeepFiction Pricing
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.deepfiction.ai/pricing
+    sourceTitle: DeepFiction Pricing
+    verifiedAt: 2026-09-16
+  - id: starter
+    price:
+      status: known
+      amount: 5
+      currency: USD
+      billingPeriod: month
+    source: https://www.deepfiction.ai/pricing
+    sourceTitle: DeepFiction Pricing
+    verifiedAt: 2026-09-16
+  - id: pro-creator
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://www.deepfiction.ai/pricing
+    sourceTitle: DeepFiction Pricing
+    verifiedAt: 2026-09-16
+  - id: studio
+    price:
+      status: known
+      amount: 75
+      currency: USD
+      billingPeriod: month
+    source: https://www.deepfiction.ai/pricing
+    sourceTitle: DeepFiction Pricing
+    verifiedAt: 2026-09-16
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu4ftvs6-a76bbcb8
+    status: complete
+    exitCode: 0
+    url: https://www.deepfiction.ai
+    finalUrl: https://www.deepfiction.ai/
+    capturedAt: 2026-09-16T18:32:13.353Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: deepfiction-0c85dcea/mu4ftvs6-a76bbcb8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 55574
+    favicon:
+      path: deepfiction-0c85dcea/mu4ftvs6-a76bbcb8/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://www.deepfiction.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4ftvs6-a76bbcb8
+    status: complete
+    exitCode: 0
+    url: https://www.deepfiction.ai
+    finalUrl: https://www.deepfiction.ai/
+    capturedAt: 2026-09-16T18:32:13.353Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: deepfiction-0c85dcea/mu4ftvs6-a76bbcb8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 55574
+    favicon:
+      path: deepfiction-0c85dcea/mu4ftvs6-a76bbcb8/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://www.deepfiction.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: DeepFiction has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.552Z
+publishedAt: 2026-09-17T03:16:09.356Z

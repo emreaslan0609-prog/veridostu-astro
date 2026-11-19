@@ -1,0 +1,29 @@
+---
+const measurementId = import.meta.env.PUBLIC_GA_ID;
+const enabled =
+  Boolean(measurementId) &&
+  import.meta.env.PROD &&
+  process.env.CONTENT_PREVIEW !== 'true' &&
+  process.env.ASTROBOOK !== 'true';
+---
+
+{enabled && (
+  <>
+    <script
+      is:inline
+      async
+      src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`}
+      data-google-analytics
+    ></script>
+    <script is:inline define:vars={{ measurementId }}>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        // Google Tag expects its command queue entries to be Arguments objects.
+        // eslint-disable-next-line prefer-rest-params
+        window.dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', measurementId);
+    </script>
+  </>
+)}

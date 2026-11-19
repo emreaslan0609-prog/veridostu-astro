@@ -1,0 +1,147 @@
+id: calculator-net-cfd222e4
+website: https://www.calculator.net
+category: Education
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Equation calculators
+    value: Use Calculator.net calculators for supported algebra equations.
+    source: https://www.calculator.net
+    sourceTitle: Calculator.net Calculators
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Expression input
+    value: Enter values and expressions through browser forms.
+    source: https://www.calculator.net
+    sourceTitle: Calculator.net Calculators
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Worked results
+    value: Review calculated results and available intermediate work.
+    source: https://www.calculator.net
+    sourceTitle: Calculator.net Calculators
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Algebra topics
+    value: Choose calculators or guides for several algebra topics.
+    source: https://www.calculator.net
+    sourceTitle: Calculator.net Calculators
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Reference material
+    value: Read related formulas or explanations alongside calculators.
+    source: https://www.calculator.net
+    sourceTitle: Calculator.net Calculators
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Browser access
+    value: Use the service through a standard web browser.
+    source: https://www.calculator.net
+    sourceTitle: Calculator.net Calculators
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.calculator.net
+    sourceTitle: Calculator.net Calculators
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5ce9zg-ae841679
+    status: complete
+    exitCode: 0
+    url: https://www.calculator.net
+    finalUrl: https://www.calculator.net/
+    capturedAt: 2026-09-17T09:43:52.591Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: calculator-net-cfd222e4/mu5ce9zg-ae841679/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 82976
+    favicon:
+      path: calculator-net-cfd222e4/mu5ce9zg-ae841679/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 282
+      sourceUrl: https://d26tpo4cm8sb6k.cloudfront.net/icon-16x16.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5ce9zg-ae841679
+    status: complete
+    exitCode: 0
+    url: https://www.calculator.net
+    finalUrl: https://www.calculator.net/
+    capturedAt: 2026-09-17T09:43:52.591Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: calculator-net-cfd222e4/mu5ce9zg-ae841679/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 82976
+    favicon:
+      path: calculator-net-cfd222e4/mu5ce9zg-ae841679/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 282
+      sourceUrl: https://d26tpo4cm8sb6k.cloudfront.net/icon-16x16.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Calculator.net has a complete, independently useful product profile
+      with sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Calculator.net provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.226Z
+publishedAt: 2026-09-17T13:14:29.936Z

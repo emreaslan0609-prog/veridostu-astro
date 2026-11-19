@@ -1,0 +1,184 @@
+id: vyond-e23236ca
+website: https://www.vyond.com
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: generation-input
+    groupId: features
+    key: Starting material
+    value: Vyond Go generates videos from prompts, scripts, documents, or web pages.
+    source: https://help.vyond.com/hc/en-us/articles/17215758029460-Using-Vyond-Go-Text-to-video
+    sourceTitle: Using Vyond Go (Text to video)
+    verifiedAt: 2026-09-15
+  - id: studio-editing
+    groupId: features
+    key: Scene editing
+    value: Refine dialogue in Quick Edit or open the generated video in Vyond Studio
+      for further editing.
+    source: https://help.vyond.com/hc/en-us/articles/17215758029460-Using-Vyond-Go-Text-to-video
+    sourceTitle: Using Vyond Go (Text to video)
+    verifiedAt: 2026-09-15
+  - id: script-characters
+    groupId: limits
+    key: Script boundaries
+    value: Script-to-video supports a single speaker or a conversation between at
+      most two characters. Extra characters and visual directions are ignored
+      during generation.
+    source: https://help.vyond.com/hc/en-us/articles/17215758029460-Using-Vyond-Go-Text-to-video
+    sourceTitle: Using Vyond Go (Text to video)
+    verifiedAt: 2026-09-15
+  - id: recording
+    groupId: features
+    key: Recording
+    value: Record your screen and webcam within the platform.
+    source: https://www.vyond.com/plans/
+    sourceTitle: Vyond Plans and Pricing | Vyond
+    verifiedAt: 2026-09-15
+  - id: annual-plans
+    groupId: limits
+    key: Annual-only tiers
+    value: Enterprise and Agency are unavailable as monthly subscriptions.
+    source: https://www.vyond.com/plans/
+    sourceTitle: Vyond Plans and Pricing | Vyond
+    verifiedAt: 2026-09-15
+  - id: screen-recording
+    groupId: features
+    key: Screen recording
+    value: The Starter plan includes screen recording.
+    source: https://www.vyond.com/plans/
+    sourceTitle: Vyond Plans and Pricing | Vyond
+    verifiedAt: 2026-09-16
+  - id: team-collaboration
+    groupId: features
+    key: Team collaboration
+    value: Team collaboration is available with the Professional plan.
+    source: https://www.vyond.com/plans/
+    sourceTitle: Vyond Plans and Pricing | Vyond
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: starter
+    price:
+      status: known
+      amount: 699
+      currency: USD
+      billingPeriod: year per user
+    source: https://www.vyond.com/plans/
+    sourceTitle: Vyond Plans and Pricing | Vyond
+    verifiedAt: 2026-09-15
+  - id: professional
+    price:
+      status: known
+      amount: 1199
+      currency: USD
+      billingPeriod: year per user
+    source: https://www.vyond.com/plans/
+    sourceTitle: Vyond Plans and Pricing | Vyond
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: known
+      amount: 1649
+      currency: USD
+      billingPeriod: year per user
+    source: https://www.vyond.com/plans/
+    sourceTitle: Vyond Plans and Pricing | Vyond
+    verifiedAt: 2026-09-15
+  - id: agency
+    price:
+      status: known
+      amount: 1999
+      currency: USD
+      billingPeriod: year per user
+    source: https://www.vyond.com/plans/
+    sourceTitle: Vyond Plans and Pricing | Vyond
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu477jwx-73eec491
+    status: complete
+    exitCode: 0
+    url: https://www.vyond.com
+    finalUrl: https://www.vyond.com/
+    capturedAt: 2026-09-16T14:30:54.615Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: vyond-e23236ca/mu477jwx-73eec491/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 61744
+    favicon:
+      path: vyond-e23236ca/mu477jwx-73eec491/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 210
+      height: 209
+      bytes: 2906
+      sourceUrl: https://www.vyond.com/wp-content/uploads/2024/11/vyond1.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu477jwx-73eec491
+    status: complete
+    exitCode: 0
+    url: https://www.vyond.com
+    finalUrl: https://www.vyond.com/
+    capturedAt: 2026-09-16T14:30:54.615Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: vyond-e23236ca/mu477jwx-73eec491/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 61744
+    favicon:
+      path: vyond-e23236ca/mu477jwx-73eec491/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 210
+      height: 209
+      bytes: 2906
+      sourceUrl: https://www.vyond.com/wp-content/uploads/2024/11/vyond1.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Vyond has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.927Z
+publishedAt: 2026-09-17T03:16:49.278Z

@@ -1,0 +1,52 @@
+locale: en
+name: Noty.ai
+slug: noty-ai
+summary: Noty.ai transcribes meetings, builds customizable summaries and follow-ups, and keeps the resulting notes searchable and exportable.
+factGroups:
+  - {
+      id: features,
+      label: Features,
+      summary: 'Multilingual transcription, summaries, action tracking, search, and exports.',
+    }
+  - {
+      id: pricing,
+      label: Pricing,
+      summary: 'Choose a monthly subscription, eligible impact pricing, or usage-based hours.',
+    }
+  - { id: limits, label: Limits, summary: 'Check included hours and AI credits against your meeting volume.' }
+factLabels:
+  [
+    { id: transcription, label: Transcription },
+    { id: summaries, label: Meeting summaries },
+    { id: actions, label: Action tracking },
+    { id: search, label: Global search },
+    { id: exports, label: Exports },
+    { id: storage, label: Meeting library },
+  ]
+pricingPlans:
+  - {
+      id: pro,
+      name: Pro,
+      description: 'For individuals and small teams with recurring meeting volume.',
+      highlights: [100 hours per month, 3 AI credits per meeting, Unlimited storage],
+    }
+  - {
+      id: impact,
+      name: Impact,
+      description: 'For eligible schools, universities, and nonprofit organizations.',
+      highlights: [Pro features included, Eligibility required, Annual billing],
+    }
+  - {
+      id: pay-as-you-go,
+      name: Pay-as-you-go,
+      description: 'For occasional use without a recurring subscription.',
+      billingNote: 'Starts with a five-hour purchase and scales by volume.',
+      highlights: [Pro features included, No recurring commitment, Usage-based billing],
+    }
+faq:
+  - { id: q1, question: How many transcription languages does Noty support?, factIds: [transcription] }
+  - { id: q2, question: Can I customize the meeting summary?, factIds: [summaries] }
+  - { id: q3, question: Does Noty turn discussion into tasks?, factIds: [actions] }
+  - { id: q4, question: Can I search across multiple meetings?, factIds: [search] }
+  - { id: q5, question: Which export formats are available?, factIds: [exports] }
+  - { id: q6, question: How long can I keep meeting records?, factIds: [storage] }

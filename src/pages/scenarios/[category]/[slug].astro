@@ -1,0 +1,68 @@
+---
+import StructuredScenarioPage from '../../../components/StructuredScenarioPage.astro';
+import { getCategoryPresentation } from '../../../domain/category-presentation';
+import { contentGraph } from '../../../domain/content-graph';
+import { scenarioPath, slugify } from '../../../domain/routes';
+import { scenarioCoverUrl } from '../../../domain/scenario-assets';
+import { createScenarioRouteManifest } from '../../../domain/scenario-manifest';
+import { scenarioCardRatio } from '../../../domain/scenario-card';
+
+export async function getStaticPaths() {
+  const graph = await contentGraph();
+  const toolIds = new Set(graph.tools.map((entry) => entry.id));
+  const manifest = createScenarioRouteManifest(graph.scenarios, toolIds);
+  return manifest.routes.map(({ scenario: entry }) => ({
+    params: { category: slugify(entry.shared.category.primary), slug: entry.locale.slug },
+    props: { id: entry.id, shared: entry.shared, scenario: entry.locale },
+  }));
+}
+
+const { id, shared, scenario } = Astro.props;
+const graph = await contentGraph();
+const cardRatio = scenarioCardRatio(
+  Math.max(
+    0,
+    graph.scenarios.findIndex((entry) => entry.id === id),
+  ),
+);
+const toolMap = new Map(graph.tools.map((entry) => [entry.id, entry.locale]));
+const toolShared = graph.tools.map((entry) => ({ id: entry.id, data: entry.shared }));
+const selectedCover = shared.cover?.candidates.find(
+  (candidate) => candidate.candidateId === shared.cover?.selectedCandidateId,
+);
+const selectedCoverUrl = selectedCover
+  ? scenarioCoverUrl(selectedCover.src, undefined, shared.workflow.status)
+  : undefined;
+const robots = shared.review?.seo.status === 'index' ? 'index, follow' : 'noindex, follow';
+const canonical = new URL(scenarioPath(shared.category.primary, scenario.slug), Astro.site);
+const structured = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  name: scenario.title,
+  description: scenario.seo.description,
+  url: canonical.href,
+  ...(selectedCoverUrl ? { image: selectedCoverUrl } : {}),
+  author: { '@type': 'Organization', name: 'aigotools', url: new URL('/', Astro.site).href },
+  publisher: { '@id': new URL('/#organization', Astro.site).href },
+  ...(shared.publishedAt ? { datePublished: shared.publishedAt, dateModified: shared.publishedAt } : {}),
+  step: scenario.primaryApproach.steps.map((text, index) => ({ '@type': 'HowToStep', position: index + 1, text })),
+};
+const categoryView = {
+  ...getCategoryPresentation(shared.category.primary),
+  slug: slugify(shared.category.primary),
+};
+---
+
+<StructuredScenarioPage
+  {id}
+  {shared}
+  {scenario}
+  {toolMap}
+  {toolShared}
+  {selectedCoverUrl}
+  {robots}
+  {canonical}
+  {structured}
+  {categoryView}
+  {cardRatio}
+/>

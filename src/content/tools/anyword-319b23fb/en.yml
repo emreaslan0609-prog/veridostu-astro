@@ -1,0 +1,88 @@
+locale: en
+name: Anyword
+slug: anyword
+summary: Anyword generates marketing copy and blog drafts, using brand voice
+  settings and predictive scores to compare headline and introduction options
+  before publication.
+factGroups:
+  - id: features
+    label: Features
+    summary: Anyword’s Blog Wizard drafts and edits articles, while Brand Voice
+      settings keep marketing copy aligned with stored rules and messaging.
+  - id: pricing
+    label: Pricing
+    summary: Anyword offers Starter and Data-Driven subscriptions plus custom-priced
+      Business and Enterprise plans. Annual Starter and Data-Driven billing is
+      US$39 and US$79 per month, respectively.
+  - id: limits
+    label: Limits
+    summary: Performance predictions estimate potential rather than guarantee
+      results. Prediction quotas, seats, brand voices, and data rows vary by
+      plan.
+factLabels:
+  - id: drafting
+    label: Blog input
+  - id: editing
+    label: Regeneration
+  - id: voice
+    label: Brand voice
+  - id: limits
+    label: Prediction scope
+  - id: custom-ai-models
+    label: Custom AI models
+  - id: private-language-model
+    label: Private language model
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Draft copy for one marketer.
+    billingNote: Monthly billing; $39/month billed yearly.
+    highlights:
+      - 1 seat and 1 brand voice
+      - Unlimited copy generation
+      - Blog Wizard
+  - id: data-driven
+    name: Data-Driven
+    description: Compare copy within a small team.
+    billingNote: Monthly billing; $79/month billed yearly.
+    highlights:
+      - 3 seats
+      - Real-time predictions for manual edits
+      - Unlimited copy generation
+  - id: business
+    name: Business
+    description: Use previous campaign data in content work.
+    billingNote: Contact sales.
+    highlights:
+      - 3 seats
+      - Custom AI models
+      - Content intelligence
+  - id: enterprise
+    name: Enterprise
+    description: Arrange enterprise controls and integrations.
+    billingNote: Contact sales.
+    highlights:
+      - SSO
+      - Private language model
+      - API access
+faq:
+  - id: drafting
+    question: How can I start a draft?
+    factIds:
+      - drafting
+  - id: editing
+    question: Can I revise generated text?
+    factIds:
+      - editing
+  - id: voice
+    question: Can I use a consistent writing voice?
+    factIds:
+      - voice
+  - id: limits
+    question: Does the prediction score cover the entire blog post?
+    factIds:
+      - limits
+  - id: question-custom-ai-models
+    question: Which plan includes custom ai models?
+    factIds:
+      - custom-ai-models

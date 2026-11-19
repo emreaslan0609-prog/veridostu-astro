@@ -1,0 +1,88 @@
+locale: en
+name: Synthesia
+slug: synthesia
+summary: Synthesia turns prompts and supporting documents into editable videos
+  with AI presenters and voiceovers, with tools for reviewing scenes and
+  creating translated versions.
+factGroups:
+  - id: features
+    label: Features
+    summary: Synthesia turns prompts and supporting documents into editable
+      presenter videos, with AI voices, translated versions, scene review, and
+      personal avatars on higher plans.
+  - id: pricing
+    label: Pricing
+    summary: Synthesia offers Basic, Starter, Creator, and Enterprise plans. Starter
+      and Creator include 1,200 and 3,600 monthly credits respectively, while
+      Enterprise adds team controls.
+  - id: limits
+    label: Limits
+    summary: Assistant requires Starter, Creator, or Enterprise; applying a brand
+      kit through it requires Enterprise. Video downloads and logo removal also
+      require a paid plan.
+factLabels:
+  - id: draft-input
+    label: Starting material
+  - id: scene-editing
+    label: Draft editing
+  - id: presenter-voices
+    label: Presenters and voices
+  - id: assistant-access
+    label: Assistant access
+  - id: download-access
+    label: Video downloads
+  - id: api-access
+    label: API access
+  - id: live-collaboration
+    label: Live collaboration
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: Try avatar video creation.
+    highlights:
+      - 1,200 credits per month
+      - Up to 10 video minutes from the credit pool
+  - id: starter
+    name: Starter
+    description: Download presenter videos.
+    billingNote: Monthly billing.
+    highlights:
+      - Logo removal
+      - 1 editor and 3 guests
+      - 1,200 credits per month
+  - id: creator
+    name: Creator
+    description: Create interactive videos.
+    billingNote: Monthly billing.
+    highlights:
+      - 3,600 credits per month
+      - API access
+      - 5 personal avatars
+  - id: enterprise
+    name: Enterprise
+    description: Manage team production.
+    highlights:
+      - Live collaboration
+      - Brand kits
+      - SCORM export
+faq:
+  - id: start
+    question: Can I begin with existing documents?
+    factIds:
+      - draft-input
+  - id: limits
+    question: Does Basic include video downloads?
+    factIds:
+      - download-access
+  - id: voice
+    question: Can the presenter use different languages?
+    factIds:
+      - presenter-voices
+  - id: access
+    question: Can I apply a brand kit through Assistant?
+    factIds:
+      - assistant-access
+  - id: question-api-access
+    question: Which plan includes api access?
+    factIds:
+      - api-access

@@ -1,0 +1,202 @@
+id: surfer-da2c37a8
+website: https://surferseo.com
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: gaps
+    groupId: features
+    key: Content gaps
+    value: Analyze competitors to identify topic gaps and build a content plan.
+    source: https://surferseo.com/
+    sourceTitle: Positive Surfer - AI Visibility Platform for maximum organic growth
+    verifiedAt: 2026-09-15
+  - id: drafting
+    groupId: features
+    key: AI content editing
+    value: Generate outlines and write or edit with AI using search optimization
+      guidance.
+    source: https://surferseo.com/
+    sourceTitle: Positive Surfer - AI Visibility Platform for maximum organic growth
+    verifiedAt: 2026-09-15
+  - id: tracking
+    groupId: features
+    key: AI visibility
+    value: Track AI prompts and brand visibility with allowances and refresh
+      frequency determined by the plan.
+    source: https://surferseo.com/pricing/
+    sourceTitle: Positive Surfer - Pricing
+    verifiedAt: 2026-09-15
+  - id: mcp-gate
+    groupId: limits
+    key: MCP access
+    value: MCP is listed with AI Search Analytics, Pro, and Peace of Mind; verify
+      access before planning an assistant connection.
+    source: https://surferseo.com/pricing/
+    sourceTitle: Positive Surfer - Pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    groupId: limits
+    key: Organization controls
+    value: SSO, white-labeling, and custom limits are listed with Enterprise.
+    source: https://surferseo.com/pricing/
+    sourceTitle: Positive Surfer - Pricing
+    verifiedAt: 2026-09-15
+  - id: team-collaboration
+    groupId: features
+    key: Team collaboration
+    value: The Standard plan includes team collaboration.
+    source: https://surferseo.com/pricing/
+    sourceTitle: Positive Surfer - Pricing
+    verifiedAt: 2026-09-16
+  - id: advanced-serp-analysis
+    groupId: features
+    key: Advanced SERP analysis
+    value: Advanced SERP analysis is available with the Peace of Mind plan.
+    source: https://surferseo.com/pricing/
+    sourceTitle: Positive Surfer - Pricing
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: ai-search-analytics
+    price:
+      status: known
+      amount: 82
+      currency: USD
+      billingPeriod: month
+    source: https://surferseo.com/pricing/
+    sourceTitle: Positive Surfer - Pricing
+    verifiedAt: 2026-09-15
+  - id: standard
+    price:
+      status: known
+      amount: 99
+      currency: USD
+      billingPeriod: month
+    source: https://surferseo.com/pricing/
+    sourceTitle: Positive Surfer - Pricing
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 182
+      currency: USD
+      billingPeriod: month
+    source: https://surferseo.com/pricing/
+    sourceTitle: Positive Surfer - Pricing
+    verifiedAt: 2026-09-15
+  - id: peace-of-mind
+    price:
+      status: known
+      amount: 299
+      currency: USD
+      billingPeriod: month
+    source: https://surferseo.com/pricing/
+    sourceTitle: Positive Surfer - Pricing
+    verifiedAt: 2026-09-15
+  - id: discovery
+    price:
+      status: known
+      amount: 49
+      currency: USD
+      billingPeriod: month
+    source: https://surferseo.com/pricing/
+    sourceTitle: Positive Surfer - Pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: known
+      amount: 999
+      currency: USD
+      billingPeriod: month
+    source: https://surferseo.com/pricing/
+    sourceTitle: Positive Surfer - Pricing
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu477hhf-e58dcdd6
+    status: complete
+    exitCode: 0
+    url: https://surferseo.com
+    finalUrl: https://surferseo.com/
+    capturedAt: 2026-09-16T14:30:51.480Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: surfer-da2c37a8/mu477hhf-e58dcdd6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 86716
+    favicon:
+      path: surfer-da2c37a8/mu477hhf-e58dcdd6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 8407
+      sourceUrl: https://assets.surferseo.art/webflow-scripts/favicon/icon-512.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu477hhf-e58dcdd6
+    status: complete
+    exitCode: 0
+    url: https://surferseo.com
+    finalUrl: https://surferseo.com/
+    capturedAt: 2026-09-16T14:30:51.480Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: surfer-da2c37a8/mu477hhf-e58dcdd6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 86716
+    favicon:
+      path: surfer-da2c37a8/mu477hhf-e58dcdd6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 8407
+      sourceUrl: https://assets.surferseo.art/webflow-scripts/favicon/icon-512.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Surfer has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.892Z
+publishedAt: 2026-09-17T03:16:45.857Z

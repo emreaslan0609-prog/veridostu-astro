@@ -1,0 +1,115 @@
+id: research-web-research
+sourceRecordId: p1-row-405
+category:
+  primary: Research
+  secondary: Web Research
+toolIds:
+  - gemini-notebook-07d2df44
+  - chatgpt-516c22c5
+  - claude-5502a6be
+  - gemini-cb2468ce
+  - genspark-3f2102e5
+  - felo-c449d938
+  - notion-e5eefade
+  - julius-ai-bf4164a4
+workflow:
+  status: published
+  revision: 16
+cover:
+  candidates:
+    - candidateId: cover-mu2t7grq-ec5eb38f
+      src: research-web-research/cover-mu2t7grq-ec5eb38f.webp
+      width: 1672
+      height: 941
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen
+        theme: Checking original web sources and recording evidence
+        createdAt: 2026-09-15T15:09:47.920Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-15T15:11:53.661Z
+    - candidateId: cover-mu3lv99p-a678aed9
+      src: research-web-research/cover-mu3lv99p-a678aed9.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Compact evidence loom connecting checked sources and conflicts to a
+          research brief
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T04:33:33.948Z
+    - candidateId: cover-mu3o1e0g-fc11066c
+      src: research-web-research/cover-mu3o1e0g-fc11066c.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.49
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A forensic evidence folio checks an original source, resolves a date
+          conflict, and preserves a traceable record
+        createdAt: 2026-09-16T05:31:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T05:34:23.940Z
+    - candidateId: cover-mu3pk7k6-b475ecfa
+      src: research-web-research/cover-mu3pk7k6-b475ecfa.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.48
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A real researcher cross-checks web sources and a dated report before
+          recording a citation
+        createdAt: 2026-09-16T08:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T06:17:05.746Z
+    - candidateId: cover-mu496yeg-cde7b5a2
+      src: research-web-research/cover-mu496yeg-cde7b5a2.webp
+      width: 1024
+      height: 1024
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen built-in tool
+        theme: Researcher checking original sources for a concise evidence brief
+        createdAt: 2026-09-16T15:26:21.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T15:26:26.433Z
+  selectedCandidateId: cover-mu496yeg-cde7b5a2
+review:
+  revision: 16
+  seo:
+    status: index
+    rationale: Research a Question with Sources You Can Check remains a substantive
+      task guide; this revision adds explicit, schema-backed core-phrase
+      highlighting without changing its search intent.
+  independentValue: Research a Question with Sources You Can Check provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.800Z
+publishedAt: 2026-09-16T18:52:01.800Z

@@ -1,0 +1,177 @@
+id: synthesia-2a6b6f09
+website: https://www.synthesia.io
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: draft-input
+    groupId: features
+    key: Starting material
+    value: Assistant accepts a prompt with supporting PDFs, PowerPoint files, Word
+      documents, or URLs.
+    source: https://help.synthesia.io/en/articles/13759605-how-do-i-create-a-video-using-assistant
+    sourceTitle: How do I create a video using Assistant?
+    verifiedAt: 2026-09-15
+  - id: scene-editing
+    groupId: features
+    key: Draft editing
+    value: Refine scripts and visuals through Assistant inside the editor.
+    source: https://help.synthesia.io/en/articles/13759605-how-do-i-create-a-video-using-assistant
+    sourceTitle: How do I create a video using Assistant?
+    verifiedAt: 2026-09-15
+  - id: presenter-voices
+    groupId: features
+    key: Presenters and voices
+    value: Create videos with AI avatars and voiceovers in multiple languages.
+    source: https://www.synthesia.io/
+    sourceTitle: Synthesia official website
+    verifiedAt: 2026-09-15
+  - id: assistant-access
+    groupId: limits
+    key: Assistant access
+    value: Assistant requires Starter, Creator, or Enterprise. Applying a brand kit
+      through Assistant requires Enterprise.
+    source: https://help.synthesia.io/en/articles/13759605-how-do-i-create-a-video-using-assistant
+    sourceTitle: How do I create a video using Assistant?
+    verifiedAt: 2026-09-15
+  - id: download-access
+    groupId: limits
+    key: Video downloads
+    value: Downloading videos and removing the Synthesia logo require a paid plan.
+    source: https://www.synthesia.io/pricing
+    sourceTitle: Synthesia Pricing - Compare Free and Paid Plans
+    verifiedAt: 2026-09-15
+  - id: api-access
+    groupId: features
+    key: API access
+    value: The Creator plan includes api access.
+    source: https://www.synthesia.io/pricing
+    sourceTitle: Synthesia Pricing - Compare Free and Paid Plans
+    verifiedAt: 2026-09-16
+  - id: live-collaboration
+    groupId: features
+    key: Live collaboration
+    value: Live collaboration is available with the Enterprise plan.
+    source: https://www.synthesia.io/pricing
+    sourceTitle: Synthesia Pricing - Compare Free and Paid Plans
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://www.synthesia.io/pricing
+    sourceTitle: Synthesia Pricing - Compare Free and Paid Plans
+    verifiedAt: 2026-09-15
+  - id: starter
+    price:
+      status: known
+      amount: 29
+      currency: USD
+      billingPeriod: month
+    source: https://www.synthesia.io/pricing
+    sourceTitle: Synthesia Pricing - Compare Free and Paid Plans
+    verifiedAt: 2026-09-15
+  - id: creator
+    price:
+      status: known
+      amount: 89
+      currency: USD
+      billingPeriod: month
+    source: https://www.synthesia.io/pricing
+    sourceTitle: Synthesia Pricing - Compare Free and Paid Plans
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.synthesia.io/pricing
+    sourceTitle: Synthesia Pricing - Compare Free and Paid Plans
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu477f6i-63abc852
+    status: complete
+    exitCode: 0
+    url: https://www.synthesia.io
+    finalUrl: https://www.synthesia.io/
+    capturedAt: 2026-09-16T14:30:48.485Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: synthesia-2a6b6f09/mu477f6i-63abc852/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49678
+    favicon:
+      path: synthesia-2a6b6f09/mu477f6i-63abc852/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 695
+      sourceUrl: https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/664f0f482fa5a4d527d892bc_Favicon-Web-Security%201.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu477f6i-63abc852
+    status: complete
+    exitCode: 0
+    url: https://www.synthesia.io
+    finalUrl: https://www.synthesia.io/
+    capturedAt: 2026-09-16T14:30:48.485Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: synthesia-2a6b6f09/mu477f6i-63abc852/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49678
+    favicon:
+      path: synthesia-2a6b6f09/mu477f6i-63abc852/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 695
+      sourceUrl: https://cdn.prod.website-files.com/65e89895c5a4b8d764c0d710/664f0f482fa5a4d527d892bc_Favicon-Web-Security%201.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Synthesia has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.900Z
+publishedAt: 2026-09-17T03:16:46.662Z

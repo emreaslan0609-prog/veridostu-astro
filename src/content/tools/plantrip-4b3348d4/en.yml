@@ -1,0 +1,85 @@
+locale: en
+name: Plantrip
+slug: plantrip
+summary: Plantrip turns destination, dates, and traveler preferences into a
+  day-by-day itinerary, with editable stops, maps, PDF downloads, and packing
+  lists.
+factGroups:
+  - id: features
+    label: Features
+    summary: Plantrip turns a destination, dates, and traveler preferences into an
+      editable day-by-day itinerary with stops, maps, PDF downloads, and packing
+      lists.
+  - id: pricing
+    label: Pricing
+    summary: Plantrip has Basic, Plus, and Pro plans. Basic includes three monthly
+      itinerary generations, while Pro adds 30-day itineraries and AI with live
+      search.
+  - id: limits
+    label: Limits
+    summary: Basic allows three generations per month, trips up to 14 days, and one
+      Step-by-Step trip. Private itineraries require Plus.
+factLabels:
+  - id: trip-input
+    label: Trip brief
+  - id: refine
+    label: Itinerary changes
+  - id: multi-city
+    label: Route scope
+  - id: exports
+    label: Maps and downloads
+  - id: free-limit
+    label: Free allowance
+  - id: save-access
+    label: Saving and privacy
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: Create a small number of short trips.
+    highlights:
+      - 3 itinerary generations/month
+      - Up to 14-day itineraries
+      - 1 Step-by-Step trip
+      - Maps and PDF downloads
+  - id: plus
+    name: Plus
+    description: Refine trips with more detail and private storage.
+    billingNote: Monthly billing. Annual billing is $30/year, displayed as $2.50/month.
+    highlights:
+      - Unlimited Step-by-Step trips
+      - Private itineraries
+      - Additional itinerary details
+      - Ad-free
+  - id: pro
+    name: Pro
+    description: Plan longer trips with live-search assistance.
+    billingNote: Monthly billing. Annual billing is $50/year, displayed as $4.17/month.
+    highlights:
+      - Everything in Plus
+      - Up to 30-day itineraries
+      - AI with live search
+faq:
+  - id: question-trip-input
+    question: What details should I provide for a first itinerary?
+    factIds:
+      - trip-input
+  - id: question-refine
+    question: Can I change the plan after it is generated?
+    factIds:
+      - refine
+  - id: question-multi-city
+    question: Can one plan cover several cities?
+    factIds:
+      - multi-city
+  - id: question-exports
+    question: Can I take the plan away as a PDF?
+    factIds:
+      - exports
+  - id: private
+    question: Do I need an account, and are itineraries private?
+    factIds:
+      - save-access
+  - id: free
+    question: How many trips can I generate for free?
+    factIds:
+      - free-limit

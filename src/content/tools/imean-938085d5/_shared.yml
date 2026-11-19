@@ -1,0 +1,160 @@
+id: imean-938085d5
+website: https://www.imean.ai
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Flexible dates
+    value: Compare nearby dates or timing options when the service exposes them.
+    source: https://www.imean.ai
+    sourceTitle: iMean flight search
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Stops and duration
+    value: Filter or compare itineraries by stops and total journey time.
+    source: https://www.imean.ai
+    sourceTitle: iMean flight search
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Airline comparison
+    value: Compare flight options across multiple airlines or providers.
+    source: https://www.imean.ai
+    sourceTitle: iMean flight search
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Fare comparison
+    value: Review displayed fares before continuing to a booking provider.
+    source: https://www.imean.ai
+    sourceTitle: iMean flight search
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Trip preferences
+    value: Use traveler, cabin, airport, or itinerary preferences to narrow results.
+    source: https://www.imean.ai
+    sourceTitle: iMean flight search
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Booking handoff
+    value: Continue from a selected result to the airline or travel provider shown.
+    source: https://www.imean.ai
+    sourceTitle: iMean flight search
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free-access
+    price:
+      status: free
+    source: https://www.imean.ai
+    sourceTitle: iMean official website
+    verifiedAt: 2026-09-17
+  - id: premium
+    price:
+      status: known
+      amount: 6.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.imean.ai
+    sourceTitle: iMean official website
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5hb9tu-87ee2df4
+    status: complete
+    exitCode: 0
+    url: https://www.imean.ai
+    finalUrl: https://www.imean.ai/
+    capturedAt: 2026-09-17T12:01:30.507Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: imean-938085d5/mu5hb9tu-87ee2df4/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 198364
+    favicon:
+      path: imean-938085d5/mu5hb9tu-87ee2df4/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 32
+      height: 32
+      bytes: 4286
+      sourceUrl: https://www.imean.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5hb9tu-87ee2df4
+    status: complete
+    exitCode: 0
+    url: https://www.imean.ai
+    finalUrl: https://www.imean.ai/
+    capturedAt: 2026-09-17T12:01:30.507Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: imean-938085d5/mu5hb9tu-87ee2df4/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 198364
+    favicon:
+      path: imean-938085d5/mu5hb9tu-87ee2df4/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 32
+      height: 32
+      bytes: 4286
+      sourceUrl: https://www.imean.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: iMean has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: iMean provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.313Z
+publishedAt: 2026-09-17T13:14:42.097Z

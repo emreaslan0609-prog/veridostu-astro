@@ -1,0 +1,168 @@
+id: vacay-dcf50e4a
+website: https://www.usevacay.com
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: search
+    groupId: features
+    key: Conversational search
+    value: Use natural-language preferences to ask for travel recommendations.
+    source: https://www.usevacay.com/
+    sourceTitle: Home
+    verifiedAt: 2026-09-15
+  - id: planner
+    groupId: features
+    key: Itinerary builder
+    value: Build itineraries with an interactive planning tool.
+    source: https://www.usevacay.com/
+    sourceTitle: Home
+    verifiedAt: 2026-09-15
+  - id: links
+    groupId: features
+    key: Provider links
+    value: Follow direct links to travel providers and browse destination guides.
+    source: https://www.usevacay.com/
+    sourceTitle: Home
+    verifiedAt: 2026-09-15
+  - id: region
+    groupId: limits
+    key: Paid-plan region
+    value: Paid plans are currently limited to customers in the United States.
+    source: https://www.usevacay.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-15
+  - id: standard-chatbot
+    groupId: features
+    key: Standard chatbot
+    value: The Personal plan includes standard chatbot.
+    source: https://www.usevacay.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-16
+  - id: chat-history
+    groupId: features
+    key: Chat history
+    value: Chat history is available with the Personal plan.
+    source: https://www.usevacay.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: personal
+    price:
+      status: free
+    source: https://www.usevacay.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-15
+  - id: premium
+    price:
+      status: known
+      amount: 9.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.usevacay.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-15
+  - id: professional
+    price:
+      status: known
+      amount: 49
+      currency: USD
+      billingPeriod: month
+    source: https://www.usevacay.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.usevacay.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu477hlx-b6d6e4a0
+    status: complete
+    exitCode: 0
+    url: https://www.usevacay.com
+    finalUrl: https://www.usevacay.com/
+    capturedAt: 2026-09-16T14:30:51.625Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: vacay-dcf50e4a/mu477hlx-b6d6e4a0/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 46012
+    favicon:
+      path: vacay-dcf50e4a/mu477hlx-b6d6e4a0/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1466
+      sourceUrl: https://cdn.prod.website-files.com/6241fae88cb0b11a61c12ba5/6465476d0913691ed72a910f_cover%20copy.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu477hlx-b6d6e4a0
+    status: complete
+    exitCode: 0
+    url: https://www.usevacay.com
+    finalUrl: https://www.usevacay.com/
+    capturedAt: 2026-09-16T14:30:51.625Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: vacay-dcf50e4a/mu477hlx-b6d6e4a0/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 46012
+    favicon:
+      path: vacay-dcf50e4a/mu477hlx-b6d6e4a0/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1466
+      sourceUrl: https://cdn.prod.website-files.com/6241fae88cb0b11a61c12ba5/6465476d0913691ed72a910f_cover%20copy.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Vacay has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.918Z
+publishedAt: 2026-09-17T03:16:48.397Z

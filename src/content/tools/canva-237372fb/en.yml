@@ -1,0 +1,102 @@
+locale: en
+name: Canva
+slug: canva
+summary: A browser-based design editor for generating presentation drafts,
+  editing layouts and media, applying brand elements, and producing other visual
+  content.
+factGroups:
+  - id: features
+    label: Features
+    summary: Canva starts with an editable visual layout, then adds AI drafting,
+      media editing, presentation creation, brand controls, and collaboration in
+      the same browser workspace.
+  - id: limits
+    label: Limits
+    summary: 'AI actions use a shared monthly allowance: Free lists up to 20
+      Standard or Premium uses, while Pro and Business provide larger
+      plan-specific pools.'
+factLabels:
+  - id: ai-presentations
+    label: Generate a presentation draft
+  - id: presentation-editing
+    label: Edit and collaborate
+  - id: presentation-export
+    label: Export or present
+  - id: ai-background
+    label: Generate a background
+  - id: background-removal
+    label: Remove and refine
+  - id: design-editor
+    label: Finish the layout
+  - id: ai-allowance
+    label: Shared AI allowance
+  - id: text-to-image
+    label: Text to image
+  - id: image-export
+    label: Image export
+pricingPlans:
+  - id: free
+    name: Free
+    description: For occasional designs and a limited AI allowance.
+    highlights:
+      - Up to 20 Standard or Premium AI uses
+      - 5 GB cloud storage
+      - Export designs as PDF, JPG, or PNG
+  - id: pro
+    name: Pro
+    description: For one person who needs premium editing tools, brand assets, and a
+      larger AI allowance.
+    billingNote: Annual plan paid as US$144 per year for one person; taxes are excluded.
+    highlights:
+      - Background removal and other AI tools
+      - Up to 200 Premium AI uses or 20 Ultra AI uses
+      - 5 Brand Kits
+      - 100 GB cloud storage
+  - id: business
+    name: Business
+    description: For individuals or teams that need more AI use, brand controls, and
+      collaboration.
+    billingNote: Annual plan paid as US$250 per person per year; taxes are excluded.
+    highlights:
+      - Up to 400 Premium AI uses or 40 Ultra AI uses
+      - 100 Brand Kits and approvals
+      - Collaboration and team admin tools
+      - 500 GB cloud storage
+  - id: enterprise
+    name: Enterprise
+    description: For large organizations that need governance, security controls,
+      and multi-team management.
+    highlights:
+      - Enterprise security and controls
+      - SSO and SCIM provisioning
+      - Tiered approvals and multi-team management
+      - Dedicated support for qualifying contracts
+faq:
+  - id: presentation-draft
+    question: Can Canva generate a presentation from a prompt?
+    factIds:
+      - ai-presentations
+  - id: presentation-editing
+    question: Can I edit and share the generated slides?
+    factIds:
+      - presentation-editing
+  - id: presentation-export
+    question: Can I download a Canva presentation as PowerPoint?
+    factIds:
+      - presentation-export
+  - id: product-background
+    question: Can Canva generate a background around my product photo?
+    factIds:
+      - ai-background
+  - id: cutout
+    question: Can I correct the product cutout?
+    factIds:
+      - background-removal
+  - id: after-background
+    question: Can I add listing text or brand elements afterward?
+    factIds:
+      - design-editor
+  - id: ai-usage
+    question: How is AI use limited?
+    factIds:
+      - ai-allowance

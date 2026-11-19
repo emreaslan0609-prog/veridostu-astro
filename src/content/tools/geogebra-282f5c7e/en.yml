@@ -1,0 +1,63 @@
+locale: en
+name: GeoGebra
+slug: geogebra
+summary: Solve and study algebra problems with GeoGebra using supported
+  symbolic, typed, or camera-based input.
+factGroups:
+  - id: features
+    label: Features
+    summary: GeoGebra supports algebra problem entry, worked steps, and review
+      across its documented surfaces.
+  - id: pricing
+    label: Pricing
+    summary: GeoGebra provides the access options listed below.
+  - id: limits
+    label: Limits
+    summary: Input coverage, detailed steps, and usage allowances depend on the
+      problem and plan.
+factLabels:
+  - id: feature-1
+    label: CAS calculations
+  - id: feature-2
+    label: Graphing calculator
+  - id: feature-3
+    label: Geometry tools
+  - id: feature-4
+    label: Spreadsheet view
+  - id: feature-5
+    label: Equation solving
+  - id: feature-6
+    label: Classroom sharing
+pricingPlans:
+  - id: free
+    name: Free
+    description: For free algebra practice with GeoGebra.
+    highlights:
+      - Algebra problem support
+      - Step-oriented learning workflow
+      - Plan-specific access and limits
+faq:
+  - id: faq-1
+    question: How does GeoGebra handle cas calculations?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does GeoGebra handle graphing calculator?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does GeoGebra handle geometry tools?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does GeoGebra handle spreadsheet view?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does GeoGebra handle equation solving?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does GeoGebra handle classroom sharing?
+    factIds:
+      - feature-6

@@ -1,0 +1,86 @@
+locale: en
+name: Granola
+slug: granola
+summary: Capture meetings without a bot, combine the transcript with your own
+  notes, and prepare actions or follow-up emails from the result.
+factGroups:
+  - id: features
+    label: Features
+    summary: Granola captures meetings without a bot, combines the transcript with
+      your own notes, then drafts actions and follow-up emails through its AI
+      chat.
+  - id: pricing
+    label: Pricing
+    summary: Granola offers Basic, Business, and Enterprise plans. Business adds
+      unlimited note history, model selection, and integrations; Enterprise adds
+      eligible-team administration and SSO.
+  - id: limits
+    label: Limits
+    summary: Basic has no daily transcription cap, but only the last 30 days of
+      notes are accessible in the app. Notes remain private unless you share
+      them.
+factLabels:
+  - id: input
+    label: Input
+  - id: capture-setup
+    label: Capture setup
+  - id: output-review
+    label: Output & review
+  - id: platforms-languages
+    label: Platforms
+  - id: integrations
+    label: Integrations
+  - id: access-cost
+    label: Access & cost
+  - id: practical-limit
+    label: Practical limit
+  - id: data-sharing
+    label: Data & sharing
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: For personal meeting notes with a shorter visible history.
+    highlights:
+      - No daily transcription limit
+      - AI-enhanced notes and Chat
+      - Only the last 30 days are accessible in the app
+  - id: business
+    name: Business
+    description: For ongoing use with complete history and integrations.
+    billingNote: Billed per workspace and active member.
+    highlights:
+      - Unlimited note history
+      - Manual model selection
+      - Zapier, Notion, Slack, Attio and other integrations
+  - id: enterprise
+    name: Enterprise
+    description: For managed organization-wide use.
+    billingNote: Starts at the displayed price; monthly or annual billing is available.
+    highlights:
+      - Admin and policy controls
+      - SSO for eligible teams
+      - Unlimited note history and integrations
+faq:
+  - id: capture
+    question: How does Granola capture a meeting without a bot?
+    factIds:
+      - input
+      - capture-setup
+  - id: output
+    question: What does Granola produce after a meeting?
+    factIds:
+      - output-review
+  - id: plans
+    question: What is included with Granola Basic and Business?
+    factIds:
+      - access-cost
+      - practical-limit
+  - id: support
+    question: Which devices and integrations work with Granola?
+    factIds:
+      - platforms-languages
+      - integrations
+  - id: sharing
+    question: Are Granola notes private by default?
+    factIds:
+      - data-sharing

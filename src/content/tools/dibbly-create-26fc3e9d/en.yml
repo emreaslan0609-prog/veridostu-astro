@@ -1,0 +1,73 @@
+locale: en
+name: Dibbly Create
+slug: dibbly-create
+summary: A book creation workspace with AI assistants, document collaboration,
+  project organization, layout, and export tools.
+factGroups:
+  - id: features
+    label: Features
+    summary: Dibbly Create combines an editor, KIP AI assistance, book-layout tools,
+      design tools, and real-time collaboration for book production.
+  - id: pricing
+    label: Pricing
+    summary: Dibbly Create has a Free plan with 20,000 monthly tokens and a Pro plan
+      from US$22.97 monthly with annual billing.
+  - id: limits
+    label: Limits
+    summary: Free accounts allow 10 projects, 1 GB storage, and 20,000 monthly
+      tokens; Guided Book Flow is Pro-only and currently limited to non-fiction.
+factLabels:
+  - id: chatkip
+    label: ChatKIP
+  - id: inlinekip
+    label: InlineKIP
+  - id: projects
+    label: Project workspace
+  - id: collaboration
+    label: Collaboration
+  - id: design
+    label: Book design
+  - id: export
+    label: Export
+pricingPlans:
+  - id: free
+    name: Free
+    description: Test assisted writing and collaboration.
+    billingNote: Free access; usage limits apply.
+    highlights:
+      - 20,000 tokens, 10 projects, and 1 GB storage
+      - No payment required
+      - Includes the core writing workspace
+  - id: pro
+    name: Pro
+    description: Create and format books at higher volume.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - From 1 million tokens, unlimited projects, and 25 GB
+      - USD 22.97 per month
+      - Includes the core writing workspace
+faq:
+  - id: question-chatkip
+    question: How does chatkip work?
+    factIds:
+      - chatkip
+  - id: question-inlinekip
+    question: How does inlinekip work?
+    factIds:
+      - inlinekip
+  - id: question-projects
+    question: How does project workspace work?
+    factIds:
+      - projects
+  - id: question-collaboration
+    question: How does collaboration work?
+    factIds:
+      - collaboration
+  - id: question-design
+    question: How does book design work?
+    factIds:
+      - design
+  - id: question-export
+    question: How does export work?
+    factIds:
+      - export

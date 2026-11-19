@@ -1,0 +1,135 @@
+id: zoominfo-7a3ed149
+website: https://www.zoominfo.com
+category: Sales
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: account-context
+    groupId: features
+    key: Account context
+    value: View organization charts, decision-maker information, engagement history,
+      and suggested actions.
+    source: https://www.zoominfo.com/
+    sourceTitle: 'ZoomInfo: The #1 GTM Platform - Sales AI for Lead Generation'
+    verifiedAt: 2026-09-15
+  - id: signals
+    groupId: features
+    key: Company signals
+    value: Surface changes in hiring, technology, and intent for account research.
+    source: https://www.zoominfo.com/
+    sourceTitle: 'ZoomInfo: The #1 GTM Platform - Sales AI for Lead Generation'
+    verifiedAt: 2026-09-15
+  - id: enrichment
+    groupId: features
+    key: CRM enrichment
+    value: Sync enriched records to a CRM and route leads using account fit,
+      territory, or buying stage.
+    source: https://www.zoominfo.com/
+    sourceTitle: 'ZoomInfo: The #1 GTM Platform - Sales AI for Lead Generation'
+    verifiedAt: 2026-09-15
+  - id: ai-priorities
+    groupId: features
+    key: AI prioritization
+    value: Use AI to prioritize accounts and identify stakeholders within customer
+      organizations.
+    source: https://www.zoominfo.com/
+    sourceTitle: 'ZoomInfo: The #1 GTM Platform - Sales AI for Lead Generation'
+    verifiedAt: 2026-09-15
+pricingPlans: []
+editorialNotes:
+  - id: research-gap-1
+    text: The official pricing endpoint was restricted during verification. No
+      base-plan inventory, numeric prices, or contract terms could be verified;
+      no placeholder plan has been invented.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu47bbsx-d932936c
+    status: complete
+    exitCode: 0
+    url: https://www.zoominfo.com
+    finalUrl: https://www.zoominfo.com/
+    capturedAt: 2026-09-16T14:33:50.733Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: zoominfo-7a3ed149/mu47bbsx-d932936c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 90246
+    favicon:
+      path: zoominfo-7a3ed149/mu47bbsx-d932936c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 2801
+      sourceUrl: https://cws-zoominfo-assets.zoominfo.com/Contentful/favicon/favicon-512x512-1.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47bbsx-d932936c
+    status: complete
+    exitCode: 0
+    url: https://www.zoominfo.com
+    finalUrl: https://www.zoominfo.com/
+    capturedAt: 2026-09-16T14:33:50.733Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: zoominfo-7a3ed149/mu47bbsx-d932936c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 90246
+    favicon:
+      path: zoominfo-7a3ed149/mu47bbsx-d932936c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 2801
+      sourceUrl: https://cws-zoominfo-assets.zoominfo.com/Contentful/favicon/favicon-512x512-1.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: ZoomInfo has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.953Z
+publishedAt: 2026-09-17T03:16:51.835Z

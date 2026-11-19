@@ -1,0 +1,153 @@
+id: dibbly-create-26fc3e9d
+website: https://dibbly.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: chatkip
+    groupId: features
+    key: ChatKIP
+    value: Discuss a project and request writing help in a conversational panel.
+    source: https://dibbly.com/create/
+    sourceTitle: Dibbly Create
+    verifiedAt: 2026-09-16
+  - id: inlinekip
+    groupId: features
+    key: InlineKIP
+    value: Generate or transform text from within the document editor.
+    source: https://dibbly.com/create/
+    sourceTitle: Dibbly Create
+    verifiedAt: 2026-09-16
+  - id: projects
+    groupId: features
+    key: Project workspace
+    value: Organize books and supporting files in separate projects.
+    source: https://dibbly.com/create/
+    sourceTitle: Dibbly Create
+    verifiedAt: 2026-09-16
+  - id: collaboration
+    groupId: features
+    key: Collaboration
+    value: Invite other people to work on a manuscript.
+    source: https://dibbly.com/create/
+    sourceTitle: Dibbly Create
+    verifiedAt: 2026-09-16
+  - id: design
+    groupId: features
+    key: Book design
+    value: Format and lay out a manuscript for supported publishing outputs.
+    source: https://dibbly.com/create/
+    sourceTitle: Dibbly Create
+    verifiedAt: 2026-09-16
+  - id: export
+    groupId: features
+    key: Export
+    value: Export writing projects to Word and other plan-supported formats.
+    source: https://dibbly.com/create/
+    sourceTitle: Dibbly Create
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://dibbly.com/create/
+    sourceTitle: Dibbly Create
+    verifiedAt: 2026-09-16
+  - id: pro
+    price:
+      status: known
+      amount: 22.97
+      currency: USD
+      billingPeriod: month
+    source: https://dibbly.com/create/
+    sourceTitle: Dibbly Create
+    verifiedAt: 2026-09-16
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu4fu8n2-66445e5d
+    status: complete
+    exitCode: 0
+    url: https://dibbly.com
+    finalUrl: https://dibbly.com/
+    capturedAt: 2026-09-16T18:32:30.016Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: dibbly-create-26fc3e9d/mu4fu8n2-66445e5d/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49234
+    favicon:
+      path: dibbly-create-26fc3e9d/mu4fu8n2-66445e5d/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 300
+      height: 300
+      bytes: 10841
+      sourceUrl: https://dibbly.com/wp-content/uploads/2024/09/dibby-favicon-300x300.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4fu8n2-66445e5d
+    status: complete
+    exitCode: 0
+    url: https://dibbly.com
+    finalUrl: https://dibbly.com/
+    capturedAt: 2026-09-16T18:32:30.016Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: dibbly-create-26fc3e9d/mu4fu8n2-66445e5d/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49234
+    favicon:
+      path: dibbly-create-26fc3e9d/mu4fu8n2-66445e5d/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 300
+      height: 300
+      bytes: 10841
+      sourceUrl: https://dibbly.com/wp-content/uploads/2024/09/dibby-favicon-300x300.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Dibbly Create has product-specific, source-backed summaries
+    for its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.562Z
+publishedAt: 2026-09-17T03:16:10.970Z

@@ -1,0 +1,166 @@
+id: slidesai-09647db6
+website: https://www.slidesai.io/
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: source-inputs
+    groupId: features
+    key: Source inputs
+    value: Start from notes, text, a prompt, or a document.
+    source: https://help.slidesai.io/frequently-asked-questions-cgpg7
+    sourceTitle: Frequently asked questions | SlidesAI Help Center
+    verifiedAt: 2026-09-15
+  - id: editing
+    groupId: features
+    key: Editing
+    value: Create and refine slides in the web app, Google Slides add-on, or
+      PowerPoint add-in.
+    source: https://help.slidesai.io/frequently-asked-questions-cgpg7
+    sourceTitle: Frequently asked questions | SlidesAI Help Center
+    verifiedAt: 2026-09-15
+  - id: powerpoint
+    groupId: features
+    key: PowerPoint handoff
+    value: Export a presentation as a PowerPoint file for continued editing.
+    source: https://help.slidesai.io/export-as-a-powerpoint-file-s95ww
+    sourceTitle: Export as a PowerPoint file | SlidesAI Help Center
+    verifiedAt: 2026-09-15
+  - id: input-limit
+    groupId: limits
+    key: Input length
+    value: The pricing page lists input limits of 1,000 characters for Basic, 6,000
+      for Pro, and 12,000 for Premium.
+    source: https://www.slidesai.io/pricing
+    sourceTitle: 'SlidesAI Pricing: Perfect Plans for Your Presentation Needs'
+    verifiedAt: 2026-09-15
+  - id: editable-diagrams
+    groupId: features
+    key: Editable diagrams
+    value: Generate editable charts, process flows, and timelines inside a
+      presentation.
+    source: https://www.slidesai.io/
+    sourceTitle: SlidesAI | Create Presentations from Text, Documents, and Prompts
+    verifiedAt: 2026-09-16
+  - id: live-collaboration
+    groupId: features
+    key: Live collaboration
+    value: Collaborate on the generated presentation through the supported Google
+      Slides workflow.
+    source: https://www.slidesai.io/
+    sourceTitle: SlidesAI | Create Presentations from Text, Documents, and Prompts
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://www.slidesai.io/pricing
+    sourceTitle: 'SlidesAI Pricing: Perfect Plans for Your Presentation Needs'
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 120
+      currency: USD
+      billingPeriod: year
+    source: https://www.slidesai.io/pricing
+    sourceTitle: 'SlidesAI Pricing: Perfect Plans for Your Presentation Needs'
+    verifiedAt: 2026-09-15
+  - id: premium
+    price:
+      status: known
+      amount: 250
+      currency: USD
+      billingPeriod: year
+    source: https://www.slidesai.io/pricing
+    sourceTitle: 'SlidesAI Pricing: Perfect Plans for Your Presentation Needs'
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47p1o9-3f3842bc
+    status: complete
+    exitCode: 0
+    url: https://www.slidesai.io/
+    finalUrl: https://www.slidesai.io/zh
+    capturedAt: 2026-09-16T14:44:30.781Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: slidesai-09647db6/mu47p1o9-3f3842bc/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 56344
+    favicon:
+      path: slidesai-09647db6/mu47p1o9-3f3842bc/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://www.slidesai.io/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47p1o9-3f3842bc
+    status: complete
+    exitCode: 0
+    url: https://www.slidesai.io/
+    finalUrl: https://www.slidesai.io/zh
+    capturedAt: 2026-09-16T14:44:30.781Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: slidesai-09647db6/mu47p1o9-3f3842bc/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 56344
+    favicon:
+      path: slidesai-09647db6/mu47p1o9-3f3842bc/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://www.slidesai.io/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: SlidesAI has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.852Z
+publishedAt: 2026-09-17T03:16:42.759Z

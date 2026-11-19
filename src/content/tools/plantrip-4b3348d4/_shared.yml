@@ -1,0 +1,172 @@
+id: plantrip-4b3348d4
+website: https://plantrip.io
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: trip-input
+    groupId: features
+    key: Trip brief
+    value: Describe the destination, duration, travelers, and interests to generate
+      a day-by-day itinerary.
+    source: https://plantrip.io/
+    sourceTitle: 'Plantrip: Free AI Itinerary Planner & Trip Planner'
+    verifiedAt: 2026-09-15
+  - id: refine
+    groupId: features
+    key: Itinerary changes
+    value: Swap days, change the pace, and add food stops while refining the trip.
+    source: https://plantrip.io/
+    sourceTitle: 'Plantrip: Free AI Itinerary Planner & Trip Planner'
+    verifiedAt: 2026-09-15
+  - id: multi-city
+    groupId: features
+    key: Route scope
+    value: Plan multi-city trips and road trips by describing the route and duration.
+    source: https://plantrip.io/
+    sourceTitle: 'Plantrip: Free AI Itinerary Planner & Trip Planner'
+    verifiedAt: 2026-09-15
+  - id: exports
+    groupId: features
+    key: Maps and downloads
+    value: Basic includes maps, PDF downloads, and personalized packing lists.
+    source: https://plantrip.io/pricing
+    sourceTitle: Pricing - Plantrip
+    verifiedAt: 2026-09-15
+  - id: free-limit
+    groupId: limits
+    key: Free allowance
+    value: Basic allows three itinerary generations per month, trips up to 14 days,
+      and one Step-by-Step trip.
+    source: https://plantrip.io/pricing
+    sourceTitle: Pricing - Plantrip
+    verifiedAt: 2026-09-15
+  - id: save-access
+    groupId: limits
+    key: Saving and privacy
+    value: Creating an itinerary can start without an account; saving prompts for
+      sign-in. Private itineraries are a Plus feature.
+    source: https://plantrip.io/
+    sourceTitle: 'Plantrip: Free AI Itinerary Planner & Trip Planner'
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://plantrip.io/pricing
+    sourceTitle: Pricing - Plantrip
+    verifiedAt: 2026-09-15
+  - id: plus
+    price:
+      status: known
+      amount: 3
+      currency: USD
+      billingPeriod: month
+    source: https://plantrip.io/pricing
+    sourceTitle: Pricing - Plantrip
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 5
+      currency: USD
+      billingPeriod: month
+    source: https://plantrip.io/pricing
+    sourceTitle: Pricing - Plantrip
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap-1
+    text: The homepage broadly calls generation free; the pricing table specifies
+      three Basic generations per month. The Plus upgrade banner says unlimited
+      generations while the table specifically names unlimited Step-by-Step
+      trips; retain that narrower verified wording.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu475klw-fa9f2db5
+    status: complete
+    exitCode: 0
+    url: https://plantrip.io
+    finalUrl: https://plantrip.io/
+    capturedAt: 2026-09-16T14:29:22.205Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: plantrip-4b3348d4/mu475klw-fa9f2db5/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 36390
+    favicon:
+      path: plantrip-4b3348d4/mu475klw-fa9f2db5/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 29622
+      sourceUrl: https://plantrip.io/r/i/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu475klw-fa9f2db5
+    status: complete
+    exitCode: 0
+    url: https://plantrip.io
+    finalUrl: https://plantrip.io/
+    capturedAt: 2026-09-16T14:29:22.205Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: plantrip-4b3348d4/mu475klw-fa9f2db5/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 36390
+    favicon:
+      path: plantrip-4b3348d4/mu475klw-fa9f2db5/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 29622
+      sourceUrl: https://plantrip.io/r/i/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Plantrip has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.797Z
+publishedAt: 2026-09-17T03:16:36.437Z

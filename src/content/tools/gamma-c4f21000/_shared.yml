@@ -1,0 +1,196 @@
+id: gamma-c4f21000
+website: https://gamma.app
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: starting-material
+    groupId: features
+    key: Starting material
+    value: Start from an idea, paste an outline, or import existing content to
+      create a presentation.
+    source: https://gamma.app/
+    sourceTitle: Gamma | Best AI Presentation Maker & Website Builder
+    verifiedAt: 2026-09-15
+  - id: editing-workflow
+    groupId: features
+    key: Editing workflow
+    value: Edit layouts, text, images, and translations in Gamma, and collaborate
+      with other workspace members in real time.
+    source: https://gamma.app/
+    sourceTitle: Gamma | Best AI Presentation Maker & Website Builder
+    verifiedAt: 2026-09-15
+  - id: export-formats
+    groupId: features
+    key: Export formats
+    value: Export a presentation to PowerPoint, PDF, PNG, or Google Slides, or share
+      it as a link.
+    source: https://gamma.app/pricing
+    sourceTitle: Plans and pricing | Gamma
+    verifiedAt: 2026-09-15
+  - id: generation-limits
+    groupId: limits
+    key: Slides per prompt
+    value: The Free plan creates up to 10 slides per prompt; Plus raises the limit
+      to 75 slides per prompt.
+    source: https://gamma.app/pricing
+    sourceTitle: Plans and pricing | Gamma
+    verifiedAt: 2026-09-15
+  - id: ai-credits
+    groupId: limits
+    key: AI credits
+    value: AI generation and editing consume credits. Free credits do not refresh,
+      while paid plan credits refresh monthly and can roll over up to twice the
+      plan allowance.
+    source: https://help.gamma.app/en/articles/7834324-how-do-credits-work-in-gamma
+    sourceTitle: How do credits work in Gamma? | Gamma Help Center
+    verifiedAt: 2026-09-15
+  - id: import-pdf-and-pptx-files
+    groupId: features
+    key: Import PDF and PPTX files
+    value: The Free plan includes import pdf and pptx files.
+    source: https://gamma.app/pricing
+    sourceTitle: Plans and pricing | Gamma
+    verifiedAt: 2026-09-16
+  - id: use-advanced-ai-image-models
+    groupId: features
+    key: Use advanced AI image models
+    value: Use advanced AI image models is available with the Plus plan.
+    source: https://gamma.app/pricing
+    sourceTitle: Plans and pricing | Gamma
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://gamma.app/pricing
+    sourceTitle: Plans and pricing | Gamma
+    verifiedAt: 2026-09-15
+  - id: plus
+    price:
+      status: unknown
+    source: https://gamma.app/pricing
+    sourceTitle: Plans and pricing | Gamma
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: unknown
+    source: https://gamma.app/pricing
+    sourceTitle: Plans and pricing | Gamma
+    verifiedAt: 2026-09-15
+  - id: ultra
+    price:
+      status: unknown
+    source: https://gamma.app/pricing
+    sourceTitle: Plans and pricing | Gamma
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 40
+      currency: USD
+      billingPeriod: month per member
+    source: https://help.gamma.app/en/articles/11594955-what-options-does-gamma-offer-for-business
+    sourceTitle: What options does Gamma offer for business? | Gamma Help Center
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://help.gamma.app/en/articles/11594955-what-options-does-gamma-offer-for-business
+    sourceTitle: What options does Gamma offer for business? | Gamma Help Center
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47ugmc-e4a68ad3
+    status: complete
+    exitCode: 0
+    url: https://gamma.app
+    finalUrl: https://gamma.app/
+    capturedAt: 2026-09-16T14:48:43.435Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 10000
+        locale: en-US
+    screenshot:
+      path: gamma-c4f21000/mu47ugmc-e4a68ad3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 100836
+    favicon:
+      path: gamma-c4f21000/mu47ugmc-e4a68ad3/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 32
+      height: 32
+      bytes: 4286
+      sourceUrl: https://static.gamma.app/favicons/favicon_light.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47ugmc-e4a68ad3
+    status: complete
+    exitCode: 0
+    url: https://gamma.app
+    finalUrl: https://gamma.app/
+    capturedAt: 2026-09-16T14:48:43.435Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 10000
+        locale: en-US
+    screenshot:
+      path: gamma-c4f21000/mu47ugmc-e4a68ad3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 100836
+    favicon:
+      path: gamma-c4f21000/mu47ugmc-e4a68ad3/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 32
+      height: 32
+      bytes: 4286
+      sourceUrl: https://static.gamma.app/favicons/favicon_light.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Gamma has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.610Z
+publishedAt: 2026-09-17T03:16:15.283Z

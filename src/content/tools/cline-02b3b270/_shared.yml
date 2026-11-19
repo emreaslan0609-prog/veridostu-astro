@@ -1,0 +1,157 @@
+id: cline-02b3b270
+website: https://cline.bot
+category: Development
+factGroups:
+  - id: features
+facts:
+  - id: plan-act
+    groupId: features
+    key: Plan and Act modes
+    value: Separates codebase exploration and planning from implementation, with
+      files read and diffs visible before changes are applied.
+    source: https://cline.bot/get-cline
+    sourceTitle: Get Cline
+    verifiedAt: 2026-09-17
+  - id: editor-cli
+    groupId: features
+    key: Editor and CLI access
+    value: Runs through supported editor integrations or as a CLI for interactive,
+      headless, CI/CD, and multi-instance workflows.
+    source: https://docs.cline.bot/getting-started/installing-cline
+    sourceTitle: Installing Cline
+    verifiedAt: 2026-09-17
+  - id: multi-file-editing
+    groupId: features
+    key: Multi-file editing
+    value: Can inspect project context and propose reviewable changes across
+      multiple files for larger development tasks.
+    source: https://cline.bot/get-cline
+    sourceTitle: Get Cline
+    verifiedAt: 2026-09-17
+  - id: provider-choice
+    groupId: features
+    key: Model provider choice
+    value: Supports Cline Provider and bring-your-own-key access to multiple model
+      providers without locking the developer to one model ecosystem.
+    source: https://cline.bot/pricing
+    sourceTitle: Cline Pricing
+    verifiedAt: 2026-09-17
+  - id: mcp
+    groupId: features
+    key: MCP integrations
+    value: Includes access to an MCP marketplace for extending the agent with
+      external tools and services.
+    source: https://cline.bot/pricing
+    sourceTitle: Cline Pricing
+    verifiedAt: 2026-09-17
+  - id: client-side
+    groupId: features
+    key: Client-side architecture
+    value: The open-source plan includes a secure client-side architecture for
+      individual developer use.
+    source: https://cline.bot/pricing
+    sourceTitle: Cline Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: open-source
+    price:
+      status: free
+    source: https://cline.bot/pricing
+    sourceTitle: Cline Pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://cline.bot/pricing
+    sourceTitle: Cline Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5bq7t9-5bb43a52
+    status: complete
+    exitCode: 0
+    url: https://cline.bot
+    finalUrl: https://cline.bot/
+    capturedAt: 2026-09-17T09:25:10.035Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: cline-02b3b270/mu5bq7t9-5bb43a52/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 75996
+    favicon:
+      path: cline-02b3b270/mu5bq7t9-5bb43a52/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 256
+      height: 256
+      bytes: 4942
+      sourceUrl: https://cline.bot/assets/branding/favicons/favicon-256x256.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5bq7t9-5bb43a52
+    status: complete
+    exitCode: 0
+    url: https://cline.bot
+    finalUrl: https://cline.bot/
+    capturedAt: 2026-09-17T09:25:10.035Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: cline-02b3b270/mu5bq7t9-5bb43a52/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 75996
+    favicon:
+      path: cline-02b3b270/mu5bq7t9-5bb43a52/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 256
+      height: 256
+      bytes: 4942
+      sourceUrl: https://cline.bot/assets/branding/favicons/favicon-256x256.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Cline has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Cline provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.231Z
+publishedAt: 2026-09-17T13:14:30.717Z

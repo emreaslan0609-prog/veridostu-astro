@@ -1,0 +1,69 @@
+locale: en
+name: Docsumo
+slug: docsumo
+summary: Docsumo collects, classifies, and extracts business documents, with
+  confidence scores, source spans, and validation workflows for review teams.
+factGroups:
+  - id: features
+    label: Features
+    summary: Docsumo collects documents from inboxes, storage, scanners, portals,
+      and APIs, then extracts fields and tables with confidence scores and
+      source spans.
+  - id: pricing
+    label: Pricing
+    summary: Docsumo offers a 14-day Free trial with up to 1,000 pages, plus
+      sales-led Business and Enterprise tiers for validation and broader
+      document workflows.
+  - id: limits
+    label: Limits
+    summary: The offer labeled Free is a 14-day trial with a 1,000-page ceiling, not
+      ongoing free access.
+factLabels:
+  - id: collection
+    label: Document collection
+  - id: extraction
+    label: Fields and tables
+  - id: delivery
+    label: Data delivery
+  - id: trial
+    label: Trial boundary
+  - id: custom-pipelines
+    label: Custom pipelines
+  - id: master-data-lookup
+    label: Master-data lookup
+pricingPlans:
+  - id: business
+    name: Business
+    description: Extraction and validation workflows.
+    highlights:
+      - Master-data lookup
+      - Custom pipelines
+      - Audit logging
+  - id: enterprise
+    name: Enterprise
+    description: Document workflows across cases.
+    highlights:
+      - Cross-document validation
+      - Case management
+      - Document analytics
+faq:
+  - id: question-collection
+    question: Where can Docsumo collect documents?
+    factIds:
+      - collection
+  - id: question-extraction
+    question: Does it extract tables as well as header fields?
+    factIds:
+      - extraction
+  - id: question-delivery
+    question: Where can extracted data go?
+    factIds:
+      - delivery
+  - id: question-trial
+    question: Is the Free offer an ongoing free plan?
+    factIds:
+      - trial
+  - id: question-custom-pipelines
+    question: Which plan includes custom pipelines?
+    factIds:
+      - custom-pipelines

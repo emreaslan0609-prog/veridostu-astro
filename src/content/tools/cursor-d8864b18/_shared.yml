@@ -1,0 +1,211 @@
+id: cursor-d8864b18
+website: https://cursor.com
+category: Development
+factGroups:
+  - id: features
+facts:
+  - id: tab-completion
+    groupId: features
+    key: Tab completion
+    value: Suggests code from recent edits, surrounding code, and linter errors as
+      the developer types.
+    source: https://prod.cursor.com/help/ai-features/tab
+    sourceTitle: Tab completion | Cursor Docs
+    verifiedAt: 2026-09-17
+  - id: multi-line
+    groupId: features
+    key: Multi-line edits
+    value: Tab can modify multiple lines, add missing imports, and coordinate edits
+      across related code.
+    source: https://prod.cursor.com/help/ai-features/tab
+    sourceTitle: Tab completion | Cursor Docs
+    verifiedAt: 2026-09-17
+  - id: cross-file
+    groupId: features
+    key: Cross-file prediction
+    value: Predicts a next edit in another file and presents a portal for navigating
+      to that change.
+    source: https://prod.cursor.com/help/ai-features/tab
+    sourceTitle: Tab completion | Cursor Docs
+    verifiedAt: 2026-09-17
+  - id: inline-edit
+    groupId: features
+    key: Inline editing
+    value: Rewrites a selected region from a natural-language instruction and can
+      add related imports or documentation.
+    source: https://docs.cursor.com/en/get-started/quickstart
+    sourceTitle: Cursor Quickstart
+    verifiedAt: 2026-09-17
+  - id: agent
+    groupId: features
+    key: Agent workflow
+    value: Agent can create files, write tests, and run commands from a task
+      described in chat.
+    source: https://docs.cursor.com/en/get-started/quickstart
+    sourceTitle: Cursor Quickstart
+    verifiedAt: 2026-09-17
+  - id: privacy-mode
+    groupId: features
+    key: Privacy Mode
+    value: When enabled, Privacy Mode prevents code from being used for training by
+      Cursor or model providers; teams can enforce it.
+    source: https://prod.cursor.com/help/security-and-privacy/privacy
+    sourceTitle: Privacy and data | Cursor Docs
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: hobby
+    price:
+      status: free
+    source: https://cursor.com/en-US/pricing
+    sourceTitle: Cursor Pricing
+    verifiedAt: 2026-09-17
+  - id: start
+    price:
+      status: known
+      amount: 649
+      currency: INR
+      billingPeriod: month
+    source: https://prod.cursor.com/help/account-and-billing/pricing
+    sourceTitle: Pricing and plans | Cursor Docs
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://prod.cursor.com/help/account-and-billing/pricing
+    sourceTitle: Pricing and plans | Cursor Docs
+    verifiedAt: 2026-09-17
+  - id: pro-plus
+    price:
+      status: known
+      amount: 60
+      currency: USD
+      billingPeriod: month
+    source: https://prod.cursor.com/help/account-and-billing/pricing
+    sourceTitle: Pricing and plans | Cursor Docs
+    verifiedAt: 2026-09-17
+  - id: ultra
+    price:
+      status: known
+      amount: 200
+      currency: USD
+      billingPeriod: month
+    source: https://prod.cursor.com/help/account-and-billing/pricing
+    sourceTitle: Pricing and plans | Cursor Docs
+    verifiedAt: 2026-09-17
+  - id: teams-standard
+    price:
+      status: known
+      amount: 40
+      currency: USD
+      billingPeriod: month
+    source: https://prod.cursor.com/help/account-and-billing/pricing
+    sourceTitle: Pricing and plans | Cursor Docs
+    verifiedAt: 2026-09-17
+  - id: teams-premium
+    price:
+      status: known
+      amount: 120
+      currency: USD
+      billingPeriod: month
+    source: https://prod.cursor.com/help/account-and-billing/pricing
+    sourceTitle: Pricing and plans | Cursor Docs
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://cursor.com/en-US/pricing
+    sourceTitle: Cursor Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5b9lsg-b9ac6013
+    status: complete
+    exitCode: 0
+    url: https://cursor.com
+    finalUrl: https://cursor.com/
+    capturedAt: 2026-09-17T09:12:15.003Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: cursor-d8864b18/mu5b9lsg-b9ac6013/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 69374
+    favicon:
+      path: cursor-d8864b18/mu5b9lsg-b9ac6013/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 276
+      sourceUrl: https://cursor.com/marketing-static/favicon-light.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5b9lsg-b9ac6013
+    status: complete
+    exitCode: 0
+    url: https://cursor.com
+    finalUrl: https://cursor.com/
+    capturedAt: 2026-09-17T09:12:15.003Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: cursor-d8864b18/mu5b9lsg-b9ac6013/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 69374
+    favicon:
+      path: cursor-d8864b18/mu5b9lsg-b9ac6013/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 276
+      sourceUrl: https://cursor.com/marketing-static/favicon-light.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Cursor has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Cursor provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.247Z
+publishedAt: 2026-09-17T13:14:32.709Z

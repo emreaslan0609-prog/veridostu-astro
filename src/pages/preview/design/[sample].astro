@@ -1,0 +1,7 @@
+---
+import { scenarioPath } from '../../../domain/routes';
+export function getStaticPaths() {
+  return import.meta.env.DEV || process.env.CONTENT_PREVIEW === 'true' ? [{ params: { sample: 'meeting-notes' } }] : [];
+}
+return Astro.redirect(scenarioPath('Productivity', 'ai-meeting-notes'), 301);
+---

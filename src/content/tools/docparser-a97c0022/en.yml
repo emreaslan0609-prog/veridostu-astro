@@ -1,0 +1,83 @@
+locale: en
+name: Docparser
+slug: docparser
+summary: Docparser extracts fields and tables from business documents using
+  configurable rules and an AI engine, with spreadsheet downloads and cloud
+  integrations.
+factGroups:
+  - id: features
+    label: Features
+    summary: Docparser imports files, email attachments, cloud storage, or API
+      payloads, then uses parsing rules and OCR to extract structured data for
+      export or automation.
+  - id: pricing
+    label: Pricing
+    summary: Docparser sells Starter, Professional, and Business subscriptions by
+      parsing credits, with Enterprise pricing for custom volume and
+      requirements.
+  - id: limits
+    label: Limits
+    summary: One parsing credit covers one document of up to five pages, so document
+      count and page length determine how quickly an allowance is used.
+factLabels:
+  - id: import
+    label: Import channels
+  - id: rules
+    label: Extraction controls
+  - id: export
+    label: Structured exports
+  - id: credits
+    label: Credit definition
+  - id: smart-tables
+    label: Smart Tables
+  - id: multi-layout-parsers
+    label: Multi-layout parsers
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Recurring document layouts.
+    highlights:
+      - 100 credits/month
+      - 15 parsers
+  - id: professional
+    name: Professional
+    description: Team extraction workflows.
+    highlights:
+      - 250 credits/month
+      - 50 parsers
+      - Smart Tables
+  - id: business
+    name: Business
+    description: Higher-volume parsing.
+    highlights:
+      - 1,000 credits/month
+      - 500 parsers
+      - Multi-layout parsers
+  - id: enterprise
+    name: Enterprise
+    description: Custom parsing requirements.
+    highlights:
+      - Custom credits
+      - Unlimited parsers
+      - Extended retention
+faq:
+  - id: question-import
+    question: How do I import documents?
+    factIds:
+      - import
+  - id: question-rules
+    question: Can I control extraction rules and table regions?
+    factIds:
+      - rules
+  - id: question-export
+    question: Which export formats are available?
+    factIds:
+      - export
+  - id: question-credits
+    question: How many pages does one credit cover?
+    factIds:
+      - credits
+  - id: question-smart-tables
+    question: Which plan includes smart tables?
+    factIds:
+      - smart-tables

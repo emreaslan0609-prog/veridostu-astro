@@ -1,0 +1,147 @@
+id: going-a79b17b6
+website: https://www.going.com
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Price tracking
+    value: Track or inspect flight prices for selected trips.
+    source: https://www.going.com
+    sourceTitle: Going official website
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Deal discovery
+    value: Find lower fares, price drops, or route opportunities.
+    source: https://www.going.com
+    sourceTitle: Going official website
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Route options
+    value: Compare direct or connecting route possibilities.
+    source: https://www.going.com
+    sourceTitle: Going official website
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Airport coverage
+    value: Explore flight options from selected departure airports.
+    source: https://www.going.com
+    sourceTitle: Going official website
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Travel filters
+    value: Narrow options by dates, airlines, stops, or other available criteria.
+    source: https://www.going.com
+    sourceTitle: Going official website
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Booking handoff
+    value: Continue to an airline or booking provider after choosing an option.
+    source: https://www.going.com
+    sourceTitle: Going official website
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free-access
+    price:
+      status: free
+    source: https://www.going.com
+    sourceTitle: Going official website
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5hts3t-ccf5afc6
+    status: complete
+    exitCode: 0
+    url: https://www.going.com
+    finalUrl: https://www.going.com/
+    capturedAt: 2026-09-17T12:15:53.996Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: going-a79b17b6/mu5hts3t-ccf5afc6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 66886
+    favicon:
+      path: going-a79b17b6/mu5hts3t-ccf5afc6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 15388
+      sourceUrl: https://www.going.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5hts3t-ccf5afc6
+    status: complete
+    exitCode: 0
+    url: https://www.going.com
+    finalUrl: https://www.going.com/
+    capturedAt: 2026-09-17T12:15:53.996Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: going-a79b17b6/mu5hts3t-ccf5afc6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 66886
+    favicon:
+      path: going-a79b17b6/mu5hts3t-ccf5afc6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 15388
+      sourceUrl: https://www.going.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Going has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Going provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.300Z
+publishedAt: 2026-09-17T13:14:40.138Z

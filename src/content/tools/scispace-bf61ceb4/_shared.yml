@@ -1,0 +1,169 @@
+id: scispace-bf61ceb4
+website: https://scispace.com
+category: Research
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Paper discovery
+    value: Search scholarly literature by topic, question, author, or paper details.
+    source: https://scispace.com/features
+    sourceTitle: SciSpace Features
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: PDF explanations
+    value: Explain highlighted text, equations, tables, and technical terms inside
+      papers.
+    source: https://scispace.com/features
+    sourceTitle: SciSpace Features
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: PDF chat
+    value: Ask questions about an uploaded research paper and receive source-linked
+      answers.
+    source: https://scispace.com/features
+    sourceTitle: SciSpace Features
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Literature reviews
+    value: Collect and compare findings across papers in structured
+      literature-review tables.
+    source: https://scispace.com/features
+    sourceTitle: SciSpace Features
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Citation tools
+    value: Generate and manage citations for research writing.
+    source: https://scispace.com/features
+    sourceTitle: SciSpace Features
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Data extraction
+    value: Extract relevant fields from papers into organized review outputs.
+    source: https://scispace.com/features
+    sourceTitle: SciSpace Features
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://scispace.com/pricing
+    sourceTitle: SciSpace Pricing
+    verifiedAt: 2026-09-17
+  - id: premium
+    price:
+      status: known
+      amount: 12
+      currency: USD
+      billingPeriod: month
+    source: https://scispace.com/pricing
+    sourceTitle: SciSpace Pricing
+    verifiedAt: 2026-09-17
+  - id: labs-and-universities
+    price:
+      status: custom
+    source: https://scispace.com/pricing
+    sourceTitle: SciSpace Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5b90ao-882f97ad
+    status: complete
+    exitCode: 0
+    url: https://scispace.com
+    finalUrl: https://scispace.com/
+    capturedAt: 2026-09-17T09:11:47.150Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: scispace-bf61ceb4/mu5b90ao-882f97ad/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 21244
+    favicon:
+      path: scispace-bf61ceb4/mu5b90ao-882f97ad/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 36
+      height: 35
+      bytes: 546
+      sourceUrl: https://scispace.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5b90ao-882f97ad
+    status: complete
+    exitCode: 0
+    url: https://scispace.com
+    finalUrl: https://scispace.com/
+    capturedAt: 2026-09-17T09:11:47.150Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: scispace-bf61ceb4/mu5b90ao-882f97ad/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 21244
+    favicon:
+      path: scispace-bf61ceb4/mu5b90ao-882f97ad/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 36
+      height: 35
+      bytes: 546
+      sourceUrl: https://scispace.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: SciSpace has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: SciSpace provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.425Z
+publishedAt: 2026-09-17T13:14:57.597Z

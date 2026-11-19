@@ -1,0 +1,53 @@
+locale: en
+name: Wudpecker
+slug: wudpecker
+summary: Wudpecker records online and in-person meetings, produces editable notes, and supports transcript questions, sharing, and connected follow-up workflows.
+factGroups:
+  - {
+      id: features,
+      label: Features,
+      summary: 'Bot and app capture, multilingual transcription, editable notes, and follow-up connections.',
+    }
+  - { id: pricing, label: Pricing, summary: 'Plans increase bot-recorded meeting volume and AI-question capacity.' }
+  - {
+      id: limits,
+      label: Limits,
+      summary: 'Bot quotas differ from app recording, and meetings have a stated maximum length.',
+    }
+factLabels:
+  [
+    { id: capture, label: Capture methods },
+    { id: platforms, label: Meeting platforms },
+    { id: languages, label: Languages },
+    { id: ask, label: Ask AI },
+    { id: organize, label: Notes workspace },
+    { id: share, label: Sharing and integrations },
+  ]
+pricingPlans:
+  - {
+      id: free,
+      name: Free,
+      description: 'For light bot use and unlimited app-based in-person recording.',
+      highlights: [10 bot meetings monthly, 3 AI questions per recording, 39 transcription languages],
+    }
+  - {
+      id: plus,
+      name: Plus,
+      description: 'For regular meeting capture with unlimited transcript questions and workflow connections.',
+      billingNote: 'The pricing page also advertises 20% savings with annual billing.',
+      highlights: [30 bot meetings monthly, Unlimited Ask AI questions, Notion Slack and HubSpot integrations],
+    }
+  - {
+      id: pro,
+      name: Pro,
+      description: 'For high-volume users who need a larger monthly bot allowance.',
+      billingNote: 'The pricing page also advertises 20% savings with annual billing.',
+      highlights: [100 bot meetings monthly, Everything in Plus, Designed for power users],
+    }
+faq:
+  - { id: q1, question: Can Wudpecker record without a meeting bot?, factIds: [capture] }
+  - { id: q2, question: Which online meeting platforms are supported?, factIds: [platforms] }
+  - { id: q3, question: How does it handle multilingual meetings?, factIds: [languages] }
+  - { id: q4, question: Can I ask questions about a recording?, factIds: [ask] }
+  - { id: q5, question: Can I edit and organize the notes?, factIds: [organize] }
+  - { id: q6, question: How can I share notes or move them into other tools?, factIds: [share] }

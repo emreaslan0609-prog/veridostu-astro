@@ -1,0 +1,102 @@
+locale: en
+name: 'Snov.io'
+slug: snov-io
+summary: 'Find and verify prospect emails, search a B2B database, organize leads, and run multichannel outreach with Snov.io.'
+factGroups:
+  - id: features
+    label: Features
+    summary: 'Snov.io supports prospect discovery, contact research, and list building through its documented workflow.'
+  - id: pricing
+    label: Pricing
+    summary: "Choose among Snov.io's published plans according to prospect volume and workflow needs."
+  - id: limits
+    label: Limits
+    summary: 'Credit allowances, integrations, and administrative controls vary by plan.'
+factLabels:
+  - id: feature-1
+    label: 'Prospect search'
+  - id: feature-2
+    label: 'Contact data'
+  - id: feature-3
+    label: 'Verification'
+  - id: feature-4
+    label: 'Lead management'
+  - id: feature-5
+    label: 'Export workflow'
+  - id: feature-6
+    label: 'Integrations'
+pricingPlans:
+  - id: trial
+    name: 'Trial'
+    description: 'For testing prospect search, verification, and outreach.'
+    highlights:
+      - '50 credits'
+      - '100 recipients'
+      - 'One warm-up slot'
+  - id: starter
+    name: 'Starter'
+    description: 'For an individual starting prospecting and outreach.'
+    highlights:
+      - '1,000 credits'
+      - '5,000 recipients'
+      - 'Three warm-up slots'
+  - id: pro-s
+    name: 'Pro S'
+    description: 'For growing lead discovery and outreach volume.'
+    highlights:
+      - 'Higher credit allowance'
+      - '25,000 recipients'
+      - 'Unlimited warm-ups'
+  - id: pro-m
+    name: 'Pro M'
+    description: 'For teams with larger monthly prospect volumes.'
+    highlights:
+      - 'Higher credit allowance'
+      - '50,000 recipients'
+      - 'Advanced campaign controls'
+  - id: pro-l
+    name: 'Pro L'
+    description: 'For high-volume prospecting operations.'
+    highlights:
+      - 'Higher credit allowance'
+      - '100,000 recipients'
+      - 'Priority support'
+  - id: ultra
+    name: 'Ultra'
+    description: 'For the largest published self-serve volume.'
+    highlights:
+      - 'Higher credit allowance'
+      - '200,000 recipients'
+      - 'Implementation support'
+  - id: custom-ultra
+    name: 'Custom Ultra'
+    description: 'For tailored enterprise-scale credits and recipients.'
+    highlights:
+      - 'From 200,000 credits'
+      - 'From 400,000 recipients'
+      - 'Unlimited team seats'
+faq:
+  - id: faq-1
+    question: 'How can I search for prospects?'
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: 'What contact data can I collect?'
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: 'Can I verify contact information?'
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: 'How can I organize the leads I find?'
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: 'Can I export prospect records?'
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: 'Which integrations support the workflow?'
+    factIds:
+      - feature-6

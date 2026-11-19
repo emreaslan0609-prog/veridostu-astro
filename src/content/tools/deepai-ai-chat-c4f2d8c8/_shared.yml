@@ -1,0 +1,132 @@
+id: deepai-ai-chat-c4f2d8c8
+website: https://deepai.org
+category: Writing
+factGroups:
+  - id: features
+facts:
+  - id: writing
+    groupId: features
+    key: writing
+    value: DeepAI describes AI Chat as a chatbot that writes text and can produce
+      stories, messages, or programming code.
+    source: https://deepai.org/chat
+    sourceTitle: DeepAI AI Chat
+    verifiedAt: 2026-09-12
+  - id: standard-mode
+    groupId: features
+    key: standard-mode
+    value: The public chat page exposes a Standard mode alongside separately marked
+      Pro model choices.
+    source: https://deepai.org/chat
+    sourceTitle: DeepAI AI Chat
+    verifiedAt: 2026-09-12
+  - id: file-inputs
+    groupId: features
+    key: File inputs
+    value: Attach files to a chat so the selected model can use them as context.
+    source: https://deepai.org/chat
+    sourceTitle: AI Chat
+    verifiedAt: 2026-09-16
+  - id: online-search
+    groupId: features
+    key: Online search
+    value: Run an online search from AI Chat when a response needs current web
+      information.
+    source: https://deepai.org/chat
+    sourceTitle: AI Chat
+    verifiedAt: 2026-09-16
+  - id: dictation
+    groupId: features
+    key: Dictation
+    value: Dictate a prompt with the microphone control instead of typing it.
+    source: https://deepai.org/chat
+    sourceTitle: AI Chat
+    verifiedAt: 2026-09-16
+pricingPlans: []
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu47pq1l-785dc1f6
+    status: complete
+    exitCode: 0
+    url: https://deepai.org
+    finalUrl: https://deepai.org/
+    capturedAt: 2026-09-16T14:45:02.369Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: deepai-ai-chat-c4f2d8c8/mu47pq1l-785dc1f6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 25174
+    favicon:
+      path: deepai-ai-chat-c4f2d8c8/mu47pq1l-785dc1f6/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 64
+      height: 64
+      bytes: 32988
+      sourceUrl: https://deepai.org/static/images/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47pq1l-785dc1f6
+    status: complete
+    exitCode: 0
+    url: https://deepai.org
+    finalUrl: https://deepai.org/
+    capturedAt: 2026-09-16T14:45:02.369Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: deepai-ai-chat-c4f2d8c8/mu47pq1l-785dc1f6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 25174
+    favicon:
+      path: deepai-ai-chat-c4f2d8c8/mu47pq1l-785dc1f6/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 64
+      height: 64
+      bytes: 32988
+      sourceUrl: https://deepai.org/static/images/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: DeepAI AI Chat has product-specific, source-backed summaries
+    for its 1 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.549Z
+publishedAt: 2026-09-17T03:16:08.794Z

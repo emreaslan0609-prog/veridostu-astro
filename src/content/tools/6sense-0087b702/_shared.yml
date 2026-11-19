@@ -1,0 +1,171 @@
+id: 6sense-0087b702
+website: https://6sense.com
+category: Sales
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: summaries
+    groupId: features
+    key: AI account summaries
+    value: Predictive AI packages include account summaries and recommended actions
+      through Sales Copilot.
+    source: https://6sense.com/platform/sales/pricing/
+    sourceTitle: Explore 6sense Sales Intelligence Pricing | 6sense
+    verifiedAt: 2026-09-15
+  - id: company-data
+    groupId: features
+    key: Company context
+    value: Sales intelligence includes technology data, job postings, third-party
+      intent, and corporate hierarchy.
+    source: https://6sense.com/platform/sales/pricing/
+    sourceTitle: Explore 6sense Sales Intelligence Pricing | 6sense
+    verifiedAt: 2026-09-15
+  - id: connections
+    groupId: features
+    key: Work-system access
+    value: Sales intelligence lists CRM, sales engagement platform, and web-app
+      integration.
+    source: https://6sense.com/platform/sales/pricing/
+    sourceTitle: Explore 6sense Sales Intelligence Pricing | 6sense
+    verifiedAt: 2026-09-15
+  - id: credits
+    groupId: limits
+    key: Data exports
+    value: Data credits unlock and export contact details and enriched contact or
+      company records.
+    source: https://6sense.com/platform/sales/pricing/
+    sourceTitle: Explore 6sense Sales Intelligence Pricing | 6sense
+    verifiedAt: 2026-09-15
+  - id: predictive-gate
+    groupId: limits
+    key: Predictive package
+    value: Predictive scores and AI account summaries are specified with the
+      Predictive AI package rather than the Data Credits-only package.
+    source: https://6sense.com/platform/sales/pricing/
+    sourceTitle: Explore 6sense Sales Intelligence Pricing | 6sense
+    verifiedAt: 2026-09-15
+  - id: data-acquisition
+    groupId: features
+    key: Data acquisition
+    value: The Sales Intelligence + Data Credits + Predictive AI plan includes data
+      acquisition.
+    source: https://6sense.com/platform/sales/pricing/
+    sourceTitle: Explore 6sense Sales Intelligence Pricing | 6sense
+    verifiedAt: 2026-09-16
+  - id: predictive-dashboards
+    groupId: features
+    key: Predictive dashboards
+    value: The Predictive AI package includes dashboards for account prioritization.
+    source: https://6sense.com/platform/sales/pricing/
+    sourceTitle: Explore 6sense Sales Intelligence Pricing | 6sense
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: sales-data-predictive
+    price:
+      status: unknown
+    source: https://6sense.com/platform/sales/pricing/
+    sourceTitle: Explore 6sense Sales Intelligence Pricing | 6sense
+    verifiedAt: 2026-09-15
+  - id: sales-data
+    price:
+      status: unknown
+    source: https://6sense.com/platform/sales/pricing/
+    sourceTitle: Explore 6sense Sales Intelligence Pricing | 6sense
+    verifiedAt: 2026-09-15
+  - id: sales-predictive
+    price:
+      status: unknown
+    source: https://6sense.com/platform/sales/pricing/
+    sourceTitle: Explore 6sense Sales Intelligence Pricing | 6sense
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47tfi9-e68f7bd8
+    status: complete
+    exitCode: 0
+    url: https://6sense.com
+    finalUrl: https://6sense.com/
+    capturedAt: 2026-09-16T14:47:55.334Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: 6sense-0087b702/mu47tfi9-e68f7bd8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 68002
+    favicon:
+      path: 6sense-0087b702/mu47tfi9-e68f7bd8/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 512
+      height: 512
+      bytes: 663
+      sourceUrl: https://6sense.com/wp-content/uploads/2025/03/6sense-favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47tfi9-e68f7bd8
+    status: complete
+    exitCode: 0
+    url: https://6sense.com
+    finalUrl: https://6sense.com/
+    capturedAt: 2026-09-16T14:47:55.334Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: 6sense-0087b702/mu47tfi9-e68f7bd8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 68002
+    favicon:
+      path: 6sense-0087b702/mu47tfi9-e68f7bd8/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 512
+      height: 512
+      bytes: 663
+      sourceUrl: https://6sense.com/wp-content/uploads/2025/03/6sense-favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: 6sense has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.441Z
+publishedAt: 2026-09-17T03:16:00.184Z

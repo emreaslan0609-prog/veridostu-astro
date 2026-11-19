@@ -1,0 +1,169 @@
+id: cognism-b7decb22
+website: https://www.cognism.com
+category: Sales
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Prospect search
+    value: Search company and contact data with firmographic filters.
+    source: https://www.cognism.com/pricing
+    sourceTitle: Cognism pricing
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Contact data
+    value: Build lists with technographic and signal-based filters.
+    source: https://www.cognism.com/pricing
+    sourceTitle: Cognism pricing
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Verification
+    value: Use AI search, persona building, and company research.
+    source: https://www.cognism.com/pricing
+    sourceTitle: Cognism pricing
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Lead management
+    value: Reveal emails, mobile numbers, job titles, and work history.
+    source: https://www.cognism.com/pricing
+    sourceTitle: Cognism pricing
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Export workflow
+    value: Export records and enrich uploaded CSV files.
+    source: https://www.cognism.com/pricing
+    sourceTitle: Cognism pricing
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Integrations
+    value: Deliver data through CRM enrichment, API, or bulk delivery.
+    source: https://www.cognism.com/pricing
+    sourceTitle: Cognism pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: standard
+    price:
+      status: custom
+    source: https://www.cognism.com/pricing
+    sourceTitle: Cognism pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: custom
+    source: https://www.cognism.com/pricing
+    sourceTitle: Cognism pricing
+    verifiedAt: 2026-09-17
+  - id: crm-enrichment
+    price:
+      status: custom
+    source: https://www.cognism.com/pricing
+    sourceTitle: Cognism pricing
+    verifiedAt: 2026-09-17
+  - id: data-service
+    price:
+      status: custom
+    source: https://www.cognism.com/pricing
+    sourceTitle: Cognism pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5j8reb-10b4591a
+    status: complete
+    exitCode: 0
+    url: https://www.cognism.com
+    finalUrl: https://www.cognism.com/
+    capturedAt: 2026-09-17T12:55:32.540Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: cognism-b7decb22/mu5j8reb-10b4591a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 58716
+    favicon:
+      path: cognism-b7decb22/mu5j8reb-10b4591a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 17559
+      sourceUrl: https://www.cognism.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5j8reb-10b4591a
+    status: complete
+    exitCode: 0
+    url: https://www.cognism.com
+    finalUrl: https://www.cognism.com/
+    capturedAt: 2026-09-17T12:55:32.540Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: cognism-b7decb22/mu5j8reb-10b4591a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 58716
+    favicon:
+      path: cognism-b7decb22/mu5j8reb-10b4591a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 17559
+      sourceUrl: https://www.cognism.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Cognism has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Cognism provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.235Z
+publishedAt: 2026-09-17T13:14:31.123Z

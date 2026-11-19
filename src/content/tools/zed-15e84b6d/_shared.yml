@@ -1,0 +1,170 @@
+id: zed-15e84b6d
+website: https://zed.dev
+category: Development
+factGroups:
+  - id: features
+facts:
+  - id: edit-prediction
+    groupId: features
+    key: Edit prediction
+    value: Predicts individual or multi-line edits as the developer types and
+      accepts them from the keyboard.
+    source: https://zed.dev/docs/ai/edit-prediction
+    sourceTitle: Edit Prediction | Zed Docs
+    verifiedAt: 2026-09-17
+  - id: provider-choice
+    groupId: features
+    key: Prediction providers
+    value: Supports Zed's Zeta model and providers such as GitHub Copilot, Mercury
+      Coder, Codestral, Ollama, and OpenAI-compatible endpoints.
+    source: https://zed.dev/docs/ai/edit-prediction
+    sourceTitle: Edit Prediction | Zed Docs
+    verifiedAt: 2026-09-17
+  - id: partial-accept
+    groupId: features
+    key: Partial acceptance
+    value: Lets users accept a complete prediction, the next word, or the next line
+      with configurable keybindings.
+    source: https://zed.dev/docs/ai/edit-prediction
+    sourceTitle: Edit Prediction | Zed Docs
+    verifiedAt: 2026-09-17
+  - id: inline-assistant
+    groupId: features
+    key: Inline Assistant
+    value: Applies prompt-driven transformations to selected code or terminal text.
+    source: https://zed.dev/docs/ai/inline-assistant
+    sourceTitle: Inline Assistant | Zed Docs
+    verifiedAt: 2026-09-17
+  - id: parallel-agents
+    groupId: features
+    key: Parallel agents
+    value: Runs multiple agent threads across projects and worktrees from the editor.
+    source: https://zed.dev/docs/ai/overview
+    sourceTitle: Overview | AI in Zed
+    verifiedAt: 2026-09-17
+  - id: privacy
+    groupId: features
+    key: AI privacy
+    value: Zed does not retain prompts or code context by default for Zed-hosted
+      models, subject to documented provider safety-retention exceptions.
+    source: https://zed.dev/docs/ai/privacy-and-security
+    sourceTitle: AI Privacy | Zed Docs
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: personal
+    price:
+      status: free
+    source: https://zed.dev/pricing
+    sourceTitle: Zed Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://zed.dev/pricing
+    sourceTitle: Zed Pricing
+    verifiedAt: 2026-09-17
+  - id: business
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://zed.dev/pricing
+    sourceTitle: Zed Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5bd8ac-5c3259bd
+    status: complete
+    exitCode: 0
+    url: https://zed.dev
+    finalUrl: https://zed.dev/
+    capturedAt: 2026-09-17T09:15:04.120Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: favicon
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: zed-15e84b6d/mu5b9x1n-2a80b4f7/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 58278
+    favicon:
+      path: zed-15e84b6d/mu5bd8ac-5c3259bd/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 64
+      height: 64
+      bytes: 1086
+      sourceUrl: https://zed.dev/favicon_black_64.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5bd8ac-5c3259bd
+    status: complete
+    exitCode: 0
+    url: https://zed.dev
+    finalUrl: https://zed.dev/
+    capturedAt: 2026-09-17T09:15:04.120Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: favicon
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: zed-15e84b6d/mu5b9x1n-2a80b4f7/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 58278
+    favicon:
+      path: zed-15e84b6d/mu5bd8ac-5c3259bd/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 64
+      height: 64
+      bytes: 1086
+      sourceUrl: https://zed.dev/favicon_black_64.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Zed has a complete, independently useful product profile with sourced
+      features, pricing, limitations, FAQ, and relevant scenario relationships.
+  independentValue: Zed provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.478Z
+publishedAt: 2026-09-17T13:15:04.327Z

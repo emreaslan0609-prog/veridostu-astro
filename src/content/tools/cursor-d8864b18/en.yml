@@ -1,0 +1,117 @@
+locale: en
+name: Cursor
+slug: cursor
+summary: An AI code editor with project-aware tab completion, inline editing,
+  agent workflows, cloud agents, and team administration controls.
+factGroups:
+  - id: features
+    label: Features
+    summary: Cursor combines next-edit prediction, multi-file completion, inline
+      editing, agents, and optional team governance in a desktop code editor.
+factLabels:
+  - id: tab-completion
+    label: Tab completion
+  - id: multi-line
+    label: Multi-line edits
+  - id: cross-file
+    label: Cross-file prediction
+  - id: inline-edit
+    label: Inline editing
+  - id: agent
+    label: Agent workflow
+  - id: privacy-mode
+    label: Privacy Mode
+pricingPlans:
+  - id: hobby
+    name: Hobby
+    description: For trying Cursor with limited Agent requests and Composer access.
+    highlights:
+      - No credit card
+      - Limited Agent requests
+      - Composer access
+      - Editor access
+  - id: start
+    name: Start
+    description: A lower-cost individual plan offered only in India.
+    billingNote: ₹649 per month, tax included; availability is limited to India.
+    highlights:
+      - Individual access
+      - Tab completion
+      - Agent access
+      - India-only availability
+  - id: pro
+    name: Pro
+    description: For individual developers using Tab and Agent regularly.
+    highlights:
+      - Unlimited Tab completions
+      - $20 included agent usage
+      - Cloud agents
+      - Bugbot access
+  - id: pro-plus
+    name: Pro+
+    description: For daily agent users who need a larger included usage pool.
+    highlights:
+      - Unlimited Tab completions
+      - $70 included agent usage
+      - Cloud agents
+      - Background agents
+  - id: ultra
+    name: Ultra
+    description: For high-volume individual agent and automation use.
+    highlights:
+      - Unlimited Tab completions
+      - $400 included agent usage
+      - Cloud agents
+      - Highest individual allowance
+  - id: teams-standard
+    name: Teams Standard
+    description: For teams needing centralized billing, administration, and privacy
+      controls.
+    highlights:
+      - Centralized billing
+      - Team administration
+      - Usage analytics
+      - Team-wide Privacy Mode
+  - id: teams-premium
+    name: Teams Premium
+    description: For teams requiring a larger per-user plan and expanded
+      collaborative AI usage.
+    highlights:
+      - Team administration
+      - Higher usage allowance
+      - Shared team context
+      - Agentic code review
+  - id: enterprise
+    name: Enterprise
+    description: For scaled organizations requiring procurement, identity,
+      repository, network, and audit controls.
+    highlights:
+      - Pooled usage
+      - SCIM and SSO
+      - Audit logs
+      - Priority support
+faq:
+  - id: completion
+    question: What context does Cursor Tab use?
+    factIds:
+      - tab-completion
+  - id: multiline
+    question: Can Cursor Tab change more than one line?
+    factIds:
+      - multi-line
+  - id: cross-file
+    question: Can completion suggest edits in another file?
+    factIds:
+      - cross-file
+  - id: inline
+    question: Can I rewrite selected code from a prompt?
+    factIds:
+      - inline-edit
+  - id: agent
+    question: Can Cursor Agent create and test files?
+    factIds:
+      - agent
+  - id: privacy
+    question: Can an organization prevent code from being used for training?
+    factIds:
+      - privacy-mode

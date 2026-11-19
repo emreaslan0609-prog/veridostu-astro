@@ -1,0 +1,347 @@
+---
+import Icon from './Icon.astro';
+import { cardImageUrl, cardImageWidths, cardImageSizes } from '../domain/card-images';
+import { getCategoryPresentation } from '../domain/category-presentation';
+import { scenarioPath, slugify } from '../domain/routes';
+import { scenarioCoverUrl } from '../domain/scenario-assets';
+import { scenarioCardRatio } from '../domain/scenario-card';
+import { contentAssetUrl } from '../domain/content-assets';
+import { contentGraph } from '../domain/content-graph';
+import type { directory } from '../domain/directory';
+
+type Scenario = Awaited<ReturnType<typeof directory>>['scenarios'][number];
+type Tool = Awaited<ReturnType<typeof contentGraph>>['tools'][number];
+type HeadingLevel = 'h2' | 'h3';
+
+const {
+  scenario,
+  tools,
+  index = 0,
+  ratio = scenarioCardRatio(index),
+  variant = 'directory',
+  headingLevel = 'h2',
+} = Astro.props as {
+  scenario: Scenario;
+  tools: Tool[];
+  index?: number;
+  ratio?: number;
+  variant?: 'directory' | 'related' | 'masonry';
+  headingLevel?: HeadingLevel;
+};
+
+const cover = scenario.shared.cover?.candidates.find(
+  (candidate) => candidate.candidateId === scenario.shared.cover?.selectedCandidateId,
+);
+const coverUrl = cover ? scenarioCoverUrl(cover.src, undefined, scenario.shared.workflow.status) : undefined;
+const coverAssetPath = cover ? `scenarios/${cover.src}` : undefined;
+const cardCoverUrl = cardImageUrl(coverAssetPath, 960);
+const cardCoverSrcset = cardCoverUrl
+  ? cardImageWidths.map((width) => `${cardImageUrl(coverAssetPath, width)} ${width}w`).join(', ')
+  : undefined;
+const coverAlt = cover
+  ? (scenario.locale.cover?.alts[cover.candidateId] ?? `${scenario.locale.title} scenario guide cover`)
+  : '';
+const [sourceWidth = 4, sourceHeight = 3] = (cover?.aspectRatio ?? '4:3').split(':').map(Number);
+const sourceRatio = sourceWidth / sourceHeight;
+const category = getCategoryPresentation(scenario.shared.category.primary);
+const categorySlug = slugify(scenario.shared.category.primary);
+const scenarioName = scenario.locale.hero.title.flatMap((line) => line.parts).find((part) => part.highlight)!.text;
+const toolById = new Map(tools.map((tool) => [tool.id, tool]));
+const evaluatedTools = scenario.shared.toolIds.map((id) => {
+  const tool = toolById.get(id)!;
+  const capture = tool.shared.assets?.approved ?? tool.shared.assets?.candidate;
+  return {
+    id,
+    name: tool.locale.name,
+    icon:
+      cardImageUrl(capture?.favicon?.path ? `tools/${capture.favicon.path}` : undefined, 64) ??
+      contentAssetUrl(capture?.favicon?.path ? `tools/${capture.favicon.path}` : undefined),
+  };
+});
+const visibleTools = evaluatedTools.slice(0, 5);
+const remainingToolCount = evaluatedTools.length - visibleTools.length;
+const search =
+  `${scenario.locale.title} ${scenario.locale.summary} ${scenario.shared.category.primary} ${scenario.shared.category.secondary}`.toLowerCase();
+const Heading = headingLevel;
+---
+
+<article
+  class:list={['topic-card', `topic-${scenario.id}`, variant !== 'directory' && `topic-card-${variant}`]}
+  data-guide={scenario.id}
+  data-guide-category={categorySlug}
+  data-source-cover-ratio={sourceRatio}
+  data-cover-ratio={ratio}
+  data-card-shape={ratio > 1 ? 'landscape' : ratio < 1 ? 'portrait' : 'square'}
+  data-guide-search={search}
+  style={`--category-color:${category.color};--card-order:${index};--card-ratio:${ratio}`}
+>
+  <a
+    href={scenarioPath(scenario.shared.category.primary, scenario.locale.slug)}
+    title={`Explore ${scenario.locale.title}`}
+    class="topic-card-main"
+    data-navigation-link
+  >
+    {coverUrl && cover && (
+      <img
+        class="topic-card-image"
+        src={cardCoverUrl ?? coverUrl}
+        srcset={cardCoverSrcset}
+        sizes={cardCoverSrcset ? cardImageSizes : undefined}
+        width={cover.width}
+        height={cover.height}
+        alt={coverAlt}
+        loading={index === 0 && variant === 'directory' ? 'eager' : 'lazy'}
+        fetchpriority={index === 0 && variant === 'directory' ? 'high' : 'low'}
+        decoding="async"
+      />
+    )}
+    <span class="topic-scrim"></span>
+    <div class="topic-card-top">
+      <span class="topic-kicker">
+        {scenario.shared.category.primary} · {scenario.shared.category.secondary}
+      </span>
+      <span class="topic-icon">
+        <Icon name={category.icon} />
+      </span>
+    </div>
+    <div class="topic-card-copy">
+      <Heading>{scenarioName}</Heading>
+      <div
+        class="topic-tool-marks"
+        role="list"
+        aria-label={`Tools evaluated: ${evaluatedTools.map((tool) => tool.name).join(', ')}`}
+      >
+        {visibleTools.map((tool) => (
+          <span
+            class:list={['topic-tool-mark', { 'has-image': tool.icon }]}
+            role="listitem"
+            aria-label={tool.name}
+            title={tool.name}
+          >
+            {tool.icon ? (
+              <img
+                src={tool.icon}
+                width="28"
+                height="28"
+                alt={`${tool.name} logo`}
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+              />
+            ) : (
+              <span aria-hidden="true">{tool.name.charAt(0).toUpperCase()}</span>
+            )}
+          </span>
+        ))}
+        {remainingToolCount > 0 && (
+          <span
+            class="topic-tool-mark topic-tool-more"
+            role="listitem"
+            aria-label={`${remainingToolCount} more evaluated tools`}
+            title={`${remainingToolCount} more evaluated tools`}
+          >
+            +{remainingToolCount}
+          </span>
+        )}
+      </div>
+      <div class="topic-card-footer">
+        <span data-pagefind-meta="title">{scenario.locale.title}</span>
+        <Icon name="right" />
+      </div>
+    </div>
+  </a>
+</article>
+
+<style is:global>
+  .home-directory .topic-card:is(.topic-card-related, .topic-card-masonry) {
+    position: relative;
+    display: block;
+    min-width: 0;
+    aspect-ratio: var(--card-ratio, 16 / 9);
+    overflow: hidden;
+    background: #161616;
+    border: 1px solid #ffffff1b;
+    border-radius: var(--scenario-card-radius);
+    box-shadow: 0 14px 30px #0003;
+    container-type: inline-size;
+    transition:
+      border-color 0.2s,
+      box-shadow 0.2s,
+      transform 0.2s;
+  }
+  .home-directory .topic-card:is(.topic-card-related, .topic-card-masonry):hover {
+    border-color: #ffffff38;
+    box-shadow: 0 20px 48px #0008;
+    transform: translateY(-2px);
+  }
+  .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-card-main {
+    position: absolute;
+    inset: 0;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 0;
+    padding: 18px;
+    overflow: hidden;
+    color: #fff;
+    border-radius: inherit;
+  }
+  @container (width >= 500px) {
+    .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-card-main {
+      padding: 24px;
+    }
+  }
+  .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-card-main:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: -4px;
+  }
+  .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-card-image,
+  .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-scrim {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-card-image {
+    z-index: -2;
+    object-fit: cover;
+    object-position: 50%;
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .home-directory :is(.topic-card-related, .topic-card-masonry):hover .topic-card-image {
+    transform: scale(1.05);
+  }
+  .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-scrim {
+    z-index: -1;
+    background: linear-gradient(#05070bb8 0%, #0a0d1370 38%, #07090eed 100%);
+  }
+  .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-kicker {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    margin: 0;
+    color: var(--text-body);
+    font-size: var(--type-caption);
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: 0.16px;
+    text-shadow: 0 1px 8px #000;
+  }
+  .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-icon {
+    display: grid;
+    flex: 0 0 auto;
+    width: 37px;
+    height: 37px;
+    margin: 0;
+    color: #b5b5b8;
+    background: transparent;
+    border: 1px solid #bebec385;
+    border-radius: 50%;
+    box-shadow: none;
+    place-items: center;
+  }
+  .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-icon .icon {
+    width: 16px;
+    height: 16px;
+  }
+  .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-card-copy {
+    padding-top: 8px;
+  }
+  .home-directory :is(.topic-card-related, .topic-card-masonry) :is(h2, h3) {
+    margin: 0;
+    color: #fff;
+    font-family: var(--heading);
+    font-size: var(--type-card);
+    font-weight: 600;
+    line-height: var(--leading-heading);
+    letter-spacing: -0.36px;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+  .home-directory .topic-tool-marks {
+    display: flex;
+    align-items: center;
+    margin-top: 12px;
+    padding-left: 3px;
+  }
+  .home-directory .topic-tool-mark {
+    position: relative;
+    display: grid;
+    width: 28px;
+    height: 28px;
+    margin-left: -3px;
+    overflow: hidden;
+    color: var(--text-body);
+    background: #202126;
+    border: 1px solid #ffffff42;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px #0006;
+    font-size: var(--type-caption);
+    font-weight: 600;
+    line-height: 1;
+    place-items: center;
+  }
+  .home-directory .topic-tool-mark:first-child {
+    margin-left: 0;
+  }
+  .home-directory .topic-tool-mark img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .home-directory .topic-tool-more {
+    color: var(--text-strong);
+    background: #25262b;
+  }
+  .home-directory .topic-card-masonry .topic-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 18px;
+    padding-top: 12px;
+    color: var(--text-body);
+    font-size: var(--type-caption);
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.16px;
+    border-top: 1px solid #ffffff38;
+  }
+  .home-directory .topic-card-footer > span {
+    display: -webkit-box;
+    min-width: 0;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+  .home-directory .topic-card-related .topic-card-footer,
+  .home-directory .topic-card-masonry[data-card-shape='landscape'] .topic-card-footer {
+    display: flex;
+  }
+  .home-directory .topic-card-masonry .topic-card-footer .icon {
+    width: 16px;
+    height: 16px;
+    flex: 0 0 auto;
+  }
+  @media (max-width: 520px) {
+    .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-card-main {
+      padding: 18px;
+    }
+    .home-directory .topic-card.topic-card-masonry {
+      aspect-ratio: 16 / 9;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .home-directory .topic-card:is(.topic-card-related, .topic-card-masonry),
+    .home-directory :is(.topic-card-related, .topic-card-masonry) .topic-card-image {
+      transition: none;
+    }
+  }
+</style>

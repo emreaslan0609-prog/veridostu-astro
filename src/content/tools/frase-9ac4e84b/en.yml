@@ -1,0 +1,90 @@
+locale: en
+name: Frase
+slug: frase
+summary: Frase researches search opportunities, drafts and optimizes content,
+  and monitors published pages, with review controls and connections to
+  supported content management systems.
+factGroups:
+  - id: features
+    label: Features
+    summary: Frase combines search data, competitor pages, existing content, and
+      visitor questions to plan, draft, review, and publish content to supported
+      CMS platforms.
+  - id: pricing
+    label: Pricing
+    summary: Frase offers Starter, Professional, Scale, and Enterprise plans,
+      increasing article, audit-page, seat, and site allowances as teams manage
+      more content.
+  - id: limits
+    label: Limits
+    summary: Starter stops at its monthly limits. Professional and Scale can use
+      optional pay-as-you-go usage, while white-label reports and branded client
+      portals require Enterprise.
+factLabels:
+  - id: opportunities
+    label: Opportunity research
+  - id: drafting
+    label: Research-led drafting
+  - id: publishing
+    label: CMS connections
+  - id: limits
+    label: Monthly capacity
+  - id: enterprise-controls
+    label: White-label access
+  - id: sso-and-saml
+    label: SSO and SAML
+  - id: white-label-reports
+    label: White-label reports
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Run content work on one site.
+    billingNote: Billed yearly; month-to-month is $49.
+    highlights:
+      - 1 seat and 1 site
+      - 10 articles per month
+      - 50 audit pages per month
+  - id: professional
+    name: Professional
+    description: Coordinate content work across a team.
+    billingNote: Billed yearly; month-to-month is $129.
+    highlights:
+      - 3 seats and 5 sites
+      - 40 articles per month
+      - 250 audit pages per month
+  - id: scale
+    name: Scale
+    description: Manage a portfolio of sites.
+    billingNote: Billed yearly; month-to-month is $299.
+    highlights:
+      - 5 seats and up to 10 domains
+      - 100 articles per month
+      - 1,000 audit pages per month
+  - id: enterprise
+    name: Enterprise
+    description: Arrange organization-wide controls.
+    highlights:
+      - Custom seats and domains
+      - SSO and SAML
+      - White-label reports
+faq:
+  - id: opportunities
+    question: What informs the content opportunity list?
+    factIds:
+      - opportunities
+  - id: drafting
+    question: Can I move from research into a draft?
+    factIds:
+      - drafting
+  - id: publishing
+    question: Which publishing systems are supported?
+    factIds:
+      - publishing
+  - id: question-sso-and-saml
+    question: Which plan includes sso and saml?
+    factIds:
+      - sso-and-saml
+  - id: question-white-label-reports
+    question: Can reports use client-facing branding?
+    factIds:
+      - white-label-reports

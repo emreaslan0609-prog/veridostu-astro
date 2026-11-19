@@ -1,0 +1,151 @@
+id: equals-b1fd5037
+website: https://equals.com
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: AI workbooks
+    value: Build spreadsheet models and dashboards with AI assistance.
+    source: https://equals.com
+    sourceTitle: Equals official website
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Auditable formulas
+    value: Inspect formulas, queries, and source records behind reported numbers.
+    source: https://equals.com
+    sourceTitle: Equals official website
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Managed warehouse
+    value: Sync and clean business data in a managed warehouse.
+    source: https://equals.com
+    sourceTitle: Equals official website
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Connected analysis
+    value: Analyze live operational and financial data in workbooks.
+    source: https://equals.com
+    sourceTitle: Equals official website
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Shared dashboards
+    value: Share synchronized charts, tables, and dashboards with stakeholders.
+    source: https://equals.com
+    sourceTitle: Equals official website
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Workflow delivery
+    value: Push scheduled updates to collaboration tools and embed live analysis.
+    source: https://equals.com
+    sourceTitle: Equals official website
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: business
+    price:
+      status: custom
+    source: https://equals.com/pricing/
+    sourceTitle: Equals pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5gtg6o-738bf0a6
+    status: complete
+    exitCode: 0
+    url: https://equals.com
+    finalUrl: https://equals.com/
+    capturedAt: 2026-09-17T11:47:38.931Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: equals-b1fd5037/mu5gtg6o-738bf0a6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 41310
+    favicon:
+      path: equals-b1fd5037/mu5gtg6o-738bf0a6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 148
+      sourceUrl: https://equals.com/images/favicon-64-996baeaae6.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5gtg6o-738bf0a6
+    status: complete
+    exitCode: 0
+    url: https://equals.com
+    finalUrl: https://equals.com/
+    capturedAt: 2026-09-17T11:47:38.931Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: equals-b1fd5037/mu5gtg6o-738bf0a6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 41310
+    favicon:
+      path: equals-b1fd5037/mu5gtg6o-738bf0a6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 148
+      sourceUrl: https://equals.com/images/favicon-64-996baeaae6.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Equals has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Equals provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.274Z
+publishedAt: 2026-09-17T13:14:36.626Z

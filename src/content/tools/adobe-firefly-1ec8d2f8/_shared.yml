@@ -1,0 +1,217 @@
+id: adobe-firefly-1ec8d2f8
+website: https://www.adobe.com/products/firefly.html
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: generation
+    groupId: features
+    key: Image generation
+    value: Generate images from text, reference images, or sketches.
+    source: https://www.adobe.com/products/firefly.html
+    sourceTitle: Adobe Firefly - Free Generative AI for Creatives
+    verifiedAt: 2026-09-15
+  - id: editing
+    groupId: features
+    key: Image editing
+    value: Edit photos, remove objects, expand images, and generate new backgrounds.
+    source: https://www.adobe.com/products/firefly.html
+    sourceTitle: Adobe Firefly - Free Generative AI for Creatives
+    verifiedAt: 2026-09-15
+  - id: models
+    groupId: features
+    key: Model choice
+    value: Firefly includes Adobe models and partner models, including Google and
+      FLUX options.
+    source: https://www.adobe.com/products/firefly.html
+    sourceTitle: Adobe Firefly - Free Generative AI for Creatives
+    verifiedAt: 2026-09-15
+  - id: allowances
+    groupId: limits
+    key: Generation allowances
+    value: Free access has limited daily generations; premium actions consume
+      credits or depend on a specific offer.
+    source: https://www.adobe.com/products/firefly/plans.html
+    sourceTitle: Compare plans that include generative AI | Adobe Firefly
+    verifiedAt: 2026-09-15
+  - id: video-generation
+    groupId: features
+    key: Video generation
+    value: Generate video clips from a text prompt or reference image, with
+      selectable resolutions and aspect ratios.
+    source: https://www.adobe.com/products/firefly/features.html
+    sourceTitle: Explore New Features in Firefly - Adobe
+    verifiedAt: 2026-09-16
+  - id: audio-generation
+    groupId: features
+    key: Audio generation
+    value: Generate music, speech, and sound effects for use in video and other
+      creative projects.
+    source: https://www.adobe.com/products/firefly/features.html
+    sourceTitle: Explore New Features in Firefly - Adobe
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.adobe.com/products/firefly/plans.html
+    sourceTitle: Compare plans that include generative AI | Adobe Firefly
+    verifiedAt: 2026-09-15
+  - id: firefly-standard
+    price:
+      status: known
+      amount: 9.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.adobe.com/products/firefly/plans.html
+    sourceTitle: Compare plans that include generative AI | Adobe Firefly
+    verifiedAt: 2026-09-15
+  - id: firefly-pro
+    price:
+      status: known
+      amount: 19.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.adobe.com/products/firefly/plans.html
+    sourceTitle: Compare plans that include generative AI | Adobe Firefly
+    verifiedAt: 2026-09-15
+  - id: firefly-pro-plus
+    price:
+      status: known
+      amount: 49.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.adobe.com/products/firefly/plans.html
+    sourceTitle: Compare plans that include generative AI | Adobe Firefly
+    verifiedAt: 2026-09-15
+  - id: firefly-premium
+    price:
+      status: known
+      amount: 199.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.adobe.com/products/firefly/plans.html
+    sourceTitle: Compare plans that include generative AI | Adobe Firefly
+    verifiedAt: 2026-09-15
+  - id: firefly-pro-for-teams
+    price:
+      status: known
+      amount: 19.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.adobe.com/products/firefly/plans.html
+    sourceTitle: Compare plans that include generative AI | Adobe Firefly
+    verifiedAt: 2026-09-15
+  - id: firefly-pro-plus-for-teams
+    price:
+      status: known
+      amount: 49.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.adobe.com/products/firefly/plans.html
+    sourceTitle: Compare plans that include generative AI | Adobe Firefly
+    verifiedAt: 2026-09-15
+  - id: firefly-premium-for-teams
+    price:
+      status: known
+      amount: 199.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.adobe.com/products/firefly/plans.html
+    sourceTitle: Compare plans that include generative AI | Adobe Firefly
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47d3yd-b90d4556
+    status: complete
+    exitCode: 0
+    url: https://www.adobe.com/products/firefly.html
+    finalUrl: https://www.adobe.com/products/firefly.html
+    capturedAt: 2026-09-16T14:35:13.866Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 10000
+        locale: en-US
+    screenshot:
+      path: adobe-firefly-1ec8d2f8/mu47d3yd-b90d4556/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 63606
+    favicon:
+      path: adobe-firefly-1ec8d2f8/mu47d3yd-b90d4556/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://www.adobe.com/creativecloud/img/favicons/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47d3yd-b90d4556
+    status: complete
+    exitCode: 0
+    url: https://www.adobe.com/products/firefly.html
+    finalUrl: https://www.adobe.com/products/firefly.html
+    capturedAt: 2026-09-16T14:35:13.866Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 10000
+        locale: en-US
+    screenshot:
+      path: adobe-firefly-1ec8d2f8/mu47d3yd-b90d4556/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 63606
+    favicon:
+      path: adobe-firefly-1ec8d2f8/mu47d3yd-b90d4556/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://www.adobe.com/creativecloud/img/favicons/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Adobe Firefly has product-specific, source-backed summaries
+    for its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.481Z
+publishedAt: 2026-09-17T03:16:01.143Z

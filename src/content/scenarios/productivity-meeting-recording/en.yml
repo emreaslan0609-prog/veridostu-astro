@@ -1,0 +1,445 @@
+locale: en
+format: structured
+title: Best AI Tools for Meeting Recording in 2026
+slug: ai-meeting-recording
+summary: Compare eight AI meeting recorders by capture method, platform support,
+  review workflow, plan limits, and the controls that matter before sharing a
+  recording.
+seo:
+  description: Compare eight AI tools for meeting recording in 2026. Match bot,
+    app, browser, and in-person capture to your workflow, then review the
+    recording before sharing.
+hero:
+  title:
+    - parts:
+        - text: 'Best AI Tools for '
+        - text: Meeting Recording
+          highlight: true
+        - text: ' in 2026'
+  summary: Compare eight recording workflows and choose one that fits your calls,
+    devices, review needs, and plan limits.
+  cta:
+    label: Compare the tools
+    target: '#compare'
+audience: People who need a permitted, reviewable record of online or in-person
+  meetings and want to choose a capture method before comparing summaries or
+  automation.
+inputPreparation:
+  - Get participant consent and follow your organization’s recording and
+    retention policy.
+  - List the meeting platforms, devices, and in-person situations you must
+    capture.
+  - Decide who may open the recording, transcript, notes, and any connected
+    destination.
+primaryApproach:
+  toolIds:
+    - krisp-c6e305a7
+  steps:
+    - Test the real capture path with a short, non-sensitive meeting.
+    - Confirm that every required speaker and audio source appears in the
+      recording.
+    - Review the transcript, decisions, and action items against the source
+      recording.
+    - Set access, retention, and sharing before using the workflow routinely.
+  resultChecks:
+    - The recording contains the intended speakers without missing or duplicated
+      audio.
+    - Names, decisions, dates, and action items match what participants said.
+    - Only intended recipients can reach the recording and generated notes.
+alternatives:
+  - toolId: bluedot-71761680
+    bestFor: Flexible capture across browser, desktop, and mobile apps.
+    differences: Audio-only and video allowances change by plan.
+    switchWhen: You need several capture routes and connected workflow tools.
+  - toolId: sembly-ai-62213360
+    bestFor: Teams turning recordings into structured client work.
+    differences: Cross-meeting analysis and automation expand on higher plans.
+    switchWhen: The recording must feed templates, search, and repeatable delivery.
+  - toolId: noty-ai-d02c9d6c
+    bestFor: Multilingual meetings with searchable follow-up.
+    differences: Its paid offer centers on hours, AI credits, storage, and exports.
+    switchWhen: Language coverage and task follow-up matter more than video capture.
+  - toolId: fellow-a469a970
+    bestFor: Teams combining recordings with agendas and assigned actions.
+    differences: Meeting management and collaboration sit beside the recording library.
+    switchWhen: The team already needs a shared agenda and action workspace.
+  - toolId: wudpecker-ac174d3f
+    bestFor: A mix of online bot capture and in-person app recording.
+    differences: Bot quotas and app recording have separate limits.
+    switchWhen: You need both scheduled online calls and room conversations.
+  - toolId: ai-meeting-companion-90e51270
+    bestFor: Straightforward recording quotas and structured follow-up.
+    differences: Plans are defined by meetings, transcription minutes, and duration.
+    switchWhen: Predictable monthly limits are the main buying decision.
+  - toolId: orbit-0b4d61a8
+    bestFor: Turning recorded conversations into reusable documents.
+    differences: Storage, retention, templates, and document generation are central.
+    switchWhen: A recording is valuable mainly as input to formal documentation.
+limitations:
+  - Recording laws and consent requirements vary. The product does not replace
+    your responsibility to notify participants and apply the right policy.
+  - A successful recording can still produce incorrect transcripts or summaries.
+    Review generated text against the audio before relying on it.
+layout: comparison
+recommendations:
+  - toolId: krisp-c6e305a7
+    choiceReason: Capture meetings while also improving voice clarity, then review
+      notes and action items in the same workflow.
+    applicability: You need online and in-person recording with bot-free and
+      bot-assisted options.
+    limitation: Storage and accent-conversion allowances differ by plan, and some
+      bot features support only selected meeting platforms.
+    workflowRole: Flexible capture with live voice processing.
+    startingCheck: Test the intended bot or bot-free mode and confirm both sides of
+      the call are recorded.
+    comparisonValues:
+      workflow-fit:
+        value: Meeting capture plus voice clarity and follow-up notes.
+      capture-setup:
+        value: Bot-free app, optional bot, uploads, and in-person capture.
+        source: https://krisp.ai/ai-meeting-assistant/
+      meeting-coverage:
+        value: Works with major conferencing apps; bot support is narrower.
+        source: https://help.krisp.ai/hc/en-us/articles/12535172635804-Krisp-Bot
+      review-output:
+        value: Recordings, transcripts, notes, action items, and meeting chat.
+        source: https://krisp.ai/pricing/
+      access-cost:
+        value: Core is $16, Advanced $30 per user monthly, and Enterprise is custom.
+        source: https://krisp.ai/pricing/
+      practical-limit:
+        value: Core includes 10 GB storage; Advanced includes 60 GB.
+        source: https://krisp.ai/pricing/
+  - toolId: bluedot-71761680
+    choiceReason: Use browser, desktop, or mobile capture and keep imports and
+      automation in one recording library.
+    applicability: Your meetings happen across devices and you may also import
+      existing recordings.
+    limitation: Basic is audio-only and caps each recording at one hour; video and
+      unlimited duration require Pro.
+    workflowRole: Multi-device recording and imported media.
+    startingCheck: Decide whether audio-only is sufficient before comparing Basic and Pro.
+    comparisonValues:
+      workflow-fit:
+        value: Flexible recording with imports and connected workflows.
+      capture-setup:
+        value: Chrome extension plus desktop and mobile apps.
+        source: https://www.bluedothq.com/pricing
+      meeting-coverage:
+        value: Online or in-person capture and imported Zoom or Drive recordings.
+        source: https://www.bluedothq.com/pricing
+      review-output:
+        value: Transcripts, notes, templates, and shared automation.
+        source: https://www.bluedothq.com/pricing
+      access-cost:
+        value: Free, Basic $18, Pro $25, and Business $39 per user monthly.
+        source: https://www.bluedothq.com/pricing
+      practical-limit:
+        value: Free includes five lifetime meetings; Basic has a one-hour recording cap.
+        source: https://www.bluedothq.com/pricing
+  - toolId: sembly-ai-62213360
+    choiceReason: Capture meetings and turn them into searchable notes, tasks,
+      analysis, and client-ready workflows.
+    applicability: Your team needs recordings to feed repeatable
+      professional-service delivery.
+    limitation: Credits, workspace capacity, history, and video quality differ by tier.
+    workflowRole: Recorded meetings as structured client context.
+    startingCheck: Map one captured meeting through the note template and
+      destination automation you expect to use.
+    comparisonValues:
+      workflow-fit:
+        value: Capture, analyze, and automate meeting-derived work.
+      capture-setup:
+        value: Meeting agent, microphone recording, calendar sync, and media uploads.
+        source: https://www.sembly.ai/pricing/
+      meeting-coverage:
+        value: Google Meet, Teams, Zoom, and Webex in 45+ languages.
+        source: https://www.sembly.ai/pricing/
+      review-output:
+        value: Searchable transcripts, notes, tasks, chat, and analysis.
+        source: https://www.sembly.ai/pricing/
+      access-cost:
+        value: Basic $17, Pro $29, MAX $39 per month, plus custom Enterprise.
+        source: https://www.sembly.ai/pricing/
+      practical-limit:
+        value: Plans vary from one user to 500, with 2500 to 3500 monthly credits per
+          user.
+        source: https://www.sembly.ai/pricing/
+  - toolId: noty-ai-d02c9d6c
+    choiceReason: Record multilingual meetings and move searchable summaries into
+      exports and follow-up tasks.
+    applicability: You value language coverage, search, and a simple usage-based
+      alternative to subscriptions.
+    limitation: The Pro plan includes 100 hours and three AI credits per meeting;
+      some listed languages are beta.
+    workflowRole: Multilingual recording and task follow-up.
+    startingCheck: Test the actual meeting language and verify the names in the
+      first transcript.
+    comparisonValues:
+      workflow-fit:
+        value: Multilingual transcripts, summaries, search, and tasks.
+      capture-setup:
+        value: Meeting assistant capture with stored meeting access.
+        source: https://noty.ai/pricing
+      meeting-coverage:
+        value: 90 supported languages, with some beta variants.
+        source: https://noty.ai/pricing
+      review-output:
+        value: Custom summaries, global search, Kanban tasks, and exports.
+        source: https://noty.ai/pricing
+      access-cost:
+        value: Pro is $10 per user monthly; pay-as-you-go is $1 per hour.
+        source: https://noty.ai/pricing
+      practical-limit:
+        value: Pro includes 100 hours monthly and three AI credits per meeting.
+        source: https://noty.ai/pricing
+  - toolId: fellow-a469a970
+    choiceReason: Keep recordings, agendas, transcripts, and assigned follow-up in
+      one collaborative meeting workspace.
+    applicability: Your team needs meeting management around the recording, not just
+      a transcript archive.
+    limitation: Free and Team have lifetime or monthly AI recording limits;
+      unlimited recording starts on Business.
+    workflowRole: Collaborative meeting management and recording.
+    startingCheck: Confirm the seat cap and monthly recording allowance for the
+      intended workspace.
+    comparisonValues:
+      workflow-fit:
+        value: Recording within a shared agenda and action-item workspace.
+      capture-setup:
+        value: Google Meet, Zoom, Teams, and uploaded audio or video.
+        source: https://fellow.ai/pricing
+      meeting-coverage:
+        value: Transcription in 99 languages.
+        source: https://fellow.ai/pricing
+      review-output:
+        value: Recordings, transcripts, summaries, action items, and Ask Fellow.
+        source: https://fellow.ai/pricing
+      access-cost:
+        value: Free, Team $11, Business $23 monthly; Enterprise is $25 on annual
+          billing.
+        source: https://fellow.ai/pricing
+      practical-limit:
+        value: Team permits up to 20 seats and 10 AI recordings per user.
+        source: https://fellow.ai/pricing
+  - toolId: wudpecker-ac174d3f
+    choiceReason: Combine bot recording for online meetings with unlimited app
+      recording for in-person conversations.
+    applicability: You alternate between scheduled calls and meetings in the room.
+    limitation: Bot-recorded meetings have monthly quotas, and a recording can be at
+      most two hours and fifteen minutes.
+    workflowRole: Hybrid online and in-person capture.
+    startingCheck: Test both the bot and app path because their quotas and behavior differ.
+    comparisonValues:
+      workflow-fit:
+        value: Bot capture online and app capture in person.
+      capture-setup:
+        value: Notetaker bot plus desktop and phone apps.
+        source: https://www.wudpecker.io/pricing
+      meeting-coverage:
+        value: Zoom, Google Meet, Teams, and 39 transcription languages.
+        source: https://www.wudpecker.io/pricing
+      review-output:
+        value: Editable notes, speaker names, collections, templates, and Ask AI.
+        source: https://www.wudpecker.io/pricing
+      access-cost:
+        value: Free, Plus $19, and Pro $32 per month.
+        source: https://www.wudpecker.io/pricing
+      practical-limit:
+        value: Free includes 10 bot meetings; the stated maximum meeting length is
+          2h15m.
+        source: https://www.wudpecker.io/pricing
+  - toolId: ai-meeting-companion-90e51270
+    choiceReason: Choose a clearly metered plan and turn recordings into decisions,
+      action items, and follow-up automation.
+    applicability: You want predictable meeting counts, transcription minutes, and
+      recording-duration limits.
+    limitation: Lower plans cap both meetings and minutes; Business uses a
+      20000-minute fair-use allowance.
+    workflowRole: Metered recording and structured follow-up.
+    startingCheck: Compare your longest meeting and total monthly minutes with both
+      plan limits.
+    comparisonValues:
+      workflow-fit:
+        value: Recording quotas tied to structured notes and follow-up.
+      capture-setup:
+        value: No-bot meeting capture with supported meeting-side workflow.
+        source: https://www.aimeetingcompanion.com
+      meeting-coverage:
+        value: Designed for Google Meet, Zoom Web, and Microsoft Teams calls.
+        source: https://www.aimeetingcompanion.com
+      review-output:
+        value: Briefs, summaries, decisions, actions, exports, and follow-up automation.
+        source: https://www.aimeetingcompanion.com/pricing
+      access-cost:
+        value: Free, Beginner $9.99, Pro $17.99, and Business $29.99 monthly.
+        source: https://www.aimeetingcompanion.com/pricing
+      practical-limit:
+        value: Plan recording limits range from 30 minutes to four hours per meeting.
+        source: https://www.aimeetingcompanion.com/pricing
+  - toolId: orbit-0b4d61a8
+    choiceReason: Turn captured calls into formatted documents while keeping
+      transcripts, summaries, templates, and AI chat together.
+    applicability: The recording is an input to repeatable documentation rather than
+      the final artifact.
+    limitation: Recording hours, storage, retention, and meeting duration all change
+      by plan.
+    workflowRole: Conversation-to-document workflow.
+    startingCheck: Test one meeting template and confirm the resulting document
+      still matches the source recording.
+    comparisonValues:
+      workflow-fit:
+        value: Record meetings and convert them into reusable documents.
+      capture-setup:
+        value: Integrated capture for Zoom, Google Meet, and Teams.
+        source: https://www.orbitscribe.ai/pricing
+      meeting-coverage:
+        value: Online meeting capture with plan-based recording hours.
+        source: https://www.orbitscribe.ai/pricing
+      review-output:
+        value: Transcripts, summaries, documents, templates, and AI chat.
+        source: https://www.orbitscribe.ai/pricing
+      access-cost:
+        value: Free, Pro $12, Business $19 per seat monthly, plus custom Enterprise.
+        source: https://www.orbitscribe.ai/pricing
+      practical-limit:
+        value: Free allows 3 hours monthly and 45-minute meetings; Pro allows 25 hours
+          and two-hour meetings.
+        source: https://www.orbitscribe.ai/pricing
+blocks:
+  - id: choose
+    title: Choose the capture path first.
+    navLabel: Choose
+    type: QuickPicks
+    variant: grouped
+    groups:
+      - id: flexible
+        title: Mix bot, app, or browser capture
+        toolIds:
+          - krisp-c6e305a7
+          - bluedot-71761680
+          - wudpecker-ac174d3f
+      - id: workflow
+        title: Turn recordings into team workflows
+        toolIds:
+          - sembly-ai-62213360
+          - fellow-a469a970
+          - orbit-0b4d61a8
+      - id: metered
+        title: Choose by language or clear usage limits
+        toolIds:
+          - noty-ai-d02c9d6c
+          - ai-meeting-companion-90e51270
+  - id: compare
+    title: Compare what changes the recording decision.
+    navLabel: Compare
+    type: ComparisonTable
+    variant: decision
+    toolIds:
+      - krisp-c6e305a7
+      - bluedot-71761680
+      - sembly-ai-62213360
+      - noty-ai-d02c9d6c
+      - fellow-a469a970
+      - wudpecker-ac174d3f
+      - ai-meeting-companion-90e51270
+      - orbit-0b4d61a8
+    dimensions:
+      - id: workflow-fit
+        label: Workflow fit
+      - id: capture-setup
+        label: Capture setup
+      - id: meeting-coverage
+        label: Meeting coverage
+      - id: review-output
+        label: Review and output
+      - id: access-cost
+        label: Access and cost
+      - id: practical-limit
+        label: Practical limit
+    caption: Eight meeting-recording tools · official sources checked September 17, 2026
+    views:
+      - id: setup
+        label: Setup
+        dimensionIds:
+          - workflow-fit
+          - capture-setup
+          - meeting-coverage
+      - id: result
+        label: Output and limits
+        dimensionIds:
+          - review-output
+          - practical-limit
+      - id: cost
+        label: Cost
+        dimensionIds:
+          - access-cost
+  - id: details
+    title: A closer look at eight tools.
+    navLabel: Tool details
+    type: ToolDetails
+    variant: showcase
+    toolIds:
+      - krisp-c6e305a7
+      - bluedot-71761680
+      - sembly-ai-62213360
+      - noty-ai-d02c9d6c
+      - fellow-a469a970
+      - wudpecker-ac174d3f
+      - ai-meeting-companion-90e51270
+      - orbit-0b4d61a8
+    caption: Test a short permitted meeting in two candidates and compare missing
+      audio, speaker labels, transcript edits, access settings, and time to a
+      usable record.
+  - id: workflow
+    title: Build a recording workflow people can trust.
+    navLabel: Workflow
+    type: Steps
+    variant: editorial
+    items:
+      - heading: Confirm consent and scope
+        body: Tell participants what will be recorded, why it is needed, who can access
+          it, and how long it will be retained.
+      - heading: Test the capture path
+        body: Use the same devices and conferencing setup as the real meeting. Confirm
+          every speaker and audio source before relying on automation.
+      - heading: Review against the audio
+        body: Check names, decisions, dates, and action items. Keep uncertainty visible
+          instead of silently correcting unclear speech.
+      - heading: Control the handoff
+        body: Set recipients and permissions before sharing a recording, transcript,
+          summary, or connected-system update.
+  - id: questions
+    title: Questions to settle before recording.
+    navLabel: FAQ
+    type: FAQ
+    variant: flat
+    items:
+      - question: Should I choose bot or bot-free recording?
+        answer: Choose the method your meeting platform, consent policy, and devices
+          support. Test it with the real audio route, especially when
+          participants use headphones.
+      - question: Is a transcript enough to verify the meeting?
+        answer: No. Check important names, numbers, dates, decisions, and commitments
+          against the recording or a participant who was present.
+      - question: What plan limit matters most?
+        answer: Start with the longest meeting and total monthly recording time. Then
+          check storage, retention, imports, seats, and AI-credit limits.
+      - question: Can I automatically send summaries to other tools?
+        answer: Many products support integrations or webhooks, but review one sample
+          and the destination permissions before enabling routine updates.
+      - question: How should I handle sensitive meetings?
+        answer: Use your organization’s approved process. Confirm consent, access,
+          retention, deletion, and whether the provider’s plan offers the
+          controls you require.
+  - id: related
+    title: Continue with a related meeting workflow.
+    type: RelatedScenarios
+    variant: cards
+    pinnedScenarioIds: []
+    strategy: shared-category
+    limit: 3
+cover:
+  alts:
+    cover-mu5hxafs-c1dfcfa5: An empty sunlit meeting room with a conference
+      microphone and an audio recorder showing a red recording light.

@@ -1,0 +1,187 @@
+id: tabby-dff0ec7e
+website: https://tabbyml.com
+category: Development
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: self-hosted
+    groupId: features
+    key: Self-hosted deployment
+    value: Run the Tabby server on infrastructure you control rather than sending
+      every coding request to a fixed hosted service.
+    source: https://tabby.tabbyml.com/docs/welcome/
+    sourceTitle: What's Tabby
+    verifiedAt: 2026-09-17
+  - id: code-completion
+    groupId: features
+    key: Code completion
+    value: Receive streaming inline code completions through Tabby's supported
+      editor extensions.
+    source: https://tabby.tabbyml.com/docs/welcome/
+    sourceTitle: What's Tabby
+    verifiedAt: 2026-09-17
+  - id: answer-engine
+    groupId: features
+    key: Answer Engine
+    value: Ask questions about code through the Answer Engine included in Tabby's
+      licensed product tiers.
+    source: https://www.tabbyml.com/pricing
+    sourceTitle: Tabby Pricing
+    verifiedAt: 2026-09-17
+  - id: context-providers
+    groupId: features
+    key: Context providers
+    value: Add repository and development context to requests through Tabby's
+      context-provider system.
+    source: https://www.tabbyml.com/pricing
+    sourceTitle: Tabby Pricing
+    verifiedAt: 2026-09-17
+  - id: ide-extensions
+    groupId: features
+    key: Editor extensions
+    value: Connect the Tabby server to supported IDE and editor extensions for
+      completion and chat workflows.
+    source: https://tabby.tabbyml.com/docs/welcome/
+    sourceTitle: What's Tabby
+    verifiedAt: 2026-09-17
+  - id: model-choice
+    groupId: features
+    key: Model choice
+    value: Use compatible coding models in the self-hosted stack instead of being
+      locked to one bundled model.
+    source: https://tabby.tabbyml.com/docs/welcome/
+    sourceTitle: What's Tabby
+    verifiedAt: 2026-09-17
+  - id: team-limit
+    groupId: limits
+    key: Team user limit
+    value: The Team plan supports up to 50 users; larger deployments require
+      Enterprise.
+    source: https://www.tabbyml.com/pricing
+    sourceTitle: Tabby Pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise-controls
+    groupId: limits
+    key: Administrative controls
+    value: Single sign-on, authentication-domain controls, and dedicated support are
+      reserved for Enterprise.
+    source: https://www.tabbyml.com/pricing
+    sourceTitle: Tabby Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: community
+    price:
+      status: free
+    source: https://www.tabbyml.com/pricing
+    sourceTitle: Tabby Pricing
+    verifiedAt: 2026-09-17
+  - id: team
+    price:
+      status: known
+      amount: 19
+      currency: USD
+      billingPeriod: user/month
+    source: https://www.tabbyml.com/pricing
+    sourceTitle: Tabby Pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.tabbyml.com/pricing
+    sourceTitle: Tabby Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5o2dyc-4d9ccd9a
+    status: complete
+    exitCode: 0
+    url: https://tabbyml.com
+    finalUrl: https://www.tabbyml.com/
+    capturedAt: 2026-09-17T15:10:33.257Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: tabby-dff0ec7e/mu5o2dyc-4d9ccd9a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 118618
+    favicon:
+      path: tabby-dff0ec7e/mu5o2dyc-4d9ccd9a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1918
+      sourceUrl: https://cdn.prod.website-files.com/66bb2bdd604a7640628938dd/66d5c6ad1aa3c2cf56d77658_tabby_favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5o2dyc-4d9ccd9a
+    status: complete
+    exitCode: 0
+    url: https://tabbyml.com
+    finalUrl: https://www.tabbyml.com/
+    capturedAt: 2026-09-17T15:10:33.257Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: tabby-dff0ec7e/mu5o2dyc-4d9ccd9a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 118618
+    favicon:
+      path: tabby-dff0ec7e/mu5o2dyc-4d9ccd9a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1918
+      sourceUrl: https://cdn.prod.website-files.com/66bb2bdd604a7640628938dd/66d5c6ad1aa3c2cf56d77658_tabby_favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: The page provides a distinct, source-backed Tabby profile covering
+      self-hosting, code completion, repository context, editor support, model
+      choice, team plans, and identity controls.
+  independentValue: Tabby has product-specific, source-backed guidance that
+    explains its self-hosted architecture, editor and context integrations,
+    coding-model flexibility, Answer Engine, user limits, and enterprise
+    identity controls.
+  approvedAt: 2026-09-18T02:17:46.106Z
+publishedAt: 2026-09-18T02:17:49.326Z

@@ -1,0 +1,138 @@
+id: research-online-research
+sourceRecordId: p1-row-407
+category:
+  primary: Research
+  secondary: Web Research
+toolIds:
+  - elicit-a870d78b
+  - consensus-c6cb7546
+  - scispace-bf61ceb4
+  - you-com-a7ceb06b
+  - andi-05a1bc4b
+  - komo-2e1eac84
+  - exa-cc76cd5c
+  - tavily-0be64258
+workflow:
+  status: published
+  revision: 3
+cover:
+  candidates:
+    - candidateId: cover-mu5biv83-9341ee60
+      src: research-online-research/cover-mu5biv83-9341ee60.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.46
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen built-in tool
+        theme: A bright library desk centers a source notebook and web research
+          artifacts.
+        createdAt: 2026-09-17T09:16:00.000Z
+        promptVersion: scenario-cover-v2
+        humanPresence: none
+        finalPrompt: >-
+          Use case: photorealistic-natural
+
+          Asset type: AI Go Tools Scenario cover; one square multi-crop master
+          for 2:3, 4:5, 1:1, 4:3, 3:2, and 16:9 cards and an approximately 2.5:1
+          to 4.5:1 detail hero
+
+          Primary request: A believable editorial photograph of a research desk
+          centered on one compact open source notebook containing clipped,
+          source-linked findings, with a few understated paper tabs and a nearby
+          tablet showing only generic unreadable search results; the scene
+          suggests careful online research without diagramming a workflow.
+
+          Scene/backdrop: A bright university-library reading table beside a
+          softly blurred window and bookshelves, all in one coherent place and
+          time, light to medium-light background.
+
+          Human presence: none.
+
+          Subject: A deliberately small central research notebook with visible
+          but non-readable citation marks, one magnifying glass resting beside
+          it, and a tablet with a generic unbranded results surface; no product
+          interface.
+
+          Natural visual movement: Diagonal daylight, the notebook's angled
+          spine, and shallow depth lines from the table toward the shelves lead
+          through the center.
+
+          Supporting details: Two real paper tabs, one pencil, a small stack of
+          source printouts, and subtle page edges; everything plausibly coexists
+          on a research desk.
+
+          Reference images: none.
+
+          Style/medium: Photorealistic premium editorial photography, credible
+          paper, glass, wood, and screen reflections.
+
+          Composition/framing: Square master. Keep the semantic anchor
+          deliberately small inside the central 38% of canvas width and central
+          18% of canvas height, with generous continuous library environment on
+          every side. It must survive 2:3 through 16:9 cards, shifted horizontal
+          crop positions, and a very wide detail hero. Essential objects must
+          not approach any edge.
+
+          Display treatment: Maintain a clear middle-band read, a dark teal
+          notebook against a warm pale oak table, and a crisp luminance edge
+          around the notebook so the subject remains distinct under strong dark
+          neutral top/bottom and left-side gradients.
+
+          Lighting/mood: Soft directional morning daylight, clean shadows,
+          attentive and calm, light background with enough local contrast after
+          darkening.
+
+          Color palette: Warm pale oak and cream as the environment, deep teal
+          as the dominant anchor, restrained cobalt paper tabs and a small amber
+          pencil accent; saturated midtones and clear value boundaries must
+          survive the overlay.
+
+          Materials/textures: Fine paper grain, matte notebook cloth, clear
+          glass lens, natural oak, subtle anti-glare tablet glass.
+
+          Constraints: Preserve online research through real source artifacts
+          and citation-like marks; all visible screen and page text must be
+          generic and unreadable; one coherent photographic exposure; no branded
+          interface. No people, faces, bodies, hands, silhouettes, reflections
+          of people, portraits or photos of people, or people on screens. No
+          logos, headings, captions, slogans, watermarks, or product claims.
+
+          Avoid: Literal task diagrams, staged input-action-output sequences,
+          arrows, connector tracks, floating cards, invented composite objects,
+          symbolic workflow machines, fake branded interfaces, staged token
+          systems, tiny explanatory text, crowded stationery, robots, glowing
+          brains, floating AI initials, arbitrary futuristic dashboards, dark or
+          black-dominant exposure, muddy gray-brown cast, neon cyberpunk
+          lighting, excessive bloom, and disconnected decorative clutter.
+          Explicitly no people, faces, bodies, hands, silhouettes, reflections
+          of people, portraits or photos of people, or people on screens.
+        visualInspection:
+          status: passed
+          checkedAt: 2026-09-17T09:16:30.000Z
+          attempt: 1
+          notes: No people, faces, bodies, hands, silhouettes, portraits, reflections of
+            people, or people on screens are visible. The centered notebook
+            remains recognizable in portrait, square, landscape, and very-wide
+            crops; the tablet and magnifying glass are secondary and the bright
+            teal-on-oak value separation survives the dark overlays.
+      review:
+        status: approved
+        reviewedAt: 2026-09-17T09:19:37.948Z
+  selectedCandidateId: cover-mu5biv83-9341ee60
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: Best AI Tools for Online Research in 2026 is a complete task guide
+      with eight published Tool choices, original decision guidance, verified
+      references, and no remaining publication gaps.
+  independentValue: Best AI Tools for Online Research in 2026 provides an
+    independently useful, source-backed workflow with eight distinct choices,
+    task-specific comparisons, practical checks, limitations, and a reviewed
+    multi-crop cover.
+  approvedAt: 2026-09-17T13:15:27.167Z
+publishedAt: 2026-09-17T13:15:37.490Z

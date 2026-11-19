@@ -1,0 +1,78 @@
+locale: en
+name: Exa
+slug: exa
+summary: Search and retrieve web content through an API designed for semantic,
+  neural, and research-agent workflows.
+factGroups:
+  - id: features
+    label: Features
+    summary: Exa supports source-oriented online research with product-specific
+      search, review, and output controls.
+  - id: pricing
+    label: Pricing
+    summary: Exa offers the plans listed below on its official pricing material.
+  - id: limits
+    label: Limits
+    summary: Coverage, quotas, and advanced controls vary by plan and source
+      availability.
+factLabels:
+  - id: feature-1
+    label: Neural search
+  - id: feature-2
+    label: Web search API
+  - id: feature-3
+    label: Content retrieval
+  - id: feature-4
+    label: Date and domain filters
+  - id: feature-5
+    label: Research endpoint
+  - id: feature-6
+    label: Find similar
+pricingPlans:
+  - id: free
+    name: Free
+    description: For free access to Exa.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: pay-as-you-go
+    name: Pay as you go
+    description: For pay as you go access to Exa.
+    billingNote: Displayed monthly price; billing terms may vary by purchase option.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: enterprise
+    name: Enterprise
+    description: For enterprise access to Exa.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+faq:
+  - id: faq-1
+    question: How does Exa handle neural search?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does Exa handle web search api?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does Exa handle content retrieval?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does Exa handle date and domain filters?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does Exa handle research endpoint?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does Exa handle find similar?
+    factIds:
+      - feature-6

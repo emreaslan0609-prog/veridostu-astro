@@ -1,0 +1,88 @@
+locale: en
+name: Parsio
+slug: parsio
+summary: Parsio extracts structured data from emails and documents using AI,
+  OCR, and template parsers, then exports it to spreadsheets and connected
+  applications.
+factGroups:
+  - id: features
+    label: Features
+    summary: Parsio parses emails, attachments, and documents with template, AI,
+      GPT, or OCR models, then sends extracted data to files, Sheets, APIs,
+      webhooks, and automation tools.
+  - id: pricing
+    label: Pricing
+    summary: Parsio starts with 30 free monthly credits and offers annual Starter,
+      Growth, and Business credit packages, with Custom for volumes above the
+      published range.
+  - id: limits
+    label: Limits
+    summary: A parsed page uses one to three credits according to the parser type,
+      and the included credit allowance resets each month.
+factLabels:
+  - id: invoice-model
+    label: Invoice models
+  - id: imports
+    label: Email and files
+  - id: exports
+    label: Export destinations
+  - id: credits
+    label: Parser credits
+  - id: parser-engines
+    label: Four parser engines
+  - id: data-exports
+    label: Exports and integrations
+pricingPlans:
+  - id: free
+    name: Free
+    description: Small recurring document batches.
+    highlights:
+      - 30 credits/month
+      - 30-day retention
+  - id: starter
+    name: Starter
+    description: Lower-volume parsing.
+    billingNote: Displayed annual option billed $290/year; confirm the selected credit tier.
+    highlights:
+      - 100–1,000 credit options
+      - 90-day retention
+  - id: growth
+    name: Growth
+    description: Growing document volume.
+    billingNote: Billed $1,490/year.
+    highlights:
+      - 5,000 credits/month
+      - 90-day retention
+  - id: business
+    name: Business
+    description: Larger document batches.
+    billingNote: Displayed starting option billed $2,990/year.
+    highlights:
+      - Starts at 12,000 credits/month
+      - 180-day retention
+  - id: custom
+    name: Custom
+    description: Volumes above the listed range.
+    highlights:
+      - More than 100,000 credits
+faq:
+  - id: question-invoice-model
+    question: Does Parsio have invoice extraction models?
+    factIds:
+      - invoice-model
+  - id: question-imports
+    question: Can it process emailed attachments?
+    factIds:
+      - imports
+  - id: question-exports
+    question: Where can I export extracted fields?
+    factIds:
+      - exports
+  - id: question-credits
+    question: Does every parser use the same number of credits?
+    factIds:
+      - credits
+  - id: question-parser-engines
+    question: Which parser types are available?
+    factIds:
+      - parser-engines

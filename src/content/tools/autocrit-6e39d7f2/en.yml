@@ -1,0 +1,74 @@
+locale: en
+name: AutoCrit
+slug: autocrit
+summary: A fiction editing platform that compares manuscripts with genre
+  patterns and provides planning, analysis, and AI feedback.
+factGroups:
+  - id: features
+    label: Features
+    summary: AutoCrit combines genre comparisons, developmental feedback,
+      sentence-level reports, and planning tools for fiction and non-fiction
+      manuscripts.
+  - id: pricing
+    label: Pricing
+    summary: AutoCrit offers a Free Forever tier and a paid Pro membership with
+      monthly and annual billing.
+  - id: limits
+    label: Limits
+    summary: AI features and editing reports require an active connection, while
+      only non-AI editing functions can work offline after setup.
+factLabels:
+  - id: genre-analysis
+    label: Genre analysis
+  - id: story-analyzer
+    label: Story Analyzer
+  - id: line-editing
+    label: Line editing reports
+  - id: planning
+    label: Story planning
+  - id: inspiration
+    label: AI inspiration
+  - id: offline
+    label: Offline editing
+pricingPlans:
+  - id: free
+    name: Free
+    description: Try basic manuscript feedback.
+    billingNote: Free access; usage limits apply.
+    highlights:
+      - Limited editor and analysis access
+      - No payment required
+      - Includes the core writing workspace
+  - id: pro
+    name: Pro
+    description: Edit fiction with the complete toolkit.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - All Pro editing and planning features
+      - USD 30 per month
+      - Includes the core writing workspace
+faq:
+  - id: question-genre-analysis
+    question: How does genre analysis work?
+    factIds:
+      - genre-analysis
+  - id: question-story-analyzer
+    question: How does story analyzer work?
+    factIds:
+      - story-analyzer
+  - id: question-line-editing
+    question: How does line editing reports work?
+    factIds:
+      - line-editing
+  - id: question-planning
+    question: How does story planning work?
+    factIds:
+      - planning
+  - id: question-inspiration
+    question: How does ai inspiration work?
+    factIds:
+      - inspiration
+  - id: question-offline
+    question: How does offline editing work?
+    factIds:
+      - offline

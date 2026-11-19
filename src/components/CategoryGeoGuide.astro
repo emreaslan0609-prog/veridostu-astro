@@ -1,0 +1,175 @@
+---
+import { categoryCitation, categoryGuideCopy, categoryModifiedAt } from '../domain/category-geo';
+
+const { name, description, itemCount, mode } = Astro.props as {
+  name: string;
+  description: string;
+  itemCount: number;
+  mode: 'scenarios' | 'tools';
+};
+const copy = categoryGuideCopy(name, description, itemCount, mode);
+const subject = mode === 'scenarios' ? 'workflows' : 'tools';
+---
+
+<article class="category-geo-guide" aria-labelledby="category-geo-heading">
+  <header>
+    <p class="eyebrow">CATEGORY GUIDE</p>
+    <h2 id="category-geo-heading">
+      How to choose {name} AI {subject}
+    </h2>
+    <p class="category-geo-byline">
+      By{' '}
+      <a href="/about" rel="author" title="About the aigotools editorial team">
+        aigotools editorial team
+      </a>{' '}
+      · Updated <time datetime={categoryModifiedAt}>September 17, 2026</time>
+    </p>
+  </header>
+  <section>
+    <h3>
+      What can you do with {name} AI {subject}?
+    </h3>
+    <p>{copy.overview}</p>
+  </section>
+  <section>
+    <h3>How should you compare {name} AI tools?</h3>
+    <p>{copy.comparison}</p>
+    <ul>
+      <li>Define the input you already have and the output you need.</li>
+      <li>Check official product sources for current capabilities and plan terms.</li>
+      <li>Look for limits that affect volume, exports, collaboration, or repeated use.</li>
+      <li>Test a low-risk example before depending on the tool for important work.</li>
+    </ul>
+  </section>
+  <section>
+    <h3>Why does context matter when choosing an AI tool?</h3>
+    <p>{copy.context}</p>
+    <blockquote cite={categoryCitation.sourceUrl}>
+      <p>
+        <q>{categoryCitation.quote}</q>
+      </p>
+      <footer>
+        <span aria-hidden="true">— </span>
+        <cite>
+          <a
+            href={categoryCitation.sourceUrl}
+            title={`Read ${categoryCitation.sourceName}`}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {categoryCitation.sourceName}
+          </a>
+        </cite>
+      </footer>
+    </blockquote>
+  </section>
+</article>
+
+<style is:global>
+  .category-geo-guide {
+    border-top: 1px solid #252525;
+    margin-top: 64px;
+    padding-top: 48px;
+  }
+  .category-geo-guide > header {
+    max-width: 760px;
+    margin-bottom: 34px;
+  }
+  .category-geo-guide > header > .eyebrow {
+    color: #a77bfa;
+    letter-spacing: 1.5px;
+    margin: 0 0 10px;
+    font-size: var(--type-caption);
+  }
+  .category-geo-guide h2 {
+    color: var(--text-strong);
+    letter-spacing: -0.8px;
+    margin: 0;
+    font-size: var(--type-section);
+    line-height: 1.2;
+  }
+  .category-geo-byline {
+    color: var(--text-muted);
+    margin: 14px 0 0;
+    font-size: var(--type-caption);
+  }
+  .category-geo-guide a {
+    color: #c2a7f5;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .category-geo-guide > section {
+    grid-template-columns: minmax(190px, 0.34fr) minmax(0, 0.66fr);
+    gap: 44px;
+    border-top: 1px solid #252525;
+    padding: 30px 0 32px;
+    display: grid;
+  }
+  .category-geo-guide h3 {
+    color: #ededed;
+    margin: 0;
+    font-size: var(--type-subheading);
+    line-height: 1.4;
+  }
+  .category-geo-guide section > :is(p, ul, blockquote) {
+    grid-column: 2;
+  }
+  .category-geo-guide section > p {
+    color: var(--text-secondary);
+    max-width: var(--reading-measure);
+    margin: 0;
+    font-size: var(--type-body);
+    line-height: var(--leading-body);
+  }
+  .category-geo-guide ul {
+    color: var(--text-secondary);
+    margin: 16px 0 0;
+    padding-left: 20px;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  .category-geo-guide li + li {
+    margin-top: 7px;
+  }
+  .category-geo-guide li::marker {
+    color: #a77bfa;
+  }
+  .category-geo-guide blockquote {
+    background: #101010;
+    border-left: 3px solid #8d61df;
+    border-radius: 0 12px 12px 0;
+    margin: 20px 0 0;
+    padding: 18px 20px;
+  }
+  .category-geo-guide blockquote p {
+    color: #d0d0d0;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  .category-geo-guide blockquote footer {
+    border: 0;
+    color: #858585;
+    margin: 8px 0 0;
+    padding: 0;
+    font-size: 13px;
+    display: block;
+  }
+  .category-geo-guide cite {
+    font-style: normal;
+  }
+  @media (width<=740px) {
+    .category-geo-guide {
+      margin-top: 48px;
+      padding-top: 38px;
+    }
+    .category-geo-guide > section {
+      grid-template-columns: 1fr;
+      gap: 12px;
+      padding: 26px 0 28px;
+    }
+    .category-geo-guide section > :is(p, ul, blockquote) {
+      grid-column: 1;
+    }
+  }
+</style>

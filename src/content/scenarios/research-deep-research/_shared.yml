@@ -1,0 +1,48 @@
+id: research-deep-research
+sourceRecordId: p1-row-406
+category:
+  primary: Research
+  secondary: Web Research
+toolIds:
+  - gemini-notebook-07d2df44
+  - chatgpt-516c22c5
+  - claude-5502a6be
+  - gemini-cb2468ce
+  - genspark-3f2102e5
+  - felo-c449d938
+  - notion-e5eefade
+  - julius-ai-bf4164a4
+workflow:
+  status: published
+  revision: 6
+cover:
+  candidates:
+    - candidateId: cover-mu46tc8s-c60ce3c1
+      src: research-deep-research/cover-mu46tc8s-c60ce3c1.webp
+      width: 1672
+      height: 940
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Library sources with citation tabs for a research brief
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T14:20:18.923Z
+  selectedCandidateId: cover-mu46tc8s-c60ce3c1
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: Build a Deep-Research Brief with Traceable Sources remains a
+      substantive task guide; this revision adds explicit, schema-backed
+      core-phrase highlighting without changing its search intent.
+  independentValue: Build a Deep-Research Brief with Traceable Sources provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.794Z
+publishedAt: 2026-09-16T18:52:01.794Z

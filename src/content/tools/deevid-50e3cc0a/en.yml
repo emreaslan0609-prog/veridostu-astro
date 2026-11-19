@@ -1,0 +1,77 @@
+locale: en
+name: Deevid
+slug: deevid
+summary: Deevid turns images and prompts into video with hosted models, templates, consistency controls, and tiered generation credits.
+factGroups:
+  - id: features
+    label: Features
+    summary: Image-led generation, hosted models, templates, and production controls.
+  - id: pricing
+    label: Pricing
+    summary: Three paid plans differ by monthly credits and output resolution.
+  - id: limits
+    label: Limits
+    summary: Credits and maximum output resolution depend on plan.
+factLabels:
+  - id: image-to-video
+    label: Image to video
+  - id: model-access
+    label: Video models
+  - id: templates
+    label: Templates and effects
+  - id: character-consistency
+    label: Character consistency
+  - id: fast-mode
+    label: Fast mode
+  - id: commercial-use
+    label: Commercial use
+pricingPlans:
+  - id: lite
+    name: Lite
+    description: Entry plan for casual video creation.
+    billingNote: Monthly price; annual billing is $10 per month, billed yearly.
+    highlights:
+      - 200 monthly credits
+      - Up to 720p output
+      - Approximately 40 videos
+  - id: pro
+    name: Pro
+    description: Regular production with higher resolution.
+    billingNote: Monthly price; annual billing is $25 per month, billed yearly.
+    highlights:
+      - 600 monthly credits
+      - Up to 1080p output
+      - Approximately 120 videos
+  - id: premium
+    name: Premium
+    description: High-volume professional generation.
+    billingNote: Monthly price; annual billing is $119 per month, billed yearly.
+    highlights:
+      - 3,000 monthly credits
+      - Up to 1080p output
+      - Priority support
+faq:
+  - id: question-image
+    question: Can Deevid animate a still image?
+    factIds:
+      - image-to-video
+  - id: question-models
+    question: Does Deevid include more than one video model?
+    factIds:
+      - model-access
+  - id: question-templates
+    question: Does Deevid provide ready-made effects?
+    factIds:
+      - templates
+  - id: question-consistency
+    question: Can Deevid keep a character consistent?
+    factIds:
+      - character-consistency
+  - id: question-speed
+    question: Is faster generation available?
+    factIds:
+      - fast-mode
+  - id: question-commercial
+    question: Can paid output be used commercially?
+    factIds:
+      - commercial-use

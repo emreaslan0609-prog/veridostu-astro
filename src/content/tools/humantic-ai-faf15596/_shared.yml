@@ -1,0 +1,201 @@
+id: humantic-ai-faf15596
+website: https://humantic.ai
+category: Sales
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: account
+    groupId: features
+    key: Account research
+    value: Agent Miia researches company strategy, financial context, competitors,
+      and organizational structure.
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-15
+  - id: depth
+    groupId: features
+    key: Research depth
+    value: Light, Moderate, and Deep report access depends on the plan.
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-15
+  - id: handoff
+    groupId: features
+    key: Report export
+    value: Miia lists PDF export; several connected handoff features are marked
+      coming soon.
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-15
+  - id: trial
+    groupId: pricing
+    key: Trial
+    value: The official page offers a free trial without stating its duration.
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-15
+  - id: price-scope
+    groupId: pricing
+    key: Pricing scope
+    value: These plans cover Agent Miia. Several price cards show monthly rates that
+      do not reconcile with their annual totals.
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-15
+  - id: integration
+    groupId: limits
+    key: Integration availability
+    value: Miia pricing marks CRM integration, PPTX export, and Slack/Teams
+      notifications as coming soon.
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-15
+  - id: custom-reports
+    groupId: features
+    key: Custom reports
+    value: The Miia Owner plan includes custom reports.
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-16
+  - id: light-and-moderate-reports
+    groupId: features
+    key: Light and Moderate reports
+    value: Light and Moderate reports is available with the Miia Expert plan.
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: pro
+    price:
+      status: known
+      amount: 40
+      currency: USD
+      billingPeriod: month
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-15
+  - id: expert
+    price:
+      status: unknown
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-15
+  - id: owner
+    price:
+      status: unknown
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-15
+  - id: startup
+    price:
+      status: unknown
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-15
+  - id: growth
+    price:
+      status: unknown
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: unknown
+    source: https://humantic.ai/miia
+    sourceTitle: 'Agent Miia : Multi-agent Account Research AI For GTM | Humantic AI'
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: pricing-scope
+    text: Scope is Agent Miia account research. Pricing cards mix monthly rates and
+      annual totals; unresolved figures are not normalized into inferred prices.
+      Other Humantic modules are outside this plan comparison.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47611v-1b60dd74
+    status: complete
+    exitCode: 0
+    url: https://humantic.ai
+    finalUrl: https://humantic.ai/
+    capturedAt: 2026-09-16T14:29:43.523Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: humantic-ai-faf15596/mu47611v-1b60dd74/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62658
+    favicon:
+      path: humantic-ai-faf15596/mu47611v-1b60dd74/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 32
+      height: 32
+      bytes: 1463
+      sourceUrl: https://media.humantic.ai/webflow-assets-upload/hm-favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47611v-1b60dd74
+    status: complete
+    exitCode: 0
+    url: https://humantic.ai
+    finalUrl: https://humantic.ai/
+    capturedAt: 2026-09-16T14:29:43.523Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: humantic-ai-faf15596/mu47611v-1b60dd74/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62658
+    favicon:
+      path: humantic-ai-faf15596/mu47611v-1b60dd74/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 32
+      height: 32
+      bytes: 1463
+      sourceUrl: https://media.humantic.ai/webflow-assets-upload/hm-favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Humantic AI has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.657Z
+publishedAt: 2026-09-17T03:16:20.667Z

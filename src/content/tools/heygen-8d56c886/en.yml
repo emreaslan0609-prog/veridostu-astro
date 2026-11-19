@@ -1,0 +1,89 @@
+locale: en
+name: HeyGen
+slug: heygen
+summary: HeyGen creates avatar videos from scene scripts, with voice selection,
+  pronunciation controls, translation tools, and export options for individual
+  creators and teams.
+factGroups:
+  - id: features
+    label: Features
+    summary: HeyGen creates avatar videos from scripts, with selectable voices,
+      pronunciation controls, translation, scene editing, and creator or team
+      workspaces.
+  - id: pricing
+    label: Pricing
+    summary: HeyGen offers Free, Creator, Pro, Business, and Enterprise plans. Paid
+      tiers add larger credit pools, watermark removal, higher-resolution
+      exports, and team administration.
+  - id: limits
+    label: Limits
+    summary: Free accounts can make three videos a month, each up to one minute.
+      Business caps video duration at 60 minutes; Enterprise removes that
+      maximum.
+factLabels:
+  - id: scene-script
+    label: Scene scripts
+  - id: pronunciation
+    label: Pronunciation
+  - id: script-import
+    label: Script import
+  - id: free-duration
+    label: Free video length
+  - id: export-resolution
+    label: Export resolution
+pricingPlans:
+  - id: free
+    name: Free
+    description: Try short avatar videos.
+    highlights:
+      - 3 videos per month
+      - 1 minute per video
+  - id: creator
+    name: Creator
+    description: Export individual presenter videos.
+    billingNote: Monthly rate shown.
+    highlights:
+      - 600 credits
+      - 1080p export
+      - Watermark removal
+  - id: pro
+    name: Pro
+    description: Create higher-resolution videos.
+    billingNote: Monthly rate shown.
+    highlights:
+      - 1,000 credits
+      - 4K export
+      - Translation script proofreading
+  - id: business
+    name: Business
+    description: Collaborate on branded videos.
+    billingNote: Additional members cost $20 per seat per month.
+    highlights:
+      - 1,500 credits
+      - 60-minute video limit
+      - Workspace collaboration
+  - id: enterprise
+    name: Enterprise
+    description: Control multiple workspaces.
+    highlights:
+      - Central role management
+      - SCIM provisioning
+      - No maximum video duration
+faq:
+  - id: start
+    question: Can I control what each scene says?
+    factIds:
+      - scene-script
+      - pronunciation
+  - id: limits
+    question: How long can a free video be?
+    factIds:
+      - free-duration
+  - id: import
+    question: Will importing a script replace my existing scenes?
+    factIds:
+      - script-import
+  - id: resolution
+    question: Which plan adds 4K output?
+    factIds:
+      - export-resolution

@@ -1,0 +1,749 @@
+---
+import type { z } from 'zod';
+import { scenarioBlockSchema, scenarioRecommendationSchema } from '../domain/scenario';
+import Icon from './Icon.astro';
+import { toolPath } from '../domain/routes';
+
+type Block = z.infer<typeof scenarioBlockSchema>;
+type Recommendation = z.infer<typeof scenarioRecommendationSchema>;
+type Tool = {
+  id: string;
+  name: string;
+  slug: string;
+  category: string;
+  website: string;
+  icon?: string;
+  priceBadges: string[];
+  screen?: { src: string; width: number; height: number; capturedAt: string };
+};
+
+const { blocks, recommendations, tools } = Astro.props as {
+  blocks: Block[];
+  recommendations: Recommendation[];
+  tools: Tool[];
+};
+const quickPicks = blocks.find((block) => block.type === 'QuickPicks');
+const comparison = blocks.find((block) => block.type === 'ComparisonTable');
+const details = blocks.find((block) => block.type === 'ToolDetails');
+if (!quickPicks || quickPicks.type !== 'QuickPicks') throw new Error('QuickPicks content is missing');
+if (!comparison || comparison.type !== 'ComparisonTable') throw new Error('ComparisonTable content is missing');
+if (!details || details.type !== 'ToolDetails') throw new Error('ToolDetails content is missing');
+
+const toolById = new Map(tools.map((tool) => [tool.id, tool]));
+const recommendationByTool = new Map(recommendations.map((recommendation) => [recommendation.toolId, recommendation]));
+const choice = (toolId: string) => {
+  const tool = toolById.get(toolId);
+  const recommendation = recommendationByTool.get(toolId);
+  if (!tool || !recommendation) throw new Error(`Missing structured Scenario recommendation for ${toolId}`);
+  return { tool, recommendation };
+};
+const quickPickGroups = quickPicks.groups ?? [
+  {
+    id: 'recommended',
+    title: 'Choose by use case',
+    toolIds: quickPicks.items?.map((item) => item.toolId) ?? [],
+  },
+];
+const detailToolIds = details.toolIds ?? details.items?.map((item) => item.toolId) ?? [];
+const detailChoices = detailToolIds.map(choice);
+const dimensions = comparison.dimensions.map((dimension, index) => ({
+  ...dimension,
+  id: dimension.id ?? `dimension-${index}`,
+}));
+const views =
+  comparison.views?.map((view) => ({
+    ...view,
+    columns: view.dimensionIds.map((dimensionId) => dimensions.findIndex((dimension) => dimension.id === dimensionId)),
+  })) ?? [];
+---
+
+<section
+  id={quickPicks.id}
+  class="meeting-section"
+  data-structured-scenario-renderer
+  data-structured-scenario-block={quickPicks.id}
+>
+  {quickPicks.title && (
+    <div class="meeting-section-heading">
+      <h2>{quickPicks.title}</h2>
+    </div>
+  )}
+  <div class="meeting-choice-groups">
+    {quickPickGroups.map((group) => (
+      <section class="meeting-choice-group" aria-labelledby={`choice-group-${group.id}`}>
+        <h3 class="meeting-choice-group-title" id={`choice-group-${group.id}`}>
+          {group.title}
+        </h3>
+        <div class="meeting-quick-decisions">
+          {group.toolIds.map((toolId) => {
+            const { tool, recommendation } = choice(toolId);
+            return (
+              <a
+                href={toolPath(tool.category, tool.slug)}
+                title={`View ${tool.name} details`}
+                data-recommendation-tool={toolId}
+              >
+                <div class="meeting-decision-identity">
+                  {tool.icon ? (
+                    <img
+                      class="tool-favicon"
+                      src={tool.icon}
+                      width="28"
+                      height="28"
+                      alt={`${tool.name} logo`}
+                      loading="lazy"
+                      fetchpriority="low"
+                      decoding="async"
+                    />
+                  ) : (
+                    <span aria-hidden="true">{tool.name.slice(0, 1)}</span>
+                  )}
+                  <h4>{tool.name}</h4>
+                  <Icon name="arrow" />
+                </div>
+                <p>{recommendation.choiceReason}</p>
+              </a>
+            );
+          })}
+        </div>
+      </section>
+    ))}
+  </div>
+</section>
+
+<section
+  id={comparison.id}
+  class="meeting-section"
+  data-structured-scenario-renderer
+  data-structured-scenario-block={comparison.id}
+>
+  {comparison.title && (
+    <div class="meeting-section-heading">
+      <h2>{comparison.title}</h2>
+    </div>
+  )}
+  {views.length > 0 && (
+    <div class="meeting-comparison-views" role="group" aria-label="Comparison dimensions" hidden>
+      {views.map((view, index) => (
+        <button
+          type="button"
+          data-comparison-columns={view.columns.join(',')}
+          aria-pressed={index === 0 ? 'true' : 'false'}
+          aria-controls="meeting-comparison-table"
+        >
+          {view.label}
+        </button>
+      ))}
+    </div>
+  )}
+  <div class="meeting-table-frame">
+    {comparison.caption && (
+      <p id="meeting-table-caption" class="meeting-table-caption">
+        {comparison.caption}
+      </p>
+    )}
+    <div
+      class="meeting-table-scroll"
+      tabindex="0"
+      role="region"
+      aria-label={`Compare ${comparison.toolIds.length} tools`}
+    >
+      <table
+        id="meeting-comparison-table"
+        class="meeting-comparison"
+        aria-labelledby={comparison.caption ? 'meeting-table-caption' : undefined}
+      >
+        <thead>
+          <tr>
+            <th scope="col">Tool</th>
+            {dimensions.map((dimension, index) => (
+              <th scope="col" data-comparison-column={index}>
+                {dimension.label}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {comparison.toolIds.map((toolId) => {
+            const { tool, recommendation } = choice(toolId);
+            return (
+              <tr>
+                <th scope="row">
+                  <a class="meeting-table-tool" href={`#decision-${tool.slug}`} title={`Jump to ${tool.name} details`}>
+                    {tool.icon ? (
+                      <img
+                        class="tool-favicon"
+                        src={tool.icon}
+                        width="24"
+                        height="24"
+                        alt={`${tool.name} logo`}
+                        loading="lazy"
+                        fetchpriority="low"
+                        decoding="async"
+                      />
+                    ) : (
+                      <span aria-hidden="true">{tool.name.slice(0, 1)}</span>
+                    )}
+                    <span>{tool.name}</span>
+                  </a>
+                </th>
+                {dimensions.map((dimension, index) => {
+                  const cell = recommendation.comparisonValues[dimension.id];
+                  return <td data-comparison-column={index}>{cell?.value}</td>;
+                })}
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section
+  id={details.id}
+  class="meeting-section"
+  data-structured-scenario-renderer
+  data-structured-scenario-block={details.id}
+>
+  {details.title && (
+    <div class="meeting-section-heading">
+      <h2>{details.title}</h2>
+    </div>
+  )}
+  {detailChoices.map(({ tool, recommendation }) => (
+    <a
+      class="meeting-tool-detail"
+      id={`decision-${tool.slug}`}
+      href={toolPath(tool.category, tool.slug)}
+      title={`View ${tool.name} details`}
+      data-recommendation-tool={tool.id}
+      aria-label={`View ${tool.name} details`}
+    >
+      <header class="meeting-detail-header">
+        <div class="meeting-detail-brand">
+          {tool.icon && (
+            <img
+              class="tool-favicon"
+              src={tool.icon}
+              width="36"
+              height="36"
+              alt={`${tool.name} logo`}
+              loading="lazy"
+              fetchpriority="low"
+              decoding="async"
+            />
+          )}
+          <h3>{tool.name}</h3>
+          {tool.priceBadges.length > 0 && (
+            <ul class="meeting-price-badges" aria-label={`${tool.name} pricing`}>
+              {tool.priceBadges.map((price) => (
+                <li>{price}</li>
+              ))}
+            </ul>
+          )}
+        </div>
+        <div class="meeting-tool-links">
+          <span aria-hidden="true">
+            <Icon name="arrow" />
+          </span>
+        </div>
+      </header>
+      <div class="meeting-detail-copy">
+        <dl>
+          <div>
+            <dt>Choose it when</dt>
+            <dd>{recommendation.applicability}</dd>
+          </div>
+          <div>
+            <dt>Think twice when</dt>
+            <dd>{recommendation.limitation}</dd>
+          </div>
+          <div>
+            <dt>Before you start</dt>
+            <dd>{recommendation.startingCheck}</dd>
+          </div>
+        </dl>
+      </div>
+      {tool.screen ? (
+        <figure>
+          <img
+            src={tool.screen.src}
+            width={tool.screen.width}
+            height={tool.screen.height}
+            alt={`${tool.name} official homepage, captured ${tool.screen.capturedAt.slice(0, 10)}`}
+            loading="lazy"
+            fetchpriority="low"
+            decoding="async"
+          />
+          <figcaption>
+            Official homepage capture · {tool.screen.capturedAt.slice(0, 10)}. Not evidence of a completed task.
+          </figcaption>
+        </figure>
+      ) : (
+        <div class="meeting-capture-gap">
+          <p>The homepage capture was incomplete. Visit the product page to inspect it.</p>
+        </div>
+      )}
+    </a>
+  ))}
+  {details.caption && <p class="meeting-caption">{details.caption}</p>}
+</section>
+
+<style is:global>
+  .meeting-tool-detail dt {
+    font-size: 13px;
+    font-weight: 600;
+    color: #f7f8fb;
+    margin-bottom: 8px;
+  }
+
+  .meeting-tool-detail dd {
+    font-size: 15px;
+    line-height: 1.75;
+    color: #b5b5b8;
+  }
+  .meeting-quick-decisions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+  }
+  .meeting-choice-groups {
+    display: grid;
+    gap: 48px;
+  }
+  .meeting-choice-group {
+    min-width: 0;
+  }
+  .meeting-guide .meeting-choice-group-title {
+    margin: 0 0 20px;
+    font-size: 18px;
+    line-height: 1.5;
+    font-weight: 600;
+    color: #b5b5b8;
+    letter-spacing: normal;
+  }
+  .meeting-guide .meeting-decision-identity h4 {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.35;
+    font-weight: 600;
+    letter-spacing: normal;
+  }
+  @media (min-width: 1100px) {
+    .meeting-choice-group .meeting-quick-decisions {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 20px;
+    }
+  }
+  @media (min-width: 1100px) {
+    .meeting-choice-group .meeting-quick-decisions > a {
+      grid-column: span 2;
+    }
+  }
+  @media (min-width: 1100px) {
+    .meeting-choice-group .meeting-quick-decisions > a:first-child:nth-last-child(2),
+    .meeting-choice-group .meeting-quick-decisions > a:first-child:nth-last-child(2) ~ a {
+      grid-column: span 3;
+    }
+  }
+  @media (max-width: 1099px) {
+    .meeting-choice-group .meeting-quick-decisions {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+  }
+  .meeting-quick-decisions > a {
+    padding: 28px;
+    background: #19191d;
+    border-radius: 28px;
+    transition: background-color 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .meeting-quick-decisions > a:hover,
+  .meeting-quick-decisions > a:focus-visible {
+    text-decoration: none;
+    background: #222226;
+  }
+  .meeting-quick-decisions > a:hover h3,
+  .meeting-quick-decisions > a:focus-visible h3 {
+    text-decoration: none;
+  }
+  .meeting-decision-identity {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .meeting-decision-identity > span,
+  .meeting-decision-identity > img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    display: grid;
+    place-items: center;
+  }
+  .meeting-decision-identity svg {
+    margin-left: auto;
+    transform-origin: center;
+    transition:
+      transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      color 0.32s ease;
+  }
+  .meeting-quick-decisions > a:hover .meeting-decision-identity svg,
+  .meeting-quick-decisions > a:focus-visible .meeting-decision-identity svg {
+    transform: rotate(45deg);
+    color: #fff;
+  }
+  .meeting-quick-decisions strong {
+    display: block;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 12px;
+  }
+  .meeting-table-frame {
+    border: 1px solid var(--meeting-line);
+    border-radius: 24px;
+  }
+  .meeting-table-scroll {
+    overflow-x: auto;
+    border-radius: 0 0 24px 24px;
+    scrollbar-width: thin;
+    scrollbar-color: #b5b5b8 #111;
+    overscroll-behavior-x: contain;
+  }
+  .meeting-table-scroll:focus-visible {
+    outline: 2px solid #f7f8fb;
+    outline-offset: 5px;
+  }
+  .meeting-guide .meeting-comparison {
+    width: 100%;
+    min-width: 1850px;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: fixed;
+    text-align: left;
+  }
+  .meeting-guide .meeting-comparison[data-grouped] {
+    min-width: 680px;
+  }
+  .meeting-comparison [hidden] {
+    display: none;
+  }
+  .meeting-comparison-views:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .meeting-comparison-views button {
+    font: inherit;
+    font-size: 13px;
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid var(--meeting-line);
+    border-radius: 14px;
+    background: transparent;
+    color: #b5b5b8;
+    cursor: pointer;
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+  }
+  .meeting-comparison-views button:hover {
+    background: #19191d;
+    color: #f7f8fb;
+  }
+  .meeting-comparison-views button[aria-pressed='true'] {
+    background: #f7f8fb;
+    color: #111;
+    border-color: #f7f8fb;
+  }
+  .meeting-comparison-views button:focus-visible {
+    outline: 2px solid #f7f8fb;
+    outline-offset: 3px;
+  }
+  .meeting-guide .meeting-table-caption {
+    margin: 0;
+    max-width: none;
+    text-align: left;
+    padding: 20px;
+    font-size: 12px;
+    line-height: 1.65;
+    color: #b5b5b8;
+  }
+  .meeting-comparison :is(th, td) {
+    padding: 18px;
+    vertical-align: top;
+    font-size: 13px;
+    line-height: 1.65;
+    border: 0;
+    border-top: 1px solid var(--meeting-line);
+    overflow-wrap: anywhere;
+  }
+  .meeting-comparison thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    font-size: 13px;
+    font-weight: 600;
+    color: #f7f8fb;
+    background: #19191d;
+  }
+  .meeting-comparison th:first-child {
+    width: 160px;
+    position: sticky;
+    left: 0;
+    background: #111;
+    z-index: 1;
+  }
+  .meeting-comparison thead th:first-child {
+    z-index: 3;
+    background: #19191d;
+  }
+  .meeting-comparison tbody tr:hover :is(td, th) {
+    background: #19191d;
+  }
+  .meeting-comparison tbody th {
+    font-weight: 500;
+    color: #f7f8fb;
+  }
+  .meeting-table-tool {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #f7f8fb;
+  }
+  .meeting-table-tool > img,
+  .meeting-table-tool > span:first-child:not(:last-child) {
+    width: 24px;
+    height: 24px;
+    flex: 0 0 24px;
+    object-fit: contain;
+    display: grid;
+    place-items: center;
+  }
+  .meeting-table-tool > span:first-child:not(:last-child) {
+    color: #b5b5b8;
+  }
+  .meeting-comparison td {
+    color: #b5b5b8;
+  }
+  .meeting-guide .meeting-comparison small {
+    display: block;
+    white-space: normal;
+    font-size: 12px;
+    font-weight: 400;
+    color: #b5b5b8;
+    margin-top: 7px;
+  }
+  .meeting-comparison td a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    margin-top: 12px;
+    color: #f7f8fb;
+  }
+  .meeting-guide .meeting-table-help {
+    font-size: 12px;
+    margin-bottom: 14px;
+  }
+  .meeting-tool-detail {
+    position: relative;
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: 28px 48px;
+    align-items: start;
+    padding: 40px 0 56px;
+    scroll-margin-top: 100px;
+  }
+  .meeting-detail-header {
+    grid-column: 1/-1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px 24px;
+  }
+  .meeting-detail-brand {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+  }
+  .meeting-detail-brand > img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    flex-shrink: 0;
+  }
+  .meeting-guide .meeting-tool-detail h3 {
+    font-size: 24px;
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+  .meeting-price-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .meeting-price-badges li {
+    padding: 5px 9px;
+    border: 1px solid var(--meeting-line);
+    border-radius: 999px;
+    color: var(--text-secondary);
+    font-size: 12px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+    white-space: nowrap;
+  }
+  .meeting-detail-copy {
+    min-width: 0;
+  }
+  @media (min-width: 1101px) and (min-height: 650px) {
+    .meeting-detail-copy {
+      position: sticky;
+      top: 128px;
+    }
+  }
+  .meeting-detail-copy dl {
+    display: grid;
+    gap: 24px;
+    margin: 0;
+  }
+  .meeting-detail-copy dl > div {
+    margin: 0;
+  }
+  .meeting-detail-copy dd {
+    margin: 0;
+    max-width: 518.4px;
+  }
+  .meeting-detail-copy dt {
+    margin-bottom: 6px;
+  }
+  .meeting-tool-detail > figure {
+    min-width: 0;
+    margin: 0;
+  }
+  .meeting-tool-detail > figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 22px;
+  }
+  .meeting-tool-detail figcaption {
+    font-size: 12px;
+    line-height: 1.65;
+    margin-top: 12px;
+    color: #b5b5b8;
+  }
+  .meeting-capture-gap {
+    padding: 32px;
+    background: #111;
+    border-radius: 24px;
+  }
+  .meeting-capture-gap a {
+    display: inline-flex;
+    gap: 8px;
+    padding-block: 12px;
+  }
+  .meeting-tool-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+  .meeting-tool-links span {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    font-size: 13px;
+  }
+  .meeting-tool-links svg {
+    transform-origin: center;
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .meeting-tool-detail:hover .meeting-tool-links svg,
+  .meeting-tool-detail:focus-visible .meeting-tool-links svg {
+    transform: rotate(12deg);
+  }
+  .meeting-tool-detail:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 6px;
+  }
+  @media (max-width: 1100px) {
+    .meeting-tool-detail {
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-tool-detail {
+      padding: 28px 0 40px;
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-detail-header {
+      align-items: flex-start;
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-detail-header .meeting-tool-links {
+      gap: 20px;
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-detail-copy dl {
+      gap: 20px;
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-quick-decisions {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-tool-detail {
+      scroll-margin-top: 155px;
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-comparison :is(th, td) {
+      padding: 16px;
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-comparison th:first-child {
+      width: 150px;
+    }
+  }
+  .meeting-guide .meeting-quick-decisions > a:hover,
+  .meeting-guide .meeting-quick-decisions > a:focus-visible {
+    text-decoration: none;
+  }
+  .meeting-choice-layout {
+    display: grid;
+    grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1.6fr);
+    gap: 48px;
+    align-items: start;
+  }
+  @media (min-width: 1151px) and (min-height: 650px) {
+    .meeting-choice-layout > .meeting-section-heading {
+      position: sticky;
+      top: 104px;
+    }
+  }
+  @media (max-width: 1150px) {
+    .meeting-choice-layout {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  }
+</style>

@@ -1,0 +1,84 @@
+locale: en
+name: Beautiful.ai
+slug: beautiful-ai
+summary: Build an editable presentation from a prompt, outline, file, or link,
+  with a reviewable outline and Smart Slide layouts that adapt as content
+  changes.
+factGroups:
+  - id: features
+    label: Features
+    summary: Beautiful.ai uses Smart Slides and AI generation to turn ideas or
+      uploaded context into editable decks, with themes, data visualizations,
+      and viewer analytics.
+  - id: pricing
+    label: Pricing
+    summary: Beautiful.ai offers Pro for individuals, Team for 2–20 people, and
+      custom Enterprise pricing. Pro is US$12 per month on annual billing, while
+      Team is US$40 per user monthly on annual billing.
+  - id: limits
+    label: Limits
+    summary: The 14-day Pro or Team trial requires a card and bills unless canceled
+      before it ends.
+factLabels:
+  - id: starting-material
+    label: Add an outline or source material
+  - id: outline-review
+    label: Review the story first
+  - id: smart-slide-editing
+    label: Change layouts without rewriting
+  - id: export-formats
+    label: Export editable slides
+  - id: trial-billing
+    label: Cancel the trial when needed
+pricingPlans:
+  - id: pro
+    name: Pro
+    description: For one person creating and exporting presentations regularly.
+    billingNote: US$14.50 per month when billed annually. A separate month-to-month
+      option is listed at US$45.
+    highlights:
+      - Unlimited AI content generation
+      - More than 300 Smart Slide layouts
+      - Custom brand styling
+      - PowerPoint import and editable export
+  - id: teams
+    name: Teams
+    description: For collaborators who need shared assets, live editing, and
+      presentation controls.
+    billingNote: The pricing page displays US$40 per month when billed annually and
+      states that the plan includes three users.
+    highlights:
+      - Real-time collaborative editing
+      - Central slide and template libraries
+      - Version control and locked slides
+      - Viewer and slide analytics
+  - id: enterprise
+    name: Enterprise
+    description: For organizations that need managed rollout, security controls, and
+      configurable brand rules.
+    highlights:
+      - SSO and SCIM provisioning
+      - Audit and change logs
+      - Advanced permissions
+      - Dedicated onboarding and training
+faq:
+  - id: source-input
+    question: Can Beautiful.ai use my outline or source files?
+    factIds:
+      - starting-material
+  - id: outline-before-design
+    question: Can I review the outline before slides are designed?
+    factIds:
+      - outline-review
+  - id: preserve-copy
+    question: Can I change the layout without changing approved text?
+    factIds:
+      - smart-slide-editing
+  - id: editable-powerpoint
+    question: Can I export an editable PowerPoint file?
+    factIds:
+      - export-formats
+  - id: trial-charge
+    question: Does the free trial require a card?
+    factIds:
+      - trial-billing

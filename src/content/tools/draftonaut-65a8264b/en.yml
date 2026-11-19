@@ -1,0 +1,74 @@
+locale: en
+name: Draftonaut
+slug: draftonaut
+summary: Draftonaut pairs a structured fiction editor and worldbuilding system with context-aware AI drafting, search, and consistency analysis.
+factGroups:
+  - id: features
+    label: Features
+    summary: Fiction-focused planning, drafting, and revision capabilities.
+  - id: pricing
+    label: Pricing
+    summary: Base plans and the usage limits that affect a full manuscript.
+  - id: limits
+    label: Limits
+    summary: AI allowances, project caps, and export access vary by plan.
+factLabels:
+  - id: manuscripts
+    label: Manuscript workspace
+  - id: worldbuilding
+    label: Worldbuilding
+  - id: ai-menu
+    label: AI editing actions
+  - id: wizard
+    label: Manuscript wizard
+  - id: character-chat
+    label: Character chat
+  - id: exports
+    label: Manuscript export
+pricingPlans:
+  - id: free
+    name: Free
+    description: For writing and worldbuilding with limited monthly AI use.
+    highlights:
+      - Unlimited manuscripts and scenes
+      - 20 AI calls per month
+      - DOCX, PDF, EPUB, and Markdown export
+  - id: creator
+    name: Creator
+    description: For daily drafting with context-aware assistance.
+    highlights:
+      - 300 AI calls per month
+      - AI bubble menu
+      - Manuscript wizard and character chat
+  - id: pro
+    name: Pro
+    description: For professional review and larger AI workloads.
+    highlights:
+      - 2,000 AI calls per month
+      - Semantic manuscript search
+      - Character arc and consistency analysis
+faq:
+  - id: question-1
+    question: How does this tool help plan a novel?
+    factIds:
+      - manuscripts
+  - id: question-2
+    question: Can it assist with drafting prose?
+    factIds:
+      - worldbuilding
+  - id: question-3
+    question: What revision support does it provide?
+    factIds:
+      - ai-menu
+  - id: question-4
+    question: How does it handle story context?
+    factIds:
+      - wizard
+  - id: question-5
+    question: Which export options are available?
+    factIds:
+      - character-chat
+  - id: question-6
+    question: What should I check before choosing a plan?
+    factIds:
+      - exports

@@ -1,0 +1,12 @@
+---
+import { contentGraph } from '../../../domain/content-graph';
+import { scenarioPath } from '../../../domain/routes';
+export async function getStaticPaths() {
+  const graph = await contentGraph();
+  return graph.scenarios.map((entry) => ({
+    params: { slug: entry.locale.slug },
+    props: { category: entry.shared.category.primary },
+  }));
+}
+return Astro.redirect(scenarioPath(Astro.props.category, Astro.params.slug!), 301);
+---

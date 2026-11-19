@@ -1,0 +1,99 @@
+locale: en
+name: Tavily
+slug: tavily
+summary: Search, extract, and synthesize web sources through an API built for
+  AI-agent research workflows.
+factGroups:
+  - id: features
+    label: Features
+    summary: Tavily exposes web search, filtering, extraction, and answer controls
+      through an API.
+  - id: pricing
+    label: Pricing
+    summary: Tavily prices API access by monthly credit allowance, with a free entry
+      plan and enterprise option.
+  - id: limits
+    label: Limits
+    summary: Credit use varies by endpoint and search depth, so workflows should
+      budget requests before scaling.
+factLabels:
+  - id: feature-1
+    label: Search API
+  - id: feature-2
+    label: Search depth
+  - id: feature-3
+    label: Domain filters
+  - id: feature-4
+    label: Topic controls
+  - id: feature-5
+    label: Content extraction
+  - id: feature-6
+    label: Answer generation
+pricingPlans:
+  - id: researcher
+    name: Researcher
+    description: For researcher API usage.
+    highlights:
+      - Search API access
+      - Plan-specific monthly credits
+      - Content extraction and answer options
+  - id: project
+    name: Project
+    description: For project API usage.
+    highlights:
+      - Search API access
+      - Plan-specific monthly credits
+      - Content extraction and answer options
+  - id: bootstrap
+    name: Bootstrap
+    description: For bootstrap API usage.
+    highlights:
+      - Search API access
+      - Plan-specific monthly credits
+      - Content extraction and answer options
+  - id: startup
+    name: Startup
+    description: For startup API usage.
+    highlights:
+      - Search API access
+      - Plan-specific monthly credits
+      - Content extraction and answer options
+  - id: growth
+    name: Growth
+    description: For growth API usage.
+    highlights:
+      - Search API access
+      - Plan-specific monthly credits
+      - Content extraction and answer options
+  - id: enterprise
+    name: Enterprise
+    description: For enterprise API usage.
+    highlights:
+      - Search API access
+      - Plan-specific monthly credits
+      - Content extraction and answer options
+faq:
+  - id: faq-1
+    question: How does Tavily handle search api?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does Tavily handle search depth?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does Tavily handle domain filters?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does Tavily handle topic controls?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does Tavily handle content extraction?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does Tavily handle answer generation?
+    factIds:
+      - feature-6

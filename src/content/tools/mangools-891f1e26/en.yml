@@ -1,0 +1,82 @@
+locale: en
+name: Mangools
+slug: mangools
+summary: Mangools combines keyword discovery, search-result analysis, backlink
+  research, and rank tracking, with an MCP server for querying its SEO data
+  through AI assistants.
+factGroups:
+  - id: features
+    label: Features
+    summary: Mangools exposes keyword ideas, search volumes, SEO difficulty, SERP
+      comparisons, and backlink research to compatible AI assistants through its
+      MCP server.
+  - id: pricing
+    label: Pricing
+    summary: Mangools offers Basic, Premium, and Agency SEO packages, but the
+      accessible official pricing page did not expose current numeric prices or
+      quotas for these plans.
+  - id: limits
+    label: Limits
+    summary: MCP access requires account authorization; API tokens are a fallback
+      for clients without OAuth. Subscriptions renew monthly or annually until
+      cancelled.
+factLabels:
+  - id: chat-research
+    label: Keyword research from chat
+  - id: serp
+    label: Search-result analysis
+  - id: connection
+    label: Client connection
+  - id: authentication
+    label: Authentication
+  - id: renewal
+    label: Subscription renewal
+  - id: serp-analysis
+    label: SERP analysis
+  - id: backlink-research
+    label: Backlink research
+pricingPlans:
+  - id: basic
+    name: Mangools Basic
+    description: Use the SEO package for individual projects.
+    billingNote: Numeric prices were not exposed by the accessible pricing page.
+    highlights:
+      - Keyword research
+      - SERP analysis
+      - Backlink research
+  - id: premium
+    name: Mangools Premium
+    description: Use the SEO package with a marketing team.
+    billingNote: Numeric prices and quotas remain unverified.
+    highlights:
+      - Keyword research
+      - Rank tracking
+      - Site analysis
+  - id: agency
+    name: Mangools Agency
+    description: Use the SEO package for agency work.
+    billingNote: Numeric prices and quotas remain unverified.
+    highlights:
+      - Keyword research
+      - Daily rank tracking
+faq:
+  - id: chat-research
+    question: Can I research keywords from an AI chat?
+    factIds:
+      - chat-research
+  - id: serp
+    question: Can the connection inspect competing search results?
+    factIds:
+      - serp
+  - id: connection
+    question: How is the assistant connected to my account?
+    factIds:
+      - connection
+  - id: question-serp-analysis
+    question: Which plan includes serp analysis?
+    factIds:
+      - serp-analysis
+  - id: question-backlink-research
+    question: Which plan includes backlink research?
+    factIds:
+      - backlink-research

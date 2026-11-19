@@ -1,0 +1,175 @@
+id: novelium-00fdebae
+website: https://novelium.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: novel-projects
+    groupId: features
+    key: Novel projects
+    value: Organize a novel as a dedicated writing project.
+    source: https://novelium.com/
+    sourceTitle: Novelium
+    verifiedAt: 2026-09-17
+  - id: series-workspaces
+    groupId: features
+    key: Series workspaces
+    value: Connect related books inside a series workspace on Pro and higher plans.
+    source: https://novelium.com/
+    sourceTitle: Novelium
+    verifiedAt: 2026-09-17
+  - id: cross-book
+    groupId: features
+    key: Cross-book intelligence
+    value: Analyze characters, world details, and timelines across books in a series.
+    source: https://novelium.com/
+    sourceTitle: Novelium
+    verifiedAt: 2026-09-17
+  - id: analysis
+    groupId: features
+    key: Manuscript analysis
+    value: Analyze manuscript text within a monthly word allowance.
+    source: https://novelium.com/
+    sourceTitle: Novelium
+    verifiedAt: 2026-09-17
+  - id: multi-device
+    groupId: features
+    key: Multi-device writing
+    value: Work across devices on Pro and Premier plans.
+    source: https://novelium.com/
+    sourceTitle: Novelium
+    verifiedAt: 2026-09-17
+  - id: private-export
+    groupId: features
+    key: Private export
+    value: Export writing while retaining ownership; Novelium states manuscripts are
+      not used for training.
+    source: https://novelium.com/
+    sourceTitle: Novelium
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://novelium.com/
+    sourceTitle: Novelium
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 19
+      currency: USD
+      billingPeriod: month
+    source: https://novelium.com/
+    sourceTitle: Novelium
+    verifiedAt: 2026-09-17
+  - id: premier
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: month
+    source: https://novelium.com/
+    sourceTitle: Novelium
+    verifiedAt: 2026-09-17
+  - id: publishing
+    price:
+      status: known
+      amount: 147
+      currency: USD
+      billingPeriod: month
+    source: https://novelium.com/
+    sourceTitle: Novelium
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5d7mmn-477ee415
+    status: complete
+    exitCode: 0
+    url: https://novelium.com
+    finalUrl: https://novelium.com/
+    capturedAt: 2026-09-17T10:06:42.002Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: novelium-00fdebae/mu5d7mmn-477ee415/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 47710
+    favicon:
+      path: novelium-00fdebae/mu5d7mmn-477ee415/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 93
+      height: 127
+      bytes: 1192
+      sourceUrl: https://novelium.com/logo/Nib/Nib%20Fill%20Up/Full%20Color/Web/novelium-nib-fill-up-full-color-rgb.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5d7mmn-477ee415
+    status: complete
+    exitCode: 0
+    url: https://novelium.com
+    finalUrl: https://novelium.com/
+    capturedAt: 2026-09-17T10:06:42.002Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: novelium-00fdebae/mu5d7mmn-477ee415/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 47710
+    favicon:
+      path: novelium-00fdebae/mu5d7mmn-477ee415/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 93
+      height: 127
+      bytes: 1192
+      sourceUrl: https://novelium.com/logo/Nib/Nib%20Fill%20Up/Full%20Color/Web/novelium-nib-fill-up-full-color-rgb.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Novelium has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Novelium provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.368Z
+publishedAt: 2026-09-17T13:14:49.617Z

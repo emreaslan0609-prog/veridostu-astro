@@ -1,0 +1,77 @@
+locale: en
+name: Mindee
+slug: mindee
+summary: Mindee turns photos, PDFs, and handwritten documents into structured
+  JSON through an API, with document splitting, classification, and configurable
+  extraction.
+factGroups:
+  - id: features
+    label: Features
+    summary: Mindee converts photos, PDFs, and handwritten documents into structured
+      JSON through an API that can prepare, split, classify, crop, and extract
+      records.
+  - id: pricing
+    label: Pricing
+    summary: Mindee lists Starter and Pro subscriptions with annual page allowances,
+      while Enterprise uses a custom annual contract for larger volumes and
+      requirements.
+  - id: limits
+    label: Limits
+    summary: Every processed page consumes one credit, including preparation and
+      extraction work; Enterprise starts at 500,000 credits per year.
+factLabels:
+  - id: extract
+    label: Input and output
+  - id: preprocessing
+    label: Document preparation
+  - id: chaining
+    label: API chaining
+  - id: credits
+    label: Page billing
+  - id: live-chat
+    label: Live chat
+  - id: custom-requirements
+    label: Custom requirements
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: One-seat API workflows.
+    highlights:
+      - Unlimited models
+      - Confidence scores
+      - One full seat
+  - id: pro
+    name: Pro
+    description: Collaborative API processing.
+    highlights:
+      - Unlimited seats
+      - Processing localization
+      - Live chat
+  - id: enterprise
+    name: Enterprise
+    description: Large document volumes.
+    highlights:
+      - Annual contract
+      - Dedicated account manager
+      - Custom requirements
+faq:
+  - id: question-extract
+    question: Which documents can Mindee turn into JSON?
+    factIds:
+      - extract
+  - id: question-preprocessing
+    question: Can it prepare a mixed document batch?
+    factIds:
+      - preprocessing
+  - id: question-chaining
+    question: Can I combine several processing steps?
+    factIds:
+      - chaining
+  - id: question-credits
+    question: Are credits counted per page or per document?
+    factIds:
+      - credits
+  - id: question-live-chat
+    question: Which plan includes live chat?
+    factIds:
+      - live-chat

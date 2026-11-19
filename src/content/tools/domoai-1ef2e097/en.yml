@@ -1,0 +1,85 @@
+locale: en
+name: DomoAI
+slug: domoai
+summary: DomoAI supports image-led video creation with generation controls, production tools, and plan-based capacity.
+factGroups:
+  - id: features
+    label: Features
+    summary: Capabilities relevant to turning still imagery into usable moving footage.
+  - id: pricing
+    label: Pricing
+    summary: Current base plans from the official pricing source.
+  - id: limits
+    label: Limits
+    summary: Credits, processing priority, resolution, and concurrency vary by plan.
+factLabels:
+  - id: image-to-video
+    label: Image to video
+  - id: frames-to-video
+    label: Frames to video
+  - id: style-controls
+    label: Style controls
+  - id: video-upscaling
+    label: Video upscaling
+  - id: relax-mode
+    label: Relax mode
+  - id: commercial-use
+    label: Commercial use
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: Entry paid plan for lighter use.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - 600 monthly credits
+      - Image-to-video access
+      - Commercial use
+  - id: standard
+    name: Standard
+    description: Regular creator production.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - 2,200 monthly credits
+      - Relax mode
+      - Faster queue access
+  - id: pro
+    name: Pro
+    description: High-volume individual generation.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - 8,000 monthly credits
+      - Expanded Relax mode
+      - High production capacity
+  - id: team
+    name: Team
+    description: Per-seat plan for collaborative use.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Per-seat pricing
+      - Team collaboration
+      - 8,000 credits per seat
+faq:
+  - id: question-1
+    question: Can it turn an image into video?
+    factIds:
+      - image-to-video
+  - id: question-2
+    question: What creative control does it provide?
+    factIds:
+      - frames-to-video
+  - id: question-3
+    question: How can it guide movement or structure?
+    factIds:
+      - style-controls
+  - id: question-4
+    question: What production workflow does it support?
+    factIds:
+      - video-upscaling
+  - id: question-5
+    question: How do plans affect output or capacity?
+    factIds:
+      - relax-mode
+  - id: question-6
+    question: Is it suited to repeat production?
+    factIds:
+      - commercial-use

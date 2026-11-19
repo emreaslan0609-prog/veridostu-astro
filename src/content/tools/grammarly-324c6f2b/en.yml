@@ -1,0 +1,79 @@
+locale: en
+name: Grammarly
+slug: grammarly
+summary: Grammarly checks spelling, grammar, and tone, and offers generative
+  writing and sentence rewrites for individuals and teams working across their
+  existing writing tools.
+factGroups:
+  - id: features
+    label: Features
+    summary: Grammarly delivers spelling, grammar, tone, rewrite, and prompt-based
+      AI writing help across supported web and desktop apps.
+  - id: pricing
+    label: Pricing
+    summary: Grammarly offers Free, Pro at US$12 per month, and Enterprise plans. AI
+      prompt allowances rise from 100 monthly on Free to 2,000 on Pro and
+      unlimited on Enterprise.
+  - id: limits
+    label: Limits
+    summary: Free use includes 100 AI prompts each month, while Pro includes 2,000;
+      Enterprise features can be controlled by an administrator.
+factLabels:
+  - id: editing
+    label: Sentence revision
+  - id: generation
+    label: AI prompts
+  - id: platform
+    label: Writing tools
+  - id: limits
+    label: Paid seats
+  - id: spelling-and-grammar-checks
+    label: Spelling and grammar checks
+  - id: custom-roles
+    label: Custom roles
+pricingPlans:
+  - id: free
+    name: Free
+    description: Check writing and try generation.
+    highlights:
+      - Spelling and grammar checks
+      - Tone detection
+      - 100 AI prompts/month
+  - id: pro
+    name: Pro
+    description: Revise sentences and generate more text.
+    billingNote: 'Annual billing: $144/member/year. Monthly is $30/member; quarterly
+      is $60/member per three months.'
+    highlights:
+      - Full-sentence rewrites
+      - Tone adjustment
+      - 2,000 AI prompts/member/month
+  - id: enterprise
+    name: Enterprise
+    description: Manage writing assistance across an organization.
+    billingNote: Available through Superhuman Go; contact sales.
+    highlights:
+      - Unlimited AI prompts/member/month
+      - Custom roles
+      - Dedicated support
+faq:
+  - id: editing
+    question: Can I revise generated text?
+    factIds:
+      - editing
+  - id: generation
+    question: Can it generate new text?
+    factIds:
+      - generation
+  - id: platform
+    question: Where can I use it?
+    factIds:
+      - platform
+  - id: limits
+    question: How many people can join a Pro subscription?
+    factIds:
+      - limits
+  - id: question-spelling-and-grammar-checks
+    question: Which plan includes spelling and grammar checks?
+    factIds:
+      - spelling-and-grammar-checks

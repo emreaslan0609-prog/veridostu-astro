@@ -1,0 +1,94 @@
+locale: en
+name: Powerdrill AI
+slug: powerdrill-ai
+summary: Upload CSV and office files to an AI agent workspace for analysis,
+  visualizations, reports, and scheduled tasks.
+factGroups:
+  - id: features
+    label: Features
+    summary: File analysis, search, visualization, document generation, and automation.
+  - id: pricing
+    label: Pricing
+    summary: Free, Pro, Plus, Premium, and Team Pro plans.
+factLabels:
+  - id: uploads
+    label: CSV uploads
+  - id: insights
+    label: Generated insights
+  - id: search
+    label: Open-data search
+  - id: skills
+    label: Agent skills
+  - id: outputs
+    label: Office outputs
+  - id: scheduling
+    label: Scheduled tasks
+pricingPlans:
+  - id: free
+    name: Free
+    description: For everyday data exploration.
+    highlights:
+      - 1,000 daily refreshed credits
+      - CSV and Excel uploads
+      - One scheduled task
+  - id: pro
+    name: Pro
+    description: For deeper professional analysis.
+    billingNote: Regular annual price is $199; promotional first-year pricing was
+      shown at verification.
+    highlights:
+      - 5,000 monthly credits plus daily credits
+      - Custom agent skills
+      - 20 scheduled tasks
+  - id: plus
+    name: Plus
+    description: For expanded analytical usage.
+    billingNote: Regular annual price is $399; promotional first-year pricing was
+      shown at verification.
+    highlights:
+      - 11,000 monthly credits plus daily credits
+      - Deep analysis and reporting
+      - 20 scheduled tasks
+  - id: premium
+    name: Premium
+    description: For high-volume and complex analytical work.
+    billingNote: Regular annual price is $1,990; promotional first-year pricing was
+      shown at verification.
+    highlights:
+      - 60,000 monthly credits plus daily credits
+      - Higher-capacity agent tasks
+      - Advanced document generation
+  - id: team-pro
+    name: Team Pro
+    description: For collaborative data exploration with shared credits.
+    billingNote: Regular annual price is $199 per seat; promotional first-year
+      pricing was shown at verification.
+    highlights:
+      - All Pro features
+      - Team invitations
+      - Shared team credits
+faq:
+  - id: faq-upload
+    question: Which files can Powerdrill analyze?
+    factIds:
+      - uploads
+  - id: faq-insights
+    question: What outputs can it create from a CSV?
+    factIds:
+      - insights
+  - id: faq-search
+    question: Can it add open-data research?
+    factIds:
+      - search
+  - id: faq-skills
+    question: Does it support reusable skills?
+    factIds:
+      - skills
+  - id: faq-output
+    question: Can it create office documents?
+    factIds:
+      - outputs
+  - id: faq-schedule
+    question: Can analysis run on a schedule?
+    factIds:
+      - scheduling

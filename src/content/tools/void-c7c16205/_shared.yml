@@ -1,0 +1,148 @@
+id: void-c7c16205
+website: https://voideditor.com
+category: Development
+factGroups:
+  - id: features
+facts:
+  - id: autocomplete
+    groupId: features
+    key: Tab autocomplete
+    value: Offers inline autocomplete suggestions that can be applied with Tab.
+    source: https://voideditor.com
+    sourceTitle: Void
+    verifiedAt: 2026-09-17
+  - id: quick-edit
+    groupId: features
+    key: Quick Edit
+    value: Transforms selected code inline from a written instruction.
+    source: https://voideditor.com
+    sourceTitle: Void
+    verifiedAt: 2026-09-17
+  - id: chat-modes
+    groupId: features
+    key: Chat modes
+    value: Includes Agent Mode, Gather Mode, and standard chat for different levels
+      of codebase interaction.
+    source: https://voideditor.com
+    sourceTitle: Void
+    verifiedAt: 2026-09-17
+  - id: vscode-base
+    groupId: features
+    key: VS Code compatibility
+    value: Void is a VS Code fork and can transfer themes, keybindings, and settings.
+    source: https://voideditor.com
+    sourceTitle: Void
+    verifiedAt: 2026-09-17
+  - id: local-models
+    groupId: features
+    key: Local models
+    value: Connects to local and self-hosted models through providers such as
+      Ollama, vLLM, and OpenAI-compatible endpoints.
+    source: https://voideditor.com
+    sourceTitle: Void
+    verifiedAt: 2026-09-17
+  - id: hosted-models
+    groupId: features
+    key: Hosted model providers
+    value: Connects directly to hosted providers including Anthropic, OpenAI, Google
+      Gemini, and xAI without routing messages through a Void backend.
+    source: https://voideditor.com
+    sourceTitle: Void
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: open-source
+    price:
+      status: free
+    source: https://voideditor.com
+    sourceTitle: Void
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5b964b-714cbc1f
+    status: complete
+    exitCode: 0
+    url: https://voideditor.com
+    finalUrl: https://voideditor.com/
+    capturedAt: 2026-09-17T09:11:54.697Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: void-c7c16205/mu5b964b-714cbc1f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 32494
+    favicon:
+      path: void-c7c16205/mu5b964b-714cbc1f/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 1200
+      height: 1200
+      bytes: 239536
+      sourceUrl: https://voideditor.com/icon.png?fe8088bdbfb5a2cf
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5b964b-714cbc1f
+    status: complete
+    exitCode: 0
+    url: https://voideditor.com
+    finalUrl: https://voideditor.com/
+    capturedAt: 2026-09-17T09:11:54.697Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: void-c7c16205/mu5b964b-714cbc1f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 32494
+    favicon:
+      path: void-c7c16205/mu5b964b-714cbc1f/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 1200
+      height: 1200
+      bytes: 239536
+      sourceUrl: https://voideditor.com/icon.png?fe8088bdbfb5a2cf
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Void has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Void provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.466Z
+publishedAt: 2026-09-17T13:15:02.746Z

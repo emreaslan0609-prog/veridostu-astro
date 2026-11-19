@@ -1,0 +1,171 @@
+id: quadratic-dd40eeef
+website: https://www.quadratichq.com
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+facts:
+  - id: csv
+    groupId: features
+    key: CSV analysis
+    value: Open CSV data in a spreadsheet grid for interactive analysis.
+    source: https://docs.quadratichq.com
+    sourceTitle: Quadratic Documentation
+    verifiedAt: 2026-09-17
+  - id: ai
+    groupId: features
+    key: AI assistant
+    value: Use AI to analyze data, build formulas, and help create spreadsheet
+      outputs.
+    source: https://www.quadratichq.com
+    sourceTitle: Quadratic
+    verifiedAt: 2026-09-17
+  - id: python
+    groupId: features
+    key: Python cells
+    value: Run Python directly in spreadsheet cells for data analysis.
+    source: https://docs.quadratichq.com
+    sourceTitle: Quadratic Documentation
+    verifiedAt: 2026-09-17
+  - id: sql
+    groupId: features
+    key: SQL queries
+    value: Query connected data with SQL from the spreadsheet.
+    source: https://docs.quadratichq.com
+    sourceTitle: Quadratic Documentation
+    verifiedAt: 2026-09-17
+  - id: charts
+    groupId: features
+    key: Charts
+    value: Create visualizations alongside the source data and calculations.
+    source: https://www.quadratichq.com
+    sourceTitle: Quadratic
+    verifiedAt: 2026-09-17
+  - id: collaboration
+    groupId: features
+    key: Multiplayer collaboration
+    value: Work with teammates in the same spreadsheet and share analysis.
+    source: https://www.quadratichq.com
+    sourceTitle: Quadratic
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: personal
+    price:
+      status: free
+    source: https://www.quadratichq.com/pricing
+    sourceTitle: Quadratic Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 18
+      currency: USD
+      billingPeriod: user/month
+    source: https://www.quadratichq.com/pricing
+    sourceTitle: Quadratic Pricing
+    verifiedAt: 2026-09-17
+  - id: business
+    price:
+      status: known
+      amount: 36
+      currency: USD
+      billingPeriod: user/month
+    source: https://www.quadratichq.com/pricing
+    sourceTitle: Quadratic Pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.quadratichq.com/pricing
+    sourceTitle: Quadratic Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5ixk3i-b1a7a865
+    status: complete
+    exitCode: 0
+    url: https://www.quadratichq.com
+    finalUrl: https://www.quadratichq.com/
+    capturedAt: 2026-09-17T12:46:49.863Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: quadratic-dd40eeef/mu5ixk3i-b1a7a865/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 58194
+    favicon:
+      path: quadratic-dd40eeef/mu5ixk3i-b1a7a865/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 938
+      height: 938
+      bytes: 1431
+      sourceUrl: https://www.quadratichq.com/icon.svg?d46b60cb8d2e3157
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5ixk3i-b1a7a865
+    status: complete
+    exitCode: 0
+    url: https://www.quadratichq.com
+    finalUrl: https://www.quadratichq.com/
+    capturedAt: 2026-09-17T12:46:49.863Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: quadratic-dd40eeef/mu5ixk3i-b1a7a865/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 58194
+    favicon:
+      path: quadratic-dd40eeef/mu5ixk3i-b1a7a865/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 938
+      height: 938
+      bytes: 1431
+      sourceUrl: https://www.quadratichq.com/icon.svg?d46b60cb8d2e3157
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Quadratic has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Quadratic provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.406Z
+publishedAt: 2026-09-17T13:14:54.713Z

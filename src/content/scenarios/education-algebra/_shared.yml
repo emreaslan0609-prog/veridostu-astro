@@ -1,0 +1,122 @@
+id: education-algebra
+sourceRecordId: p1-row-441
+category:
+  primary: Education
+  secondary: Math
+toolIds:
+  - cymath-d0f2eb7f
+  - geogebra-282f5c7e
+  - cameramath-cf605d94
+  - mathgpt-5fe337a2
+  - mathpapa-c09a9e27
+  - quickmath-58c1e20d
+  - calculator-net-cfd222e4
+  - mathportal-950610bd
+workflow:
+  status: published
+  revision: 3
+cover:
+  candidates:
+    - candidateId: cover-mu5d02xa-d9e6c2c9
+      src: education-algebra/cover-mu5d02xa-d9e6c2c9.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.46
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen built-in tool
+        theme: A centered algebra slate shows a worked equation and graph in a bright
+          classroom.
+        createdAt: 2026-09-17T09:56:00.000Z
+        promptVersion: scenario-cover-v2
+        humanPresence: none
+        finalPrompt: >-
+          Use case: scientific-educational
+
+          Asset type: AI Go Tools Scenario cover; one square multi-crop master
+          for 2:3, 4:5, 1:1, 4:3, 3:2, 16:9 cards and an approximately 2.5:1 to
+          4.5:1 detail hero
+
+          Primary request: A photorealistic editorial photograph of one compact
+          chalkboard slate on a bright mathematics studio table, centered on a
+          concise algebra equation with a few credible transformation lines and
+          a small coordinate graph, suggesting algebra problem solving and
+          verification.
+
+          Scene/backdrop: Light, airy classroom math lab with a pale wall and
+          softly blurred shelving, one coherent place and time.
+
+          Human presence: none.
+
+          Subject: One deliberately small deep-green slate with a simple
+          unbranded algebra equation, transformation steps, and check mark near
+          the optical center.
+
+          Natural visual movement: Diagonal daylight and angled chalk lines lead
+          toward the centered equation.
+
+          Supporting details: Two pieces of chalk, a ruler, and one graph-paper
+          sheet, all real and understated.
+
+          Reference images: none.
+
+          Style/medium: Photorealistic premium editorial photography.
+
+          Composition/framing: Keep the semantic anchor inside the central 38%
+          of width and central 18% of height with generous environment on every
+          side so it survives portrait, square, landscape, shifted, and
+          very-wide crops.
+
+          Display treatment: Deep green slate, white chalk, cobalt graph line,
+          and warm pale wood retain clear luminance and hue boundaries under
+          dark overlays.
+
+          Lighting/mood: Soft high-key daylight, clean shadows, focused and
+          calm, no dark-dominant background.
+
+          Color palette: Deep green, chalk white, cobalt blue, warm pale wood,
+          tiny amber accent.
+
+          Materials/textures: Chalk dust, matte slate, graph paper, natural
+          wood.
+
+          Constraints: Mathematics must remain the defining medium; concise
+          plausible algebra notation only; no prose, logos, headings, product
+          names, or branded interface. No people, faces, bodies, hands,
+          silhouettes, reflections of people, portraits or photos of people, or
+          people on screens.
+
+          Avoid: generic office props, literal workflow diagrams, arrows,
+          floating cards, invented machines, fake interfaces, crowded equations,
+          tiny illegible text, robots, glowing brains, AI initials, dark
+          exposure, neon, watermarks. Explicitly no people, faces, bodies,
+          hands, silhouettes, reflections of people, portraits or photos of
+          people, or people on screens.
+        visualInspection:
+          status: passed
+          checkedAt: 2026-09-17T09:56:20.000Z
+          attempt: 2
+          notes: No people, faces, bodies, hands, silhouettes, portraits, reflections, or
+            people on screens are visible. The algebra slate is centered,
+            legible, and remains intact across portrait, square, landscape, and
+            very-wide crops; deep green and white chalk survive the dark
+            overlays.
+      review:
+        status: approved
+        reviewedAt: 2026-09-17T10:00:56.886Z
+  selectedCandidateId: cover-mu5d02xa-d9e6c2c9
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: Best AI Tools for Algebra is a complete task guide with eight
+      published Tool choices, original decision guidance, verified references,
+      and no remaining publication gaps.
+  independentValue: Best AI Tools for Algebra provides an independently useful,
+    source-backed workflow with eight distinct choices, task-specific
+    comparisons, practical checks, limitations, and a reviewed multi-crop cover.
+  approvedAt: 2026-09-17T13:15:27.185Z
+publishedAt: 2026-09-17T13:15:37.924Z

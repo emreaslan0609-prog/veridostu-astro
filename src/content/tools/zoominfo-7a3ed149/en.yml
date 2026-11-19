@@ -1,0 +1,45 @@
+locale: en
+name: ZoomInfo
+slug: zoominfo
+summary: ZoomInfo combines company and contact data, buying signals, account
+  context, and AI prioritization to support sales research and connected CRM
+  workflows.
+factGroups:
+  - id: features
+    label: Features
+    summary: ZoomInfo surfaces organization charts, decision makers, engagement
+      history, hiring, technology, and intent changes, then syncs enriched
+      records and lead routing to CRM workflows.
+  - id: pricing
+    label: Pricing
+    summary: The accessible ZoomInfo materials for this profile do not expose a
+      current public plan inventory or numeric price, so a provider quote is
+      required for a purchase comparison.
+  - id: limits
+    label: Limits
+    summary: The current public material reviewed for this profile does not state
+      plan allowances or product limits; confirm them with ZoomInfo before
+      committing a workflow.
+factLabels:
+  - id: account-context
+    label: Account context
+  - id: signals
+    label: Company signals
+  - id: enrichment
+    label: CRM enrichment
+  - id: ai-priorities
+    label: AI prioritization
+pricingPlans: []
+faq:
+  - id: account-context
+    question: What context is available for an account?
+    factIds:
+      - account-context
+  - id: signals
+    question: Which company changes can inform research?
+    factIds:
+      - signals
+  - id: enrichment
+    question: Can enriched records be sent to a CRM?
+    factIds:
+      - enrichment

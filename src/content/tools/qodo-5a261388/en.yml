@@ -1,0 +1,76 @@
+locale: en
+name: Qodo
+slug: qodo
+summary: AI review for pull requests and local development, with shared rules
+  and credit-based team access.
+factGroups:
+  - id: features
+    label: Features
+    summary: Qodo uses specialized agents and codebase context to review pull
+      requests for bugs, rule violations, and requirements gaps through Git and
+      IDE integrations.
+  - id: pricing
+    label: Pricing
+    summary: Qodo provides a 14-day no-card trial, then sells Pro Team credit packs
+      for teams of up to 30 users and Enterprise deployment and governance
+      options.
+  - id: limits
+    label: Limits
+    summary: Installing a repository requires administrator access. Reviews draw
+      from pooled credits by size and complexity, unused credits expire monthly,
+      and spending is limited by a customer-set cap.
+factLabels:
+  - id: review
+    label: Agentic review
+  - id: context
+    label: Codebase context
+  - id: admin
+    label: Installation access
+  - id: trial
+    label: Trial and ongoing access
+  - id: credits
+    label: Monthly review credits
+  - id: shared-rules
+    label: Shared rules
+  - id: sso-and-audit-logs
+    label: SSO and audit logs
+  - id: byok
+    label: BYOK
+pricingPlans:
+  - id: pro-team
+    name: Pro Team
+    description: Credit-based review for teams of up to 30 users.
+    billingNote: Monthly billing with no annual commitment. Larger credit packs are
+      available.
+    highlights:
+      - 2,500-credit starting pack
+      - Git and IDE integrations
+      - Shared rules
+  - id: enterprise
+    name: Enterprise
+    description: Deployment and governance for larger organizations.
+    highlights:
+      - SSO and audit logs
+      - BYOK
+      - Single-tenant or on-prem deployment
+faq:
+  - id: review
+    question: Which review workflows are included?
+    factIds:
+      - review
+  - id: context
+    question: Does review use context beyond the changed lines?
+    factIds:
+      - context
+  - id: admin
+    question: Who can install Qodo on a repository?
+    factIds:
+      - admin
+  - id: question-shared-rules
+    question: Which plan includes shared rules?
+    factIds:
+      - shared-rules
+  - id: question-sso-and-audit-logs
+    question: Which plan includes sso and audit logs?
+    factIds:
+      - sso-and-audit-logs

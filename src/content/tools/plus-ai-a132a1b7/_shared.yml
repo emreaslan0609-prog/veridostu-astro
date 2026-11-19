@@ -1,0 +1,185 @@
+id: plus-ai-a132a1b7
+website: https://plusai.com/
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: source-inputs
+    groupId: features
+    key: Source inputs
+    value: Create from a prompt; Pro and higher plans also accept PDF, DOCX, and TXT
+      uploads.
+    source: https://plusai.com/pricing
+    sourceTitle: Plus | Pricing
+    verifiedAt: 2026-09-15
+  - id: native-editing
+    groupId: features
+    key: Native editing
+    value: Generate slides in PowerPoint or Google Slides, then rewrite text and
+      change layouts with AI.
+    source: https://plusai.com/pricing
+    sourceTitle: Plus | Pricing
+    verifiedAt: 2026-09-15
+  - id: document-conversion
+    groupId: features
+    key: Document conversion
+    value: Turn an existing document into a presentation that remains editable in
+      Google Slides or PowerPoint.
+    source: https://plusai.com/features/document-to-presentation-ai
+    sourceTitle: Document to presentation AI | Plus AI
+    verifiedAt: 2026-09-15
+  - id: trial-billing
+    groupId: limits
+    key: Trial billing
+    value: The seven-day trial requires a card, includes 1,000 AI credits, and bills
+      automatically when it ends.
+    source: https://plusai.com/pricing
+    sourceTitle: Plus | Pricing
+    verifiedAt: 2026-09-15
+  - id: slide-control
+    groupId: features
+    key: Slide-by-slide control
+    value: Specify each slide title, content, and optional layout before generating.
+    source: https://guide.plusai.com/ai-for-presentations/generate-a-presentation/slide-by-slide.md
+    sourceTitle: Slide by slide | Plus AI Guide
+    verifiedAt: 2026-09-15
+  - id: source-visuals
+    groupId: limits
+    key: Source visuals
+    value: Document uploads do not extract images, charts, or diagrams. Insert these
+      into the slides separately.
+    source: https://guide.plusai.com/ai-for-presentations/generate-a-presentation/upload-a-file.md
+    sourceTitle: Upload a file | Plus AI Guide
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: basic
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month per user
+    source: https://plusai.com/pricing
+    sourceTitle: Plus | Pricing
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month per user
+    source: https://plusai.com/pricing
+    sourceTitle: Plus | Pricing
+    verifiedAt: 2026-09-15
+  - id: team
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month per user
+    source: https://plusai.com/pricing
+    sourceTitle: Plus | Pricing
+    verifiedAt: 2026-09-15
+  - id: max
+    price:
+      status: known
+      amount: 200
+      currency: USD
+      billingPeriod: month per user
+    source: https://plusai.com/pricing
+    sourceTitle: Plus | Pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: unknown
+    source: https://plusai.com/pricing
+    sourceTitle: Plus | Pricing
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu47p410-aab62d06
+    status: complete
+    exitCode: 0
+    url: https://plusai.com/
+    finalUrl: https://plusai.com/
+    capturedAt: 2026-09-16T14:44:33.832Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: plus-ai-a132a1b7/mu47p410-aab62d06/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 125570
+    favicon:
+      path: plus-ai-a132a1b7/mu47p410-aab62d06/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 256
+      height: 256
+      bytes: 5236
+      sourceUrl: https://plusai.com/images/logos/plus-webclip.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47p410-aab62d06
+    status: complete
+    exitCode: 0
+    url: https://plusai.com/
+    finalUrl: https://plusai.com/
+    capturedAt: 2026-09-16T14:44:33.832Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: plus-ai-a132a1b7/mu47p410-aab62d06/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 125570
+    favicon:
+      path: plus-ai-a132a1b7/mu47p410-aab62d06/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 256
+      height: 256
+      bytes: 5236
+      sourceUrl: https://plusai.com/images/logos/plus-webclip.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Plus AI has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.800Z
+publishedAt: 2026-09-17T03:16:36.854Z

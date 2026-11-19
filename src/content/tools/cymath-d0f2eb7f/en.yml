@@ -1,0 +1,70 @@
+locale: en
+name: Cymath
+slug: cymath
+summary: Solve and study algebra problems with Cymath using supported symbolic,
+  typed, or camera-based input.
+factGroups:
+  - id: features
+    label: Features
+    summary: Cymath supports algebra problem entry, worked steps, and review across
+      its documented surfaces.
+  - id: pricing
+    label: Pricing
+    summary: Cymath provides the access options listed below.
+  - id: limits
+    label: Limits
+    summary: Input coverage, detailed steps, and usage allowances depend on the
+      problem and plan.
+factLabels:
+  - id: feature-1
+    label: Typed expressions
+  - id: feature-2
+    label: Equation solving
+  - id: feature-3
+    label: Step explanations
+  - id: feature-4
+    label: Factoring
+  - id: feature-5
+    label: Graphing support
+  - id: feature-6
+    label: Mobile access
+pricingPlans:
+  - id: free
+    name: Free
+    description: For free algebra practice with Cymath.
+    highlights:
+      - Algebra problem support
+      - Step-oriented learning workflow
+      - Plan-specific access and limits
+  - id: plus
+    name: Plus
+    description: For plus algebra practice with Cymath.
+    highlights:
+      - Algebra problem support
+      - Step-oriented learning workflow
+      - Plan-specific access and limits
+faq:
+  - id: faq-1
+    question: How does Cymath handle typed expressions?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does Cymath handle equation solving?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does Cymath handle step explanations?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does Cymath handle factoring?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does Cymath handle graphing support?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does Cymath handle mobile access?
+    factIds:
+      - feature-6

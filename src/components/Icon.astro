@@ -1,0 +1,46 @@
+---
+const names = new Set([
+  'arrow',
+  'right',
+  'chevron',
+  'grid',
+  'pen',
+  'search',
+  'spark',
+  'check',
+  'partners',
+  'handshake',
+  'book',
+  'menu',
+  'close',
+  'circle',
+  'compare',
+  'palette',
+  'video',
+  'megaphone',
+  'target',
+  'clock',
+  'code',
+  'chart',
+  'education',
+  'briefcase',
+  'compass',
+]);
+const { name = 'spark', class: className = '' } = Astro.props;
+const iconName = names.has(name) ? name : 'spark';
+---
+
+<svg
+  class={`icon ${className}`}
+  width="20"
+  height="20"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.65"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  aria-hidden="true"
+>
+  <use href={`/icons.svg#${iconName}`}></use>
+</svg>

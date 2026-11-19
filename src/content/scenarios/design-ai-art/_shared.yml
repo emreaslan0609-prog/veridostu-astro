@@ -1,0 +1,130 @@
+id: design-ai-art
+sourceRecordId: p1-row-68
+category:
+  primary: Design
+  secondary: Image Generation
+toolIds:
+  - artbreeder-cc9597ce
+  - getimg-ai-f78252a7
+  - craiyon-fc3bdd0b
+  - openart-b325c7d9
+  - krea-059e772d
+  - imagineart-9e7e680f
+  - dzine-cc95a9f4
+  - piclumen-78368ba1
+workflow:
+  status: published
+  revision: 3
+cover:
+  candidates:
+    - candidateId: cover-mu5bgzw7-37232f63
+      src: design-ai-art/cover-mu5bgzw7-37232f63.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.51
+        y: 0.49
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A compact mixed-media artwork anchors a sunlit studio table prepared for
+          visual exploration.
+        createdAt: 2026-09-17T09:17:18.000Z
+        promptVersion: scenario-cover-v2
+        humanPresence: none
+        finalPrompt: >-
+          Use case: stylized-concept
+
+          Asset type: AI Go Tools Scenario cover; one square multi-crop master
+          for 2:3, 4:5, 1:1, 4:3, 3:2, and 16:9 cards and an approximately 2.5:1
+          to 4.5:1 detail hero
+
+          Primary request: A luminous artist's worktable where one compact
+          abstract mixed-media sculpture made of painted paper, translucent
+          acrylic, and ceramic sits beside a small set of varied color and
+          texture studies, suggesting AI-assisted visual exploration without
+          depicting a workflow diagram.
+
+          Scene/backdrop: A believable daylight art studio with a pale warm
+          plaster wall and a broad light-wood table; airy environmental space on
+          every side.
+
+          Human presence: none; the scene must contain no people, faces, bodies,
+          hands, silhouettes, reflections of people, portraits or photos of
+          people, or people on screens.
+
+          Subject: One small, distinctive abstract artwork near the optical
+          center, with two or three understated material studies nearby; no
+          screen and no interface.
+
+          Natural visual movement: Diagonal morning light, overlapping material
+          edges, and shallow depth guide the eye toward the central artwork.
+
+          Supporting details: A restrained fan of blank color swatches, one
+          clean cutting mat without markings, and a few pigment samples that
+          plausibly coexist in the studio.
+
+          Reference images: none
+
+          Style/medium: High-end editorial still-life photography with credible
+          materials and coherent perspective.
+
+          Composition/framing: Square master; keep the complete semantic anchor
+          deliberately small inside the central 38% of canvas width and central
+          18% of canvas height, with generous meaningful studio environment on
+          every side so it survives portrait, square, landscape, shifted
+          horizontal, and very wide hero crops.
+
+          Display treatment: Keep the strongest visual read in the middle band;
+          use firm silhouettes, a saturated teal color mass, a coral accent, and
+          a clear light-dark boundary that remain legible beneath dark neutral
+          top/bottom and left-side gradients.
+
+          Lighting/mood: Luminous soft daylight, fresh and curious, medium-light
+          background, clean shadows, no dark-dominant exposure.
+
+          Color palette: Warm ivory and pale wood backdrop, saturated teal
+          primary artwork, coral and saffron accents, enough value separation to
+          survive overlay darkening.
+
+          Materials/textures: Matte ceramic, translucent acrylic, deckled
+          painted paper, wood grain, dry pigment.
+
+          Constraints: One coherent real studio still life; no text, captions,
+          logos, watermarks, branded interfaces, diagrams, arrows, or product
+          claims; the central artwork must remain fully visible in the
+          conservative crop-survival band; no people, faces, bodies, hands,
+          silhouettes, reflections of people, portraits or photos of people, or
+          people on screens.
+
+          Avoid: Literal input-action-output diagrams, before-and-after layouts,
+          rows of equal subjects, floating cards, arrows, symbolic machines,
+          token systems, invented dashboards, screens, readable writing, dark
+          backgrounds, neon cyberpunk lighting, excessive glow, clutter, and any
+          people, faces, bodies, hands, silhouettes, reflections of people,
+          portraits or photos of people, or people on screens.
+        visualInspection:
+          status: passed
+          checkedAt: 2026-09-17T09:17:18.000Z
+          attempt: 1
+          notes: No people, faces, bodies, hands, silhouettes, reflections, portraits, or
+            people on screens are visible. The compact sculpture remains
+            centered and legible in portrait, square, landscape, and very wide
+            crops; the surrounding studio provides safe crop space.
+      review:
+        status: approved
+        reviewedAt: 2026-09-17T09:18:04.708Z
+  selectedCandidateId: cover-mu5bgzw7-37232f63
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: Best AI Tools for AI Art in 2026 is a complete task guide with eight
+      published Tool choices, original decision guidance, verified references,
+      and no remaining publication gaps.
+  independentValue: Best AI Tools for AI Art in 2026 provides an independently
+    useful, source-backed workflow with eight distinct choices, task-specific
+    comparisons, practical checks, limitations, and a reviewed multi-crop cover.
+  approvedAt: 2026-09-17T13:15:27.017Z
+publishedAt: 2026-09-17T13:15:34.488Z

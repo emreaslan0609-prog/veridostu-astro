@@ -1,0 +1,181 @@
+id: clay-259e54c4
+website: https://www.clay.com
+category: Sales
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: custom-research
+    groupId: features
+    key: Custom company research
+    value: Describe a company research question to Claygent and return structured
+      data such as company attributes and organizational changes.
+    source: https://www.clay.com/claygent
+    sourceTitle: Claygent — AI Agents for GTM | Clay.com
+    verifiedAt: 2026-09-15
+  - id: prompt-iteration
+    groupId: features
+    key: Prompt iteration
+    value: Revise research prompts in Claygent Builder and apply changes wherever
+      the agent runs.
+    source: https://www.clay.com/claygent
+    sourceTitle: Claygent — AI Agents for GTM | Clay.com
+    verifiedAt: 2026-09-15
+  - id: account-context
+    groupId: features
+    key: Account context
+    value: Account Research Agents in Audiences can combine CRM, warehouse, call,
+      and signal data.
+    source: https://www.clay.com/claygent
+    sourceTitle: Claygent — AI Agents for GTM | Clay.com
+    verifiedAt: 2026-09-15
+  - id: usage
+    groupId: limits
+    key: Usage accounting
+    value: Data Credits pay for purchased data; Actions measure platform work such
+      as enrichment, model calls, and exports.
+    source: https://www.clay.com/pricing
+    sourceTitle: Compare plans, features & costs | Clay.com
+    verifiedAt: 2026-09-15
+  - id: crm
+    groupId: limits
+    key: CRM access
+    value: CRM auto-sync and enrichment are listed on Growth and Enterprise.
+    source: https://www.clay.com/pricing
+    sourceTitle: Compare plans, features & costs | Clay.com
+    verifiedAt: 2026-09-15
+  - id: http-api-integrations
+    groupId: features
+    key: HTTP API integrations
+    value: The Growth plan includes http api integrations.
+    source: https://www.clay.com/pricing
+    sourceTitle: Compare plans, features & costs | Clay.com
+    verifiedAt: 2026-09-16
+  - id: webhook-automation
+    groupId: features
+    key: Webhook automation
+    value: Webhook automation is available with the Growth plan.
+    source: https://www.clay.com/pricing
+    sourceTitle: Compare plans, features & costs | Clay.com
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.clay.com/pricing
+    sourceTitle: Compare plans, features & costs | Clay.com
+    verifiedAt: 2026-09-15
+  - id: launch
+    price:
+      status: unknown
+    source: https://www.clay.com/pricing
+    sourceTitle: Compare plans, features & costs | Clay.com
+    verifiedAt: 2026-09-15
+  - id: growth
+    price:
+      status: unknown
+    source: https://www.clay.com/pricing
+    sourceTitle: Compare plans, features & costs | Clay.com
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.clay.com/pricing
+    sourceTitle: Compare plans, features & costs | Clay.com
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: research-gap-1
+    text: Pricing cards and FAQ exposed inconsistent amounts and credit
+      configurations. Paid numeric prices remain unknown until the billing
+      selection and included data package can be reconciled.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47a52q-8a4c5a8c
+    status: complete
+    exitCode: 0
+    url: https://www.clay.com
+    finalUrl: https://www.clay.com/
+    capturedAt: 2026-09-16T14:32:55.361Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: clay-259e54c4/mu47a52q-8a4c5a8c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 256294
+    favicon:
+      path: clay-259e54c4/mu47a52q-8a4c5a8c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 267230
+      sourceUrl: https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6a3a92ab2ebcb50096cbd51a_dot-com_favicon_2026_512.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47a52q-8a4c5a8c
+    status: complete
+    exitCode: 0
+    url: https://www.clay.com
+    finalUrl: https://www.clay.com/
+    capturedAt: 2026-09-16T14:32:55.361Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: clay-259e54c4/mu47a52q-8a4c5a8c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 256294
+    favicon:
+      path: clay-259e54c4/mu47a52q-8a4c5a8c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 267230
+      sourceUrl: https://cdn.prod.website-files.com/61477f2c24a826836f969afe/6a3a92ab2ebcb50096cbd51a_dot-com_favicon_2026_512.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Clay has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.539Z
+publishedAt: 2026-09-17T03:16:07.224Z

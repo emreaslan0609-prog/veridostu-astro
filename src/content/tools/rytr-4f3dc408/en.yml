@@ -1,0 +1,79 @@
+locale: en
+name: Rytr
+slug: rytr
+summary: Rytr generates and edits text through writing use cases, tone controls,
+  and a browser extension, with plans for individual writers and multiple brand
+  voices.
+factGroups:
+  - id: features
+    label: Features
+    summary: Rytr creates outlines and drafts, then lets users expand, shorten,
+      reword, continue, or change the tone of text.
+  - id: pricing
+    label: Pricing
+    summary: Rytr has Free, Unlimited at US$7.50 monthly, and Premium at US$24.16
+      monthly on annual billing. Paid tiers remove the free character cap.
+  - id: limits
+    label: Limits
+    summary: Free generation is capped at 10,000 characters monthly and has no
+      custom tone match; language, tone-match, and plagiarism allowances depend
+      on plan.
+factLabels:
+  - id: drafting
+    label: Blog outlines
+  - id: editing
+    label: Text editing
+  - id: voice
+    label: Tone matching
+  - id: limits
+    label: Generation allowance
+  - id: no-custom-tone-match
+    label: No custom tone match
+  - id: multiple-tone-matches
+    label: Multiple tone matches
+pricingPlans:
+  - id: free
+    name: Free
+    description: Try short writing tasks.
+    billingNote: No credit card required.
+    highlights:
+      - 10,000 characters/month
+      - 1 language
+      - No custom tone match
+  - id: unlimited
+    name: Unlimited
+    description: Write regularly in one language.
+    billingNote: Yearly billing option shown; 12-month commitment.
+    highlights:
+      - Unlimited generation
+      - 1 tone match
+      - 50 plagiarism checks/month
+  - id: premium
+    name: Premium
+    description: Write for several voices or languages.
+    billingNote: Yearly billing option shown; 12-month commitment.
+    highlights:
+      - Multiple tone matches
+      - 35+ languages
+      - 100 plagiarism checks/month
+faq:
+  - id: drafting
+    question: How can I start a draft?
+    factIds:
+      - drafting
+  - id: editing
+    question: Can I revise generated text?
+    factIds:
+      - editing
+  - id: voice
+    question: Can I use a consistent writing voice?
+    factIds:
+      - voice
+  - id: limits
+    question: How much text can I generate on Free?
+    factIds:
+      - limits
+  - id: question-no-custom-tone-match
+    question: Which plan includes no custom tone match?
+    factIds:
+      - no-custom-tone-match

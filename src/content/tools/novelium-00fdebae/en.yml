@@ -1,0 +1,81 @@
+locale: en
+name: Novelium
+slug: novelium
+summary: Novelium supports novel and series drafting with cross-book character, world, timeline, and manuscript analysis.
+factGroups:
+  - id: features
+    label: Features
+    summary: Novel and series workspaces connect drafts with story-wide analysis.
+  - id: pricing
+    label: Pricing
+    summary: Four tiers increase project scope and monthly analysis capacity.
+  - id: limits
+    label: Limits
+    summary: Project, device, and analysis-word allowances depend on plan.
+factLabels:
+  - id: novel-projects
+    label: Novel projects
+  - id: series-workspaces
+    label: Series workspaces
+  - id: cross-book
+    label: Cross-book intelligence
+  - id: analysis
+    label: Manuscript analysis
+  - id: multi-device
+    label: Multi-device writing
+  - id: private-export
+    label: Private export
+pricingPlans:
+  - id: free
+    name: Free
+    description: For exploring one writing project on one device at a time.
+    highlights:
+      - One writing project
+      - One device at a time
+      - 10,000 analysis words per month
+  - id: pro
+    name: Pro
+    description: For full-length novels and connected series work.
+    highlights:
+      - Unlimited projects
+      - Series workspaces
+      - 2,000,000 analysis words per month
+  - id: premier
+    name: Premier
+    description: For prolific authors working across long series.
+    highlights:
+      - Everything in Pro
+      - Priority support
+      - 20,000,000 analysis words per month
+  - id: publishing
+    name: Publishing
+    description: In-app tier for publishing-scale analysis volume.
+    highlights:
+      - Unlimited analysis words
+      - Publishing-scale capacity
+      - Available in app
+faq:
+  - id: question-projects
+    question: Can I start a novel for free?
+    factIds:
+      - novel-projects
+  - id: question-series
+    question: Can Novelium connect books in a series?
+    factIds:
+      - series-workspaces
+  - id: question-continuity
+    question: What can Novelium track across books?
+    factIds:
+      - cross-book
+  - id: question-analysis
+    question: Does manuscript analysis have a usage limit?
+    factIds:
+      - analysis
+  - id: question-devices
+    question: Can I write across multiple devices?
+    factIds:
+      - multi-device
+  - id: question-ownership
+    question: Can I export my writing privately?
+    factIds:
+      - private-export

@@ -1,0 +1,197 @@
+id: gemini-notebook-07d2df44
+website: https://notebook.google/
+category: Research
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: identity
+    groupId: features
+    key: Product identity
+    value: NotebookLM is now Gemini Notebook, a research assistant that answers
+      questions using notebook sources.
+    source: https://workspace.google.com/intl/en/products/gemini-notebook/
+    sourceTitle: Gemini Notebook (formerly NotebookLM) | Google Workspace
+    verifiedAt: 2026-09-15
+  - id: discovery
+    groupId: features
+    key: Discover web sources
+    value: Fast Research finds web or Drive sources for review and import. Deep
+      Research produces a report and a selectable source list.
+    source: https://support.google.com/gemininotebook/answer/16215270?hl=en
+    sourceTitle: Add or discover new sources for your notebook
+    verifiedAt: 2026-09-15
+  - id: input
+    groupId: features
+    key: Source formats
+    value: Add web URLs, PDF and Office files, Google documents, text, audio, and
+      supported public YouTube videos.
+    source: https://support.google.com/gemininotebook/answer/16215270?hl=en
+    sourceTitle: Add or discover new sources for your notebook
+    verifiedAt: 2026-09-15
+  - id: citations
+    groupId: features
+    key: Source-based answers
+    value: Answers use the notebook sources and include citations to help readers
+      verify findings.
+    source: https://workspace.google.com/intl/en/products/gemini-notebook/
+    sourceTitle: Gemini Notebook (formerly NotebookLM) | Google Workspace
+    verifiedAt: 2026-09-15
+  - id: web-limits
+    groupId: limits
+    key: Website import limits
+    value: HTML imports contain page text, excluding embedded media and nested
+      pages. Paywalled pages are unsupported.
+    source: https://support.google.com/gemininotebook/answer/16215270?hl=en
+    sourceTitle: Add or discover new sources for your notebook
+    verifiedAt: 2026-09-15
+  - id: research-limits
+    groupId: limits
+    key: Research access limits
+    value: Deep Research requires users to be over 18. Source quotas apply and can
+      cause partial imports.
+    source: https://support.google.com/gemininotebook/answer/16215270?hl=en
+    sourceTitle: Add or discover new sources for your notebook
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: standard
+    price:
+      status: free
+    source: https://support.google.com/gemininotebook/answer/16213268?hl=en
+    sourceTitle: Upgrade Gemini Notebook
+    verifiedAt: 2026-09-15
+  - id: plus
+    price:
+      status: known
+      amount: 4.99
+      currency: USD
+      billingPeriod: month
+    source: https://gemini.google/us/subscriptions/
+    sourceTitle: Google AI Plans
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 19.99
+      currency: USD
+      billingPeriod: month
+    source: https://gemini.google/us/subscriptions/
+    sourceTitle: Google AI Plans
+    verifiedAt: 2026-09-15
+  - id: ultra
+    price:
+      status: known
+      amount: 99.99
+      currency: USD
+      billingPeriod: month
+    source: https://gemini.google/us/subscriptions/
+    sourceTitle: Google AI Plans
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: unknown
+    source: https://support.google.com/gemininotebook/answer/16213268?hl=en
+    sourceTitle: Upgrade Gemini Notebook
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: pricing-verification
+    text: Personal Google AI plans bundle notebook access; regional checkout prices
+      can differ. Workspace and Education entitlements vary by license. Google
+      Cloud enterprise pricing is not verified here. The upgrade guide
+      distinguishes two Ultra storage tiers; check the account quota before
+      purchasing.
+    author: Codex
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu47cgjy-3148126c
+    status: complete
+    exitCode: 0
+    url: https://notebook.google/
+    finalUrl: https://notebook.google/
+    capturedAt: 2026-09-16T14:34:43.538Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 10000
+        locale: en-US
+    screenshot:
+      path: gemini-notebook-07d2df44/mu47cgjy-3148126c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 37660
+    favicon:
+      path: gemini-notebook-07d2df44/mu47cgjy-3148126c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 4513
+      sourceUrl: https://notebook.google/_/static/branding/v6/light_mode/favicon/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47cgjy-3148126c
+    status: complete
+    exitCode: 0
+    url: https://notebook.google/
+    finalUrl: https://notebook.google/
+    capturedAt: 2026-09-16T14:34:43.538Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 10000
+        locale: en-US
+    screenshot:
+      path: gemini-notebook-07d2df44/mu47cgjy-3148126c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 37660
+    favicon:
+      path: gemini-notebook-07d2df44/mu47cgjy-3148126c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 4513
+      sourceUrl: https://notebook.google/_/static/branding/v6/light_mode/favicon/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Gemini Notebook has product-specific, source-backed summaries
+    for its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.624Z
+publishedAt: 2026-09-17T03:16:16.678Z

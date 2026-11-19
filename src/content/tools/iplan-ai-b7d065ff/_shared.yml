@@ -1,0 +1,161 @@
+id: iplan-ai-b7d065ff
+website: https://iplan.ai
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: brief
+    groupId: features
+    key: Trip preferences
+    value: Provide the trip purpose, interests, companions, duration, and budget.
+    source: https://iplan.ai/
+    sourceTitle: iplan.ai - Your smart travel planner
+    verifiedAt: 2026-09-15
+  - id: editing
+    groupId: features
+    key: Editable schedule
+    value: Move, change, or remove itinerary items and share the plan privately or
+      publicly.
+    source: https://iplan.ai/
+    sourceTitle: iplan.ai - Your smart travel planner
+    verifiedAt: 2026-09-15
+  - id: navigation
+    groupId: features
+    key: Maps and offline plans
+    value: View plans on a map, open directions in supported map apps, and access
+      plans offline.
+    source: https://apps.apple.com/us/app/iplan-ai-ai-travel-planner/id1611716564
+    sourceTitle: iplan.ai - AI Travel Planner App - App Store
+    verifiedAt: 2026-09-15
+  - id: purchases
+    groupId: limits
+    key: In-app purchases
+    value: The US listing includes Pro Membership and AI Powered Itinerary Builder
+      purchases without a clear billing period.
+    source: https://apps.apple.com/us/app/iplan-ai-ai-travel-planner/id1611716564
+    sourceTitle: iplan.ai - AI Travel Planner App - App Store
+    verifiedAt: 2026-09-15
+  - id: plan-sharing
+    groupId: features
+    key: Plan sharing
+    value: Share an itinerary privately or publicly after editing the schedule.
+    source: https://iplan.ai/
+    sourceTitle: iplan.ai - Your smart travel planner
+    verifiedAt: 2026-09-16
+  - id: offline-navigation
+    groupId: features
+    key: Offline navigation
+    value: Keep plans available offline and open directions in supported map apps.
+    source: https://apps.apple.com/us/app/iplan-ai-ai-travel-planner/id1611716564
+    sourceTitle: iplan.ai - AI Travel Planner App - App Store
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: pro-membership
+    price:
+      status: unknown
+    source: https://apps.apple.com/us/app/iplan-ai-ai-travel-planner/id1611716564
+    sourceTitle: iplan.ai - AI Travel Planner App - App Store
+    verifiedAt: 2026-09-15
+  - id: ai-powered-itinerary-builder
+    price:
+      status: unknown
+    source: https://apps.apple.com/us/app/iplan-ai-ai-travel-planner/id1611716564
+    sourceTitle: iplan.ai - AI Travel Planner App - App Store
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap-1
+    text: The storefront lists multiple Pro amounts and no billing period, so no
+      recurring price is inferred. A free app download does not establish free
+      AI itinerary generation.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu478y4q-97297777
+    status: complete
+    exitCode: 0
+    url: https://iplan.ai
+    finalUrl: https://iplan.ai/
+    capturedAt: 2026-09-16T14:31:59.703Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: iplan-ai-b7d065ff/mu478y4q-97297777/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 67882
+    favicon:
+      path: iplan-ai-b7d065ff/mu478y4q-97297777/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 11356
+      sourceUrl: https://iplan.ai/wp-content/uploads/2022/01/cropped-favicon-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu478y4q-97297777
+    status: complete
+    exitCode: 0
+    url: https://iplan.ai
+    finalUrl: https://iplan.ai/
+    capturedAt: 2026-09-16T14:31:59.703Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: iplan-ai-b7d065ff/mu478y4q-97297777/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 67882
+    favicon:
+      path: iplan-ai-b7d065ff/mu478y4q-97297777/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 11356
+      sourceUrl: https://iplan.ai/wp-content/uploads/2022/01/cropped-favicon-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: iplan.ai has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.669Z
+publishedAt: 2026-09-17T03:16:21.993Z

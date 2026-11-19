@@ -1,0 +1,89 @@
+locale: en
+name: DeepFiction
+slug: deepfiction
+summary: A generative fiction platform for stories, character role-play, and
+  accompanying images or video.
+factGroups:
+  - id: features
+    label: Features
+    summary: DeepFiction creates stories, characters, images, videos, and role-play
+      from one workspace, including tools for refining visual assets.
+  - id: pricing
+    label: Pricing
+    summary: DeepFiction offers a free account plus Starter, Pro Creator, and Studio
+      plans. Paid monthly plans start at US$5 and expand creation capacity.
+  - id: limits
+    label: Limits
+    summary: Free accounts rely on daily bonus credits, and video creation requires
+      monthly, top-up, or one-time credits rather than daily bonuses.
+factLabels:
+  - id: stories
+    label: Story generation
+  - id: roleplay
+    label: Character role-play
+  - id: characters
+    label: Persistent characters
+  - id: images
+    label: Story images
+  - id: video
+    label: Story video
+  - id: library
+    label: Private library
+pricingPlans:
+  - id: free
+    name: Free
+    description: Sample stories and role-play.
+    billingNote: Free access; usage limits apply.
+    highlights:
+      - Daily bonus credits with limited ownership terms
+      - No payment required
+      - Includes the core writing workspace
+  - id: starter
+    name: Starter
+    description: Create stories without a large commitment.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - Monthly credits for light creative use
+      - USD 5 per month
+      - Includes the core writing workspace
+  - id: pro-creator
+    name: Pro Creator
+    description: Publish or produce creative work regularly.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - Larger credit allowance and paid ownership terms
+      - USD 20 per month
+      - Includes the core writing workspace
+  - id: studio
+    name: Studio
+    description: Run a high-volume content pipeline.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - Highest listed monthly credit pool
+      - USD 75 per month
+      - Includes the core writing workspace
+faq:
+  - id: question-stories
+    question: How does story generation work?
+    factIds:
+      - stories
+  - id: question-roleplay
+    question: How does character role-play work?
+    factIds:
+      - roleplay
+  - id: question-characters
+    question: How does persistent characters work?
+    factIds:
+      - characters
+  - id: question-images
+    question: How does story images work?
+    factIds:
+      - images
+  - id: question-video
+    question: How does story video work?
+    factIds:
+      - video
+  - id: question-library
+    question: How does private library work?
+    factIds:
+      - library

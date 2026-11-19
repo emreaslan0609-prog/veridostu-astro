@@ -1,0 +1,98 @@
+locale: en
+name: Flair.ai
+slug: flair-ai
+summary: Stage product photos with drag-and-drop props and backgrounds, generate
+  scenes, and refine the results with AI editing tools.
+factGroups:
+  - id: features
+    label: Features
+    summary: Flair.ai stages product images with draggable props and backgrounds,
+      then adds AI scene generation, custom models, variations, upscaling, and
+      selected video tools.
+  - id: pricing
+    label: Pricing
+    summary: Flair offers Free, Pro, Pro+, Scale, and custom Enterprise plans. Image
+      quotas, custom-model capacity, video generations, and commercial rights
+      rise with the tier.
+  - id: limits
+    label: Limits
+    summary: Custom-model training needs 6–10 consistent, high-quality images. Image
+      and model credits do not roll over, and Flair does not support negative
+      prompts.
+factLabels:
+  - id: scene-staging
+    label: Stage a scene
+  - id: templates
+    label: Reuse scene templates
+  - id: image-editor
+    label: Refine generated images
+  - id: bulk-generation
+    label: Generate in bulk
+  - id: custom-model-input
+    label: Custom model inputs
+  - id: negative-prompts
+    label: Prompt restrictions
+  - id: credit-rollover
+    label: Credit rollover
+pricingPlans:
+  - id: free
+    name: Free
+    description: For exploring generation before choosing a paid plan.
+    highlights:
+      - 1 custom model
+      - 5 generated images
+      - 1 video generation
+  - id: pro
+    name: Pro
+    description: For image variations and upscaling.
+    billingNote: Paid pricing and the annual-discount billing basis could not be confirmed.
+    highlights:
+      - Image upscales and variations
+      - 2 video generations
+  - id: pro-plus
+    name: Pro+
+    description: For a company that needs custom models and commercial licensing.
+    billingNote: Paid pricing and billing basis could not be confirmed. Instant
+      image and ad generation use four times the image quota.
+    highlights:
+      - Up to 8 Standard or 2 Fast custom models
+      - 80 generated images
+      - Company Commercial License
+  - id: scale
+    name: Scale
+    description: For larger production runs and API early access.
+    billingNote: Paid pricing and billing basis could not be confirmed. Instant
+      image and ad generation use four times the image quota.
+    highlights:
+      - 'Tier 1: 150 generated images'
+      - Up to 15 Standard or 4 Fast custom models
+      - Company Commercial License
+      - AI Product Photography API early access
+  - id: enterprise
+    name: Enterprise
+    description: For custom capacity and integrations.
+    highlights:
+      - Custom credits
+      - API access
+      - Company Commercial License
+faq:
+  - id: stage-scene
+    question: How do I control the scene before generating?
+    factIds:
+      - scene-staging
+  - id: editor
+    question: Can I repair part of a generated image?
+    factIds:
+      - image-editor
+  - id: single-photo
+    question: Do I need several product photos?
+    answer: You can stage a scene around a product image. Custom model training is a
+      separate option that requires 6–10 consistent images.
+  - id: negative-prompts
+    question: Can I specify objects to exclude in a negative prompt?
+    factIds:
+      - negative-prompts
+  - id: rollover
+    question: Do unused credits carry into the next month?
+    factIds:
+      - credit-rollover

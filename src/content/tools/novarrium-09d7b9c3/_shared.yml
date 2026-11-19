@@ -1,0 +1,172 @@
+id: novarrium-09d7b9c3
+website: https://novarrium.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: story-bible
+    groupId: features
+    key: Story Bible
+    value: Build a structured story bible that guides chapter generation.
+    source: https://novarrium.com/pricing
+    sourceTitle: Novarrium Pricing
+    verifiedAt: 2026-09-17
+  - id: logic-locking
+    groupId: features
+    key: Logic-Locking
+    value: Use Logic-Locking to preserve established story information.
+    source: https://novarrium.com/pricing
+    sourceTitle: Novarrium Pricing
+    verifiedAt: 2026-09-17
+  - id: chapter-generation
+    groupId: features
+    key: Chapter generation
+    value: Generate novel chapters within a monthly chapter allowance.
+    source: https://novarrium.com/pricing
+    sourceTitle: Novarrium Pricing
+    verifiedAt: 2026-09-17
+  - id: series-import
+    groupId: features
+    key: Series import
+    value: Import an existing series into a Novarrium project.
+    source: https://novarrium.com/pricing
+    sourceTitle: Novarrium Pricing
+    verifiedAt: 2026-09-17
+  - id: regeneration
+    groupId: features
+    key: Chapter regeneration
+    value: Regenerate chapters with plan-based included allowances.
+    source: https://novarrium.com/pricing
+    sourceTitle: Novarrium Pricing
+    verifiedAt: 2026-09-17
+  - id: export
+    groupId: features
+    key: Manuscript export
+    value: Export projects to EPUB, PDF, and TXT.
+    source: https://novarrium.com/pricing
+    sourceTitle: Novarrium Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: creator
+    price:
+      status: known
+      amount: 19.99
+      currency: USD
+      billingPeriod: month
+    source: https://novarrium.com/pricing
+    sourceTitle: Novarrium Pricing
+    verifiedAt: 2026-09-17
+  - id: author
+    price:
+      status: known
+      amount: 59.99
+      currency: USD
+      billingPeriod: month
+    source: https://novarrium.com/pricing
+    sourceTitle: Novarrium Pricing
+    verifiedAt: 2026-09-17
+  - id: studio
+    price:
+      status: known
+      amount: 179.99
+      currency: USD
+      billingPeriod: month
+    source: https://novarrium.com/pricing
+    sourceTitle: Novarrium Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5ctuwg-7470ba0c
+    status: complete
+    exitCode: 0
+    url: https://novarrium.com
+    finalUrl: https://novarrium.com/
+    capturedAt: 2026-09-17T09:55:59.546Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: novarrium-09d7b9c3/mu5ctuwg-7470ba0c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 41388
+    favicon:
+      path: novarrium-09d7b9c3/mu5ctuwg-7470ba0c/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 266
+      sourceUrl: https://novarrium.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5ctuwg-7470ba0c
+    status: complete
+    exitCode: 0
+    url: https://novarrium.com
+    finalUrl: https://novarrium.com/
+    capturedAt: 2026-09-17T09:55:59.546Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: novarrium-09d7b9c3/mu5ctuwg-7470ba0c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 41388
+    favicon:
+      path: novarrium-09d7b9c3/mu5ctuwg-7470ba0c/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 266
+      sourceUrl: https://novarrium.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Novarrium has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Novarrium provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.365Z
+publishedAt: 2026-09-17T13:14:49.224Z

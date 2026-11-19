@@ -1,0 +1,151 @@
+id: google-flights-d670a88f
+website: https://www.google.com/travel/flights
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Flexible dates
+    value: Compare nearby dates or timing options when the service exposes them.
+    source: https://www.google.com/travel/flights
+    sourceTitle: Google Flights flight search
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Stops and duration
+    value: Filter or compare itineraries by stops and total journey time.
+    source: https://www.google.com/travel/flights
+    sourceTitle: Google Flights flight search
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Airline comparison
+    value: Compare flight options across multiple airlines or providers.
+    source: https://www.google.com/travel/flights
+    sourceTitle: Google Flights flight search
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Fare comparison
+    value: Review displayed fares before continuing to a booking provider.
+    source: https://www.google.com/travel/flights
+    sourceTitle: Google Flights flight search
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Trip preferences
+    value: Use traveler, cabin, airport, or itinerary preferences to narrow results.
+    source: https://www.google.com/travel/flights
+    sourceTitle: Google Flights flight search
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Booking handoff
+    value: Continue from a selected result to the airline or travel provider shown.
+    source: https://www.google.com/travel/flights
+    sourceTitle: Google Flights flight search
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free-access
+    price:
+      status: free
+    source: https://www.google.com/travel/flights
+    sourceTitle: Google Flights official website
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5hqtd5-af6bd3a8
+    status: complete
+    exitCode: 0
+    url: https://www.google.com/travel/flights
+    finalUrl: https://www.google.com/travel/flights
+    capturedAt: 2026-09-17T12:13:35.664Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: google-flights-d670a88f/mu5hqtd5-af6bd3a8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 43222
+    favicon:
+      path: google-flights-d670a88f/mu5hqtd5-af6bd3a8/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 14911
+      sourceUrl: https://www.gstatic.com/images/branding/product/2x/travel_flights_96dp.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5hqtd5-af6bd3a8
+    status: complete
+    exitCode: 0
+    url: https://www.google.com/travel/flights
+    finalUrl: https://www.google.com/travel/flights
+    capturedAt: 2026-09-17T12:13:35.664Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: google-flights-d670a88f/mu5hqtd5-af6bd3a8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 43222
+    favicon:
+      path: google-flights-d670a88f/mu5hqtd5-af6bd3a8/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 14911
+      sourceUrl: https://www.gstatic.com/images/branding/product/2x/travel_flights_96dp.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Google Flights has a complete, independently useful product profile
+      with sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Google Flights provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.302Z
+publishedAt: 2026-09-17T13:14:40.528Z

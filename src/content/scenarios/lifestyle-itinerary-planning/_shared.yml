@@ -1,0 +1,48 @@
+id: lifestyle-itinerary-planning
+sourceRecordId: p1-row-538
+category:
+  primary: Lifestyle
+  secondary: Travel
+toolIds:
+  - plantrip-4b3348d4
+  - wanderlog-abdcdf60
+  - gemini-cb2468ce
+  - wonderplan-81f48e65
+  - guidegeek-fa7e8e04
+  - iplan-ai-b7d065ff
+  - vacay-dcf50e4a
+  - tripomatic-5a0796e1
+workflow:
+  status: published
+  revision: 6
+cover:
+  candidates:
+    - candidateId: cover-mu46tdd8-9a038c93
+      src: lifestyle-itinerary-planning/cover-mu46tdd8-9a038c93.webp
+      width: 1672
+      height: 941
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Map and day planner for a realistic itinerary
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T14:20:20.268Z
+  selectedCandidateId: cover-mu46tdd8-9a038c93
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: Build an Itinerary You Can Check and Follow remains a substantive
+      task guide; this revision adds explicit, schema-backed core-phrase
+      highlighting without changing its search intent.
+  independentValue: Build an Itinerary You Can Check and Follow provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.734Z
+publishedAt: 2026-09-16T18:52:01.734Z

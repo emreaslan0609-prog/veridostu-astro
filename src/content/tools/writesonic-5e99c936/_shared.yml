@@ -1,0 +1,188 @@
+id: writesonic-5e99c936
+website: https://writesonic.com/
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: workflow
+    groupId: features
+    key: Article pipeline
+    value: Research, outlining, writing, and automated review are stages of its
+      article workflow.
+    source: https://writesonic.com/ai-article-writer
+    sourceTitle: AI Article Writer | The Agentic Content Pipeline | Writesonic
+    verifiedAt: 2026-09-15
+  - id: research
+    groupId: features
+    key: Research inputs
+    value: The article workflow uses search results and competitor analysis, with
+      first-party sources for external links.
+    source: https://writesonic.com/ai-article-writer
+    sourceTitle: AI Article Writer | The Agentic Content Pipeline | Writesonic
+    verifiedAt: 2026-09-15
+  - id: voice
+    groupId: features
+    key: Writing context
+    value: Brand and author voice profiles guide the article workflow.
+    source: https://writesonic.com/ai-article-writer
+    sourceTitle: AI Article Writer | The Agentic Content Pipeline | Writesonic
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: Article allowance
+    value: Article quotas and workflow trial runs depend on the subscription tier.
+    source: https://writesonic.com/pricing
+    sourceTitle: Pricing | Writesonic AI Search Visibility Platform
+    verifiedAt: 2026-09-15
+  - id: full-agentic-workflows
+    groupId: features
+    key: Full agentic workflows
+    value: The Agency Enterprise plan includes full agentic workflows.
+    source: https://writesonic.com/pricing/agencies
+    sourceTitle: Agency Pricing | Writesonic AI Search Visibility Platform
+    verifiedAt: 2026-09-16
+  - id: full-workflow-access
+    groupId: features
+    key: Full workflow access
+    value: Full workflow access is available with the Enterprise plan.
+    source: https://writesonic.com/pricing
+    sourceTitle: Pricing | Writesonic AI Search Visibility Platform
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: starter
+    price:
+      status: known
+      amount: 79
+      currency: USD
+      billingPeriod: month
+    source: https://writesonic.com/pricing
+    sourceTitle: Pricing | Writesonic AI Search Visibility Platform
+    verifiedAt: 2026-09-15
+  - id: basic
+    price:
+      status: known
+      amount: 199
+      currency: USD
+      billingPeriod: month
+    source: https://writesonic.com/pricing
+    sourceTitle: Pricing | Writesonic AI Search Visibility Platform
+    verifiedAt: 2026-09-15
+  - id: growth
+    price:
+      status: known
+      amount: 399
+      currency: USD
+      billingPeriod: month
+    source: https://writesonic.com/pricing
+    sourceTitle: Pricing | Writesonic AI Search Visibility Platform
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://writesonic.com/pricing
+    sourceTitle: Pricing | Writesonic AI Search Visibility Platform
+    verifiedAt: 2026-09-15
+  - id: agency-starter
+    price:
+      status: known
+      amount: 200
+      currency: USD
+      billingPeriod: month
+    source: https://writesonic.com/pricing/agencies
+    sourceTitle: Agency Pricing | Writesonic AI Search Visibility Platform
+    verifiedAt: 2026-09-15
+  - id: agency-enterprise
+    price:
+      status: custom
+    source: https://writesonic.com/pricing/agencies
+    sourceTitle: Agency Pricing | Writesonic AI Search Visibility Platform
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu477qxy-18ec7054
+    status: complete
+    exitCode: 0
+    url: https://writesonic.com/
+    finalUrl: https://writesonic.com/
+    capturedAt: 2026-09-16T14:31:03.724Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: writesonic-5e99c936/mu477qxy-18ec7054/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 103500
+    favicon:
+      path: writesonic-5e99c936/mu477qxy-18ec7054/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 64
+      height: 64
+      bytes: 956
+      sourceUrl: https://writesonic.com/icon.svg?icon.0hdydehcy1ouj.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu477qxy-18ec7054
+    status: complete
+    exitCode: 0
+    url: https://writesonic.com/
+    finalUrl: https://writesonic.com/
+    capturedAt: 2026-09-16T14:31:03.724Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: writesonic-5e99c936/mu477qxy-18ec7054/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 103500
+    favicon:
+      path: writesonic-5e99c936/mu477qxy-18ec7054/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 64
+      height: 64
+      bytes: 956
+      sourceUrl: https://writesonic.com/icon.svg?icon.0hdydehcy1ouj.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Writesonic has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.950Z
+publishedAt: 2026-09-17T03:16:51.419Z

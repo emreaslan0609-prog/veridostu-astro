@@ -1,0 +1,133 @@
+id: productivity-meeting-notes
+sourceRecordId: p1-row-273
+category:
+  primary: Productivity
+  secondary: Meetings
+toolIds:
+  - otter-ai-70fa18e1
+  - notion-e5eefade
+  - fireflies-ai-55595af1
+  - fathom-392468b9
+  - tl-dv-e0598d0c
+  - granola-0dcd884a
+  - read-ai-7aa4dabb
+  - avoma-0ce95022
+  - meetgeek-04c4ef77
+  - notta-94689b43
+workflow:
+  status: published
+  revision: 17
+cover:
+  candidates:
+    - candidateId: cover-mty2v2r1-6ef576bc
+      src: productivity-meeting-notes/cover-mty2v2r1-6ef576bc.webp
+      width: 1600
+      height: 900
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: aigotools editorial cover template v1
+        theme: Test-preview scenario guide
+        createdAt: 2026-09-12T07:42:36.972Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-12T07:42:37.403Z
+    - candidateId: cover-mty3gr80-d88cd766
+      src: productivity-meeting-notes/cover-mty3gr80-d88cd766.webp
+      width: 1672
+      height: 941
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI built-in image generation
+        theme: Organized meeting follow-up desk with notebook and action cards
+        createdAt: 2026-09-12T08:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-12T07:59:28.950Z
+    - candidateId: cover-mu3j1hbv-f9a83306
+      src: productivity-meeting-notes/cover-mu3j1hbv-f9a83306.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Bright meeting transcript transformed into assigned action items
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T03:14:29.352Z
+    - candidateId: cover-mu3o1ef1-d673b157
+      src: productivity-meeting-notes/cover-mu3o1ef1-d673b157.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.48
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A meeting microphone sorts confirmed decisions, owned actions, and
+          unresolved questions without inventing assignments
+        createdAt: 2026-09-16T05:31:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T05:34:24.232Z
+    - candidateId: cover-mu3ofuj2-3b699c69
+      src: productivity-meeting-notes/cover-mu3ofuj2-3b699c69.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A compact conference microphone organizes confirmed decisions, assigned
+          actions, and unresolved questions on a spacious light meeting table.
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T05:45:38.217Z
+    - candidateId: cover-mu3oux6z-c0cb50bf
+      src: productivity-meeting-notes/cover-mu3oux6z-c0cb50bf.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A real meeting moment shows colleagues reviewing notes, marking an
+          action, and confirming timing together.
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T05:57:22.251Z
+  selectedCandidateId: cover-mu3oux6z-c0cb50bf
+review:
+  revision: 17
+  seo:
+    status: index
+    rationale: Turn Meetings into Clear Action Items remains a substantive task
+      guide; this revision adds explicit, schema-backed core-phrase highlighting
+      without changing its search intent.
+  independentValue: Turn Meetings into Clear Action Items provides independently
+    useful, source-backed task guidance, tool comparison, workflow steps,
+    checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.782Z
+publishedAt: 2026-09-16T18:52:01.782Z

@@ -1,0 +1,85 @@
+locale: en
+name: OpenArt
+slug: openart
+summary: OpenArt provides AI image generation and editing tools for creating, refining, and exporting visual artwork.
+factGroups:
+  - id: features
+    label: Features
+    summary: OpenArt combines prompt-based image creation with editing and output controls for iterative visual work.
+  - id: pricing
+    label: Pricing
+    summary: Plans vary by credits, model access, generation speed, privacy, and output controls.
+  - id: limits
+    label: Limits
+    summary: Model access, credits, resolution, privacy, and concurrency depend on the selected plan.
+factLabels:
+  - id: feature-1
+    label: Generate images with more
+  - id: feature-2
+    label: Edit images with a
+  - id: feature-3
+    label: Create consistent characters from
+  - id: feature-4
+    label: Train personalized visual models
+  - id: feature-5
+    label: Build one-click visual stories
+  - id: feature-6
+    label: Run multiple generations in
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Starter access for AI art creation and editing.
+    billingNote: 4,000 credits per month.
+    highlights:
+      - 4,000 credits per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: plus
+    name: Plus
+    description: Plus access for AI art creation and editing.
+    billingNote: 12,000 credits per month.
+    highlights:
+      - 12,000 credits per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: pro
+    name: Pro
+    description: Pro access for AI art creation and editing.
+    billingNote: 24,000 credits per month.
+    highlights:
+      - 24,000 credits per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: wonder
+    name: Wonder
+    description: Wonder access for AI art creation and editing.
+    billingNote: 106,000 credits per month.
+    highlights:
+      - 106,000 credits per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+faq:
+  - id: question-feature-1
+    question: What can I create with OpenArt?
+    factIds:
+      - feature-1
+  - id: question-feature-2
+    question: Does OpenArt support edit images with a prompt-driven editing suite?
+    factIds:
+      - feature-2
+  - id: question-feature-3
+    question: Does OpenArt support create consistent characters from references?
+    factIds:
+      - feature-3
+  - id: question-feature-4
+    question: Does OpenArt support train personalized visual models?
+    factIds:
+      - feature-4
+  - id: question-feature-5
+    question: Does OpenArt support build one-click visual stories?
+    factIds:
+      - feature-5
+  - id: question-feature-6
+    question: Does OpenArt support run multiple generations in parallel according to plan?
+    factIds:
+      - feature-6

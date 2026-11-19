@@ -1,0 +1,74 @@
+locale: en
+name: 'LeadIQ'
+slug: leadiq
+summary: 'Find prospect contact data, track buyer signals, enrich CRM records, and draft outbound messages with LeadIQ.'
+factGroups:
+  - id: features
+    label: Features
+    summary: 'LeadIQ supports prospect discovery, contact research, and list building through its documented workflow.'
+  - id: pricing
+    label: Pricing
+    summary: "Choose among LeadIQ's published plans according to prospect volume and workflow needs."
+  - id: limits
+    label: Limits
+    summary: 'Credit allowances, integrations, and administrative controls vary by plan.'
+factLabels:
+  - id: feature-1
+    label: 'Prospect search'
+  - id: feature-2
+    label: 'Contact data'
+  - id: feature-3
+    label: 'Verification'
+  - id: feature-4
+    label: 'Lead management'
+  - id: feature-5
+    label: 'Export workflow'
+  - id: feature-6
+    label: 'Integrations'
+pricingPlans:
+  - id: free
+    name: 'Free'
+    description: 'For one user testing LeadIQ with 50 credits.'
+    highlights:
+      - '50 credits'
+      - 'People and company search'
+      - 'Chrome extension prospecting'
+  - id: pro
+    name: 'Pro'
+    description: 'For growing teams using a shared outbound workflow.'
+    highlights:
+      - 'Up to five users'
+      - 'Prospecting and exporting'
+      - 'CRM and webform enrichment'
+  - id: enterprise
+    name: 'Enterprise'
+    description: 'For established teams needing governance and advanced administration.'
+    highlights:
+      - 'Custom users and credits'
+      - 'Governance controls'
+      - 'Advanced integration settings'
+faq:
+  - id: faq-1
+    question: 'How can I search for prospects?'
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: 'What contact data can I collect?'
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: 'Can I verify contact information?'
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: 'How can I organize the leads I find?'
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: 'Can I export prospect records?'
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: 'Which integrations support the workflow?'
+    factIds:
+      - feature-6

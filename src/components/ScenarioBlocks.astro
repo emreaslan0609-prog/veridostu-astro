@@ -1,0 +1,1657 @@
+---
+import type { z } from 'zod';
+import { scenarioBlockSchema } from '../domain/scenario';
+import type { toolLocaleSchema } from '../domain/tool';
+import { contentGraph } from '../domain/content-graph';
+import { createMarkdownProcessor } from '@astrojs/markdown-remark';
+import Icon from './Icon.astro';
+import { scenarioPath, toolPath } from '../domain/routes';
+type Block = z.infer<typeof scenarioBlockSchema>;
+type Tool = z.infer<typeof toolLocaleSchema>;
+type ToolAssets = { icon?: string; screenshot?: string; screenshotWidth?: number; screenshotHeight?: number };
+const {
+  blocks,
+  tools,
+  toolAssets = new Map(),
+  currentScenarioId,
+} = Astro.props as {
+  blocks: Block[];
+  tools: Map<string, Tool>;
+  toolAssets?: Map<string, ToolAssets>;
+  currentScenarioId?: string;
+};
+const graph = await contentGraph();
+const toolCategories = new Map(graph.tools.map((entry) => [entry.id, entry.shared.category]));
+const tool = (id: string) => tools.get(id);
+const assets = (id: string) => toolAssets.get(id);
+const href = (id: string) => toolPath(toolCategories.get(id)!, tool(id)?.slug ?? id);
+const mark = (id: string) => tool(id)?.name.slice(0, 1).toUpperCase() ?? '?';
+const markdown = await createMarkdownProcessor({ syntaxHighlight: false });
+const richText = new Map(
+  await Promise.all(
+    blocks
+      .filter((block) => block.type === 'RichText')
+      .map(
+        async (block) =>
+          [block.id, (await markdown.render(block.markdown ?? block.paragraphs?.join('\n\n') ?? '')).code] as const,
+      ),
+  ),
+);
+---
+
+{blocks.map((block) => (
+  <>
+    {block.type === 'Steps' && (
+      <section
+        id={block.id}
+        class={`scenario-steps variant-${block.variant ?? 'numbered'}`}
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="scenario-section-title">
+            <h2>{block.title}</h2>
+          </div>
+        )}
+        <ol class="editorial-steps">
+          {block.items.map((item, index) => (
+            <li>
+              <span class="step-order">{index + 1}</span>
+              <div>
+                <h3>{item.heading}</h3>
+                <p>{item.body}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
+    {block.type === 'Workflow' && (
+      <section
+        id={block.id}
+        class={`scenario-handoff variant-${block.variant ?? 'linear'}`}
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="scenario-section-title">
+            <h2>{block.title}</h2>
+          </div>
+        )}
+        <ol class="handoff-stages">
+          {block.stages.map((stage, index) => (
+            <li>
+              <div class="handoff-heading">
+                <span>{index + 1}</span>
+                <h3>{stage.heading}</h3>
+                <a href={href(stage.toolId)} title={`View ${tool(stage.toolId)?.name ?? stage.toolId} details`}>
+                  {tool(stage.toolId)?.name}
+                </a>
+              </div>
+              <p>{stage.instruction}</p>
+              <dl>
+                <div>
+                  <dt>Input</dt>
+                  <dd>{stage.input}</dd>
+                </div>
+                <div>
+                  <dt>Output</dt>
+                  <dd>{stage.output}</dd>
+                </div>
+              </dl>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
+    {block.type === 'Example' && (
+      <section
+        id={block.id}
+        class:list={['scenario-example', `example-${block.variant}`, 'meeting-section']}
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="meeting-section-heading">
+            <h2>{block.title}</h2>
+          </div>
+        )}
+        <div id={`${block.id}-result`} class="meeting-paired-example" tabindex="-1">
+          <div class="meeting-paired-head" aria-hidden="true">
+            <span>{block.inputLabel}</span>
+            <span>{block.outputLabel}</span>
+          </div>
+          {block.results.map((result, index) => {
+            const input = block.inputItems[index];
+            return (
+              <div class="meeting-example-pair">
+                <blockquote>
+                  <p>
+                    {input?.speaker && <span class="meeting-pair-speaker">{input.speaker}: </span>}
+                    {input?.body ?? ''}
+                  </p>
+                </blockquote>
+                <div class="meeting-pair-result">
+                  <h3 class="meeting-pair-label">{result.type}</h3>
+                  <p>{result.body}</p>
+                  {(result.supplementary || result.pending) && (
+                    <p class="meeting-pair-meta">
+                      {[result.supplementary, result.pending].filter(Boolean).join(' · ')}
+                    </p>
+                  )}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+        {block.disclosure && <p class="example-disclosure meeting-caption">{block.disclosure}</p>}
+        {block.explanation && <p class="example-explanation">{block.explanation}</p>}
+      </section>
+    )}
+    {block.type === 'RichText' && (
+      <section
+        id={block.id}
+        class={`scenario-methodology variant-${block.variant ?? 'prose'}`}
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="scenario-section-title">
+            <h2>{block.title}</h2>
+          </div>
+        )}
+        <div class="scenario-rich-text" set:html={richText.get(block.id) ?? ''} />
+      </section>
+    )}
+    {block.type === 'QuickPicks' && (
+      <section
+        id={block.id}
+        class={`scenario-shortlist variant-${block.variant ?? 'cards'}`}
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="scenario-section-title">
+            <h2>{block.title}</h2>
+            <span>Chosen by use case</span>
+          </div>
+        )}
+        <div class="scenario-picks" style={`--pick-columns:${Math.min(3, (block.items ?? []).length)}`}>
+          {(block.items ?? []).map((item) => (
+            <a
+              class="scenario-pick"
+              href={href(item.toolId)}
+              title={`View ${tool(item.toolId)?.name ?? item.toolId} details`}
+            >
+              <span class="scenario-pick-label">{item.label}</span>
+              <div>
+                <span class:list={['tool-mark', { 'has-image': assets(item.toolId)?.icon }]}>
+                  {assets(item.toolId)?.icon ? (
+                    <img
+                      class="tool-favicon"
+                      src={assets(item.toolId)?.icon}
+                      alt={`${tool(item.toolId)?.name ?? item.toolId} logo`}
+                      loading="lazy"
+                      fetchpriority="low"
+                      decoding="async"
+                    />
+                  ) : (
+                    mark(item.toolId)
+                  )}
+                </span>
+                <h3>{tool(item.toolId)?.name ?? item.toolId}</h3>
+                <Icon name="right" />
+              </div>
+              <p>{item.reason}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+    {block.type === 'ToolDetails' && (
+      <section
+        id={block.id}
+        class={`scenario-reviews variant-${block.variant ?? 'editorial'}`}
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="scenario-section-title">
+            <h2>{block.title}</h2>
+          </div>
+        )}
+        {(block.items ?? []).map((item) => (
+          <article class="scenario-review featured">
+            <div class="scenario-review-content">
+              <div class="scenario-review-heading">
+                <span class:list={['tool-mark', { 'has-image': assets(item.toolId)?.icon }]}>
+                  {assets(item.toolId)?.icon ? (
+                    <img
+                      class="tool-favicon"
+                      src={assets(item.toolId)?.icon}
+                      alt={`${tool(item.toolId)?.name ?? item.toolId} logo`}
+                      loading="lazy"
+                      fetchpriority="low"
+                      decoding="async"
+                    />
+                  ) : (
+                    mark(item.toolId)
+                  )}
+                </span>
+                <div>
+                  <h3>
+                    <a href={href(item.toolId)} title={`View ${tool(item.toolId)?.name ?? item.toolId} details`}>
+                      {tool(item.toolId)?.name ?? item.toolId}
+                    </a>
+                  </h3>
+                  {item.bestFor && <p>{item.bestFor}</p>}
+                </div>
+              </div>
+              <p class="scenario-review-summary">{item.summary}</p>
+              {item.limitations && (
+                <div class="scenario-review-facts">
+                  <div>
+                    <span>LIMITS</span>
+                    <p>{item.limitations.join(' · ')}</p>
+                  </div>
+                </div>
+              )}
+            </div>
+          </article>
+        ))}
+      </section>
+    )}
+    {block.type === 'ComparisonTable' && (
+      <section
+        id={block.id}
+        class={`scenario-comparison variant-${block.variant ?? 'table'}`}
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="scenario-section-title">
+            <h2>{block.title}</h2>
+            <span>
+              {block.toolIds.length} tools · {block.dimensions.length} dimensions
+            </span>
+          </div>
+        )}
+        <div
+          class="scenario-table-scroll"
+          tabindex="0"
+          role="region"
+          aria-label={`${block.title ?? block.navLabel ?? 'Tool'} comparison`}
+        >
+          <table>
+            <caption class="sr-only">{block.title ?? block.navLabel ?? 'Tool comparison'}</caption>
+            <thead>
+              <tr>
+                <th scope="col">Tool</th>
+                {block.dimensions.map((dimension) => (
+                  <th scope="col">{dimension.label}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {block.toolIds.map((id) => (
+                <tr>
+                  <th scope="row">
+                    <a href={href(id)} title={`View ${tool(id)?.name ?? id} details`}>
+                      <span class:list={['tool-mark', { 'has-image': assets(id)?.icon }]}>
+                        {assets(id)?.icon ? (
+                          <img
+                            class="tool-favicon"
+                            src={assets(id)?.icon}
+                            alt={`${tool(id)?.name ?? id} logo`}
+                            loading="lazy"
+                            fetchpriority="low"
+                            decoding="async"
+                          />
+                        ) : (
+                          mark(id)
+                        )}
+                      </span>
+                      <span>{tool(id)?.name ?? id}</span>
+                    </a>
+                  </th>
+                  {block.dimensions.map((dimension) => (
+                    <td>{dimension.values?.[id] ?? ''}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+    {block.type === 'DecisionGuide' && (
+      <section
+        id={block.id}
+        class={`scenario-decision-guide variant-${block.variant ?? 'list'}`}
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="scenario-section-title">
+            <h2>{block.title}</h2>
+            <span>A practical path</span>
+          </div>
+        )}
+        <ol class="scenario-workflow">
+          {block.choices.map((choice, index) => (
+            <li>
+              <span>{String(index + 1).padStart(2, '0')}</span>
+              <div>
+                <h3>{choice.condition}</h3>
+                <p>{choice.recommendation}</p>
+                <a
+                  href={href(choice.toolIds.at(0) ?? '')}
+                  title={`View ${tool(choice.toolIds.at(0) ?? '')?.name ?? 'recommended tool'} details`}
+                >
+                  {tool(choice.toolIds.at(0) ?? '')?.name} for this step <Icon name="right" />
+                </a>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </section>
+    )}
+    {block.type === 'Checklist' && (
+      <section
+        id={block.id}
+        class={`scenario-checklist variant-${block.variant ?? 'static'}`}
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="scenario-section-title">
+            <h2>{block.title}</h2>
+            <span>Use these on your own trial</span>
+          </div>
+        )}
+        <div class="scenario-check-grid">
+          {block.items.map((item, index) => (
+            <article>
+              <span>{String(index + 1).padStart(2, '0')}</span>
+              <h3>{item}</h3>
+            </article>
+          ))}
+        </div>
+      </section>
+    )}
+    {block.type === 'FAQ' && (
+      <section
+        id={block.id}
+        class={`scenario-questions variant-${block.variant ?? 'expanded'}`}
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="scenario-section-title">
+            <h2>{block.title}</h2>
+          </div>
+        )}
+        {block.items.map((item) => (
+          <details open={(block.variant ?? 'expanded') === 'expanded'}>
+            <summary>
+              {item.question}
+              <span>+</span>
+            </summary>
+            <p>{item.answer}</p>
+          </details>
+        ))}
+      </section>
+    )}
+    {block.type === 'RelatedTools' &&
+      (() => {
+        const related = currentScenarioId ? graph.relatedToolsFor(currentScenarioId, block) : [];
+        return related.length > 0 ? (
+          <section
+            id={block.id}
+            class={`scenario-shortlist variant-${block.variant ?? 'cards'}`}
+            data-structured-scenario-renderer
+            data-structured-scenario-block={block.id}
+            data-pagefind-ignore
+          >
+            {block.title && (
+              <div class="scenario-section-title">
+                <h2>{block.title}</h2>
+              </div>
+            )}
+            <div class="scenario-picks" style={`--pick-columns:${Math.min(3, related.length)}`}>
+              {related.map(({ id }) => (
+                <a class="scenario-pick" href={href(id)} title={`View ${tool(id)?.name ?? id} details`}>
+                  <div>
+                    <span class:list={['tool-mark', { 'has-image': assets(id)?.icon }]}>
+                      {assets(id)?.icon ? (
+                        <img
+                          class="tool-favicon"
+                          src={assets(id)?.icon}
+                          alt={`${tool(id)?.name ?? id} logo`}
+                          loading="lazy"
+                          fetchpriority="low"
+                          decoding="async"
+                        />
+                      ) : (
+                        mark(id)
+                      )}
+                    </span>
+                    <h3>{tool(id)?.name ?? id}</h3>
+                    <Icon name="right" />
+                  </div>
+                </a>
+              ))}
+            </div>
+          </section>
+        ) : null;
+      })()}
+    {block.type === 'RelatedScenarios' &&
+      (() => {
+        const related = currentScenarioId ? graph.relatedScenariosFor(currentScenarioId, block) : [];
+        return related.length > 0 ? (
+          <section
+            id={block.id}
+            class={`scenario-related variant-${block.variant ?? 'cards'}`}
+            data-structured-scenario-renderer
+            data-structured-scenario-block={block.id}
+            data-pagefind-ignore
+          >
+            {block.title && (
+              <div class="scenario-section-title">
+                <h2>{block.title}</h2>
+                <a href="/" title="Browse all AI tool scenarios">
+                  All scenarios <Icon name="right" />
+                </a>
+              </div>
+            )}
+            <div class="scenario-related-grid">
+              {related.map(({ shared, locale }) => (
+                <a href={scenarioPath(shared.category.primary, locale.slug)} title={`Explore ${locale.title}`}>
+                  <h3>{locale.title}</h3>
+                  <Icon name="right" />
+                </a>
+              ))}
+            </div>
+          </section>
+        ) : null;
+      })()}
+    {block.type === 'Callout' && (
+      <section
+        id={block.id}
+        class={`scenario-methodology variant-${block.variant ?? 'inline'}`}
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="scenario-section-title">
+            <h2>{block.title}</h2>
+          </div>
+        )}
+        <p role={block.tone === 'warning' ? 'alert' : 'note'}>{block.text}</p>
+      </section>
+    )}
+    {block.type === 'Template' && (
+      <section
+        id={block.id}
+        class={`scenario-template variant-${block.variant ?? 'copyable'}`}
+        data-structured-scenario-renderer
+        data-structured-scenario-block={block.id}
+      >
+        {block.title && (
+          <div class="scenario-section-title">
+            <h2>{block.title}</h2>
+          </div>
+        )}
+        {block.helperText && <p>{block.helperText}</p>}
+        <button type="button" data-template-copy data-template-copy-success={block.copy.successMessage}>
+          {block.copy.label}
+        </button>
+        <span role="status" aria-live="polite" data-template-copy-status></span>
+        <pre><code data-template-content>{block.body}</code></pre>
+        {block.checklist && (
+          <fieldset>
+            <legend>{block.checklist.title}</legend>
+            {block.checklist.items.map((item) => (
+              <label>
+                <input type="checkbox" /> <span>{item}</span>
+              </label>
+            ))}
+          </fieldset>
+        )}
+      </section>
+    )}
+  </>
+))}
+
+<script>
+  function initializeStructuredTemplates(root: ParentNode = document) {
+    root.querySelectorAll<HTMLButtonElement>('[data-template-copy]').forEach((button) => {
+      if (button.dataset.ready === 'true') return;
+      button.dataset.ready = 'true';
+      button.addEventListener('click', async () => {
+        const section = button.closest('[data-structured-scenario-block]');
+        const content = section?.querySelector('[data-template-content]')?.textContent ?? '';
+        const status = section?.querySelector<HTMLElement>('[data-template-copy-status]');
+        try {
+          await navigator.clipboard.writeText(content);
+          if (status) status.textContent = button.dataset.templateCopySuccess ?? 'Copied.';
+        } catch {
+          if (status) status.textContent = 'Copy failed. Select the template and copy it manually.';
+        }
+      });
+    });
+  }
+  initializeStructuredTemplates();
+  document.addEventListener('astro:page-load', () => initializeStructuredTemplates());
+  document.addEventListener('aigo:contentmount', (event) => {
+    const root = (event as CustomEvent<{ root?: ParentNode }>).detail?.root;
+    initializeStructuredTemplates(root ?? document);
+  });
+</script>
+
+<style is:global>
+  .meeting-example {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    border: 1px solid var(--meeting-line);
+    border-radius: 28px;
+    overflow: hidden;
+  }
+  .meeting-example > div {
+    padding: 32px;
+  }
+  @media (max-width: 780px) {
+    .meeting-example {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (max-width: 780px) {
+    .meeting-example > div {
+      padding: 24px;
+    }
+  }
+  .meeting-paired-head,
+  .meeting-example-pair {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 40px;
+  }
+  .meeting-paired-head {
+    padding-bottom: 20px;
+  }
+  .meeting-paired-head {
+    font-size: 13px;
+    font-weight: 600;
+    color: #b5b5b8;
+  }
+  .meeting-example-pair {
+    padding: 24px 0;
+  }
+  .meeting-example-pair:last-child {
+    padding-bottom: 0;
+  }
+  .meeting-example-pair blockquote {
+    margin: 0;
+    min-width: 0;
+  }
+  .meeting-guide .meeting-pair-label {
+    display: block;
+    font:
+      600 13px/1.5 Manrope,
+      sans-serif;
+    color: #b5b5b8;
+    margin: 0 0 8px;
+  }
+  .meeting-guide .meeting-example-pair p {
+    font:
+      400 16px/1.65 Manrope,
+      sans-serif;
+    margin: 0;
+    color: #f7f8fb;
+  }
+  .meeting-pair-speaker {
+    color: #b5b5b8;
+  }
+  .meeting-guide .meeting-example-pair blockquote p {
+    color: #d4d4d6;
+  }
+  .meeting-guide .meeting-pair-result .meeting-pair-meta {
+    font-size: 13px;
+    color: #b5b5b8;
+    margin-top: 8px;
+  }
+  @media (max-width: 900px) {
+    .meeting-paired-head {
+      display: none;
+    }
+  }
+  @media (max-width: 900px) {
+    .meeting-example-pair {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 20px;
+    }
+  }
+  @media (max-width: 900px) {
+    .meeting-pair-result {
+      padding-left: 20px;
+      border-left: 1px solid var(--meeting-line);
+    }
+  }
+  .meeting-guide #example .meeting-example {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 40px;
+    border: 0;
+    border-radius: 0;
+    overflow: visible;
+  }
+  .meeting-guide #example .meeting-example > div {
+    padding: 0;
+    min-width: 0;
+    background: transparent;
+  }
+  .meeting-guide #example .meeting-example h3 {
+    font-size: 18px;
+    margin: 0 0 24px;
+  }
+  @media (max-width: 900px) {
+    .meeting-guide #example .meeting-example {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 28px;
+    }
+  }
+</style>
+
+<style is:global>
+  .tool-mark.has-image {
+    overflow: hidden;
+    padding: 0;
+    background: #fff;
+    letter-spacing: 0;
+  }
+  .tool-mark.has-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .scenario-review:has(.scenario-review-screenshot) {
+    overflow: hidden;
+  }
+  .scenario-section-title {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 18px;
+    margin: 0 0 22px;
+  }
+  .scenario-section-title h2 {
+    color: #e7e7e7;
+    font-size: 22px;
+    font-family: var(--font);
+    letter-spacing: -0.55px;
+    line-height: 1.35;
+    font-weight: 500;
+    margin: 0;
+  }
+  .scenario-section-title > span,
+  .scenario-section-title > a {
+    color: #747474;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .scenario-section-title > a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .scenario-section-title > a .icon {
+    width: 15px;
+    height: 15px;
+  }
+  .scenario-shortlist {
+    padding-top: 28px;
+  }
+  .scenario-picks {
+    display: grid;
+    grid-template-columns: repeat(var(--pick-columns, 3), minmax(0, 1fr));
+    gap: 14px;
+  }
+  .scenario-pick {
+    min-width: 0;
+    padding: 23px;
+    border: 1px solid #ffffff12;
+    background: #111;
+    border-radius: 27px;
+    transition:
+      background 0.2s,
+      border-color 0.2s;
+  }
+  .scenario-pick:hover {
+    background: #171717;
+    border-color: #ffffff2a;
+  }
+  .scenario-pick-label {
+    display: block;
+    min-height: 33.8px;
+    font-size: 13px;
+    line-height: 1.4;
+    color: #8d8d8d;
+  }
+  .scenario-pick > div {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin: 12px 0 16px;
+  }
+  .scenario-pick h3 {
+    font-family: var(--font);
+    font-size: 18px;
+    font-weight: 550;
+    line-height: 1.3;
+    margin: 0;
+    letter-spacing: -0.45px;
+    color: #e9e9e9;
+  }
+  .scenario-pick > div > .icon {
+    margin-left: auto;
+    width: 16px;
+    height: 16px;
+    color: #777;
+  }
+  .scenario-pick p {
+    color: #858585;
+    font-size: 16px;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .scenario-detail .tool-mark {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    border-radius: 16px;
+    background: var(--mark);
+    color: var(--mark-ink);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+  }
+  .scenario-comparison {
+    padding-top: 46px;
+  }
+  .scenario-decision-guide {
+    padding-top: 48px;
+  }
+
+  .scenario-workflow a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    color: #b8a6d7;
+    font-size: 13px;
+  }
+
+  .scenario-workflow a .icon {
+    width: 14px;
+    height: 14px;
+  }
+  .scenario-workflow {
+    list-style: none;
+    margin: 0;
+    padding: 4px 26px;
+    background: #0f0f10;
+    border: 1px solid #ffffff10;
+    border-radius: 29px;
+  }
+  .scenario-workflow li {
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 15px;
+    padding: 22px 0;
+    border-bottom: 1px solid #ffffff0e;
+  }
+  .scenario-workflow li:last-child {
+    border-bottom: 0;
+  }
+  .scenario-workflow li > span {
+    color: #56565d;
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    padding-top: 4px;
+  }
+  .scenario-workflow h3 {
+    font-family: var(--font);
+    font-size: 16px;
+    font-weight: 500;
+    color: #d0d0d4;
+    margin: 0 0 7px;
+  }
+  .scenario-workflow p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #818187;
+    margin: 0;
+  }
+  .scenario-workflow a {
+    margin-top: 10px;
+    color: #898991;
+  }
+  .scenario-table-scroll {
+    overflow: auto;
+    border: 1px solid #ffffff14;
+    border-radius: 28px;
+    background: #0e0e0e;
+    scrollbar-color: #393939 #101010;
+  }
+  .scenario-table-scroll:focus-visible {
+    outline: 2px solid #a888e8;
+    outline-offset: 3px;
+  }
+  .scenario-table-scroll table {
+    width: 100%;
+    min-width: 640px;
+    border-collapse: separate;
+    border-spacing: 0;
+    text-align: left;
+    table-layout: fixed;
+  }
+  .scenario-table-scroll th,
+  .scenario-table-scroll td {
+    border: 0;
+    border-bottom: 1px solid #ffffff0e;
+    padding: 19px 21px;
+    vertical-align: top;
+    font-size: 15px;
+    line-height: 1.65;
+    overflow-wrap: break-word;
+  }
+  .scenario-table-scroll thead th {
+    background: #141414;
+    width: 230px;
+    vertical-align: middle;
+  }
+  .scenario-table-scroll tr > th:first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    width: 180px;
+    background: #121212;
+    color: #adadad;
+    font-weight: 450;
+  }
+  .scenario-table-scroll thead tr > th:first-child {
+    background: #161616;
+    font-size: 13px;
+  }
+  .scenario-table-scroll th a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #e6e6e6;
+    font-weight: 500;
+  }
+  .scenario-table-scroll th .tool-mark {
+    width: 30px;
+    height: 30px;
+    border-radius: 13px;
+    font-size: 16.8px;
+  }
+  .scenario-table-scroll td {
+    color: #999;
+    background: #0e0e0e;
+  }
+  .scenario-table-scroll tbody tr:hover td {
+    background: #121212;
+  }
+  .scenario-table-scroll tr:last-child th,
+  .scenario-table-scroll tr:last-child td {
+    border-bottom: 0;
+  }
+  .scenario-table-scroll .scenario-tradeoff td {
+    color: #b1a18c;
+  }
+  .scenario-reviews {
+    padding-top: 48px;
+  }
+  .scenario-review {
+    display: grid;
+    grid-template-columns: minmax(300px, 0.8fr) minmax(0, 1.2fr);
+    gap: 28px;
+    padding: 16px;
+    margin-top: 16px;
+    background: #101010;
+    border: 1px solid #ffffff12;
+    border-radius: 32px;
+  }
+  .scenario-review.compact {
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 24px;
+  }
+  .scenario-review-content {
+    min-width: 0;
+    padding: 12px 12px 12px 0;
+  }
+  .scenario-preview-fallback .tool-mark {
+    width: 52px;
+    height: 52px;
+    border-radius: 19px;
+  }
+  .scenario-review-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+  .scenario-review-heading h3 {
+    font-family: var(--font);
+    font-size: 22px;
+    line-height: 1.35;
+    color: #eee;
+    font-weight: 500;
+    margin: 0 0 4px;
+    letter-spacing: -0.55px;
+  }
+  .scenario-review-heading > div > span {
+    font-size: 13px;
+    color: #777;
+  }
+  .scenario-review-summary {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #aaa;
+    margin: 22px 0 24px;
+    max-width: 850px;
+  }
+  .scenario-review-facts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 34px;
+    border-top: 1px solid #ffffff10;
+    padding-top: 22px;
+  }
+  .scenario-review-facts > div > span {
+    font-size: 11px;
+    letter-spacing: 1.43px;
+    color: #797979;
+  }
+  .scenario-review-facts p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 9px 0 0;
+    color: #939393;
+  }
+  .scenario-questions {
+    padding-top: 48px;
+  }
+  .scenario-questions details {
+    border-bottom: 1px solid #ffffff14;
+    padding: 21px 0;
+  }
+  .scenario-questions summary {
+    display: flex;
+    justify-content: space-between;
+    gap: 22px;
+    cursor: pointer;
+    color: #c7c7c7;
+    font-size: 16px;
+    line-height: 1.65;
+    list-style: none;
+  }
+  .scenario-questions summary::-webkit-details-marker {
+    display: none;
+  }
+  .scenario-questions summary > span {
+    font-size: 19.2px;
+    color: #777;
+  }
+  .scenario-questions details[open] summary > span {
+    transform: rotate(45deg);
+  }
+  .scenario-questions details > p {
+    max-width: 810px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #898989;
+    margin: 15px 30px 0 0;
+  }
+  .scenario-checklist {
+    padding-top: 48px;
+  }
+  .scenario-check-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border: 1px solid #ffffff10;
+    border-radius: 28px;
+    overflow: hidden;
+    background: #0e0e0f;
+  }
+  .scenario-check-grid article {
+    padding: 24px;
+    min-width: 0;
+  }
+  .scenario-check-grid article + article {
+    border-left: 1px solid #ffffff10;
+  }
+  .scenario-check-grid article > span {
+    color: #57575d;
+    font-size: 12px;
+  }
+  .scenario-check-grid h3 {
+    font-family: var(--font);
+    font-size: 15px;
+    font-weight: 500;
+    color: #ccc;
+    margin: 25px 0 9px;
+  }
+  .scenario-check-grid p {
+    color: #7f7f85;
+    font-size: 14px;
+    line-height: 1.65;
+    margin: 0;
+  }
+  .scenario-methodology {
+    margin-top: 28px;
+    padding: 22px 26px;
+    background: #101010;
+    border-radius: 24px;
+    border: 1px solid #ffffff0d;
+  }
+  .scenario-methodology summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 15px;
+    color: #969696;
+    cursor: pointer;
+  }
+  .scenario-methodology summary::-webkit-details-marker {
+    display: none;
+  }
+  .scenario-methodology summary .icon {
+    width: 16px;
+    height: 16px;
+  }
+  .scenario-methodology details[open] summary .icon {
+    transform: rotate(90deg);
+  }
+  .scenario-methodology details > p {
+    font-size: 16px;
+    line-height: 1.75;
+    color: #808080;
+    margin: 20px 0;
+  }
+  .scenario-related {
+    padding-top: 48px;
+  }
+  .scenario-related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .scenario-related-grid > a {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    min-height: 180px;
+    border: 1px solid #ffffff1c;
+    border-radius: 26px;
+    overflow: hidden;
+    padding: 22px;
+    background-image: linear-gradient(180deg, #08080885, #080808ed), var(--scenario-cover);
+    background-size: cover;
+    background-position: center;
+  }
+  .scenario-related-grid > a > span {
+    font-size: 12px;
+    color: #a3a3a3;
+  }
+  .scenario-related-grid h3 {
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.2;
+    letter-spacing: 0.6px;
+    color: #ddd;
+    margin: 25px 0 22px;
+  }
+  .scenario-related-grid > a > .icon {
+    margin-top: auto;
+    width: 17px;
+    height: 17px;
+    color: #b8b8b8;
+  }
+  @media (max-width: 1100px) {
+    .scenario-pick {
+      padding: 19px;
+    }
+  }
+  @media (max-width: 1100px) {
+    .scenario-pick > div {
+      gap: 8px;
+    }
+  }
+  @media (max-width: 1100px) {
+    .scenario-pick h3 {
+      font-size: 16px;
+    }
+  }
+  @media (max-width: 1100px) {
+    .scenario-pick > div > .icon {
+      display: none;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-picks,
+    .scenario-related-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-pick-label {
+      min-height: 0;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-pick {
+      padding: 20px 23px;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-pick > div {
+      margin: 12px 0;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-pick h3 {
+      font-size: 18px;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-pick > div > .icon {
+      display: block;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-related-grid > a {
+      min-height: 155px;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-review,
+    .scenario-review.compact {
+      grid-template-columns: 210px minmax(0, 1fr);
+      gap: 20px;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-review-content {
+      padding: 8px 8px 8px 0;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-review-facts {
+      gap: 20px;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-section-title > span {
+      font-size: 12px;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-check-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-check-grid article:nth-child(3) {
+      border-left: 0;
+    }
+  }
+  @media (max-width: 940px) {
+    .scenario-check-grid article:nth-child(n + 3) {
+      border-top: 1px solid #ffffff10;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-section-title {
+      align-items: flex-start;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-section-title h2 {
+      font-size: 20px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-section-title > span {
+      text-align: right;
+      max-width: 100px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-comparison,
+    .scenario-reviews,
+    .scenario-questions,
+    .scenario-related {
+      padding-top: 35px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-table-scroll {
+      border-radius: 23px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-table-scroll th,
+    .scenario-table-scroll td {
+      padding: 16px;
+      font-size: 14px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-table-scroll tr > th:first-child {
+      width: 140px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-review,
+    .scenario-review.compact {
+      grid-template-columns: 1fr;
+      padding: 12px;
+      border-radius: 27px;
+      gap: 0;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-review-content {
+      padding: 20px 9px 9px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-review-heading {
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-review-heading h3 {
+      font-size: 20px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-review-facts {
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-methodology {
+      padding: 20px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-section-title > a {
+      font-size: 12px;
+      text-align: right;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-review-summary {
+      font-size: 16px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-decision-guide,
+    .scenario-checklist {
+      padding-top: 35px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-workflow {
+      padding: 2px 20px;
+      border-radius: 25px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-workflow li {
+      grid-template-columns: 29px minmax(0, 1fr);
+      gap: 10px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-check-grid {
+      grid-template-columns: 1fr;
+      border-radius: 24px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-check-grid article + article,
+    .scenario-check-grid article:nth-child(3) {
+      border-left: 0;
+      border-top: 1px solid #ffffff10;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-check-grid h3 {
+      margin-top: 16px;
+    }
+  }
+  .scenario-table-scroll table {
+    min-width: 1220px;
+  }
+  .scenario-table-scroll thead th {
+    width: auto;
+    font-size: 13px;
+    color: #b8b8bd;
+    font-weight: 500;
+  }
+  .scenario-table-scroll tr > th:first-child {
+    width: 185px;
+  }
+  .scenario-table-scroll th a {
+    align-items: flex-start;
+    line-height: 1.45;
+  }
+  .scenario-table-scroll td:last-child {
+    color: #b0a18e;
+  }
+  .scenario-table-scroll tbody tr:hover th {
+    background: #1a1a1d;
+  }
+  .scenario-table-scroll tbody tr:hover td {
+    background: #141416;
+  }
+  @media (max-width: 740px) {
+    .scenario-table-scroll tr > th:first-child {
+      width: 150px;
+    }
+  }
+  @media (max-width: 740px) {
+    .scenario-table-scroll th .tool-mark {
+      width: 26px;
+      height: 26px;
+      font-size: 12.8px;
+    }
+  }
+  .scenario-review-facts > div > span {
+    font-size: 12px;
+  }
+</style>
+
+<style is:global>
+  .enriched-scenario {
+    padding-block: 24px 64px;
+  }
+  .enriched-scenario > section {
+    margin-block: 0 88px;
+    scroll-margin-top: 28px;
+  }
+  .enriched-scenario .scenario-section-title {
+    margin-bottom: 24px;
+    gap: 16px;
+    align-items: baseline;
+  }
+  .enriched-scenario .scenario-section-title h2 {
+    font-size: 32px;
+    line-height: 1.25;
+    max-width: 537.6px;
+    text-wrap: balance;
+  }
+  @media (max-width: 1100px) {
+    .enriched-scenario .scenario-section-title h2 {
+      font-size: 24px;
+    }
+  }
+  @media (max-width: 740px) {
+    .enriched-scenario .scenario-section-title h2 {
+      font-size: 24px;
+    }
+  }
+  .enriched-scenario p {
+    line-height: 1.75;
+    color: #b5b5b8;
+    max-width: 691.2px;
+  }
+  .enriched-scenario .scenario-review {
+    margin-bottom: 32px;
+  }
+  .enriched-scenario .scenario-review-summary {
+    font-size: 17px;
+  }
+  .enriched-scenario .scenario-review-screenshot {
+    object-position: top;
+    object-fit: contain;
+    aspect-ratio: 16/9;
+    height: auto;
+    align-self: start;
+    background: #fff;
+  }
+  .enriched-scenario .scenario-review:not(:has(> img)) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .enriched-scenario .scenario-rank {
+    display: none;
+  }
+  .enriched-scenario .scenario-questions details {
+    padding-block: 24px;
+    border-bottom: 1px solid #ffffff16;
+  }
+  .enriched-scenario .scenario-questions details p {
+    margin-top: 14px;
+  }
+  .enriched-scenario .scenario-questions summary {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  .enriched-scenario .scenario-methodology p {
+    margin-block: 16px;
+  }
+  .enriched-scenario :is(a, summary):focus-visible {
+    outline: 2px solid #eee;
+    outline-offset: 5px;
+  }
+  .enriched-scenario .scenario-comparison tbody th {
+    white-space: normal;
+  }
+  .enriched-scenario .scenario-comparison tbody th a {
+    min-width: 0;
+  }
+  .enriched-scenario .scenario-comparison tbody th a > span:last-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .editorial-steps,
+  .handoff-stages {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .editorial-steps li {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 24px;
+    padding-block: 24px;
+    border-top: 1px solid #ffffff16;
+  }
+  .step-order {
+    font-variant-numeric: tabular-nums;
+    font-size: 24px;
+    color: #999;
+  }
+  .editorial-steps h3,
+  .handoff-stages h3 {
+    font-size: 20px;
+    line-height: 1.4;
+    margin: 0 0 12px;
+  }
+  .editorial-steps p {
+    margin: 0;
+  }
+  .handoff-stages li {
+    padding-block: 28px;
+    border-top: 1px solid #ffffff20;
+  }
+  .handoff-heading {
+    display: flex;
+    align-items: baseline;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  .handoff-heading > span {
+    color: #999;
+    font-variant-numeric: tabular-nums;
+  }
+  .handoff-heading a {
+    margin-left: auto;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+  }
+  .handoff-stages dl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 20px;
+  }
+  .handoff-stages dt {
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+  .handoff-stages dd {
+    margin: 0;
+    line-height: 1.6;
+  }
+  .example-panels {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .example-panels > div {
+    background: #171719;
+    border-radius: 28px;
+    padding: 32px;
+    min-width: 0;
+  }
+  .example-panels h3 {
+    font-size: 18px;
+    margin: 0 0 24px;
+  }
+  .example-panels pre {
+    font: inherit;
+    line-height: 1.85;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    margin: 0;
+  }
+  .example-worked .example-panels > div:last-child {
+    background: #e9e9e6;
+    color: #171719;
+  }
+  .example-prompt .example-panels {
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+  .example-prompt .example-panels > div:last-child pre {
+    font-family: ui-monospace, monospace;
+    font-size: 14px;
+  }
+  .example-disclosure {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+  .example-explanation {
+    margin-top: 24px;
+  }
+  .scenario-rich-text :is(p, ul, ol, blockquote) {
+    margin-block: 16px;
+    line-height: 1.75;
+    color: #b5b5b8;
+    max-width: 691.2px;
+  }
+  .scenario-rich-text :is(ul, ol) {
+    padding-left: 24px;
+  }
+  .scenario-template {
+    padding: 32px;
+    border: 1px solid #ffffff18;
+    border-radius: 28px;
+    background: #111;
+  }
+  .scenario-template > p {
+    margin-bottom: 20px;
+  }
+  .scenario-template > button {
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid #ffffff30;
+    border-radius: 999px;
+    background: transparent;
+    color: #f7f8fb;
+    font: inherit;
+    cursor: pointer;
+  }
+  .scenario-template > [role='status'] {
+    display: inline-block;
+    margin-left: 14px;
+    color: #b5b5b8;
+    font-size: 13px;
+  }
+  .scenario-template pre {
+    margin: 24px 0 0;
+    padding: 24px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    border-radius: 20px;
+    background: #19191d;
+    color: #d4d4d6;
+    font:
+      13px/1.8 ui-monospace,
+      SFMono-Regular,
+      monospace;
+  }
+  .scenario-template fieldset {
+    display: grid;
+    gap: 12px;
+    margin-top: 24px;
+    padding: 24px 0 0;
+    border: 0;
+    border-top: 1px solid #ffffff18;
+  }
+  .scenario-template legend {
+    margin-bottom: 14px;
+    font-weight: 600;
+  }
+  .scenario-template label {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    line-height: 1.6;
+  }
+  @media (max-width: 700px) {
+    .enriched-scenario > section {
+      margin-bottom: 56px;
+    }
+    .example-panels,
+    .example-prompt .example-panels,
+    .handoff-stages dl {
+      grid-template-columns: 1fr;
+    }
+    .example-panels > div {
+      padding: 24px;
+      border-radius: 24px;
+    }
+    .editorial-steps li {
+      gap: 12px;
+      grid-template-columns: 28px minmax(0, 1fr);
+    }
+    .handoff-heading a {
+      margin-left: 0;
+    }
+    .enriched-scenario .scenario-section-title > span {
+      display: none;
+    }
+  }
+</style>

@@ -1,0 +1,69 @@
+locale: en
+name: Photomath
+slug: photomath
+summary: Photomath reads math problems with a phone camera or calculator input
+  and shows solution steps, with extra visual explanations in its Plus
+  subscription.
+factGroups:
+  - id: features
+    label: Features
+    summary: Photomath lets learners scan or enter math problems, view solution
+      steps, and use different methods. Plus adds animated tutorials, visual
+      aids, and deeper hints for supported problems.
+  - id: pricing
+    label: Pricing
+    summary: Photomath has a free Basic tier and a Plus subscription, listed at
+      US$9.99 monthly or US$69.99 annually through the app store.
+  - id: limits
+    label: Limits
+    summary: Some advanced inequality types remain unsupported, and Plus features
+      are purchased and billed through Apple or Google app stores.
+factLabels:
+  - id: input
+    label: Problem input
+  - id: methods
+    label: Solution methods
+  - id: visuals
+    label: Animated explanations
+  - id: coverage
+    label: Unsupported problems
+  - id: custom-visual-aids
+    label: Custom visual aids
+  - id: step-by-step-symbolic-solutions
+    label: Step-by-step symbolic solutions
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: Scan symbolic math and follow solution steps.
+    highlights:
+      - Step-by-step symbolic solutions
+      - Calculator input
+  - id: plus
+    name: Photomath Plus
+    description: Add visual explanations to supported problems.
+    billingNote: Monthly price. Annual billing is $69.99 upfront through the app store.
+    highlights:
+      - Custom visual aids
+      - Extra how and why tips
+      - Animated tutorials
+faq:
+  - id: scan
+    question: Do I have to photograph every problem?
+    factIds:
+      - input
+  - id: methods
+    question: Can I compare different ways to solve a problem?
+    factIds:
+      - methods
+  - id: free
+    question: Are solution steps available without Plus?
+    answer: Yes. Basic includes step-by-step symbolic solutions. Plus adds visual
+      aids, animated tutorials, and deeper explanations.
+  - id: limits
+    question: Which inequalities should I check before choosing Photomath?
+    factIds:
+      - coverage
+  - id: question-custom-visual-aids
+    question: Which plan includes custom visual aids?
+    factIds:
+      - custom-visual-aids

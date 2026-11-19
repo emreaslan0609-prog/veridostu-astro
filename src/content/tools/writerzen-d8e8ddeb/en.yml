@@ -1,0 +1,69 @@
+locale: en
+name: WriterZen
+slug: writerzen
+summary: WriterZen supports on-page SEO research, content scoring, topic coverage, briefs, and repeat optimization workflows.
+factGroups:
+  - { id: features, label: Features, summary: On-page research and optimization capabilities. }
+  - { id: pricing, label: Pricing, summary: Current official base-plan inventory. }
+  - id: limits
+    label: Limits
+    summary: Projects, reports, users, credits, and tracked pages vary by plan.
+factLabels:
+  - { id: serp-analysis, label: SERP analysis }
+  - { id: content-scoring, label: Content scoring }
+  - { id: topic-coverage, label: Topic coverage }
+  - { id: content-briefs, label: Content briefs }
+  - { id: draft-optimization, label: Draft optimization }
+  - { id: team-workflow, label: Team workflow }
+pricingPlans:
+  - id: keyword-research
+    name: Keyword Research
+    description: Plan for a defined level of on-page SEO work.
+    billingNote: Check the official page for billing terms, allowances, and current discounts.
+    highlights:
+      - On-page analysis access
+      - Plan-based report or page capacity
+      - Content optimization workflow
+  - id: all-in-one-basic
+    name: All In One Basic
+    description: Plan for a defined level of on-page SEO work.
+    billingNote: Check the official page for billing terms, allowances, and current discounts.
+    highlights:
+      - On-page analysis access
+      - Plan-based report or page capacity
+      - Content optimization workflow
+  - id: all-in-one-advanced
+    name: All In One Advanced
+    description: Plan for a defined level of on-page SEO work.
+    billingNote: Check the official page for billing terms, allowances, and current discounts.
+    highlights:
+      - On-page analysis access
+      - Plan-based report or page capacity
+      - Content optimization workflow
+  - id: custom
+    name: Custom
+    description: Plan for a defined level of on-page SEO work.
+    billingNote: Check the official page for billing terms, allowances, and current discounts.
+    highlights:
+      - On-page analysis access
+      - Plan-based report or page capacity
+      - Content optimization workflow
+faq:
+  - id: question-1
+    question: Can it analyze competing pages?
+    factIds: [serp-analysis]
+  - id: question-2
+    question: Does it score page content?
+    factIds: [content-scoring]
+  - id: question-3
+    question: Can it identify topic gaps?
+    factIds: [topic-coverage]
+  - id: question-4
+    question: Does it create content briefs?
+    factIds: [content-briefs]
+  - id: question-5
+    question: Can it optimize an existing draft?
+    factIds: [draft-optimization]
+  - id: question-6
+    question: Does it support repeat team workflows?
+    factIds: [team-workflow]

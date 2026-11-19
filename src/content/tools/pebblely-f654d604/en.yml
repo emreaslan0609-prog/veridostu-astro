@@ -1,0 +1,68 @@
+locale: en
+name: Pebblely
+slug: pebblely
+summary: An AI product photography tool for placing uploaded products into
+  generated scenes, with templates, custom prompts, and bulk generation on
+  selected plans.
+factGroups:
+  - id: features
+    label: Features
+    summary: Pebblely places a product upload in generated scenes using background
+      themes, custom prompts, templates, and bulk generation on eligible plans.
+  - id: limits
+    label: Limits
+    summary: 'Paid plans have monthly image caps: 30 on Lite, 200 on Basic, and 500
+      on Pro. Bulk generation is not included on Lite.'
+factLabels:
+  - id: product-scenes
+    label: Generate product scenes
+  - id: templates
+    label: Browse example scenes
+  - id: themes-prompts
+    label: Use themes and prompts
+  - id: bulk-generation
+    label: Generate in bulk
+  - id: monthly-credits
+    label: Monthly image limits
+pricingPlans:
+  - id: lite
+    name: Lite
+    description: For light monthly use with themes and custom prompts.
+    billingNote: US$9 per month; yearly billing includes more than two months free.
+    highlights:
+      - 30 images each month
+      - 40+ background themes
+      - Custom prompts
+  - id: basic
+    name: Basic
+    description: For regular product-image work that needs bulk generation.
+    billingNote: US$19 per month; yearly billing includes more than two months free.
+    highlights:
+      - 200 images each month
+      - 40+ background themes
+      - Custom prompts
+      - Bulk generation
+  - id: pro
+    name: Pro
+    description: For higher-volume product-image generation.
+    billingNote: US$39 per month; yearly billing includes more than two months free.
+    highlights:
+      - 500 images each month
+      - 40+ background themes
+      - Custom prompts
+      - Bulk generation
+faq:
+  - id: scene-generation
+    question: What does Pebblely change around my product?
+    factIds:
+      - product-scenes
+  - id: starting-options
+    question: Can I use a template or write my own prompt?
+    factIds:
+      - templates
+      - themes-prompts
+  - id: catalog
+    question: Which plans support bulk generation?
+    factIds:
+      - bulk-generation
+      - monthly-credits

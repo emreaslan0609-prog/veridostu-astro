@@ -1,0 +1,64 @@
+locale: en
+name: Layla
+slug: layla
+summary: Layla creates day-by-day travel itineraries from dates, destinations,
+  budget, and preferences, with optional help from human travel experts.
+factGroups:
+  - id: features
+    label: Features
+    summary: Layla creates day-by-day itineraries from dates, destinations, budget,
+      and preferences, with optional support from human travel experts.
+  - id: pricing
+    label: Pricing
+    summary: Layla lists free planning tools and Premium access. The reviewed
+      official page does not provide a verified public price in this record.
+  - id: limits
+    label: Limits
+    summary: The reviewed official page does not publish a verified quota or
+      feature-limit table for Premium access. Confirm current entitlements
+      before subscribing.
+factLabels:
+  - id: brief
+    label: Travel inputs
+  - id: editing
+    label: Itinerary changes
+  - id: expert
+    label: Human expert option
+  - id: accommodation-discovery
+    label: Accommodation discovery
+  - id: booking-support
+    label: Booking support
+pricingPlans:
+  - id: free
+    name: Free
+    description: Initial travel planning.
+    highlights:
+      - Free planning tools
+  - id: premium
+    name: Premium
+    description: Repeated use of planning features.
+    billingNote: Human expert service conditions are not itemized in the public plan
+      description.
+    highlights:
+      - Unlimited premium planning access
+faq:
+  - id: question-brief
+    question: What trip details should I provide?
+    factIds:
+      - brief
+  - id: question-editing
+    question: Can I change the proposed itinerary?
+    factIds:
+      - editing
+  - id: question-expert
+    question: Can a human travel expert help with the trip?
+    factIds:
+      - expert
+  - id: question-accommodation-discovery
+    question: Can Layla suggest accommodation?
+    factIds:
+      - accommodation-discovery
+  - id: question-booking-support
+    question: Can Layla help with booking?
+    factIds:
+      - booking-support

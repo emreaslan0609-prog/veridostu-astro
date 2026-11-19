@@ -1,0 +1,80 @@
+locale: en
+name: Wordtune
+slug: wordtune
+summary: Wordtune rewrites English text, adjusts tone and length, and summarizes
+  source material, with suggestions for revising passages while keeping the
+  writer in control.
+factGroups:
+  - id: features
+    label: Features
+    summary: Wordtune rewrites, changes tone and length, generates and explains
+      text, checks grammar, and summarizes supported content.
+  - id: pricing
+    label: Pricing
+    summary: Wordtune offers Basic free, Advanced at US$6.99 monthly billed
+      annually, and Unlimited at US$9.99 monthly billed annually.
+  - id: limits
+    label: Limits
+    summary: Basic is capped at 10 rewrites or AI suggestions daily and three
+      summaries monthly; Advanced raises those limits, while Unlimited removes
+      them.
+factLabels:
+  - id: editing
+    label: Rewrite controls
+  - id: generation
+    label: Continue writing
+  - id: language
+    label: Output language
+  - id: limits
+    label: Usage counters
+  - id: grammar-checking
+    label: Grammar checking
+  - id: summarization
+    label: Summarization
+  - id: translation
+    label: Translation to English
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: Correct and rewrite occasional passages.
+    highlights:
+      - 10 rewrites and AI suggestions/day
+      - 3 summaries/month
+      - Unlimited spelling and grammar checks
+  - id: advanced
+    name: Advanced
+    description: Revise a limited daily writing volume.
+    billingNote: Billed annually.
+    highlights:
+      - 30 rewrites and AI suggestions/day
+      - 15 summaries/month
+      - Spelling and grammar checks
+  - id: unlimited
+    name: Unlimited
+    description: Revise and summarize without the lower-tier counters.
+    billingNote: Billed annually; the page labels its annual discount as 50%.
+    highlights:
+      - Unlimited rewrites and AI suggestions
+      - Unlimited summaries
+      - Premium support
+faq:
+  - id: editing
+    question: Can I revise generated text?
+    factIds:
+      - editing
+  - id: generation
+    question: Can it generate new text?
+    factIds:
+      - generation
+  - id: language
+    question: Which writing language does it support?
+    factIds:
+      - language
+  - id: limits
+    question: When do rewrite and summary allowances reset?
+    factIds:
+      - limits
+  - id: question-grammar-checking
+    question: Does Wordtune check spelling and grammar?
+    factIds:
+      - grammar-checking

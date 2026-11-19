@@ -1,0 +1,187 @@
+id: tactiq-7838d154
+website: https://tactiq.io
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: live-transcription
+    groupId: features
+    key: Live transcription
+    value: Transcribes Google Meet, Zoom, and Microsoft Teams meetings through a
+      Chrome extension without adding a recording bot.
+    source: https://tactiq.io/buy
+    sourceTitle: Tactiq pricing
+    verifiedAt: 2026-09-17
+  - id: ai-insights
+    groupId: features
+    key: AI insights
+    value: Generates meeting summaries, action items, decisions, follow-up emails,
+      and answers to transcript questions.
+    source: https://help.tactiq.io/en/articles/9514873-how-tactiq-ai-credits-work
+    sourceTitle: How Tactiq AI credits work
+    verifiedAt: 2026-09-17
+  - id: transcript-controls
+    groupId: features
+    key: Transcript controls
+    value: Lets users edit transcripts, search within meetings, apply labels and
+      tags, and pause automatic transcription.
+    source: https://tactiq.io/buy
+    sourceTitle: Tactiq pricing
+    verifiedAt: 2026-09-17
+  - id: sharing-export
+    groupId: features
+    key: Sharing and export
+    value: Supports transcript sharing and export, with integrations including
+      Google Drive and Notion.
+    source: https://tactiq.io/buy
+    sourceTitle: Tactiq pricing
+    verifiedAt: 2026-09-17
+  - id: ai-workflows
+    groupId: features
+    key: AI workflows
+    value: Provides an AI Workflow Builder and workflow integrations for routing
+      meeting insights into follow-up processes.
+    source: https://tactiq.io/buy
+    sourceTitle: Tactiq pricing
+    verifiedAt: 2026-09-17
+  - id: team-spaces
+    groupId: features
+    key: Team collaboration
+    value: Paid team plans add dedicated spaces, comments, notes, automatic
+      transcript sharing, and centralized administration.
+    source: https://tactiq.io/buy
+    sourceTitle: Tactiq pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://tactiq.io/buy
+    sourceTitle: Tactiq pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 8
+      currency: USD
+      billingPeriod: month
+    source: https://tactiq.io/buy
+    sourceTitle: Tactiq pricing
+    verifiedAt: 2026-09-17
+  - id: team
+    price:
+      status: known
+      amount: 16.67
+      currency: USD
+      billingPeriod: month
+    source: https://tactiq.io/buy
+    sourceTitle: Tactiq pricing
+    verifiedAt: 2026-09-17
+  - id: business
+    price:
+      status: known
+      amount: 29.17
+      currency: USD
+      billingPeriod: month
+    source: https://tactiq.io/buy
+    sourceTitle: Tactiq pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://tactiq.io/buy
+    sourceTitle: Tactiq pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5o2uwr-d90bab25
+    status: complete
+    exitCode: 0
+    url: https://tactiq.io
+    finalUrl: https://tactiq.io/
+    capturedAt: 2026-09-17T15:10:55.231Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: tactiq-7838d154/mu5o2uwr-d90bab25/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 96274
+    favicon:
+      path: tactiq-7838d154/mu5o2uwr-d90bab25/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1310
+      sourceUrl: https://cdn.prod.website-files.com/61120cb2509e011efcf0b1e4/67565f59f637f92de18a3f5e_Favicon%20Webclip%20(1).png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5o2uwr-d90bab25
+    status: complete
+    exitCode: 0
+    url: https://tactiq.io
+    finalUrl: https://tactiq.io/
+    capturedAt: 2026-09-17T15:10:55.231Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: tactiq-7838d154/mu5o2uwr-d90bab25/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 96274
+    favicon:
+      path: tactiq-7838d154/mu5o2uwr-d90bab25/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1310
+      sourceUrl: https://cdn.prod.website-files.com/61120cb2509e011efcf0b1e4/67565f59f637f92de18a3f5e_Favicon%20Webclip%20(1).png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: The page provides a distinct, source-backed Tactiq profile covering
+      bot-free browser transcription, AI outputs, transcript controls,
+      integrations, workflows, team features, and complete pricing.
+  independentValue: Tactiq has product-specific, source-backed guidance that
+    connects live browser transcription with summaries, action items, workflow
+    automation, sharing, team administration, and transcript and AI-credit
+    allowances.
+  approvedAt: 2026-09-18T02:17:46.110Z
+publishedAt: 2026-09-18T02:17:49.862Z

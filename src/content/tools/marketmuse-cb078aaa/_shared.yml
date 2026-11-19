@@ -1,0 +1,169 @@
+id: marketmuse-cb078aaa
+website: https://www.marketmuse.com
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: serp-analysis
+    groupId: features
+    key: SERP analysis
+    value: Analyze competing search results and page-level topic signals.
+    source: https://www.marketmuse.com
+    sourceTitle: MarketMuse official product information
+    verifiedAt: 2026-09-17
+  - id: content-scoring
+    groupId: features
+    key: Content scoring
+    value: Score a draft against documented optimization recommendations.
+    source: https://www.marketmuse.com
+    sourceTitle: MarketMuse official product information
+    verifiedAt: 2026-09-17
+  - id: topic-coverage
+    groupId: features
+    key: Topic coverage
+    value: Surface related topics, entities, or terms to consider in a page.
+    source: https://www.marketmuse.com
+    sourceTitle: MarketMuse official product information
+    verifiedAt: 2026-09-17
+  - id: content-briefs
+    groupId: features
+    key: Content briefs
+    value: Turn research into an editable brief for writers or editors.
+    source: https://www.marketmuse.com
+    sourceTitle: MarketMuse official product information
+    verifiedAt: 2026-09-17
+  - id: draft-optimization
+    groupId: features
+    key: Draft optimization
+    value: Review or revise existing copy inside an optimization workflow.
+    source: https://www.marketmuse.com
+    sourceTitle: MarketMuse official product information
+    verifiedAt: 2026-09-17
+  - id: team-workflow
+    groupId: features
+    key: Team workflow
+    value: Support repeat page-review work with projects, sharing, or collaboration.
+    source: https://www.marketmuse.com
+    sourceTitle: MarketMuse official product information
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.marketmuse.com/pricing/
+    sourceTitle: MarketMuse pricing
+    verifiedAt: 2026-09-17
+  - id: optimize
+    price:
+      status: custom
+    source: https://www.marketmuse.com/pricing/
+    sourceTitle: MarketMuse pricing
+    verifiedAt: 2026-09-17
+  - id: research
+    price:
+      status: custom
+    source: https://www.marketmuse.com/pricing/
+    sourceTitle: MarketMuse pricing
+    verifiedAt: 2026-09-17
+  - id: strategy
+    price:
+      status: custom
+    source: https://www.marketmuse.com/pricing/
+    sourceTitle: MarketMuse pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5cbjtc-b3fb52a8
+    status: complete
+    exitCode: 0
+    url: https://www.marketmuse.com
+    finalUrl: https://www.marketmuse.com/
+    capturedAt: 2026-09-17T09:41:45.367Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: marketmuse-cb078aaa/mu5cbjtc-b3fb52a8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 47322
+    favicon:
+      path: marketmuse-cb078aaa/mu5cbjtc-b3fb52a8/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 4144
+      sourceUrl: https://www.marketmuse.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5cbjtc-b3fb52a8
+    status: complete
+    exitCode: 0
+    url: https://www.marketmuse.com
+    finalUrl: https://www.marketmuse.com/
+    capturedAt: 2026-09-17T09:41:45.367Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: marketmuse-cb078aaa/mu5cbjtc-b3fb52a8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 47322
+    favicon:
+      path: marketmuse-cb078aaa/mu5cbjtc-b3fb52a8/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 4144
+      sourceUrl: https://www.marketmuse.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: MarketMuse has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: MarketMuse provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.342Z
+publishedAt: 2026-09-17T13:14:46.060Z

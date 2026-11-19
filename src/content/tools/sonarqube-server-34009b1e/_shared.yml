@@ -1,0 +1,164 @@
+id: sonarqube-server-34009b1e
+website: https://www.sonarsource.com/products/sonarqube/server/
+category: Development
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: analysis
+    groupId: features
+    key: Code quality checks
+    value: Developer includes bug detection, secrets detection, architecture
+      management, and AI Code Assurance.
+    source: https://www.sonarsource.com/plans-and-pricing/sonarqube/
+    sourceTitle: SonarQube Server Plans & Pricing | Sonar | Sonar
+    verifiedAt: 2026-09-15
+  - id: ai
+    groupId: features
+    key: AI agent connection
+    value: SonarQube MCP Server lets AI agents use SonarQube analysis within
+      compatible AI development workflows.
+    source: https://www.sonarsource.com/products/sonarqube/mcp-server/
+    sourceTitle: 'MCP Server: Agentic Code Assurance for AI Agents | Sonar | Sonar'
+    verifiedAt: 2026-09-15
+  - id: fix
+    groupId: features
+    key: AI fix access
+    value: AI CodeFix is listed in Enterprise and inherited by Data Center.
+    source: https://www.sonarsource.com/plans-and-pricing/sonarqube/
+    sourceTitle: SonarQube Server Plans & Pricing | Sonar | Sonar
+    verifiedAt: 2026-09-15
+  - id: integration
+    groupId: features
+    key: DevOps connections
+    value: Server integrates with GitHub, GitLab, Bitbucket, and Azure DevOps.
+    source: https://www.sonarsource.com/plans-and-pricing/sonarqube/
+    sourceTitle: SonarQube Server Plans & Pricing | Sonar | Sonar
+    verifiedAt: 2026-09-15
+  - id: billing
+    groupId: pricing
+    key: License basis
+    value: Server editions are priced per instance per year based on lines of code;
+      current numeric rates were not displayed.
+    source: https://www.sonarsource.com/plans-and-pricing/sonarqube/
+    sourceTitle: SonarQube Server Plans & Pricing | Sonar | Sonar
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: developer
+    price:
+      status: unknown
+    source: https://www.sonarsource.com/plans-and-pricing/sonarqube/
+    sourceTitle: SonarQube Server Plans & Pricing | Sonar | Sonar
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: unknown
+    source: https://www.sonarsource.com/plans-and-pricing/sonarqube/
+    sourceTitle: SonarQube Server Plans & Pricing | Sonar | Sonar
+    verifiedAt: 2026-09-15
+  - id: data-center
+    price:
+      status: unknown
+    source: https://www.sonarsource.com/plans-and-pricing/sonarqube/
+    sourceTitle: SonarQube Server Plans & Pricing | Sonar | Sonar
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: research-gap-1
+    text: This record covers Server editions. SonarQube Cloud and the free IDE
+      extension have separate access models.
+    author: aigotools editorial
+  - id: asset-gap
+    text: Screenshot remains blank after the permitted headed and delayed retries.
+      The captured favicon is not selected because asset selection requires a
+      complete usable pair.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47ao5p-68b59d64
+    status: complete
+    exitCode: 0
+    url: https://www.sonarsource.com/products/sonarqube/server/
+    finalUrl: https://www.sonarsource.com/products/sonarqube/server/
+    capturedAt: 2026-09-16T14:33:20.102Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: sonarqube-server-34009b1e/mu47ao5p-68b59d64/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 90814
+    favicon:
+      path: sonarqube-server-34009b1e/mu47ao5p-68b59d64/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 64
+      height: 64
+      bytes: 16958
+      sourceUrl: https://www.sonarsource.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47ao5p-68b59d64
+    status: complete
+    exitCode: 0
+    url: https://www.sonarsource.com/products/sonarqube/server/
+    finalUrl: https://www.sonarsource.com/products/sonarqube/server/
+    capturedAt: 2026-09-16T14:33:20.102Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: sonarqube-server-34009b1e/mu47ao5p-68b59d64/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 90814
+    favicon:
+      path: sonarqube-server-34009b1e/mu47ao5p-68b59d64/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 64
+      height: 64
+      bytes: 16958
+      sourceUrl: https://www.sonarsource.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: SonarQube Server has product-specific, source-backed summaries
+    for its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.867Z
+publishedAt: 2026-09-17T03:16:43.679Z

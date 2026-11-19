@@ -1,0 +1,159 @@
+id: pearai-b847391f
+website: https://trypear.ai
+category: Development
+factGroups:
+  - id: features
+facts:
+  - id: inline-edit
+    groupId: features
+    key: Inline editing
+    value: Edits the current file from an inline instruction and displays the
+      resulting diff.
+    source: https://github.com/trypear/pearai-documentation/blob/main/docs/index.md
+    sourceTitle: PearAI Core Features
+    verifiedAt: 2026-09-17
+  - id: codebase-chat
+    groupId: features
+    key: Codebase chat
+    value: Chat can include selected code, files, folders, documentation, terminal
+      content, or retrieved codebase snippets.
+    source: https://github.com/trypear/pearai-documentation/blob/main/docs/index.md
+    sourceTitle: PearAI Core Features
+    verifiedAt: 2026-09-17
+  - id: autocomplete
+    groupId: features
+    key: Tab autocomplete
+    value: PearAI documentation provides a separate setup path for tab-based code
+      autocomplete.
+    source: https://github.com/trypear/pearai-documentation/blob/main/docs/index.md
+    sourceTitle: PearAI Core Features
+    verifiedAt: 2026-09-17
+  - id: vscode-base
+    groupId: features
+    key: VS Code foundation
+    value: PearAI is built as a VS Code fork, retaining a familiar editor workflow.
+    source: https://github.com/trypear/pearai-app
+    sourceTitle: PearAI App
+    verifiedAt: 2026-09-17
+  - id: local-storage
+    groupId: features
+    key: Local code storage
+    value: The project states that codebase context is stored locally on the
+      developer's computer.
+    source: https://github.com/trypear/pearai-app
+    sourceTitle: PearAI App
+    verifiedAt: 2026-09-17
+  - id: model-options
+    groupId: features
+    key: Model options
+    value: Supports PearAI-hosted models as well as user-supplied API keys and local
+      model providers.
+    source: https://github.com/trypear/pearai-documentation/blob/main/docs/models-and-usage.md
+    sourceTitle: PearAI Models and Usage
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: open-source
+    price:
+      status: free
+    source: https://github.com/trypear/pearai-app
+    sourceTitle: PearAI App
+    verifiedAt: 2026-09-17
+  - id: pearai-server
+    price:
+      status: known
+      amount: 15
+      currency: USD
+      billingPeriod: month
+    source: https://github.com/trypear/pearai-documentation/blob/main/docs/models-and-usage.md
+    sourceTitle: PearAI Models and Usage
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5bherq-c04af31e
+    status: complete
+    exitCode: 0
+    url: https://trypear.ai
+    finalUrl: https://www.trypear.ai/
+    capturedAt: 2026-09-17T09:18:19.146Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: pearai-b847391f/mu5bherq-c04af31e/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 47936
+    favicon:
+      path: pearai-b847391f/mu5bherq-c04af31e/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 250
+      sourceUrl: https://www.trypear.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5bherq-c04af31e
+    status: complete
+    exitCode: 0
+    url: https://trypear.ai
+    finalUrl: https://www.trypear.ai/
+    capturedAt: 2026-09-17T09:18:19.146Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: pearai-b847391f/mu5bherq-c04af31e/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 47936
+    favicon:
+      path: pearai-b847391f/mu5bherq-c04af31e/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 250
+      sourceUrl: https://www.trypear.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: PearAI has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: PearAI provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.379Z
+publishedAt: 2026-09-17T13:14:51.168Z

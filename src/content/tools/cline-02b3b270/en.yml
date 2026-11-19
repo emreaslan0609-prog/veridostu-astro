@@ -1,0 +1,71 @@
+locale: en
+name: Cline
+slug: cline
+summary: An open-source coding agent for editors and terminals that can plan
+  changes, edit multiple files, run commands, use browser tools, and connect to
+  multiple model providers.
+factGroups:
+  - id: features
+    label: Features
+    summary: Cline combines reviewable planning and code changes with terminal,
+      browser, MCP, and model-provider flexibility.
+factLabels:
+  - id: plan-act
+    label: Plan and Act modes
+  - id: editor-cli
+    label: Editor and CLI access
+  - id: multi-file-editing
+    label: Multi-file editing
+  - id: provider-choice
+    label: Model provider choice
+  - id: mcp
+    label: MCP integrations
+  - id: client-side
+    label: Client-side architecture
+pricingPlans:
+  - id: open-source
+    name: Open Source
+    description: For individual developers using the Cline editor extension or CLI
+      with usage-based inference or their own API keys.
+    billingNote: Cline itself is free; model inference is billed at provider usage
+      rates when applicable.
+    highlights:
+      - VS Code extension and CLI
+      - Bring your own API key
+      - MCP marketplace
+      - Community support
+  - id: enterprise
+    name: Enterprise
+    description: For organizations that need centralized administration, identity
+      controls, support commitments, and deployment governance.
+    billingNote: Contact sales for organization-specific pricing.
+    highlights:
+      - SSO and role-based access control
+      - Centralized billing and team dashboard
+      - SLA and dedicated support
+      - Provider and configuration controls
+faq:
+  - id: free
+    question: Is Cline free for individual developers?
+    factIds:
+      - client-side
+  - id: planning
+    question: Can Cline plan before it edits code?
+    factIds:
+      - plan-act
+  - id: cli
+    question: Can I run Cline outside VS Code?
+    factIds:
+      - editor-cli
+  - id: multi-file
+    question: Can Cline work across multiple files?
+    factIds:
+      - multi-file-editing
+  - id: providers
+    question: Can I bring my own model API key?
+    factIds:
+      - provider-choice
+  - id: mcp
+    question: Does Cline support MCP tools?
+    factIds:
+      - mcp

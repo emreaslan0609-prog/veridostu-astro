@@ -1,0 +1,186 @@
+id: bluedot-71761680
+website: https://www.bluedothq.com
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: capture
+    groupId: features
+    key: Recording modes
+    value: Records meetings through a Chrome extension or desktop and mobile apps,
+      with audio-only and video options determined by plan.
+    source: https://www.bluedothq.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-17
+  - id: notes
+    groupId: features
+    key: AI notes
+    value: Creates transcripts and AI-generated meeting notes that can use custom
+      templates on Pro and higher plans.
+    source: https://www.bluedothq.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-17
+  - id: imports
+    groupId: features
+    key: Recording imports
+    value: Imports existing recordings from local files, Zoom, or Google Drive, with
+      broader allowances on higher plans.
+    source: https://www.bluedothq.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-17
+  - id: apps
+    groupId: features
+    key: Apps
+    value: Offers Chrome, macOS, Windows, iOS, Android, and Apple Watch capture
+      options.
+    source: https://www.bluedothq.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-17
+  - id: automation
+    groupId: features
+    key: Automation
+    value: Connects notes through Slack, Notion, Zapier, Make, webhooks, and MCP,
+      with organization-wide controls on Business.
+    source: https://www.bluedothq.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-17
+  - id: admin
+    groupId: features
+    key: Admin controls
+    value: Business adds CRM and ATS integrations, SSO, SCIM, retention controls,
+      and advanced administration.
+    source: https://www.bluedothq.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.bluedothq.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-17
+  - id: basic
+    price:
+      status: known
+      amount: 18
+      currency: USD
+      billingPeriod: month
+    source: https://www.bluedothq.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 25
+      currency: USD
+      billingPeriod: month
+    source: https://www.bluedothq.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-17
+  - id: business
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: month
+    source: https://www.bluedothq.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-17
+  - id: flat-rate
+    price:
+      status: custom
+    source: https://www.bluedothq.com/pricing
+    sourceTitle: Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5hchwk-9afa4d9e
+    status: complete
+    exitCode: 0
+    url: https://www.bluedothq.com
+    finalUrl: https://www.bluedothq.com/
+    capturedAt: 2026-09-17T12:02:27.624Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: bluedot-71761680/mu5hchwk-9afa4d9e/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 72438
+    favicon:
+      path: bluedot-71761680/mu5hchwk-9afa4d9e/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 222113
+      sourceUrl: https://cdn.prod.website-files.com/64ba882066506a1a593a0def/6a885639412dc52c9ddef984_Dot%2032px.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5hchwk-9afa4d9e
+    status: complete
+    exitCode: 0
+    url: https://www.bluedothq.com
+    finalUrl: https://www.bluedothq.com/
+    capturedAt: 2026-09-17T12:02:27.624Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: bluedot-71761680/mu5hchwk-9afa4d9e/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 72438
+    favicon:
+      path: bluedot-71761680/mu5hchwk-9afa4d9e/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 222113
+      sourceUrl: https://cdn.prod.website-files.com/64ba882066506a1a593a0def/6a885639412dc52c9ddef984_Dot%2032px.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Bluedot has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Bluedot provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.223Z
+publishedAt: 2026-09-17T13:14:29.540Z

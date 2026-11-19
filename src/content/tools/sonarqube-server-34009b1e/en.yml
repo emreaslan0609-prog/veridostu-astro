@@ -1,0 +1,66 @@
+locale: en
+name: SonarQube Server
+slug: sonarqube-server
+summary: Self-managed code analysis with AI code assurance and a connection for
+  AI agents to use SonarQube findings.
+factGroups:
+  - id: features
+    label: Features
+    summary: SonarQube Server detects bugs and secrets, manages architecture rules,
+      supports AI Code Assurance, and exposes analysis to compatible AI
+      workflows through its MCP Server.
+  - id: pricing
+    label: Pricing
+    summary: SonarQube Server offers Developer, Enterprise, and Data Center
+      editions, priced annually per server instance according to lines of code
+      rather than a public flat subscription.
+  - id: limits
+    label: Limits
+    summary: The license scale is based on lines of code per instance, and the
+      current official page does not expose numeric rates for each edition.
+factLabels:
+  - id: analysis
+    label: Code quality checks
+  - id: ai
+    label: AI agent connection
+  - id: fix
+    label: AI fix access
+  - id: integration
+    label: DevOps connections
+  - id: billing
+    label: License basis
+pricingPlans:
+  - id: developer
+    name: Developer
+    description: Self-hosted analysis for smaller teams.
+    billingNote: Per instance per year, based on lines of code; numeric price unverified.
+    highlights:
+      - AI Code Assurance
+      - Bug and secrets detection
+  - id: enterprise
+    name: Enterprise
+    description: Broader analysis and project insight.
+    billingNote: Per instance per year, based on lines of code; contact sales.
+    highlights:
+      - AI CodeFix
+      - Project health insights
+  - id: data-center
+    name: Data Center
+    description: High-availability self-hosted deployment.
+    billingNote: Per instance per year, based on lines of code; contact sales.
+    highlights:
+      - Autoscaling
+      - Distributed-team capacity
+faq:
+  - id: analysis
+    question: What checks are included with Developer?
+    factIds:
+      - analysis
+  - id: ai
+    question: Can an AI agent use SonarQube analysis?
+    factIds:
+      - ai
+  - id: fix
+    question: Which Server editions include AI CodeFix?
+    factIds:
+      - fix

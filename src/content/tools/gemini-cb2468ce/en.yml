@@ -1,0 +1,99 @@
+locale: en
+name: Gemini
+slug: gemini
+summary: Gemini helps work with text, uploaded files, web research, and
+  generated images through conversational prompts and editable follow-up
+  requests.
+factGroups:
+  - id: features
+    label: Features
+    summary: Gemini can draft text, analyze uploaded files, plan web research,
+      generate and edit images, and guide study through follow-up prompts.
+  - id: pricing
+    label: Pricing
+    summary: Gemini offers free access plus Google AI Plus, Pro, and Ultra
+      subscriptions, with paid tiers increasing usage, context capacity,
+      research access, and advanced features.
+  - id: limits
+    label: Limits
+    summary: Gemini requires sign-in for file uploads, limits a prompt to 10
+      supported files and most non-video files to 100 MB each, and restricts
+      some research and image features by age, region, and quota.
+factLabels:
+  - id: writing
+    label: Draft written material
+  - id: access
+    label: Account access
+  - id: data-analysis
+    label: Analyze files and charts
+  - id: deep-research
+    label: Plan web research
+  - id: image-generation
+    label: Generate images from text
+  - id: image-editing
+    label: Edit images in conversation
+  - id: image-download
+    label: Download images
+  - id: image-access
+    label: Image access requirements
+  - id: file-limits
+    label: File limits
+  - id: research-access
+    label: Research access
+  - id: guided-learning
+    label: Learn with guided prompts
+pricingPlans:
+  - id: free
+    name: Free
+    description: For everyday use.
+    highlights:
+      - Google Account access
+      - Limited AI features
+  - id: ai-plus
+    name: Google AI Plus
+    description: For higher everyday usage.
+    highlights:
+      - Higher usage than Free
+      - Additional features
+  - id: ai-pro
+    name: Google AI Pro
+    description: For more research and creation.
+    highlights:
+      - Higher research access
+      - Larger context
+  - id: ai-ultra
+    name: Google AI Ultra
+    description: For heavy individual usage.
+    billingNote: Starting 5x tier; the page also offers 20x at $199.99/month.
+    highlights:
+      - Higher usage limits
+      - Advanced features
+faq:
+  - id: writing
+    question: Can Gemini help with writing?
+    factIds:
+      - writing
+  - id: data-analysis
+    question: Can Gemini analyze an uploaded spreadsheet?
+    factIds:
+      - data-analysis
+  - id: deep-research
+    question: How does Deep Research work?
+    factIds:
+      - deep-research
+  - id: image-generation
+    question: Can Gemini generate and edit images?
+    factIds:
+      - image-generation
+  - id: image-access
+    question: Who can use image generation and editing?
+    factIds:
+      - image-access
+  - id: file-limits
+    question: What upload limits apply?
+    factIds:
+      - file-limits
+  - id: guided-learning
+    question: Can Gemini help me study a topic?
+    factIds:
+      - guided-learning

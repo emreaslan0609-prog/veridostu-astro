@@ -1,0 +1,201 @@
+id: pixverse-408ed4d2
+website: https://pixverse.ai
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: image-to-video
+    groupId: features
+    key: Image to video
+    value: Animate an uploaded image with prompt-directed movement.
+    source: https://pixverse.ai/en
+    sourceTitle: PixVerse official product information
+    verifiedAt: 2026-09-17
+  - id: model-selection
+    groupId: features
+    key: Model selection
+    value: Choose among PixVerse video models and generation modes.
+    source: https://pixverse.ai/en
+    sourceTitle: PixVerse official product information
+    verifiedAt: 2026-09-17
+  - id: resolution
+    groupId: features
+    key: Resolution controls
+    value: Plan and model options include multiple output resolutions.
+    source: https://pixverse.ai/en
+    sourceTitle: PixVerse official product information
+    verifiedAt: 2026-09-17
+  - id: camera-motion
+    groupId: features
+    key: Camera movement
+    value: Direct camera movement and motion behavior during generation.
+    source: https://pixverse.ai/en
+    sourceTitle: PixVerse official product information
+    verifiedAt: 2026-09-17
+  - id: concurrency
+    groupId: features
+    key: Concurrent generation
+    value: Paid plans increase simultaneous video-generation capacity.
+    source: https://pixverse.ai/en
+    sourceTitle: PixVerse official product information
+    verifiedAt: 2026-09-17
+  - id: commercial-use
+    groupId: features
+    key: Commercial use
+    value: Paid subscriptions include commercial-use terms for generated output.
+    source: https://pixverse.ai/en
+    sourceTitle: PixVerse official product information
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://app.pixverse.ai/subscribe
+    sourceTitle: PixVerse pricing
+    verifiedAt: 2026-09-17
+  - id: standard
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://app.pixverse.ai/subscribe
+    sourceTitle: PixVerse pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://app.pixverse.ai/subscribe
+    sourceTitle: PixVerse pricing
+    verifiedAt: 2026-09-17
+  - id: premium
+    price:
+      status: known
+      amount: 60
+      currency: USD
+      billingPeriod: month
+    source: https://app.pixverse.ai/subscribe
+    sourceTitle: PixVerse pricing
+    verifiedAt: 2026-09-17
+  - id: ultra
+    price:
+      status: known
+      amount: 249
+      currency: USD
+      billingPeriod: month
+    source: https://app.pixverse.ai/subscribe
+    sourceTitle: PixVerse pricing
+    verifiedAt: 2026-09-17
+  - id: team-ultra
+    price:
+      status: known
+      amount: 199
+      currency: USD
+      billingPeriod: month
+    source: https://app.pixverse.ai/subscribe
+    sourceTitle: PixVerse pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: known
+      amount: 100
+      currency: USD
+      billingPeriod: month
+    source: https://app.pixverse.ai/subscribe
+    sourceTitle: PixVerse pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5bri0j-ad79f282
+    status: complete
+    exitCode: 0
+    url: https://pixverse.ai
+    finalUrl: https://pixverse.ai/zh
+    capturedAt: 2026-09-17T09:26:09.923Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: pixverse-408ed4d2/mu5bri0j-ad79f282/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 57380
+    favicon:
+      path: pixverse-408ed4d2/mu5bri0j-ad79f282/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 1024
+      height: 1024
+      bytes: 15374
+      sourceUrl: https://cdn.pixverse.ai/media/pixverse/favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5bri0j-ad79f282
+    status: complete
+    exitCode: 0
+    url: https://pixverse.ai
+    finalUrl: https://pixverse.ai/zh
+    capturedAt: 2026-09-17T09:26:09.923Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: pixverse-408ed4d2/mu5bri0j-ad79f282/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 57380
+    favicon:
+      path: pixverse-408ed4d2/mu5bri0j-ad79f282/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 1024
+      height: 1024
+      bytes: 15374
+      sourceUrl: https://cdn.pixverse.ai/media/pixverse/favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: PixVerse has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: PixVerse provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.394Z
+publishedAt: 2026-09-17T13:14:53.144Z

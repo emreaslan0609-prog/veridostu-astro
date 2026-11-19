@@ -1,0 +1,166 @@
+id: sourcetable-bccf1a02
+website: https://sourcetable.com
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+facts:
+  - id: csv-import
+    groupId: features
+    key: CSV imports
+    value: Import CSV, XLS, XLSX, TSV, PDF, JSON, and database data into a
+      spreadsheet workspace.
+    source: https://sourcetable.com/features
+    sourceTitle: Sourcetable Features
+    verifiedAt: 2026-09-17
+  - id: ai-analysis
+    groupId: features
+    key: AI analysis
+    value: Ask questions in natural language and have the AI analyze data inside the
+      workbook.
+    source: https://sourcetable.com/features
+    sourceTitle: Sourcetable Features
+    verifiedAt: 2026-09-17
+  - id: cleaning
+    groupId: features
+    key: Data cleaning
+    value: Use AI to clean, normalize, and transform imported datasets.
+    source: https://sourcetable.com/features
+    sourceTitle: Sourcetable Features
+    verifiedAt: 2026-09-17
+  - id: charts
+    groupId: features
+    key: Charts
+    value: Create charts and visual summaries from spreadsheet data.
+    source: https://sourcetable.com/features
+    sourceTitle: Sourcetable Features
+    verifiedAt: 2026-09-17
+  - id: python-sql
+    groupId: features
+    key: Python and SQL
+    value: Use built-in Python and SQL tools for deeper analysis.
+    source: https://sourcetable.com/features
+    sourceTitle: Sourcetable Features
+    verifiedAt: 2026-09-17
+  - id: connectors
+    groupId: features
+    key: Data connectors
+    value: Connect business apps and databases for multi-source analysis.
+    source: https://sourcetable.com/features
+    sourceTitle: Sourcetable Features
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://sourcetable.com/pricing
+    sourceTitle: Sourcetable Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 29
+      currency: USD
+      billingPeriod: user/month
+    source: https://sourcetable.com/pricing
+    sourceTitle: Sourcetable Pricing
+    verifiedAt: 2026-09-17
+  - id: max
+    price:
+      status: known
+      amount: 100
+      currency: USD
+      billingPeriod: user/month
+    source: https://sourcetable.com/pricing
+    sourceTitle: Sourcetable Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5ixzkd-8273788d
+    status: complete
+    exitCode: 0
+    url: https://sourcetable.com
+    finalUrl: https://sourcetable.com/
+    capturedAt: 2026-09-17T12:47:09.916Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: sourcetable-bccf1a02/mu5ixzkd-8273788d/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 65586
+    favicon:
+      path: sourcetable-bccf1a02/mu5ixzkd-8273788d/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 1306
+      sourceUrl: https://sourcetable.com/img/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5ixzkd-8273788d
+    status: complete
+    exitCode: 0
+    url: https://sourcetable.com
+    finalUrl: https://sourcetable.com/
+    capturedAt: 2026-09-17T12:47:09.916Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: sourcetable-bccf1a02/mu5ixzkd-8273788d/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 65586
+    favicon:
+      path: sourcetable-bccf1a02/mu5ixzkd-8273788d/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 1306
+      sourceUrl: https://sourcetable.com/img/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Sourcetable has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Sourcetable provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.446Z
+publishedAt: 2026-09-17T13:15:00.370Z

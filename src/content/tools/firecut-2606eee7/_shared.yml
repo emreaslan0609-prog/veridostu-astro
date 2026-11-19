@@ -1,0 +1,288 @@
+id: firecut-2606eee7
+website: https://firecut.ai
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: silence-editing
+    groupId: features
+    key: Silence and pause editing
+    value: FireCut detects silent sections in an editor timeline and can cut them
+      automatically or let you review detections, adjust padding, and add
+      J-cuts.
+    source: https://firecut.ai/features/remove-silences
+    sourceTitle: AI Silence Remover for Premiere Pro | FireCut
+    verifiedAt: 2026-10-15
+  - id: captions-and-transcripts
+    groupId: features
+    key: Captions and transcript export
+    value: FireCut can create styled or text-only captions, lets you edit detected
+      words, and exports captions as SRT or VTT files.
+    source: https://learn.firecut.ai/features/add-captions
+    sourceTitle: Add captions | FireCut
+    verifiedAt: 2026-10-15
+  - id: podcast-multitrack
+    groupId: features
+    key: Podcast camera switching
+    value: Its multi-track editing analyzes separate audio tracks and switches the
+      visible video to follow the active speaker, with a review step before
+      applying cuts.
+    source: https://firecut.ai/features/multi-track
+    sourceTitle: Multi-Track AI Editing for Premiere Pro | FireCut
+    verifiedAt: 2026-10-15
+  - id: highlight-clips
+    groupId: features
+    key: Long-form highlights
+    value: FireCut finds moments in a sequence, then can create separate or combined
+      short-form sequences with optional 9:16 reframing, captions, B-roll, and
+      descriptions.
+    source: https://learn.firecut.ai/features/create-highlights
+    sourceTitle: Create highlights | FireCut
+    verifiedAt: 2026-10-15
+  - id: contextual-broll
+    groupId: features
+    key: Contextual B-roll
+    value: FireCut analyzes a video transcript to find and insert stock footage, and
+      can also scan a personal footage folder to build a tagged B-roll library.
+    source: https://firecut.ai/features/b-roll
+    sourceTitle: AI B-Roll Finder for Premiere Pro | FireCut
+    verifiedAt: 2026-10-15
+  - id: chapter-markers
+    groupId: features
+    key: Chapters and publishing details
+    value: FireCut detects chapter points that editors can review, add as timeline
+      markers, and copy as timestamps; it can also suggest titles and
+      descriptions.
+    source: https://firecut.ai/features/chapters
+    sourceTitle: AI Chapter Detection for Premiere Pro | FireCut
+    verifiedAt: 2026-10-15
+  - id: premiere-requirement
+    groupId: limits
+    key: Premiere Pro requirement
+    value: The Premiere Pro plugin requires Adobe Premiere Pro 2022 or later and
+      supports Windows and macOS.
+    source: https://learn.firecut.ai/overview-premiere-pro/installing-firecut
+    sourceTitle: Installing FireCut | FireCut
+    verifiedAt: 2026-10-15
+  - id: resolve-requirement
+    groupId: limits
+    key: DaVinci Resolve requirement
+    value: FireCut's DaVinci Resolve plugin requires Resolve 20 or later and
+      supports the Free and Studio editions on Windows, macOS, and Linux.
+    source: https://firecut.ai/features/davinci-resolve/remove-silences
+    sourceTitle: AI Silence Remover for DaVinci Resolve | FireCut
+    verifiedAt: 2026-10-15
+  - id: resolve-transcription-limit
+    groupId: limits
+    key: Resolve transcription quota
+    value: DaVinci Resolve Captions and Pro plans include monthly transcription
+      allowances, while Max includes 50 hours per week. After reaching a quota,
+      FireCut can continue by using Resolve's subtitle track; an internet
+      connection is required when using the plugin.
+    source: https://firecut.ai/pricing/all/
+    sourceTitle: FireCut Pricing – Premiere Pro, DaVinci Resolve & Shorts Plans
+    verifiedAt: 2026-10-15
+  - id: shorts-free-boundary
+    groupId: limits
+    key: Shorts free-plan limits
+    value: The free FireCut Shorts plan allows up to 25 videos per month and five
+      minutes per clip, caps output at 720p, and applies a watermark.
+    source: https://firecut.ai/pricing/firecut-shorts/
+    sourceTitle: FireCut Shorts Pricing – AI Short-Clip Creator
+    verifiedAt: 2026-10-15
+  - id: lifetime-license-terms
+    groupId: limits
+    key: Lifetime license update terms
+    value: Lifetime licenses include updates to existing features for 12 months.
+      Newly introduced features and generative capabilities are outside the
+      stated scope, and later updates may require a separate purchase or
+      subscription.
+    source: https://firecut.ai/pages/terms_lifetime
+    sourceTitle: Terms for Lifetime Licenses | FireCut
+    verifiedAt: 2026-10-15
+pricingPlans:
+  - id: premiere-starter
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://firecut.ai/pricing/all/
+    sourceTitle: FireCut Pricing – Premiere Pro, DaVinci Resolve & Shorts Plans
+    verifiedAt: 2026-10-15
+  - id: premiere-pro
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://firecut.ai/pricing/all/
+    sourceTitle: FireCut Pricing – Premiere Pro, DaVinci Resolve & Shorts Plans
+    verifiedAt: 2026-10-15
+  - id: premiere-max
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: month
+    source: https://firecut.ai/pricing/all/
+    sourceTitle: FireCut Pricing – Premiere Pro, DaVinci Resolve & Shorts Plans
+    verifiedAt: 2026-10-15
+  - id: team
+    price:
+      status: known
+      amount: 34
+      currency: USD
+      billingPeriod: month per user
+    source: https://firecut.ai/pricing/all/
+    sourceTitle: FireCut Pricing – Premiere Pro, DaVinci Resolve & Shorts Plans
+    verifiedAt: 2026-10-15
+  - id: lifetime
+    price:
+      status: custom
+    source: https://firecut.ai/pricing/all/
+    sourceTitle: FireCut Pricing – Premiere Pro, DaVinci Resolve & Shorts Plans
+    verifiedAt: 2026-10-15
+  - id: shorts-free
+    price:
+      status: free
+    source: https://firecut.ai/pricing/firecut-shorts/
+    sourceTitle: FireCut Shorts Pricing – AI Short-Clip Creator
+    verifiedAt: 2026-10-15
+  - id: shorts-paid
+    price:
+      status: known
+      amount: 19
+      currency: USD
+      billingPeriod: month
+    source: https://firecut.ai/pricing/firecut-shorts/
+    sourceTitle: FireCut Shorts Pricing – AI Short-Clip Creator
+    verifiedAt: 2026-10-15
+  - id: resolve-free
+    price:
+      status: free
+    source: https://firecut.ai/pricing/all/
+    sourceTitle: FireCut Pricing – Premiere Pro, DaVinci Resolve & Shorts Plans
+    verifiedAt: 2026-10-15
+  - id: resolve-captions
+    price:
+      status: known
+      amount: 12.99
+      currency: USD
+      billingPeriod: month
+    source: https://firecut.ai/pricing/all/
+    sourceTitle: FireCut Pricing – Premiere Pro, DaVinci Resolve & Shorts Plans
+    verifiedAt: 2026-10-15
+  - id: resolve-pro
+    price:
+      status: known
+      amount: 16
+      currency: USD
+      billingPeriod: month
+    source: https://firecut.ai/pricing/all/
+    sourceTitle: FireCut Pricing – Premiere Pro, DaVinci Resolve & Shorts Plans
+    verifiedAt: 2026-10-15
+  - id: resolve-max
+    price:
+      status: known
+      amount: 49.99
+      currency: USD
+      billingPeriod: month
+    source: https://firecut.ai/pricing/all/
+    sourceTitle: FireCut Pricing – Premiere Pro, DaVinci Resolve & Shorts Plans
+    verifiedAt: 2026-10-15
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mv8wlych-239567db
+    status: complete
+    exitCode: 0
+    url: https://firecut.ai
+    finalUrl: https://firecut.ai/
+    capturedAt: 2026-10-15T02:12:43.942Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: firecut-2606eee7/mv8wlych-239567db/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 95248
+    favicon:
+      path: firecut-2606eee7/mv8wlych-239567db/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 32
+      height: 32
+      bytes: 342
+      sourceUrl: https://framerusercontent.com/images/h0ijx4iGOMSR4tLcEfD9ZpA9wc.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mv8wlych-239567db
+    status: complete
+    exitCode: 0
+    url: https://firecut.ai
+    finalUrl: https://firecut.ai/
+    capturedAt: 2026-10-15T02:12:43.942Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: firecut-2606eee7/mv8wlych-239567db/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 95248
+    favicon:
+      path: firecut-2606eee7/mv8wlych-239567db/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 32
+      height: 32
+      bytes: 342
+      sourceUrl: https://framerusercontent.com/images/h0ijx4iGOMSR4tLcEfD9ZpA9wc.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: This is a distinct product with six sourced feature facts, current
+      plan and pricing details across its product lines, practical compatibility
+      limits, and seven decision-focused FAQs. Its page gives direct answers
+      that are useful beyond a short directory listing.
+  independentValue: This profile combines sourced workflow details for FireCut's
+    Premiere Pro and DaVinci Resolve plugins and browser-based Shorts editor
+    with separate plan allowances, editor requirements, and product-specific
+    limits, giving readers a direct way to assess fit across its distinct
+    products.
+  approvedAt: 2026-10-15T02:25:18.105Z
+publishedAt: 2026-10-15T02:25:18.542Z

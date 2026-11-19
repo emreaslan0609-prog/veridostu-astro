@@ -1,0 +1,80 @@
+locale: en
+name: Tripomatic
+slug: tripomatic
+summary: Tripomatic combines AI itinerary suggestions with daily schedules,
+  route maps, shared editing, and trip exports across web and mobile devices.
+factGroups:
+  - id: features
+    label: Features
+    summary: Tripomatic combines AI itinerary suggestions with daily schedules,
+      route maps, shared editing, trip exports, and mobile planning tools.
+  - id: pricing
+    label: Pricing
+    summary: Tripomatic offers free trip creation and a Premium subscription.
+      Premium adds unlimited trips, AI access, map layers, and PDF, GPX, and KML
+      exports.
+  - id: limits
+    label: Limits
+    summary: AI requires an active yearly Premium subscription; earlier lifetime
+      Premium purchases need a separate AI Upgrade. Offline maps are also a
+      Premium feature.
+factLabels:
+  - id: planning
+    label: Daily itinerary
+  - id: ai-assistant
+    label: AI suggestions
+  - id: routing
+    label: Travel routes
+  - id: exports
+    label: Premium exports
+  - id: sharing
+    label: Shared planning
+  - id: ai-access
+    label: AI subscription
+  - id: offline
+    label: Offline maps
+pricingPlans:
+  - id: free
+    name: Free
+    description: Create trips with basic planning access.
+    billingNote: Free plan is identified in the app version history; a complete
+      current quota inventory is not exposed.
+    highlights:
+      - Free trip creation
+      - AI access requires an eligible paid subscription
+  - id: tripomatic-premium
+    name: Tripomatic Premium
+    description: Add AI assistance and premium map and export features.
+    billingNote: US App Store lists Premium Yearly at $23.99, Monthly at $3.99, and
+      3 Months at $14.99. Other Premium purchases appear at $29.99 without a
+      stated period. Confirm the current offer before purchase.
+    highlights:
+      - Unlimited trips
+      - AI assistant with yearly subscription
+      - Premium map layers
+      - PDF, GPX, and KML exports
+faq:
+  - id: question-planning
+    question: Can I put several destinations in the same itinerary?
+    factIds:
+      - planning
+  - id: question-ai-assistant
+    question: What can the AI assistant help me plan?
+    factIds:
+      - ai-assistant
+  - id: question-routing
+    question: Can I compare different ways to travel between stops?
+    factIds:
+      - routing
+  - id: question-exports
+    question: Which export formats does Premium include?
+    factIds:
+      - exports
+  - id: lifetime
+    question: Does my older lifetime purchase include AI?
+    factIds:
+      - ai-access
+  - id: offline
+    question: Can I use the maps without a connection?
+    factIds:
+      - offline

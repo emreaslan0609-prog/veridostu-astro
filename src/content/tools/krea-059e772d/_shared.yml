@@ -1,0 +1,183 @@
+id: krea-059e772d
+website: https://www.krea.ai
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Feature 1
+    value: Generate images from text prompts and visual references.
+    source: https://www.krea.ai/features/ai-image-generator
+    sourceTitle: Krea official product information
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Feature 2
+    value: Create with Krea 2 and third-party image models.
+    source: https://www.krea.ai/features/ai-image-generator
+    sourceTitle: Krea official product information
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Feature 3
+    value: Edit generated or uploaded images with text instructions.
+    source: https://www.krea.ai/features/ai-image-generator
+    sourceTitle: Krea official product information
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Feature 4
+    value: Generate visuals in real time.
+    source: https://www.krea.ai/features/ai-image-generator
+    sourceTitle: Krea official product information
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Feature 5
+    value: Train LoRA models from reference images.
+    source: https://www.krea.ai/features/ai-image-generator
+    sourceTitle: Krea official product information
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Feature 6
+    value: Upscale images to plan-dependent resolutions.
+    source: https://www.krea.ai/features/ai-image-generator
+    sourceTitle: Krea official product information
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.krea.ai/features/ai-image-generator
+    sourceTitle: Krea pricing
+    verifiedAt: 2026-09-17
+  - id: basic
+    price:
+      status: known
+      amount: 9
+      currency: USD
+      billingPeriod: month
+    source: https://www.krea.ai/features/ai-image-generator
+    sourceTitle: Krea pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 35
+      currency: USD
+      billingPeriod: month
+    source: https://www.krea.ai/features/ai-image-generator
+    sourceTitle: Krea pricing
+    verifiedAt: 2026-09-17
+  - id: max
+    price:
+      status: known
+      amount: 105
+      currency: USD
+      billingPeriod: month
+    source: https://www.krea.ai/features/ai-image-generator
+    sourceTitle: Krea pricing
+    verifiedAt: 2026-09-17
+  - id: business
+    price:
+      status: known
+      amount: 200
+      currency: USD
+      billingPeriod: month
+    source: https://www.krea.ai/features/ai-image-generator
+    sourceTitle: Krea pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5b2jwe-f84fb223
+    status: complete
+    exitCode: 0
+    url: https://www.krea.ai
+    finalUrl: https://www.krea.ai/
+    capturedAt: 2026-09-17T09:06:45.954Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: krea-059e772d/mu5b2jwe-f84fb223/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 43120
+    favicon:
+      path: krea-059e772d/mu5b2jwe-f84fb223/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 192
+      height: 192
+      bytes: 1472
+      sourceUrl: https://www.krea.ai/favicon/favicon-192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5b2jwe-f84fb223
+    status: complete
+    exitCode: 0
+    url: https://www.krea.ai
+    finalUrl: https://www.krea.ai/
+    capturedAt: 2026-09-17T09:06:45.954Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: krea-059e772d/mu5b2jwe-f84fb223/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 43120
+    favicon:
+      path: krea-059e772d/mu5b2jwe-f84fb223/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 192
+      height: 192
+      bytes: 1472
+      sourceUrl: https://www.krea.ai/favicon/favicon-192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Krea has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Krea provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.328Z
+publishedAt: 2026-09-17T13:14:44.086Z

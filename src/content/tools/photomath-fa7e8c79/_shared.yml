@@ -1,0 +1,155 @@
+id: photomath-fa7e8c79
+website: https://photomath.com/
+category: Education
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Problem input
+    value: Scan a problem in the mobile app or enter it with the smart calculator.
+    source: https://photomath.com/
+    sourceTitle: Photomath — Math explained
+    verifiedAt: 2026-09-15
+  - id: methods
+    groupId: features
+    key: Solution methods
+    value: View solution steps and, for some problems, choose between several methods.
+    source: https://photomath.com/
+    sourceTitle: Photomath — Math explained
+    verifiedAt: 2026-09-15
+  - id: visuals
+    groupId: features
+    key: Animated explanations
+    value: Plus adds AI-powered animated tutorials, contextual hints, and deeper
+      explanations.
+    source: https://support.google.com/photomath/answer/14330572
+    sourceTitle: Photomath Plus overview
+    verifiedAt: 2026-09-15
+  - id: coverage
+    groupId: limits
+    key: Unsupported problems
+    value: The help center lists two-variable linear inequalities, systems of
+      two-variable inequalities, and trigonometric inequalities as unsupported.
+    source: https://support.google.com/photomath/answer/14334647
+    sourceTitle: Unsupported Math Content
+    verifiedAt: 2026-09-15
+  - id: custom-visual-aids
+    groupId: features
+    key: Custom visual aids
+    value: The Photomath Plus plan includes custom visual aids.
+    source: https://photomath.com/
+    sourceTitle: Photomath — Math explained
+    verifiedAt: 2026-09-16
+  - id: step-by-step-symbolic-solutions
+    groupId: features
+    key: Step-by-step symbolic solutions
+    value: Step-by-step symbolic solutions is available with the Basic plan.
+    source: https://photomath.com/
+    sourceTitle: Photomath — Math explained
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://photomath.com/
+    sourceTitle: Photomath — Math explained
+    verifiedAt: 2026-09-15
+  - id: plus
+    price:
+      status: known
+      amount: 9.99
+      currency: USD
+      billingPeriod: month
+    source: https://photomath.com/
+    sourceTitle: Photomath — Math explained
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu476wzs-d5b5cb2a
+    status: complete
+    exitCode: 0
+    url: https://photomath.com/
+    finalUrl: https://photomath.com/
+    capturedAt: 2026-09-16T14:30:24.919Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: photomath-fa7e8c79/mu476wzs-d5b5cb2a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 42076
+    favicon:
+      path: photomath-fa7e8c79/mu476wzs-d5b5cb2a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 5163
+      sourceUrl: https://photomath.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu476wzs-d5b5cb2a
+    status: complete
+    exitCode: 0
+    url: https://photomath.com/
+    finalUrl: https://photomath.com/
+    capturedAt: 2026-09-16T14:30:24.919Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: photomath-fa7e8c79/mu476wzs-d5b5cb2a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 42076
+    favicon:
+      path: photomath-fa7e8c79/mu476wzs-d5b5cb2a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 5163
+      sourceUrl: https://photomath.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Photomath has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.778Z
+publishedAt: 2026-09-17T03:16:34.284Z

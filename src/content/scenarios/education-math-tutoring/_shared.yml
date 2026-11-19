@@ -1,0 +1,81 @@
+id: education-math-tutoring
+sourceRecordId: p1-row-440
+category:
+  primary: Education
+  secondary: Math
+toolIds:
+  - khanmigo-986526ea
+  - claude-5502a6be
+  - photomath-fa7e8c79
+  - wolfram-alpha-c2af766a
+  - mathos-ai-bd126e06
+  - studyx-e7410029
+  - gauth-f82cb68d
+  - chatgpt-516c22c5
+workflow:
+  status: published
+  revision: 12
+cover:
+  candidates:
+    - candidateId: cover-mu2t7hcm-ead53def
+      src: education-math-tutoring/cover-mu2t7hcm-ead53def.webp
+      width: 1672
+      height: 941
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen
+        theme: Learning distribution and solving an equation step by step
+        createdAt: 2026-09-15T15:10:33.374Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-15T15:11:54.167Z
+    - candidateId: cover-mu3lr796-d26ec5b1
+      src: education-math-tutoring/cover-mu3lr796-d26ec5b1.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.49
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A tactile correction board turns a mistaken algebra step into a hint,
+          verified reasoning, and independent practice.
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T04:30:34.580Z
+    - candidateId: cover-mu496wew-fbbb8475
+      src: education-math-tutoring/cover-mu496wew-fbbb8475.webp
+      width: 1086
+      height: 1086
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen built-in tool
+        theme: Student and tutor using a helpful hint before independent practice
+        createdAt: 2026-09-16T15:26:21.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T15:26:23.827Z
+  selectedCandidateId: cover-mu496wew-fbbb8475
+review:
+  revision: 12
+  seo:
+    status: index
+    rationale: Work Through a Math Problem with AI Help remains a substantive task
+      guide; this revision adds explicit, schema-backed core-phrase highlighting
+      without changing its search intent.
+  independentValue: Work Through a Math Problem with AI Help provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.729Z
+publishedAt: 2026-09-16T18:52:01.729Z

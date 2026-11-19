@@ -1,0 +1,176 @@
+id: sitechecker-647848e1
+website: https://sitechecker.pro
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: site-audit
+    groupId: features
+    key: Site audit
+    value: Crawl websites for more than 300 technical and on-page SEO issues.
+    source: https://sitechecker.pro/account/plans/
+    sourceTitle: Sitechecker Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: on-page
+    groupId: features
+    key: On-page reports
+    value: View detailed on-page SEO reports for crawled pages.
+    source: https://sitechecker.pro/account/plans/
+    sourceTitle: Sitechecker Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: search-console
+    groupId: features
+    key: Search data
+    value: Combine Google Search Console and Google Analytics 4 insights with audit
+      data.
+    source: https://sitechecker.pro/account/plans/
+    sourceTitle: Sitechecker Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: content-changes
+    groupId: features
+    key: Content change tracking
+    value: Track page content changes and display them beside search-performance
+      events.
+    source: https://sitechecker.pro/account/plans/
+    sourceTitle: Sitechecker Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: seo-tests
+    groupId: features
+    key: SEO tests
+    value: Compare page or page-segment versions using GSC and GA4 metrics.
+    source: https://sitechecker.pro/account/plans/
+    sourceTitle: Sitechecker Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: exports
+    groupId: features
+    key: Data exports
+    value: Export audit and monitoring data to PDF, CSV, and Google Sheets.
+    source: https://sitechecker.pro/account/plans/
+    sourceTitle: Sitechecker Plans and Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: basic
+    price:
+      status: known
+      amount: 89
+      currency: USD
+      billingPeriod: month
+    source: https://sitechecker.pro/account/plans/
+    sourceTitle: Sitechecker Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: standard
+    price:
+      status: known
+      amount: 219
+      currency: USD
+      billingPeriod: month
+    source: https://sitechecker.pro/account/plans/
+    sourceTitle: Sitechecker Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: premium
+    price:
+      status: known
+      amount: 379
+      currency: USD
+      billingPeriod: month
+    source: https://sitechecker.pro/account/plans/
+    sourceTitle: Sitechecker Plans and Pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://sitechecker.pro/account/plans/
+    sourceTitle: Sitechecker Plans and Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5dvvxy-83ce5672
+    status: complete
+    exitCode: 0
+    url: https://sitechecker.pro
+    finalUrl: https://sitechecker.pro/
+    capturedAt: 2026-09-17T10:25:33.820Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: sitechecker-647848e1/mu5dvvxy-83ce5672/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 79678
+    favicon:
+      path: sitechecker-647848e1/mu5dvvxy-83ce5672/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 34
+      height: 34
+      bytes: 1028
+      sourceUrl: https://sitechecker.pro/wp-content/themes/sitechecker/favicons/safari-pinned-tab.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5dvvxy-83ce5672
+    status: complete
+    exitCode: 0
+    url: https://sitechecker.pro
+    finalUrl: https://sitechecker.pro/
+    capturedAt: 2026-09-17T10:25:33.820Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: sitechecker-647848e1/mu5dvvxy-83ce5672/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 79678
+    favicon:
+      path: sitechecker-647848e1/mu5dvvxy-83ce5672/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 34
+      height: 34
+      bytes: 1028
+      sourceUrl: https://sitechecker.pro/wp-content/themes/sitechecker/favicons/safari-pinned-tab.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Sitechecker has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Sitechecker provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.440Z
+publishedAt: 2026-09-17T13:14:59.583Z

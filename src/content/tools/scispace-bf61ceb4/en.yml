@@ -1,0 +1,78 @@
+locale: en
+name: SciSpace
+slug: scispace
+summary: Discover papers, explain technical passages, extract literature-review
+  data, and chat with scientific PDFs.
+factGroups:
+  - id: features
+    label: Features
+    summary: SciSpace supports source-oriented online research with product-specific
+      search, review, and output controls.
+  - id: pricing
+    label: Pricing
+    summary: SciSpace offers the plans listed below on its official pricing material.
+  - id: limits
+    label: Limits
+    summary: Coverage, quotas, and advanced controls vary by plan and source
+      availability.
+factLabels:
+  - id: feature-1
+    label: Paper discovery
+  - id: feature-2
+    label: PDF explanations
+  - id: feature-3
+    label: PDF chat
+  - id: feature-4
+    label: Literature reviews
+  - id: feature-5
+    label: Citation tools
+  - id: feature-6
+    label: Data extraction
+pricingPlans:
+  - id: free
+    name: Free
+    description: For free access to SciSpace.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: premium
+    name: Premium
+    description: For premium access to SciSpace.
+    billingNote: Displayed monthly price; billing terms may vary by purchase option.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: labs-and-universities
+    name: Labs and Universities
+    description: For labs and universities access to SciSpace.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+faq:
+  - id: faq-1
+    question: How does SciSpace handle paper discovery?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does SciSpace handle pdf explanations?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does SciSpace handle pdf chat?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does SciSpace handle literature reviews?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does SciSpace handle citation tools?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does SciSpace handle data extraction?
+    factIds:
+      - feature-6

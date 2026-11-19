@@ -1,0 +1,165 @@
+id: dreamgen-ebf9001e
+website: https://dreamgen.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: story-writing
+    groupId: features
+    key: Story writing
+    value: Generate and continue narrative scenes from prompts and prior context.
+    source: https://dreamgen.com/story-writing
+    sourceTitle: DreamGen AI Story Writing
+    verifiedAt: 2026-09-16
+  - id: world-wiki
+    groupId: features
+    key: World wiki
+    value: Store characters, locations, lore, and style guidance for a story.
+    source: https://dreamgen.com/story-writing
+    sourceTitle: DreamGen AI Story Writing
+    verifiedAt: 2026-09-16
+  - id: direction
+    groupId: features
+    key: Story direction
+    value: Give instructions that steer what happens in the next passage.
+    source: https://dreamgen.com/story-writing
+    sourceTitle: DreamGen AI Story Writing
+    verifiedAt: 2026-09-16
+  - id: role-play
+    groupId: features
+    key: Role-play
+    value: Run interactive character conversations and branching scenarios.
+    source: https://dreamgen.com/story-writing
+    sourceTitle: DreamGen AI Story Writing
+    verifiedAt: 2026-09-16
+  - id: models
+    groupId: features
+    key: Model selection
+    value: Choose among available writing models based on the plan.
+    source: https://dreamgen.com/story-writing
+    sourceTitle: DreamGen AI Story Writing
+    verifiedAt: 2026-09-16
+  - id: context
+    groupId: features
+    key: Context window
+    value: Carry prior story material into later generations within plan limits.
+    source: https://dreamgen.com/story-writing
+    sourceTitle: DreamGen AI Story Writing
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: starter
+    price:
+      status: known
+      amount: 7.83
+      currency: USD
+      billingPeriod: month
+    source: https://dreamgen.com/story-writing
+    sourceTitle: DreamGen AI Story Writing
+    verifiedAt: 2026-09-16
+  - id: advanced
+    price:
+      status: known
+      amount: 19.35
+      currency: USD
+      billingPeriod: month
+    source: https://dreamgen.com/story-writing
+    sourceTitle: DreamGen AI Story Writing
+    verifiedAt: 2026-09-16
+  - id: pro
+    price:
+      status: known
+      amount: 48.3
+      currency: USD
+      billingPeriod: month
+    source: https://dreamgen.com/story-writing
+    sourceTitle: DreamGen AI Story Writing
+    verifiedAt: 2026-09-16
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu4ftt4b-1fe87f04
+    status: complete
+    exitCode: 0
+    url: https://dreamgen.com
+    finalUrl: https://dreamgen.com/
+    capturedAt: 2026-09-16T18:32:09.901Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: dreamgen-ebf9001e/mu4ftt4b-1fe87f04/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 86382
+    favicon:
+      path: dreamgen-ebf9001e/mu4ftt4b-1fe87f04/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://dreamgen.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4ftt4b-1fe87f04
+    status: complete
+    exitCode: 0
+    url: https://dreamgen.com
+    finalUrl: https://dreamgen.com/
+    capturedAt: 2026-09-16T18:32:09.901Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: dreamgen-ebf9001e/mu4ftt4b-1fe87f04/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 86382
+    favicon:
+      path: dreamgen-ebf9001e/mu4ftt4b-1fe87f04/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://dreamgen.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: DreamGen has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.574Z
+publishedAt: 2026-09-17T03:16:12.304Z

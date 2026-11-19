@@ -1,0 +1,77 @@
+locale: en
+name: Craiyon
+slug: craiyon
+summary: Craiyon provides AI image generation and editing tools for creating, refining, and exporting visual artwork.
+factGroups:
+  - id: features
+    label: Features
+    summary: Craiyon combines prompt-based image creation with editing and output controls for iterative visual work.
+  - id: pricing
+    label: Pricing
+    summary: Plans vary by credits, model access, generation speed, privacy, and output controls.
+  - id: limits
+    label: Limits
+    summary: Model access, credits, resolution, privacy, and concurrency depend on the selected plan.
+factLabels:
+  - id: feature-1
+    label: Generate images from multilingual
+  - id: feature-2
+    label: Create unlimited base-quality images
+  - id: feature-3
+    label: Retouch images with monthly
+  - id: feature-4
+    label: Upscale generated images for
+  - id: feature-5
+    label: Animate still images with
+  - id: feature-6
+    label: Vectorize generated artwork with
+pricingPlans:
+  - id: supporter
+    name: Supporter
+    description: Supporter access for AI art creation and editing.
+    billingNote: Billed yearly; includes 100 edit credits each month.
+    highlights:
+      - Billed yearly; includes 100 edit credits each month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: professional
+    name: Professional
+    description: Professional access for AI art creation and editing.
+    billingNote: Billed yearly; includes 220 edit credits each month.
+    highlights:
+      - Billed yearly; includes 220 edit credits each month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: ultra
+    name: Ultra
+    description: Ultra access for AI art creation and editing.
+    billingNote: Billed yearly; includes 900 edit credits each month.
+    highlights:
+      - Billed yearly; includes 900 edit credits each month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+faq:
+  - id: question-feature-1
+    question: What can I create with Craiyon?
+    factIds:
+      - feature-1
+  - id: question-feature-2
+    question: Does Craiyon support create unlimited base-quality images?
+    factIds:
+      - feature-2
+  - id: question-feature-3
+    question: Does Craiyon support retouch images with monthly edit credits?
+    factIds:
+      - feature-3
+  - id: question-feature-4
+    question: Does Craiyon support upscale generated images for larger downloads?
+    factIds:
+      - feature-4
+  - id: question-feature-5
+    question: Does Craiyon support animate still images with paid tools?
+    factIds:
+      - feature-5
+  - id: question-feature-6
+    question: Does Craiyon support vectorize generated artwork with paid tools?
+    factIds:
+      - feature-6

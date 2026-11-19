@@ -1,0 +1,169 @@
+id: rossum-ff7761f7
+website: https://rossum.ai
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: ingestion
+    groupId: features
+    key: Document intake
+    value: Receive documents through email, scanners, shared drives, and other
+      channels.
+    source: https://rossum.ai/
+    sourceTitle: AI Document Processing For Transactional Workflows
+    verifiedAt: 2026-09-15
+  - id: validation
+    groupId: features
+    key: Validation
+    value: Check extracted values against master data and business rules;
+      standardize dates and numbers.
+    source: https://rossum.ai/
+    sourceTitle: AI Document Processing For Transactional Workflows
+    verifiedAt: 2026-09-15
+  - id: audit
+    groupId: features
+    key: Document history
+    value: Track exceptions and keep document-level audit trails and searchable
+      records.
+    source: https://rossum.ai/
+    sourceTitle: AI Document Processing For Transactional Workflows
+    verifiedAt: 2026-09-15
+  - id: contract
+    groupId: limits
+    key: Contract term
+    value: The minimum contract term is one year; volume, workflow complexity, and
+      add-ons affect the quote.
+    source: https://rossum.ai/pricing/
+    sourceTitle: Rossum Pricing | End-to-End Document Automation Plans
+    verifiedAt: 2026-09-15
+  - id: api-access
+    groupId: features
+    key: API access
+    value: The Starter plan includes api access.
+    source: https://rossum.ai/pricing/
+    sourceTitle: Rossum Pricing | End-to-End Document Automation Plans
+    verifiedAt: 2026-09-16
+  - id: custom-logic
+    groupId: features
+    key: Custom logic
+    value: Custom logic is available with the Business plan.
+    source: https://rossum.ai/pricing/
+    sourceTitle: Rossum Pricing | End-to-End Document Automation Plans
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: starter
+    price:
+      status: known
+      amount: 18000
+      currency: USD
+      billingPeriod: year
+    source: https://rossum.ai/pricing/
+    sourceTitle: Rossum Pricing | End-to-End Document Automation Plans
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: custom
+    source: https://rossum.ai/pricing/
+    sourceTitle: Rossum Pricing | End-to-End Document Automation Plans
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://rossum.ai/pricing/
+    sourceTitle: Rossum Pricing | End-to-End Document Automation Plans
+    verifiedAt: 2026-09-15
+  - id: ultimate
+    price:
+      status: custom
+    source: https://rossum.ai/pricing/
+    sourceTitle: Rossum Pricing | End-to-End Document Automation Plans
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47pz8j-74dd34c1
+    status: complete
+    exitCode: 0
+    url: https://rossum.ai
+    finalUrl: https://rossum.ai/
+    capturedAt: 2026-09-16T14:45:14.326Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: rossum-ff7761f7/mu47pz8j-74dd34c1/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 82040
+    favicon:
+      path: rossum-ff7761f7/mu47pz8j-74dd34c1/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 3102
+      sourceUrl: https://cdn-ilelian.nitrocdn.com/SGzNOJMyogtxiGxCzxtxlPeBAAVSYFZp/assets/images/optimized/rev-4ac5f59/rossum.ai/wp-content/themes/rossum/static/img/favicons/f9e37ed3934a07b32103be32dbd94348.apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47pz8j-74dd34c1
+    status: complete
+    exitCode: 0
+    url: https://rossum.ai
+    finalUrl: https://rossum.ai/
+    capturedAt: 2026-09-16T14:45:14.326Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: rossum-ff7761f7/mu47pz8j-74dd34c1/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 82040
+    favicon:
+      path: rossum-ff7761f7/mu47pz8j-74dd34c1/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 3102
+      sourceUrl: https://cdn-ilelian.nitrocdn.com/SGzNOJMyogtxiGxCzxtxlPeBAAVSYFZp/assets/images/optimized/rev-4ac5f59/rossum.ai/wp-content/themes/rossum/static/img/favicons/f9e37ed3934a07b32103be32dbd94348.apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Rossum has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.833Z
+publishedAt: 2026-09-17T03:16:40.609Z

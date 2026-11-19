@@ -1,0 +1,167 @@
+id: seo-ai-1cc0c7f2
+website: https://seo.ai
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: keyword-generator
+    groupId: features
+    key: Keyword ideas
+    value: Enter a short business or website description to generate keyword
+      suggestions with the free AI Keyword Tool.
+    source: https://seo.ai/tools/ai-keyword-tool
+    sourceTitle: Free Keyword Generator Tool
+    verifiedAt: 2026-09-15
+  - id: clusters
+    groupId: features
+    key: Topic clusters
+    value: The free topic cluster tool takes keywords and produces copyable clusters
+      using AI intent analysis.
+    source: https://seo.ai/tools/topic-cluster-tool
+    sourceTitle: Keyword clustering tool
+    verifiedAt: 2026-09-15
+  - id: publishing-control
+    groupId: features
+    key: Publishing review
+    value: Choose automatic publishing, saved drafts, or review in the platform.
+    source: https://seo.ai/pricing
+    sourceTitle: Pricing-Jul-2025
+    verifiedAt: 2026-09-15
+  - id: site-language
+    groupId: limits
+    key: Site and language scope
+    value: Single Site covers one website in one language; the displayed Multi Site
+      starting configuration covers up to three websites or languages.
+    source: https://seo.ai/pricing
+    sourceTitle: Pricing-Jul-2025
+    verifiedAt: 2026-09-15
+  - id: annual-term
+    groupId: limits
+    key: Annual commitment
+    value: Annual payment binds the subscription for the paid period; monthly plans
+      have no binding period.
+    source: https://seo.ai/pricing
+    sourceTitle: Pricing-Jul-2025
+    verifiedAt: 2026-09-15
+  - id: same-agent-features-per-site
+    groupId: features
+    key: Same agent features per site
+    value: The Multi Site plan includes same agent features per site.
+    source: https://seo.ai/pricing
+    sourceTitle: Pricing-Jul-2025
+    verifiedAt: 2026-09-16
+  - id: content-recommendations
+    groupId: features
+    key: Content recommendations
+    value: Content recommendations is available with the Single Site plan.
+    source: https://seo.ai/pricing
+    sourceTitle: Pricing-Jul-2025
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: single-site
+    price:
+      status: known
+      amount: 149
+      currency: USD
+      billingPeriod: month
+    source: https://seo.ai/pricing
+    sourceTitle: Pricing-Jul-2025
+    verifiedAt: 2026-09-15
+  - id: multi-site
+    price:
+      status: known
+      amount: 299
+      currency: USD
+      billingPeriod: month
+    source: https://seo.ai/pricing
+    sourceTitle: Pricing-Jul-2025
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu477etl-6a55762b
+    status: complete
+    exitCode: 0
+    url: https://seo.ai
+    finalUrl: https://seo.ai/
+    capturedAt: 2026-09-16T14:30:48.026Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: seo-ai-1cc0c7f2/mu477etl-6a55762b/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 54602
+    favicon:
+      path: seo-ai-1cc0c7f2/mu477etl-6a55762b/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1162
+      sourceUrl: https://cdn.prod.website-files.com/627a5f467d5ec9539d88f0bc/6981ec495d92f188f5ad790e_favicon-32_v2.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu477etl-6a55762b
+    status: complete
+    exitCode: 0
+    url: https://seo.ai
+    finalUrl: https://seo.ai/
+    capturedAt: 2026-09-16T14:30:48.026Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: seo-ai-1cc0c7f2/mu477etl-6a55762b/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 54602
+    favicon:
+      path: seo-ai-1cc0c7f2/mu477etl-6a55762b/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1162
+      sourceUrl: https://cdn.prod.website-files.com/627a5f467d5ec9539d88f0bc/6981ec495d92f188f5ad790e_favicon-32_v2.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: SEO.AI has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.849Z
+publishedAt: 2026-09-17T03:16:42.339Z

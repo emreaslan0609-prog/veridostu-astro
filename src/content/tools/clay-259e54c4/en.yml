@@ -1,0 +1,90 @@
+locale: en
+name: Clay
+slug: clay
+summary: Clay combines data enrichment, AI company research, and workflow
+  automation to build structured account records from connected data sources and
+  custom research questions.
+factGroups:
+  - id: features
+    label: Features
+    summary: Clay lets teams use Claygent and research agents to answer company
+      questions, return structured attributes, revise prompts centrally, and
+      combine CRM, warehouse, call, and signal data.
+  - id: pricing
+    label: Pricing
+    summary: Clay offers Free, Launch, Growth, and Enterprise plans. The public page
+      describes credits and capabilities, but the current total price and credit
+      configuration require confirmation for paid tiers.
+  - id: limits
+    label: Limits
+    summary: Data Credits pay for purchased data, while Actions measure enrichment,
+      model calls, and exports. CRM auto-sync and enrichment are listed on
+      Growth and Enterprise.
+factLabels:
+  - id: custom-research
+    label: Custom company research
+  - id: prompt-iteration
+    label: Prompt iteration
+  - id: account-context
+    label: Account context
+  - id: usage
+    label: Usage accounting
+  - id: crm
+    label: CRM access
+  - id: http-api-integrations
+    label: HTTP API integrations
+  - id: webhook-automation
+    label: Webhook automation
+pricingPlans:
+  - id: free
+    name: Free
+    description: Explore research and data enrichment.
+    highlights:
+      - Claygent enrichment
+      - Unlimited tables and users
+      - Limited table capacity
+  - id: launch
+    name: Launch
+    description: Build prospecting research workflows.
+    billingNote: The page mixes billing selections and conflicting included-credit
+      figures; the total price is not reconciled.
+    highlights:
+      - Company-news and job-change signals
+      - Reusable functions
+  - id: growth
+    name: Growth
+    description: Connect research to CRM workflows.
+    billingNote: Current total pricing and credit configuration require confirmation.
+    highlights:
+      - CRM auto-sync
+      - HTTP API integrations
+      - Webhook automation
+  - id: enterprise
+    name: Enterprise
+    description: Configure large-scale research operations.
+    billingNote: Annual commitment is stated in the pricing FAQ.
+    highlights:
+      - SSO
+      - Role-based controls
+      - Custom actions
+faq:
+  - id: custom-research
+    question: Can I ask company-specific research questions?
+    factIds:
+      - custom-research
+  - id: prompt-iteration
+    question: Can I revise an agent’s research prompt?
+    factIds:
+      - prompt-iteration
+  - id: account-context
+    question: Which existing account data can inform research?
+    factIds:
+      - account-context
+  - id: question-http-api-integrations
+    question: Which plan includes http api integrations?
+    factIds:
+      - http-api-integrations
+  - id: question-webhook-automation
+    question: Which plan includes webhook automation?
+    factIds:
+      - webhook-automation

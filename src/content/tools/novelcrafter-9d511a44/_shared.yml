@@ -1,0 +1,174 @@
+id: novelcrafter-9d511a44
+website: https://www.novelcrafter.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: codex
+    groupId: features
+    key: Codex
+    value: Store characters, locations, objects, and lore as reusable story context.
+    source: https://www.novelcrafter.com/pricing
+    sourceTitle: Novelcrafter Pricing
+    verifiedAt: 2026-09-16
+  - id: planning
+    groupId: features
+    key: Story planning
+    value: Arrange books, chapters, scenes, and beats before drafting.
+    source: https://www.novelcrafter.com/pricing
+    sourceTitle: Novelcrafter Pricing
+    verifiedAt: 2026-09-16
+  - id: editor
+    groupId: features
+    key: Manuscript editor
+    value: Draft and revise prose in a structured writing workspace.
+    source: https://www.novelcrafter.com/pricing
+    sourceTitle: Novelcrafter Pricing
+    verifiedAt: 2026-09-16
+  - id: byok
+    groupId: features
+    key: Bring your own model
+    value: Connect supported AI providers with the writer's own API keys.
+    source: https://www.novelcrafter.com/pricing
+    sourceTitle: Novelcrafter Pricing
+    verifiedAt: 2026-09-16
+  - id: scene-summary
+    groupId: features
+    key: Scene summaries
+    value: Generate scene summaries to maintain a compact story record.
+    source: https://www.novelcrafter.com/pricing
+    sourceTitle: Novelcrafter Pricing
+    verifiedAt: 2026-09-16
+  - id: chat
+    groupId: features
+    key: Story chat
+    value: Discuss a manuscript and its Codex with AI on eligible plans.
+    source: https://www.novelcrafter.com/pricing
+    sourceTitle: Novelcrafter Pricing
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: scribe
+    price:
+      status: known
+      amount: 4
+      currency: USD
+      billingPeriod: month
+    source: https://www.novelcrafter.com/pricing
+    sourceTitle: Novelcrafter Pricing
+    verifiedAt: 2026-09-16
+  - id: hobbyist
+    price:
+      status: known
+      amount: 8
+      currency: USD
+      billingPeriod: month
+    source: https://www.novelcrafter.com/pricing
+    sourceTitle: Novelcrafter Pricing
+    verifiedAt: 2026-09-16
+  - id: artisan
+    price:
+      status: known
+      amount: 14
+      currency: USD
+      billingPeriod: month
+    source: https://www.novelcrafter.com/pricing
+    sourceTitle: Novelcrafter Pricing
+    verifiedAt: 2026-09-16
+  - id: specialist
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://www.novelcrafter.com/pricing
+    sourceTitle: Novelcrafter Pricing
+    verifiedAt: 2026-09-16
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu4fth3v-ab80fa1a
+    status: complete
+    exitCode: 0
+    url: https://www.novelcrafter.com
+    finalUrl: https://www.novelcrafter.com/
+    capturedAt: 2026-09-16T18:31:54.333Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: novelcrafter-9d511a44/mu4fth3v-ab80fa1a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 35966
+    favicon:
+      path: novelcrafter-9d511a44/mu4fth3v-ab80fa1a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 2193
+      sourceUrl: https://www.novelcrafter.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4fth3v-ab80fa1a
+    status: complete
+    exitCode: 0
+    url: https://www.novelcrafter.com
+    finalUrl: https://www.novelcrafter.com/
+    capturedAt: 2026-09-16T18:31:54.333Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: novelcrafter-9d511a44/mu4fth3v-ab80fa1a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 35966
+    favicon:
+      path: novelcrafter-9d511a44/mu4fth3v-ab80fa1a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 2193
+      sourceUrl: https://www.novelcrafter.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Novelcrafter has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.758Z
+publishedAt: 2026-09-17T03:16:31.220Z

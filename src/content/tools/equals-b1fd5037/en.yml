@@ -1,0 +1,62 @@
+locale: en
+name: Equals
+slug: equals
+summary: Build auditable financial models, workbooks, and dashboards over
+  connected business data.
+factGroups:
+  - id: features
+    label: Features
+    summary: Equals combines spreadsheet modeling with connected analysis.
+  - id: pricing
+    label: Pricing
+    summary: Equals provides pricing through a sales conversation.
+  - id: limits
+    label: Limits
+    summary: Data volume, automation frequency, integrations, and service scope
+      depend on the selected plan.
+factLabels:
+  - id: feature-1
+    label: AI workbooks
+  - id: feature-2
+    label: Auditable formulas
+  - id: feature-3
+    label: Managed warehouse
+  - id: feature-4
+    label: Connected analysis
+  - id: feature-5
+    label: Shared dashboards
+  - id: feature-6
+    label: Workflow delivery
+pricingPlans:
+  - id: business
+    name: Business
+    description: For organizations evaluating Equals.
+    highlights:
+      - Connected financial analysis
+      - Shared workbooks and dashboards
+      - Implementation scoped with the vendor
+faq:
+  - id: faq-1
+    question: How does Equals handle ai workbooks?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does Equals handle auditable formulas?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does Equals handle managed warehouse?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does Equals handle connected analysis?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does Equals handle shared dashboards?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does Equals handle workflow delivery?
+    factIds:
+      - feature-6

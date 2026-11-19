@@ -1,0 +1,86 @@
+locale: en
+name: Reedsy Studio
+slug: reedsy-studio
+summary: Plan, draft, collaborate on, format, and export books in a browser
+  workspace, with free AI generators for plots, titles, characters, and
+  settings.
+factGroups:
+  - id: features
+    label: Features
+    summary: Reedsy combines book production tools with focused AI idea generators.
+  - id: pricing
+    label: Pricing
+    summary: Core writing is free, while Craft and Outlining add workflow and
+      planning controls.
+  - id: limits
+    label: Limits
+    summary: AI generators create starting points rather than full manuscripts, and
+      premium add-ons remain separate.
+factLabels:
+  - id: feature-plot-generator
+    label: AI plot generator
+  - id: feature-title-generator
+    label: Book title generators
+  - id: feature-character-names
+    label: Character name generators
+  - id: feature-boards
+    label: Planning Boards
+  - id: feature-collaboration
+    label: Live collaboration
+  - id: feature-export
+    label: Book export
+  - id: limit-ai-scope
+    label: AI scope
+pricingPlans:
+  - id: free
+    name: Free
+    description: For drafting, formatting, exporting, and trying the focused AI
+      story generators.
+    highlights:
+      - Advanced manuscript editor
+      - PDF and EPUB export
+      - Unlimited books and devices
+      - One limited Planning Board
+  - id: craft
+    name: Craft
+    description: For writers who want deeper history, statistics, goals, and routine
+      support.
+    highlights:
+      - Unlimited manuscript history
+      - Advanced writing statistics
+      - Custom goals and daily check-ins
+      - Dark mode
+  - id: outlining
+    name: Outlining
+    description: For projects that need richer Boards, structured notes, and
+      planning templates.
+    highlights:
+      - Unlimited Boards
+      - Notes with attributes
+      - Writing templates
+      - Pinned notes and dark mode
+faq:
+  - id: faq-plots
+    question: Can Reedsy generate a plot from my story constraints?
+    factIds:
+      - feature-plot-generator
+  - id: faq-titles
+    question: Can it suggest titles for different fiction genres?
+    factIds:
+      - feature-title-generator
+  - id: faq-names
+    question: Does Reedsy help name characters?
+    factIds:
+      - feature-character-names
+  - id: faq-planning
+    question: Can I keep worldbuilding notes with my manuscript?
+    factIds:
+      - feature-boards
+  - id: faq-collaboration
+    question: Can an editor comment directly on my draft?
+    factIds:
+      - feature-collaboration
+  - id: faq-export
+    question: Can Reedsy prepare files for ebook and print publishing?
+    factIds:
+      - feature-export

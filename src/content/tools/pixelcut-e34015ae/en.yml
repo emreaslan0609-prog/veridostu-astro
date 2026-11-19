@@ -1,0 +1,80 @@
+locale: en
+name: Pixelcut
+slug: pixelcut
+summary: An AI product photography editor for turning one product upload into
+  studio or lifestyle scenes, with background removal and batch tools.
+factGroups:
+  - id: features
+    label: Features
+    summary: Pixelcut turns a product image into studio or lifestyle scenes, with
+      background removal, upscaling, AI image tools, and batch export workflows.
+  - id: limits
+    label: Limits
+    summary: Generated Photoshoot backgrounds can vary between runs; Pixelcut does
+      not provide a built-in method for reusing an identical generated
+      background.
+factLabels:
+  - id: product-studio
+    label: Create product scenes
+  - id: resolution
+    label: Choose output size
+  - id: batch-editing
+    label: Process a catalog
+  - id: background-consistency
+    label: Exact backgrounds vary
+  - id: access-to-all-ai-models
+    label: Access to all AI models
+  - id: watermark-free-exports
+    label: Watermark-free exports
+pricingPlans:
+  - id: free
+    name: Free
+    description: For trying basic editing with limited background removal and upscaling.
+    billingNote: The pricing page displays US$0 per month on the yearly view.
+    highlights:
+      - Limited background removal
+      - Limited upscaling
+      - Watermark-free exports
+  - id: pro
+    name: Pro
+    description: For an individual or small team using AI tools and batch exports regularly.
+    billingNote: US$8 per month on the yearly plan; the page also shows a
+      crossed-out US$10 rate.
+    highlights:
+      - 600 AI credits each month
+      - Access to all AI models
+      - Unlimited background removal
+      - 1,000 batch exports each month
+      - Commercial license
+  - id: business
+    name: Business
+    description: For a larger team that needs more credits and batch exports.
+    billingNote: US$24 per month on the yearly plan; the page also shows a
+      crossed-out US$30 rate.
+    highlights:
+      - 3,600 AI credits each month
+      - Access to all AI models
+      - 10-person team
+      - 2,000 batch exports each month
+      - Commercial license
+faq:
+  - id: inputs
+    question: Which product images can I upload?
+    factIds:
+      - product-studio
+  - id: output-size
+    question: Can I control the aspect ratio and output size?
+    factIds:
+      - resolution
+  - id: catalog
+    question: Can Pixelcut process more than one product image?
+    factIds:
+      - batch-editing
+  - id: repeat-background
+    question: Can I reuse the exact same generated background?
+    factIds:
+      - background-consistency
+  - id: question-access-to-all-ai-models
+    question: Which plan includes access to all ai models?
+    factIds:
+      - access-to-all-ai-models

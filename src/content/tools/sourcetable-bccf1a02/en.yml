@@ -1,0 +1,72 @@
+locale: en
+name: Sourcetable
+slug: sourcetable
+summary: Analyze CSV files and connected data in an AI spreadsheet that can
+  clean, calculate, visualize, and explain results.
+factGroups:
+  - id: features
+    label: Features
+    summary: CSV analysis, transformation, visualization, and connected-data workflows.
+  - id: pricing
+    label: Pricing
+    summary: Free, Pro, and Max plans use monthly AI credits.
+factLabels:
+  - id: csv-import
+    label: CSV imports
+  - id: ai-analysis
+    label: AI analysis
+  - id: cleaning
+    label: Data cleaning
+  - id: charts
+    label: Charts
+  - id: python-sql
+    label: Python and SQL
+  - id: connectors
+    label: Data connectors
+pricingPlans:
+  - id: free
+    name: Free
+    description: For trying AI spreadsheet analysis.
+    highlights:
+      - 50 credits
+      - CSV and spreadsheet imports
+      - Core AI analysis
+  - id: pro
+    name: Pro
+    description: For ongoing individual analysis.
+    highlights:
+      - 2,000 credits
+      - Advanced analysis tools
+      - Connected data workflows
+  - id: max
+    name: Max
+    description: For heavier analysis workloads.
+    highlights:
+      - 6,000 credits
+      - Higher usage allowance
+      - Full analysis workspace
+faq:
+  - id: faq-import
+    question: Which file formats can Sourcetable import?
+    factIds:
+      - csv-import
+  - id: faq-questions
+    question: Can I ask questions about a CSV in plain language?
+    factIds:
+      - ai-analysis
+  - id: faq-clean
+    question: Can Sourcetable clean messy CSV data?
+    factIds:
+      - cleaning
+  - id: faq-chart
+    question: Can it visualize CSV results?
+    factIds:
+      - charts
+  - id: faq-code
+    question: Does it support code-based analysis?
+    factIds:
+      - python-sql
+  - id: faq-connect
+    question: Can I combine CSV data with connected sources?
+    factIds:
+      - connectors

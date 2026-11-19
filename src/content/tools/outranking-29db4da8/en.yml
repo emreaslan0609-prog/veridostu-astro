@@ -1,0 +1,81 @@
+locale: en
+name: Outranking
+slug: outranking
+summary: Outranking builds SEO briefs and drafts, optimizes existing pages, and automates internal linking from search and site data.
+factGroups:
+  - id: features
+    label: Features
+    summary: On-page research, optimization, and monitoring capabilities.
+  - id: pricing
+    label: Pricing
+    summary: Base plans differ by projects, documents, credits, or tracked queries.
+  - id: limits
+    label: Limits
+    summary: Check the plan allowance that matches your site and publishing volume.
+factLabels:
+  - id: briefs
+    label: Content briefs
+  - id: first-drafts
+    label: AI first drafts
+  - id: optimization
+    label: Page optimization
+  - id: auto-optimization
+    label: Automatic optimization
+  - id: internal-links
+    label: Internal linking
+  - id: integrations
+    label: Publishing integrations
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: For a small number of optimized documents.
+    highlights:
+      - 4 SEO documents
+      - AI-assisted optimization
+      - Content briefs and integrations
+  - id: seo-writer
+    name: SEO Writer
+    description: For a content team producing more optimized drafts.
+    highlights:
+      - 15 SEO documents
+      - Unlimited AI and SEO drafts
+      - 2 users
+  - id: seo-wizard
+    name: SEO Wizard
+    description: For larger monthly document volume and automated linking.
+    highlights:
+      - 30 SEO documents
+      - Automatic optimization
+      - 3 users
+  - id: enterprise
+    name: Enterprise
+    description: For agencies and enterprises needing a tailored package.
+    highlights:
+      - Account manager
+      - Training
+      - Customized package
+faq:
+  - id: question-1
+    question: Can this tool help plan an optimized page?
+    factIds:
+      - briefs
+  - id: question-2
+    question: Can it improve existing page content?
+    factIds:
+      - first-drafts
+  - id: question-3
+    question: Does it monitor search performance?
+    factIds:
+      - optimization
+  - id: question-4
+    question: What automation does it provide?
+    factIds:
+      - auto-optimization
+  - id: question-5
+    question: Which integrations or exports are available?
+    factIds:
+      - internal-links
+  - id: question-6
+    question: What usage limit should I check first?
+    factIds:
+      - integrations

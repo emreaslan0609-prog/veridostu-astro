@@ -1,0 +1,78 @@
+locale: en
+name: Nanonets
+slug: nanonets
+summary: Nanonets builds document and business-process agents from rules and
+  source material, with extraction, validation, approval routing, and
+  connections to business systems.
+factGroups:
+  - id: features
+    label: Features
+    summary: Nanonets automates accounts-payable intake by matching invoices, coding
+      records, checking duplicates, and routing approvals using configurable
+      procedures and rules.
+  - id: pricing
+    label: Pricing
+    summary: Nanonets lists Starter from $100 per month after trial credits,
+      followed by Growth and Enterprise plans for connected or governed
+      workflows.
+  - id: limits
+    label: Limits
+    summary: Nanonets charges for block runs and their complexity, so a single
+      invoice can trigger several billable processing steps.
+factLabels:
+  - id: ap-workflow
+    label: Accounts payable
+  - id: process-input
+    label: Process documents
+  - id: review-rules
+    label: Review rules
+  - id: usage
+    label: Workflow billing
+  - id: api-and-email-access
+    label: API and email access
+  - id: custom-blocks
+    label: Custom blocks
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Initial extraction workflows.
+    billingNote: Starts with $50 trial credits; the ongoing offer is $100/month.
+    highlights:
+      - 100 credits/month
+      - Up to 3 users
+      - API and email access
+  - id: growth
+    name: Growth
+    description: Teams with larger workflows.
+    highlights:
+      - Shared credits
+      - ERP connections
+      - Custom blocks
+  - id: enterprise
+    name: Enterprise
+    description: Governed enterprise deployments.
+    highlights:
+      - Access controls
+      - Deployment choices
+      - Dedicated support
+faq:
+  - id: question-ap-workflow
+    question: Which accounts-payable steps can Nanonets cover?
+    factIds:
+      - ap-workflow
+  - id: question-process-input
+    question: Can I start from an existing procedure document?
+    factIds:
+      - process-input
+  - id: question-review-rules
+    question: Can I inspect the rules before using them?
+    factIds:
+      - review-rules
+  - id: question-usage
+    question: Is one invoice billed as one action?
+    factIds:
+      - usage
+  - id: question-api-and-email-access
+    question: Which plan includes api and email access?
+    factIds:
+      - api-and-email-access

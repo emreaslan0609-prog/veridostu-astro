@@ -1,0 +1,177 @@
+id: you-com-a7ceb06b
+website: https://you.com
+category: Research
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Web answers
+    value: Search the web and return answers with links to supporting pages.
+    source: https://you.com/support
+    sourceTitle: You.com Features
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Research agents
+    value: Use research modes that browse multiple sources and assemble a longer
+      answer.
+    source: https://you.com/support
+    sourceTitle: You.com Features
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Model choice
+    value: Select among supported AI models for different research and writing tasks.
+    source: https://you.com/support
+    sourceTitle: You.com Features
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: File analysis
+    value: Upload documents for question answering and analysis.
+    source: https://you.com/support
+    sourceTitle: You.com Features
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Custom agents
+    value: Create agents with instructions and selected capabilities for repeatable
+      workflows.
+    source: https://you.com/support
+    sourceTitle: You.com Features
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Source controls
+    value: Inspect and manage the sources used in a research response.
+    source: https://you.com/support
+    sourceTitle: You.com Features
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://you.com/plans
+    sourceTitle: You.com Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://you.com/plans
+    sourceTitle: You.com Pricing
+    verifiedAt: 2026-09-17
+  - id: max
+    price:
+      status: known
+      amount: 200
+      currency: USD
+      billingPeriod: month
+    source: https://you.com/plans
+    sourceTitle: You.com Pricing
+    verifiedAt: 2026-09-17
+  - id: team
+    price:
+      status: custom
+    source: https://you.com/plans
+    sourceTitle: You.com Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5b12n7-b35d9bcd
+    status: complete
+    exitCode: 0
+    url: https://you.com
+    finalUrl: https://you.com/
+    capturedAt: 2026-09-17T09:05:36.941Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: you-com-a7ceb06b/mu5b12n7-b35d9bcd/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 63638
+    favicon:
+      path: you-com-a7ceb06b/mu5b12n7-b35d9bcd/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 320
+      sourceUrl: https://you.com/favicon.ico?favicon.2oo7buuzhxlge.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5b12n7-b35d9bcd
+    status: complete
+    exitCode: 0
+    url: https://you.com
+    finalUrl: https://you.com/
+    capturedAt: 2026-09-17T09:05:36.941Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: you-com-a7ceb06b/mu5b12n7-b35d9bcd/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 63638
+    favicon:
+      path: you-com-a7ceb06b/mu5b12n7-b35d9bcd/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 320
+      sourceUrl: https://you.com/favicon.ico?favicon.2oo7buuzhxlge.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: You.com has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: You.com provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.475Z
+publishedAt: 2026-09-17T13:15:03.927Z

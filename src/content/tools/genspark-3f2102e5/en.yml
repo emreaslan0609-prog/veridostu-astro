@@ -1,0 +1,85 @@
+locale: en
+name: Genspark
+slug: genspark
+summary: Use AI Sheets to clean and edit workbooks, or Super Agent to collect
+  research and build a deliverable.
+factGroups:
+  - id: features
+    label: Features
+    summary: Genspark combines AI Sheets for uploaded data, Super Agent for
+      multi-step tasks, and AI Slides for research-backed presentations that can
+      be exported in common deck formats.
+  - id: pricing
+    label: Pricing
+    summary: Genspark provides 100 daily credits on Free, then Plus, Pro, Team, and
+      Enterprise plans with larger monthly credit and storage allowances.
+  - id: limits
+    label: Limits
+    summary: Mobile access is view-only, and AI Sheets does not run VBA or support
+      Power Query, Power Pivot, or legacy Excel data connections. Paid credits
+      reset monthly without rollover.
+factLabels:
+  - id: sheets
+    label: Spreadsheet analysis
+  - id: export
+    label: Workbook editing and export
+  - id: research
+    label: Multi-step research
+  - id: limits
+    label: Spreadsheet compatibility
+  - id: credits
+    label: Credit limits
+  - id: ai-slides
+    label: Presentation generation
+  - id: slide-export
+    label: Presentation export
+pricingPlans:
+  - id: free
+    name: Free
+    description: For basic access.
+    highlights:
+      - 100 daily credits
+  - id: plus
+    name: Plus
+    description: For more agent work.
+    highlights:
+      - Starts at 10,000 monthly credits
+      - 50 GB storage
+  - id: pro
+    name: Pro
+    description: For sustained workloads.
+    highlights:
+      - Starts at 125,000 monthly credits
+      - 1 TB storage
+  - id: team
+    name: Team
+    description: For shared workspaces.
+    billingNote: Per seat; 2–150 members.
+    highlights:
+      - 12,000 monthly credits per seat
+  - id: enterprise
+    name: Enterprise
+    description: For larger organizations.
+    highlights:
+      - Custom deployment and support
+faq:
+  - id: sheets
+    question: What can AI Sheets analyze?
+    factIds:
+      - sheets
+  - id: export
+    question: How can I use the output?
+    factIds:
+      - export
+  - id: research
+    question: Can Genspark handle a multi-step research task?
+    factIds:
+      - research
+  - id: limits
+    question: What access limits should I check?
+    factIds:
+      - limits
+  - id: credits
+    question: Do unused credits roll over?
+    factIds:
+      - credits

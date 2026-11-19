@@ -1,0 +1,83 @@
+locale: en
+name: Sudowrite
+slug: sudowrite
+summary: A fiction-focused writing workspace for brainstorming, drafting,
+  revising, and tracking story context.
+factGroups:
+  - id: features
+    label: Features
+    summary: Sudowrite plans fiction from a Story Bible, then supports
+      brainstorming, prose continuation, rewriting, and scene drafting with its
+      manuscript context.
+  - id: pricing
+    label: Pricing
+    summary: Sudowrite offers Hobby & Student at US$10, Professional at US$22, and
+      Max at US$44 monthly. Every plan includes the same feature set; credit
+      allowances differ.
+  - id: limits
+    label: Limits
+    summary: AI features require paid access after trial. Monthly credit allowances
+      differ by tier, and only Max credits roll over for up to 12 months.
+factLabels:
+  - id: brainstorm
+    label: Brainstorm
+  - id: write
+    label: Write
+  - id: rewrite
+    label: Rewrite
+  - id: describe
+    label: Describe
+  - id: story-bible
+    label: Story Bible
+  - id: canvas
+    label: Canvas
+pricingPlans:
+  - id: hobby-student
+    name: Hobby & Student
+    description: Entry plan for occasional fiction work.
+    billingNote: Monthly price shown; annual billing may reduce the effective monthly cost.
+    highlights:
+      - 225,000 credits each month
+      - USD 10 per month
+      - Includes the core writing workspace
+  - id: professional
+    name: Professional
+    description: Higher-volume drafting and revision.
+    billingNote: Monthly price shown; annual billing may reduce the effective monthly cost.
+    highlights:
+      - 1,000,000 credits each month
+      - USD 22 per month
+      - Includes the core writing workspace
+  - id: max
+    name: Max
+    description: Largest allowance with credit rollover.
+    billingNote: Monthly price shown; annual billing may reduce the effective monthly cost.
+    highlights:
+      - 2,000,000 rollover credits each month
+      - USD 44 per month
+      - Includes the core writing workspace
+faq:
+  - id: question-brainstorm
+    question: How does brainstorm work?
+    factIds:
+      - brainstorm
+  - id: question-write
+    question: How does write work?
+    factIds:
+      - write
+  - id: question-rewrite
+    question: How does rewrite work?
+    factIds:
+      - rewrite
+  - id: question-describe
+    question: How does describe work?
+    factIds:
+      - describe
+  - id: question-story-bible
+    question: How does story bible work?
+    factIds:
+      - story-bible
+  - id: question-canvas
+    question: How does canvas work?
+    factIds:
+      - canvas

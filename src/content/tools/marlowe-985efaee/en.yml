@@ -1,0 +1,90 @@
+locale: en
+name: Marlowe
+slug: marlowe
+summary: An AI manuscript analyst that reports on plot, pacing, story beats,
+  characters, and comparable fiction without drafting prose.
+factGroups:
+  - id: features
+    label: Features
+    summary: Marlowe analyzes a manuscript’s structure, pacing, beats, characters,
+      and benchmark measures without generating or rewriting its prose.
+  - id: pricing
+    label: Pricing
+    summary: Marlowe offers a limited free analysis, a US$29.95 single report, a
+      US$19.95 monthly plan with four reports, and a US$159 annual plan with 48
+      reports.
+  - id: limits
+    label: Limits
+    summary: 'Marlowe is analytical rather than generative: it produces reports
+      about a manuscript but does not draft or rewrite its prose.'
+factLabels:
+  - id: plot
+    label: Plot analysis
+  - id: pacing
+    label: Pacing analysis
+  - id: beats
+    label: Story beats
+  - id: characters
+    label: Character analysis
+  - id: comparison
+    label: Genre comparison
+  - id: report
+    label: Developmental report
+pricingPlans:
+  - id: basic
+    name: Marlowe Basic
+    description: Try the report format.
+    billingNote: Free access; usage limits apply.
+    highlights:
+      - A limited free manuscript analysis
+      - No payment required
+      - Includes the core writing workspace
+  - id: single-report
+    name: Single Report
+    description: Analyze one manuscript without subscribing.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - One complete report credit
+      - USD 29.95 per month
+      - Includes the core writing workspace
+  - id: monthly
+    name: Monthly
+    description: Review manuscripts on a recurring schedule.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - Four report credits each month
+      - USD 19.95 per month
+      - Includes the core writing workspace
+  - id: annual
+    name: Annual
+    description: Lower the effective cost for regular analysis.
+    billingNote: Annual price shown.
+    highlights:
+      - 48 report credits each year
+      - USD 159 per year
+      - Includes the core writing workspace
+faq:
+  - id: question-plot
+    question: How does plot analysis work?
+    factIds:
+      - plot
+  - id: question-pacing
+    question: How does pacing analysis work?
+    factIds:
+      - pacing
+  - id: question-beats
+    question: How does story beats work?
+    factIds:
+      - beats
+  - id: question-characters
+    question: How does character analysis work?
+    factIds:
+      - characters
+  - id: question-comparison
+    question: How does genre comparison work?
+    factIds:
+      - comparison
+  - id: question-report
+    question: How does developmental report work?
+    factIds:
+      - report

@@ -1,0 +1,182 @@
+id: pitch-8cc756cb
+website: https://pitch.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: starting-material
+    groupId: features
+    key: Starting material
+    value: Pitch Agent creates a presentation from a prompt, optional uploaded
+      files, and a selected template.
+    source: https://help.pitch.com/en/articles/14981091-pitch-agent
+    sourceTitle: Pitch Agent | Pitch | Help Center
+    verifiedAt: 2026-09-15
+  - id: agent-editing
+    groupId: features
+    key: Agent editing
+    value: Edit generated slides through chat, including rewriting text,
+      restructuring slides, and replacing images.
+    source: https://pitch.com/use-cases/ai-presentation-maker
+    sourceTitle: Free AI presentation maker | Pitch
+    verifiedAt: 2026-09-15
+  - id: workspace-editing
+    groupId: features
+    key: Workspace editing
+    value: Generated presentations remain editable in the Pitch workspace, where
+      people can adjust layouts, move elements, and collaborate.
+    source: https://pitch.com/use-cases/ai-presentation-maker
+    sourceTitle: Free AI presentation maker | Pitch
+    verifiedAt: 2026-09-15
+  - id: powerpoint-export
+    groupId: features
+    key: PowerPoint export
+    value: Plus and higher plans can export presentations as unbranded PPTX files.
+    source: https://pitch.com/pricing
+    sourceTitle: Pricing | Pitch
+    verifiedAt: 2026-09-15
+  - id: export-boundaries
+    groupId: limits
+    key: Export boundaries
+    value: PowerPoint export does not preserve uploaded videos, recordings, or
+      animations. It is unavailable from the mobile app and cannot run offline.
+    source: https://help.pitch.com/en/articles/6713988-export-a-presentation-to-power-point
+    sourceTitle: Export a presentation to Power Point | Pitch | Help Center
+    verifiedAt: 2026-09-15
+  - id: ai-credit-model
+    groupId: limits
+    key: AI credits
+    value: The Free plan includes 100 one-time AI credits. Paid plans include
+      monthly workspace credits, and AI actions consume them.
+    source: https://pitch.com/pricing
+    sourceTitle: Pricing | Pitch
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://pitch.com/pricing
+    sourceTitle: Pricing | Pitch
+    verifiedAt: 2026-09-15
+  - id: plus
+    price:
+      status: known
+      amount: 10
+      currency: EUR
+      billingPeriod: month
+    source: https://pitch.com/pricing
+    sourceTitle: Pricing | Pitch
+    verifiedAt: 2026-09-15
+  - id: team
+    price:
+      status: known
+      amount: 15
+      currency: EUR
+      billingPeriod: month per member
+    source: https://pitch.com/pricing
+    sourceTitle: Pricing | Pitch
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 20
+      currency: EUR
+      billingPeriod: month per member
+    source: https://pitch.com/pricing
+    sourceTitle: Pricing | Pitch
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://pitch.com/pricing
+    sourceTitle: Pricing | Pitch
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu47qgth-f435fc99
+    status: complete
+    exitCode: 0
+    url: https://pitch.com
+    finalUrl: https://pitch.com/
+    capturedAt: 2026-09-16T14:45:37.065Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: pitch-8cc756cb/mu47qgth-f435fc99/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 60634
+    favicon:
+      path: pitch-8cc756cb/mu47qgth-f435fc99/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 570
+      sourceUrl: https://framerusercontent.com/images/Jyqd3kJvvwuIl3dRRCbEZ84o.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47qgth-f435fc99
+    status: complete
+    exitCode: 0
+    url: https://pitch.com
+    finalUrl: https://pitch.com/
+    capturedAt: 2026-09-16T14:45:37.065Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: pitch-8cc756cb/mu47qgth-f435fc99/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 60634
+    favicon:
+      path: pitch-8cc756cb/mu47qgth-f435fc99/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 570
+      sourceUrl: https://framerusercontent.com/images/Jyqd3kJvvwuIl3dRRCbEZ84o.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Pitch has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.790Z
+publishedAt: 2026-09-17T03:16:35.628Z

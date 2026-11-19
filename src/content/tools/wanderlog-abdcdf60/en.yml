@@ -1,0 +1,66 @@
+locale: en
+name: Wanderlog
+slug: wanderlog
+summary: Wanderlog combines an editable itinerary, map, reservations, and group
+  budget with an AI assistant for travel questions and planning suggestions.
+factGroups:
+  - id: features
+    label: Features
+    summary: Wanderlog joins an editable itinerary, map, reservations, group budget,
+      and AI travel assistant for collaborative trip planning.
+  - id: pricing
+    label: Pricing
+    summary: Wanderlog offers Free and Pro plans. Pro adds offline access, route
+      optimization, flight updates, and other travel-management features.
+  - id: limits
+    label: Limits
+    summary: Offline plans, automatic Gmail scanning, flight updates, and route
+      optimization are listed as Pro features rather than Free-plan
+      capabilities.
+factLabels:
+  - id: planning
+    label: Itinerary and map
+  - id: assistant
+    label: AI assistance
+  - id: group
+    label: Shared planning
+  - id: pro-features
+    label: Pro features
+  - id: offline-access
+    label: Offline access
+  - id: itinerary-planning
+    label: Itinerary planning
+pricingPlans:
+  - id: free
+    name: Free
+    description: Basic trip organization.
+    highlights:
+      - Itinerary planning
+  - id: pro
+    name: Pro
+    description: Travel planning with additional automation.
+    highlights:
+      - Offline access
+      - Route optimization
+      - Flight updates
+faq:
+  - id: question-planning
+    question: Can I view the itinerary and map together?
+    factIds:
+      - planning
+  - id: question-assistant
+    question: What does the AI assistant help with?
+    factIds:
+      - assistant
+  - id: question-group
+    question: Can a group share planning and costs?
+    factIds:
+      - group
+  - id: question-pro-features
+    question: Which features require Pro?
+    factIds:
+      - pro-features
+  - id: question-offline-access
+    question: Which plan includes offline access?
+    factIds:
+      - offline-access

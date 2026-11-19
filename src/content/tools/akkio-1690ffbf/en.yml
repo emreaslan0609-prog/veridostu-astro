@@ -1,0 +1,60 @@
+locale: en
+name: Akkio
+slug: akkio
+summary: Build domain-specific AI analytics agents for conversational analysis,
+  reporting, and embedded client workflows.
+factGroups:
+  - id: features
+    label: Features
+    summary: Configurable AI analytics agents for organizations and client-facing
+      products.
+  - id: pricing
+    label: Pricing
+    summary: Akkio sells its enterprise analytics platform through custom quotes.
+factLabels:
+  - id: agents
+    label: Analytics agents
+  - id: chat
+    label: Conversational analysis
+  - id: reports
+    label: Reports
+  - id: customization
+    label: Customization
+  - id: integrations
+    label: Integrations
+  - id: deployment
+    label: Flexible deployment
+pricingPlans:
+  - id: enterprise-platform
+    name: Enterprise AI Analytics Platform
+    description: A configurable analytics-agent platform for organizations and
+      software products.
+    highlights:
+      - Domain-specific analytics agents
+      - Custom integrations
+      - SaaS or embedded deployment
+faq:
+  - id: faq-agents
+    question: What does Akkio build for analytics teams?
+    factIds:
+      - agents
+  - id: faq-chat
+    question: Can users query data conversationally?
+    factIds:
+      - chat
+  - id: faq-reports
+    question: Can Akkio generate reports?
+    factIds:
+      - reports
+  - id: faq-custom
+    question: Can an agent be tailored to my domain?
+    factIds:
+      - customization
+  - id: faq-integrate
+    question: Can Akkio connect to existing systems?
+    factIds:
+      - integrations
+  - id: faq-embed
+    question: Can Akkio be embedded in another product?
+    factIds:
+      - deployment

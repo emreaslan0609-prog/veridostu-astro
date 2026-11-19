@@ -1,0 +1,91 @@
+locale: en
+name: Novelcrafter
+slug: novelcrafter
+summary: A planning and drafting workspace that combines manuscript structure,
+  story knowledge, and bring-your-own AI models.
+factGroups:
+  - id: features
+    label: Features
+    summary: Novelcrafter organizes books, chapters, beats, and a reusable Codex,
+      then lets writers draft, revise, summarize, and chat against that story
+      context.
+  - id: pricing
+    label: Pricing
+    summary: Novelcrafter plans run from Scribe at US$4 to Specialist at US$20
+      monthly. AI-enabled tiers use writers’ own API keys for supported
+      providers.
+  - id: limits
+    label: Limits
+    summary: Scribe has no AI access, and AI use on higher tiers depends on bringing
+      and paying for a supported provider API key.
+factLabels:
+  - id: codex
+    label: Codex
+  - id: planning
+    label: Story planning
+  - id: editor
+    label: Manuscript editor
+  - id: byok
+    label: Bring your own model
+  - id: scene-summary
+    label: Scene summaries
+  - id: chat
+    label: Story chat
+pricingPlans:
+  - id: scribe
+    name: Scribe
+    description: Use the core writing workspace.
+    billingNote: Monthly price shown; annual billing may reduce the effective monthly cost.
+    highlights:
+      - Planning and drafting without AI access
+      - USD 4 per month
+      - Includes the core writing workspace
+  - id: hobbyist
+    name: Hobbyist
+    description: Add AI assistance to a solo project.
+    billingNote: Monthly price shown; annual billing may reduce the effective monthly cost.
+    highlights:
+      - BYOK AI, summaries, and beat generation
+      - USD 8 per month
+      - Includes the core writing workspace
+  - id: artisan
+    name: Artisan
+    description: Use interactive AI during development.
+    billingNote: Monthly price shown; annual billing may reduce the effective monthly cost.
+    highlights:
+      - Story chat and broader AI workflows
+      - USD 14 per month
+      - Includes the core writing workspace
+  - id: specialist
+    name: Specialist
+    description: Work on manuscripts with other people.
+    billingNote: Monthly price shown; annual billing may reduce the effective monthly cost.
+    highlights:
+      - Collaboration and team features
+      - USD 20 per month
+      - Includes the core writing workspace
+faq:
+  - id: question-codex
+    question: How does codex work?
+    factIds:
+      - codex
+  - id: question-planning
+    question: How does story planning work?
+    factIds:
+      - planning
+  - id: question-editor
+    question: How does manuscript editor work?
+    factIds:
+      - editor
+  - id: question-byok
+    question: How does bring your own model work?
+    factIds:
+      - byok
+  - id: question-scene-summary
+    question: How does scene summaries work?
+    factIds:
+      - scene-summary
+  - id: question-chat
+    question: How does story chat work?
+    factIds:
+      - chat

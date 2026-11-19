@@ -1,0 +1,85 @@
+locale: en
+name: Viggle
+slug: viggle
+summary: Viggle supports image-led video creation with generation controls, production tools, and plan-based capacity.
+factGroups:
+  - id: features
+    label: Features
+    summary: Capabilities relevant to turning still imagery into usable moving footage.
+  - id: pricing
+    label: Pricing
+    summary: Current base plans from the official pricing source.
+  - id: limits
+    label: Limits
+    summary: Credits, processing priority, resolution, and concurrency vary by plan.
+factLabels:
+  - id: image-to-video
+    label: Image to video
+  - id: motion-transfer
+    label: Motion transfer
+  - id: remix
+    label: Remix
+  - id: backgrounds
+    label: Background control
+  - id: live-animation
+    label: Live animation
+  - id: api-access
+    label: API access
+pricingPlans:
+  - id: free
+    name: Free
+    description: Limited access for trying Viggle.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Free generation allowance
+      - Core animation tools
+      - Standard processing
+  - id: pro
+    name: Pro
+    description: Regular character-animation work.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Monthly credits
+      - Higher output quality
+      - Faster processing
+  - id: live
+    name: Live
+    description: Adds real-time animation capabilities.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Live animation access
+      - Expanded monthly capacity
+      - Creator tools
+  - id: max
+    name: Max
+    description: Highest self-serve production tier.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Largest monthly allowance
+      - Priority processing
+      - Maximum feature access
+faq:
+  - id: question-1
+    question: Can it turn an image into video?
+    factIds:
+      - image-to-video
+  - id: question-2
+    question: What creative control does it provide?
+    factIds:
+      - motion-transfer
+  - id: question-3
+    question: How can it guide movement or structure?
+    factIds:
+      - remix
+  - id: question-4
+    question: What production workflow does it support?
+    factIds:
+      - backgrounds
+  - id: question-5
+    question: How do plans affect output or capacity?
+    factIds:
+      - live-animation
+  - id: question-6
+    question: Is it suited to repeat production?
+    factIds:
+      - api-access

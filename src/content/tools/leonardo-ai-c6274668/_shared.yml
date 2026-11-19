@@ -1,0 +1,209 @@
+id: leonardo-ai-c6274668
+website: https://leonardo.ai
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: generation
+    groupId: features
+    key: Image creation
+    value: Generate images and art with the platform’s generative tools.
+    source: https://leonardo.ai/
+    sourceTitle: Leonardo.Ai - Generative AI Platform for Images, Art & Video
+    verifiedAt: 2026-09-15
+  - id: guidance
+    groupId: features
+    key: Image guidance
+    value: Paid individual plans list up to six image guidance references.
+    source: https://leonardo.ai/pricing
+    sourceTitle: 'Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai'
+    verifiedAt: 2026-09-15
+  - id: privacy
+    groupId: limits
+    key: Creation visibility
+    value: Free creations are public; paid individual plans offer private generation.
+    source: https://leonardo.ai/pricing
+    sourceTitle: 'Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai'
+    verifiedAt: 2026-09-15
+  - id: relaxed
+    groupId: limits
+    key: Relaxed model scope
+    value: Unlimited relaxed generation applies to selected models; third-party
+      model use can still require tokens.
+    source: https://leonardo.ai/pricing
+    sourceTitle: 'Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai'
+    verifiedAt: 2026-09-15
+  - id: selected-relaxed-models
+    groupId: features
+    key: Selected relaxed models
+    value: The Premium plan includes selected relaxed models.
+    source: https://leonardo.ai/pricing
+    sourceTitle: 'Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai'
+    verifiedAt: 2026-09-16
+  - id: custom-tokens
+    groupId: features
+    key: Custom tokens
+    value: Custom tokens is available with the Custom plan.
+    source: https://leonardo.ai/pricing
+    sourceTitle: 'Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai'
+    verifiedAt: 2026-09-16
+  - id: 8-500-tokens-month
+    groupId: features
+    key: 8,500 tokens/month
+    value: The Essential plan includes 8,500 tokens/month.
+    source: https://leonardo.ai/pricing
+    sourceTitle: 'Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai'
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://leonardo.ai/pricing
+    sourceTitle: 'Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai'
+    verifiedAt: 2026-09-15
+  - id: essential
+    price:
+      status: known
+      amount: 12
+      currency: USD
+      billingPeriod: month
+    source: https://leonardo.ai/pricing
+    sourceTitle: 'Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai'
+    verifiedAt: 2026-09-15
+  - id: premium
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://leonardo.ai/pricing
+    sourceTitle: 'Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai'
+    verifiedAt: 2026-09-15
+  - id: ultimate
+    price:
+      status: known
+      amount: 60
+      currency: USD
+      billingPeriod: month
+    source: https://leonardo.ai/pricing
+    sourceTitle: 'Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai'
+    verifiedAt: 2026-09-15
+  - id: starter
+    price:
+      status: known
+      amount: 72
+      currency: USD
+      billingPeriod: month
+    source: https://leonardo.ai/pricing
+    sourceTitle: 'Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai'
+    verifiedAt: 2026-09-15
+  - id: growth
+    price:
+      status: known
+      amount: 144
+      currency: USD
+      billingPeriod: month
+    source: https://leonardo.ai/pricing
+    sourceTitle: 'Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai'
+    verifiedAt: 2026-09-15
+  - id: custom
+    price:
+      status: custom
+    source: https://leonardo.ai/pricing
+    sourceTitle: 'Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai'
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap-1
+    text: API billing is separate from the listed subscription plans.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47aojz-e91e5d1a
+    status: complete
+    exitCode: 0
+    url: https://leonardo.ai
+    finalUrl: https://leonardo.ai/
+    capturedAt: 2026-09-16T14:33:20.610Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: leonardo-ai-c6274668/mu47aojz-e91e5d1a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 75802
+    favicon:
+      path: leonardo-ai-c6274668/mu47aojz-e91e5d1a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 10273
+      sourceUrl: https://leonardo.ai/images/leonardo_favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47aojz-e91e5d1a
+    status: complete
+    exitCode: 0
+    url: https://leonardo.ai
+    finalUrl: https://leonardo.ai/
+    capturedAt: 2026-09-16T14:33:20.610Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: leonardo-ai-c6274668/mu47aojz-e91e5d1a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 75802
+    favicon:
+      path: leonardo-ai-c6274668/mu47aojz-e91e5d1a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 10273
+      sourceUrl: https://leonardo.ai/images/leonardo_favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Leonardo.Ai has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.694Z
+publishedAt: 2026-09-17T03:16:24.802Z

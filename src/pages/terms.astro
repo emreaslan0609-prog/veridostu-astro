@@ -1,0 +1,20 @@
+---
+import InformationPage from '../components/InformationPage.astro';
+const sections = [
+  {
+    heading: 'Terms',
+    paragraphs: [
+      'This preview includes the original AIGOTOOLS tool profiles and guides. Product information reflects the recorded review dates. It does not provide paid submissions, endorsements, or commercial services. The operator must publish terms appropriate to their own deployment.',
+    ],
+  },
+];
+---
+
+<InformationPage
+  title="Terms"
+  description="Information about this open-source directory demo and its configuration."
+  intro="Open-source preview"
+  published="2026-11-18"
+  updated="2026-11-18"
+  sections={sections}
+/>

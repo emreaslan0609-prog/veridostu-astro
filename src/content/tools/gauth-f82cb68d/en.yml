@@ -1,0 +1,65 @@
+locale: en
+name: Gauth
+slug: gauth
+summary: Gauth accepts homework questions as text or images and returns solution
+  steps and explanations, with a separate tutor service for personalized
+  guidance.
+factGroups:
+  - id: features
+    label: Features
+    summary: Gauth accepts typed questions and uploaded images, then returns
+      step-by-step solutions with explanations; it also offers visual topic
+      exploration and access to human tutors.
+  - id: pricing
+    label: Pricing
+    summary: Gauth promotes a Gauth PLUS trial with unlimited answers and Gauth AI
+      Pro, but its public homepage does not state the trial duration or paid
+      renewal price.
+  - id: limits
+    label: Limits
+    summary: Gauth does not publish enough information on its homepage to compare
+      the PLUS trial duration, renewal price, or whether human-tutor access is
+      included.
+factLabels:
+  - id: input
+    label: Question input
+  - id: steps
+    label: Steps and explanations
+  - id: tutors
+    label: Tutor service
+  - id: access
+    label: Subscription access
+  - id: atlas
+    label: Visual concept exploration
+  - id: subject-coverage
+    label: Subject coverage
+pricingPlans:
+  - id: plus
+    name: Gauth PLUS
+    description: Access the unlimited-answer offer promoted on the homepage.
+    billingNote: Trial duration and the paid subscription price are not verified.
+    highlights:
+      - Unlimited answers
+      - Gauth AI Pro
+      - Free trial offered
+faq:
+  - id: image
+    question: Can I upload a homework image?
+    factIds:
+      - input
+  - id: reasoning
+    question: Does the response explain the solution steps?
+    factIds:
+      - steps
+  - id: human
+    question: Does Gauth offer human tutoring?
+    factIds:
+      - tutors
+  - id: plans
+    question: What should I check before starting the PLUS trial?
+    answer: Confirm the trial duration, renewal price, and included tutor access.
+      The homepage does not establish those terms.
+  - id: question-atlas
+    question: Can Gauth explain a subject visually?
+    factIds:
+      - atlas

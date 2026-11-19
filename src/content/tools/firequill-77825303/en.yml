@@ -1,0 +1,81 @@
+locale: en
+name: FireQuill
+slug: firequill
+summary: FireQuill supports fiction planning, drafting, passage review, research, and export with plan-based AI writing ensembles.
+factGroups:
+  - id: features
+    label: Features
+    summary: Fiction-focused planning, drafting, and revision capabilities.
+  - id: pricing
+    label: Pricing
+    summary: Base plans and the usage limits that affect a full manuscript.
+  - id: limits
+    label: Limits
+    summary: AI allowances, project caps, and export access vary by plan.
+factLabels:
+  - id: story-chat
+    label: Contextual story chat
+  - id: passage-checks
+    label: Passage checks
+  - id: book-engine
+    label: Book-writing engine
+  - id: direction
+    label: Director’s Path
+  - id: research
+    label: Research library
+  - id: exports
+    label: Stable exports
+pricingPlans:
+  - id: free
+    name: Free
+    description: For manual writing and setting up a small project without AI.
+    highlights:
+      - 2 active projects
+      - Manual editor
+      - Setup wizard
+  - id: companion
+    name: Companion
+    description: For writers who draft themselves and want contextual assistance.
+    highlights:
+      - AI story companion
+      - Passage checks and rewrites
+      - 3 active projects
+  - id: author
+    name: Author
+    description: For one AI-architected and drafted book each month.
+    highlights:
+      - One complete book per month
+      - Director’s Path
+      - 10 active projects
+  - id: studio
+    name: Studio
+    description: For premium book or screenplay production.
+    highlights:
+      - One full production per month
+      - Premium chat
+      - 25 active projects
+faq:
+  - id: question-1
+    question: How does this tool help plan a novel?
+    factIds:
+      - story-chat
+  - id: question-2
+    question: Can it assist with drafting prose?
+    factIds:
+      - passage-checks
+  - id: question-3
+    question: What revision support does it provide?
+    factIds:
+      - book-engine
+  - id: question-4
+    question: How does it handle story context?
+    factIds:
+      - direction
+  - id: question-5
+    question: Which export options are available?
+    factIds:
+      - research
+  - id: question-6
+    question: What should I check before choosing a plan?
+    factIds:
+      - exports

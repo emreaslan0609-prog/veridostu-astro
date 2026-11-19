@@ -1,0 +1,80 @@
+locale: en
+name: Claid
+slug: claid
+summary: Create product scenes from uploaded photos, control placement or
+  reference a background, then edit, resize, and download images in the browser.
+factGroups:
+  - id: features
+    label: Features
+    summary: Claid turns a product upload into controlled ecommerce scenes, with
+      background removal, placement modes, AI editing, outpainting, shadows, and
+      image enhancement.
+  - id: pricing
+    label: Pricing
+    summary: Claid's web plans use monthly credits across image operations. The free
+      trial includes 50 web credits and 50 API credits, while Business is
+      custom-priced.
+  - id: limits
+    label: Limits
+    summary: AI Photoshoot accepts JPG, PNG, WEBP, or HEIC files up to 10 MB.
+      Web-plan credits and ongoing API subscriptions are priced separately.
+factLabels:
+  - id: photoshoot
+    label: Control the composition
+  - id: reference-modes
+    label: Use reference images
+  - id: background-templates
+    label: Choose background templates
+  - id: editing
+    label: Edit and resize
+  - id: upload-limit
+    label: Photoshoot input limit
+  - id: trial
+    label: Trial access
+  - id: api-billing
+    label: Separate API plans
+pricingPlans:
+  - id: essentials
+    name: Essentials
+    description: For lower-volume editing in the web app.
+    billingNote: The public comparison lists this plan, but its subscription amount
+      did not load. Operations share the plan allowance.
+    highlights:
+      - Up to 125 AI Photoshoot generations if used only for that operation
+      - 1 month of image history
+  - id: pro
+    name: Pro
+    description: For a larger web editing allowance.
+    billingNote: The public comparison lists this plan, but its subscription amount
+      did not load. Operations share the plan allowance.
+    highlights:
+      - Up to 500 AI Photoshoot generations if used only for that operation
+      - 3 months of image history
+  - id: business
+    name: Business
+    description: For custom workflows and support.
+    highlights:
+      - Advanced API workflows
+      - Custom SLAs and setup
+      - Dedicated support
+faq:
+  - id: input
+    question: Which files can I use for a photoshoot?
+    factIds:
+      - upload-limit
+  - id: placement
+    question: Which mode gives me control over product placement?
+    factIds:
+      - photoshoot
+  - id: references
+    question: Can I use an existing scene as a reference?
+    factIds:
+      - reference-modes
+  - id: edit
+    question: Can I refine a scene after generating it?
+    factIds:
+      - editing
+  - id: api
+    question: Does a web subscription include ongoing API use?
+    factIds:
+      - api-billing

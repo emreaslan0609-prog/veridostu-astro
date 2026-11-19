@@ -1,0 +1,4 @@
+locale: zh-CN
+name: 示例研究工具
+slug: example-research-tool
+summary: 此文件只用于验证未启用语言不会进入生产输出。

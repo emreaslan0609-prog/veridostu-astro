@@ -1,0 +1,48 @@
+id: writing-blog-writing
+sourceRecordId: p1-row-3
+category:
+  primary: Writing
+  secondary: Writing
+toolIds:
+  - chatgpt-516c22c5
+  - jasper-81690fdb
+  - writesonic-5e99c936
+  - rytr-4f3dc408
+  - anyword-319b23fb
+  - notion-e5eefade
+  - wordtune-c383a730
+  - grammarly-324c6f2b
+workflow:
+  status: published
+  revision: 5
+cover:
+  candidates:
+    - candidateId: cover-mu46t95b-7047d261
+      src: writing-blog-writing/cover-mu46t95b-7047d261.webp
+      width: 1536
+      height: 1024
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Sunlit editorial desk for a sourced blog draft
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T14:20:15.206Z
+  selectedCandidateId: cover-mu46t95b-7047d261
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: Build a Blog Post from a Clear Brief remains a substantive task
+      guide; this revision adds explicit, schema-backed core-phrase highlighting
+      without changing its search intent.
+  independentValue: Build a Blog Post from a Clear Brief provides independently
+    useful, source-backed task guidance, tool comparison, workflow steps,
+    checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.819Z
+publishedAt: 2026-09-16T18:52:01.819Z

@@ -1,0 +1,70 @@
+locale: en
+name: MathGPT
+slug: mathgpt
+summary: Solve and study algebra problems with MathGPT using supported symbolic,
+  typed, or camera-based input.
+factGroups:
+  - id: features
+    label: Features
+    summary: MathGPT supports algebra problem entry, worked steps, and review across
+      its documented surfaces.
+  - id: pricing
+    label: Pricing
+    summary: MathGPT provides the access options listed below.
+  - id: limits
+    label: Limits
+    summary: Input coverage, detailed steps, and usage allowances depend on the
+      problem and plan.
+factLabels:
+  - id: feature-1
+    label: Photo input
+  - id: feature-2
+    label: Typed problems
+  - id: feature-3
+    label: Step-by-step tutoring
+  - id: feature-4
+    label: Equation solving
+  - id: feature-5
+    label: Graph explanations
+  - id: feature-6
+    label: Follow-up questions
+pricingPlans:
+  - id: free
+    name: Free
+    description: For free algebra practice with MathGPT.
+    highlights:
+      - Algebra problem support
+      - Step-oriented learning workflow
+      - Plan-specific access and limits
+  - id: pro
+    name: Pro
+    description: For pro algebra practice with MathGPT.
+    highlights:
+      - Algebra problem support
+      - Step-oriented learning workflow
+      - Plan-specific access and limits
+faq:
+  - id: faq-1
+    question: How does MathGPT handle photo input?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does MathGPT handle typed problems?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does MathGPT handle step-by-step tutoring?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does MathGPT handle equation solving?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does MathGPT handle graph explanations?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does MathGPT handle follow-up questions?
+    factIds:
+      - feature-6

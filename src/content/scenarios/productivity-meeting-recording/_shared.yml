@@ -1,0 +1,132 @@
+id: productivity-meeting-recording
+sourceRecordId: p1-row-275
+category:
+  primary: Productivity
+  secondary: Meetings
+toolIds:
+  - krisp-c6e305a7
+  - bluedot-71761680
+  - sembly-ai-62213360
+  - noty-ai-d02c9d6c
+  - fellow-a469a970
+  - wudpecker-ac174d3f
+  - ai-meeting-companion-90e51270
+  - orbit-0b4d61a8
+workflow:
+  status: published
+  revision: 3
+cover:
+  candidates:
+    - candidateId: cover-mu5hxafs-c1dfcfa5
+      src: productivity-meeting-recording/cover-mu5hxafs-c1dfcfa5.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.52
+        y: 0.55
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: An empty sunlit meeting room centered on a conference microphone and
+          active audio recorder
+        createdAt: 2026-09-17T12:16:00.000Z
+        promptVersion: scenario-cover-v2
+        humanPresence: none
+        finalPrompt: >-
+          Use case: photorealistic-natural
+
+          Asset type: AI Go Tools Scenario cover; one square multi-crop master
+          for 2:3, 4:5, 1:1, 4:3, 3:2, and 16:9 cards and an approximately 2.5:1
+          to 4.5:1 detail hero
+
+          Primary request: A bright editorial photograph of an empty modern
+          meeting room just before a recorded meeting, centered on one compact
+          tabletop conference microphone beside a small unbranded audio recorder
+          with a single red recording light and a subtle non-readable waveform.
+
+          Scene/backdrop: One believable sunlit conference room with a pale
+          blue-gray table, softly blurred glass wall, and quiet daylight
+          environment; no staged explanatory arrangement.
+
+          Human presence: none.
+
+          Subject: The compact conference microphone and recorder form one small
+          central semantic anchor; the recording light is visible but
+          understated.
+
+          Natural visual movement: diagonal morning light and the table edge
+          lead toward the central device, with gentle depth falloff and a slight
+          soft reflection from the equipment.
+
+          Supporting details: one closed plain notebook and a coiled audio
+          cable, both subordinate and physically plausible.
+
+          Reference images: none.
+
+          Style/medium: photorealistic editorial interior photography, credible
+          materials, coherent perspective, clean commercial polish.
+
+          Composition/framing: Square master with the complete
+          microphone-recorder anchor deliberately small and entirely inside the
+          central 38% of width and central 18% of height; generous continuous
+          room and tabletop environment on all four sides so the anchor survives
+          portrait, square, landscape, shifted horizontal crops, and a very wide
+          detail hero.
+
+          Display treatment: Keep the decisive visual read in the middle band;
+          use a saturated muted blue tabletop mass, a clear dark microphone
+          silhouette, and a small warm red indicator so they remain distinct
+          under dark neutral top/bottom and left-side gradients.
+
+          Lighting/mood: luminous natural daylight, calm and precise,
+          medium-light background, clean shadows, sufficient local contrast
+          after darkening, never dark-dominant.
+
+          Color palette: airy cool blue-gray and soft white, dark graphite
+          equipment, one restrained warm red accent; strong hue and value
+          separation under overlays.
+
+          Materials/textures: matte microphone grille, brushed metal recorder
+          edge, lightly textured tabletop, clear glass and soft daylight.
+
+          Constraints: one coherent real place and time; unbranded real
+          recording equipment; no readable UI or product claims; no logos,
+          captions, headings, watermarks, arrows, or diagrams; no people, faces,
+          bodies, hands, silhouettes, reflections of people, portraits or photos
+          of people, or people on screens.
+
+          Avoid: literal recording workflow diagrams, staged input-action-output
+          sequences, invented composite objects, symbolic workflow devices,
+          floating cards, token systems, fake interfaces, rows of equal objects,
+          edge-cropped equipment, dark moody exposure, neon cyberpunk lighting,
+          clutter, people, faces, bodies, hands, silhouettes, reflections of
+          people, portraits or photos of people, or people on screens.
+        visualInspection:
+          status: passed
+          checkedAt: 2026-09-17T12:17:00.000Z
+          attempt: 1
+          notes: The raster contains no people, faces, bodies, hands, silhouettes,
+            portraits, human reflections, or people on screens. The microphone
+            and recorder remain together and readable in the centered 2:3, 4:5,
+            1:1, 4:3, 3:2, 16:9, and very wide hero crops; only the subordinate
+            notebook, cable, chairs, and room context may be cropped. The dark
+            equipment, blue tabletop, and red recording light retain separation
+            under dark overlays.
+      review:
+        status: approved
+        reviewedAt: 2026-09-17T12:18:42.038Z
+  selectedCandidateId: cover-mu5hxafs-c1dfcfa5
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: Best AI Tools for Meeting Recording in 2026 is a complete task guide
+      with eight published Tool choices, original decision guidance, verified
+      references, and no remaining publication gaps.
+  independentValue: Best AI Tools for Meeting Recording in 2026 provides an
+    independently useful, source-backed workflow with eight distinct choices,
+    task-specific comparisons, practical checks, limitations, and a reviewed
+    multi-crop cover.
+  approvedAt: 2026-09-17T13:15:27.105Z
+publishedAt: 2026-09-17T13:15:36.220Z

@@ -1,0 +1,179 @@
+id: jetbrains-ai-assistant-350c3479
+website: https://www.jetbrains.com
+category: Development
+factGroups:
+  - id: features
+facts:
+  - id: completion
+    groupId: features
+    key: Contextual completion
+    value: Completes single lines, code blocks, and entire functions in real time
+      using project context and the developer's naming style.
+    source: https://www.jetbrains.com/help/ai-assistant/code-completion.html
+    sourceTitle: Code completion | AI Assistant Documentation
+    verifiedAt: 2026-09-17
+  - id: accept-controls
+    groupId: features
+    key: Suggestion controls
+    value: Developers can accept a complete suggestion, accept it word by word or
+      line by line, or reject it from the editor.
+    source: https://www.jetbrains.com/help/ai-assistant/code-completion.html
+    sourceTitle: Code completion | AI Assistant Documentation
+    verifiedAt: 2026-09-17
+  - id: local-cloud
+    groupId: features
+    key: Local and cloud models
+    value: Completion can use local models, cloud models, both together, or an
+      OpenAI-compatible provider configured by the user.
+    source: https://www.jetbrains.com/help/ai-assistant/code-completion.html
+    sourceTitle: Code completion | AI Assistant Documentation
+    verifiedAt: 2026-09-17
+  - id: chat
+    groupId: features
+    key: Project-aware chat
+    value: AI Chat uses open files, selected code, and project structure as context
+      for questions and coding help.
+    source: https://www.jetbrains.com/help/ai-assistant/about-ai-assistant.html
+    sourceTitle: About AI Assistant
+    verifiedAt: 2026-09-17
+  - id: agents
+    groupId: features
+    key: Coding agents
+    value: Coding agents can work across multiple files on complex, multi-step
+      development tasks.
+    source: https://www.jetbrains.com/help/ai-assistant/about-ai-assistant.html
+    sourceTitle: About AI Assistant
+    verifiedAt: 2026-09-17
+  - id: automation
+    groupId: features
+    key: Routine automation
+    value: Generates documentation, unit tests, commit messages, and pull-request
+      summaries from IDE context.
+    source: https://www.jetbrains.com/help/ai-assistant/about-ai-assistant.html
+    sourceTitle: About AI Assistant
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.jetbrains.com/ai-ides/buy/
+    sourceTitle: JetBrains AI Plans & Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 100
+      currency: USD
+      billingPeriod: year
+    source: https://www.jetbrains.com/ai-ides/buy/
+    sourceTitle: JetBrains AI Plans & Pricing
+    verifiedAt: 2026-09-17
+  - id: ultimate
+    price:
+      status: known
+      amount: 300
+      currency: USD
+      billingPeriod: year
+    source: https://www.jetbrains.com/ai-ides/buy/
+    sourceTitle: JetBrains AI Plans & Pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.jetbrains.com/ai-ides/buy/
+    sourceTitle: JetBrains AI Plans & Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5bd8ai-a1218cd7
+    status: complete
+    exitCode: 0
+    url: https://www.jetbrains.com
+    finalUrl: https://www.jetbrains.com/
+    capturedAt: 2026-09-17T09:15:04.133Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: jetbrains-ai-assistant-350c3479/mu5bd8ai-a1218cd7/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62046
+    favicon:
+      path: jetbrains-ai-assistant-350c3479/mu5bd8ai-a1218cd7/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 32
+      height: 32
+      bytes: 452
+      sourceUrl: https://www.jetbrains.com/icon.svg?r=1234
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5bd8ai-a1218cd7
+    status: complete
+    exitCode: 0
+    url: https://www.jetbrains.com
+    finalUrl: https://www.jetbrains.com/
+    capturedAt: 2026-09-17T09:15:04.133Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: jetbrains-ai-assistant-350c3479/mu5bd8ai-a1218cd7/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62046
+    favicon:
+      path: jetbrains-ai-assistant-350c3479/mu5bd8ai-a1218cd7/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 32
+      height: 32
+      bytes: 452
+      sourceUrl: https://www.jetbrains.com/icon.svg?r=1234
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: JetBrains AI Assistant has a complete, independently useful product
+      profile with sourced features, pricing, limitations, FAQ, and relevant
+      scenario relationships.
+  independentValue: JetBrains AI Assistant provides a source-backed product
+    profile with concrete capabilities, complete base-plan pricing,
+    decision-focused FAQ, and verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.317Z
+publishedAt: 2026-09-17T13:14:42.508Z

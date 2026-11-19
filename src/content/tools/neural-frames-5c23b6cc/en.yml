@@ -1,0 +1,77 @@
+locale: en
+name: neural frames
+slug: neural-frames
+summary: neural frames supports image-led video creation with generation controls, production tools, and plan-based capacity.
+factGroups:
+  - id: features
+    label: Features
+    summary: Capabilities relevant to turning still imagery into usable moving footage.
+  - id: pricing
+    label: Pricing
+    summary: Current base plans from the official pricing source.
+  - id: limits
+    label: Limits
+    summary: Credits, processing priority, resolution, and concurrency vary by plan.
+factLabels:
+  - id: image-to-video
+    label: Image to video
+  - id: audio-reactive
+    label: Audio-reactive motion
+  - id: model-choice
+    label: Model choice
+  - id: timeline-editor
+    label: Timeline editor
+  - id: upscaling
+    label: Upscaling
+  - id: autopilot
+    label: Autopilot
+pricingPlans:
+  - id: neural-knight
+    name: Neural Knight
+    description: Core music-video creation tools.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - 2,400 monthly credits
+      - Seven AI models
+      - 1080p upscaling
+  - id: neural-ninja
+    name: Neural Ninja
+    description: Broader model access and 4K output.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - 7,200 monthly credits
+      - Ten AI models
+      - 4K upscaling
+  - id: neural-nirvana
+    name: Neural Nirvana
+    description: Studio-scale credit capacity.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - 24,000 monthly credits
+      - Priority upscaling
+      - Full model access
+faq:
+  - id: question-1
+    question: Can it turn an image into video?
+    factIds:
+      - image-to-video
+  - id: question-2
+    question: What creative control does it provide?
+    factIds:
+      - audio-reactive
+  - id: question-3
+    question: How can it guide movement or structure?
+    factIds:
+      - model-choice
+  - id: question-4
+    question: What production workflow does it support?
+    factIds:
+      - timeline-editor
+  - id: question-5
+    question: How do plans affect output or capacity?
+    factIds:
+      - upscaling
+  - id: question-6
+    question: Is it suited to repeat production?
+    factIds:
+      - autopilot

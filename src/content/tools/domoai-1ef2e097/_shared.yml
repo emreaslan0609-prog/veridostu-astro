@@ -1,0 +1,181 @@
+id: domoai-1ef2e097
+website: https://www.domoai.app
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: image-to-video
+    groupId: features
+    key: Image to video
+    value: Animate a still image with model and motion choices.
+    source: https://www.domoai.app/en
+    sourceTitle: DomoAI official product information
+    verifiedAt: 2026-09-17
+  - id: frames-to-video
+    groupId: features
+    key: Frames to video
+    value: Guide a clip with first and last frame inputs.
+    source: https://www.domoai.app/en
+    sourceTitle: DomoAI official product information
+    verifiedAt: 2026-09-17
+  - id: style-controls
+    groupId: features
+    key: Style controls
+    value: Choose visual styles for generated and transformed clips.
+    source: https://www.domoai.app/en
+    sourceTitle: DomoAI official product information
+    verifiedAt: 2026-09-17
+  - id: video-upscaling
+    groupId: features
+    key: Video upscaling
+    value: Upscale eligible generated or uploaded video.
+    source: https://www.domoai.app/en
+    sourceTitle: DomoAI official product information
+    verifiedAt: 2026-09-17
+  - id: relax-mode
+    groupId: features
+    key: Relax mode
+    value: Eligible plans add lower-priority generation after fast credits.
+    source: https://www.domoai.app/en
+    sourceTitle: DomoAI official product information
+    verifiedAt: 2026-09-17
+  - id: commercial-use
+    groupId: features
+    key: Commercial use
+    value: Paid plans include commercial-use permissions.
+    source: https://www.domoai.app/en
+    sourceTitle: DomoAI official product information
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: basic
+    price:
+      status: known
+      amount: 13
+      currency: USD
+      billingPeriod: month
+    source: https://www.domoai.app/en/pricing
+    sourceTitle: DomoAI pricing
+    verifiedAt: 2026-09-17
+  - id: standard
+    price:
+      status: known
+      amount: 42
+      currency: USD
+      billingPeriod: month
+    source: https://www.domoai.app/en/pricing
+    sourceTitle: DomoAI pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 142
+      currency: USD
+      billingPeriod: month
+    source: https://www.domoai.app/en/pricing
+    sourceTitle: DomoAI pricing
+    verifiedAt: 2026-09-17
+  - id: team
+    price:
+      status: known
+      amount: 142
+      currency: USD
+      billingPeriod: month
+    source: https://www.domoai.app/en/pricing
+    sourceTitle: DomoAI pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5btjb8-86852448
+    status: complete
+    exitCode: 0
+    url: https://www.domoai.app
+    finalUrl: https://www.domoai.app/zh-Hant
+    capturedAt: 2026-09-17T09:27:44.906Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: domoai-1ef2e097/mu5btjb8-86852448/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 57692
+    favicon:
+      path: domoai-1ef2e097/mu5btjb8-86852448/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 384
+      sourceUrl: https://www.domoai.app/favicon-16x16.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5btjb8-86852448
+    status: complete
+    exitCode: 0
+    url: https://www.domoai.app
+    finalUrl: https://www.domoai.app/zh-Hant
+    capturedAt: 2026-09-17T09:27:44.906Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: domoai-1ef2e097/mu5btjb8-86852448/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 57692
+    favicon:
+      path: domoai-1ef2e097/mu5btjb8-86852448/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 384
+      sourceUrl: https://www.domoai.app/favicon-16x16.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: DomoAI has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: DomoAI provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.258Z
+publishedAt: 2026-09-17T13:14:34.272Z

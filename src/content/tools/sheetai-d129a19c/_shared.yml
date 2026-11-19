@@ -1,0 +1,165 @@
+id: sheetai-d129a19c
+website: https://www.sheetai.app
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+facts:
+  - id: formulas
+    groupId: features
+    key: AI formulas
+    value: Write a SheetAI formula once and fill it down across spreadsheet rows.
+    source: https://www.sheetai.app/
+    sourceTitle: SheetAI
+    verifiedAt: 2026-09-17
+  - id: multimodel
+    groupId: features
+    key: Multiple model providers
+    value: Use OpenAI, Claude, Gemini, Grok, or Replicate with your own keys.
+    source: https://www.sheetai.app/
+    sourceTitle: SheetAI
+    verifiedAt: 2026-09-17
+  - id: classify
+    groupId: features
+    key: Classification and extraction
+    value: Classify, extract, tag, and summarize spreadsheet data in bulk.
+    source: https://www.sheetai.app/
+    sourceTitle: SheetAI
+    verifiedAt: 2026-09-17
+  - id: media
+    groupId: features
+    key: Media generation
+    value: Generate images, video, and music through Replicate-powered formulas.
+    source: https://www.sheetai.app/
+    sourceTitle: SheetAI
+    verifiedAt: 2026-09-17
+  - id: byok
+    groupId: features
+    key: Bring your own key
+    value: Use personal provider keys with no SheetAI subscription markup.
+    source: https://www.sheetai.app/
+    sourceTitle: SheetAI
+    verifiedAt: 2026-09-17
+  - id: generator
+    groupId: features
+    key: Formula generator
+    value: Create spreadsheet formulas from the sidebar rather than writing them
+      manually.
+    source: https://www.sheetai.app/
+    sourceTitle: SheetAI
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.sheetai.app/
+    sourceTitle: SheetAI
+    verifiedAt: 2026-09-17
+  - id: starter
+    price:
+      status: known
+      amount: 12
+      currency: USD
+      billingPeriod: month
+    source: https://www.sheetai.app/
+    sourceTitle: SheetAI
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 29
+      currency: USD
+      billingPeriod: month
+    source: https://www.sheetai.app/
+    sourceTitle: SheetAI
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5ixzke-fc2e6049
+    status: complete
+    exitCode: 0
+    url: https://www.sheetai.app
+    finalUrl: https://www.sheetai.app/zh
+    capturedAt: 2026-09-17T12:47:09.917Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: sheetai-d129a19c/mu5ixzke-fc2e6049/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 42546
+    favicon:
+      path: sheetai-d129a19c/mu5ixzke-fc2e6049/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 32
+      height: 32
+      bytes: 4286
+      sourceUrl: https://www.sheetai.app/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5ixzke-fc2e6049
+    status: complete
+    exitCode: 0
+    url: https://www.sheetai.app
+    finalUrl: https://www.sheetai.app/zh
+    capturedAt: 2026-09-17T12:47:09.917Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: sheetai-d129a19c/mu5ixzke-fc2e6049/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 42546
+    favicon:
+      path: sheetai-d129a19c/mu5ixzke-fc2e6049/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 32
+      height: 32
+      bytes: 4286
+      sourceUrl: https://www.sheetai.app/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: SheetAI has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: SheetAI provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.434Z
+publishedAt: 2026-09-17T13:14:58.806Z

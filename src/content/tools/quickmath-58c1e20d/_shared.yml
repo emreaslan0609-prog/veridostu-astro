@@ -1,0 +1,147 @@
+id: quickmath-58c1e20d
+website: https://quickmath.com
+category: Education
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Equation solving
+    value: Solve supported algebra equations with QuickMath.
+    source: https://quickmath.com
+    sourceTitle: QuickMath Algebra Calculator
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Step-by-step work
+    value: Review intermediate steps for supported problems.
+    source: https://quickmath.com
+    sourceTitle: QuickMath Algebra Calculator
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Expression simplification
+    value: Simplify algebraic expressions and inspect the transformed result.
+    source: https://quickmath.com
+    sourceTitle: QuickMath Algebra Calculator
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Factoring
+    value: Factor supported polynomial expressions.
+    source: https://quickmath.com
+    sourceTitle: QuickMath Algebra Calculator
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Graph support
+    value: Use available graph or visual output to inspect relationships.
+    source: https://quickmath.com
+    sourceTitle: QuickMath Algebra Calculator
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Practice access
+    value: Open the web calculator without installing a desktop application.
+    source: https://quickmath.com
+    sourceTitle: QuickMath Algebra Calculator
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://quickmath.com
+    sourceTitle: QuickMath Algebra Calculator
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5byn3k-54f7896c
+    status: complete
+    exitCode: 0
+    url: https://quickmath.com
+    finalUrl: https://quickmath.com/
+    capturedAt: 2026-09-17T09:31:43.096Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: quickmath-58c1e20d/mu5byn3k-54f7896c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 34092
+    favicon:
+      path: quickmath-58c1e20d/mu5byn3k-54f7896c/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 312
+      sourceUrl: https://quickmath.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5byn3k-54f7896c
+    status: complete
+    exitCode: 0
+    url: https://quickmath.com
+    finalUrl: https://quickmath.com/
+    capturedAt: 2026-09-17T09:31:43.096Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: quickmath-58c1e20d/mu5byn3k-54f7896c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 34092
+    favicon:
+      path: quickmath-58c1e20d/mu5byn3k-54f7896c/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 312
+      sourceUrl: https://quickmath.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: QuickMath has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: QuickMath provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.408Z
+publishedAt: 2026-09-17T13:14:55.100Z

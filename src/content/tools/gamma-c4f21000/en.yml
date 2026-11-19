@@ -1,0 +1,115 @@
+locale: en
+name: Gamma
+slug: gamma
+summary: Turn a prompt, outline, or existing document into an editable
+  presentation, then revise it in a visual editor and export it to common slide
+  formats.
+factGroups:
+  - id: features
+    label: Features
+    summary: Gamma creates presentations, documents, websites, social posts, and
+      graphics from a prompt, outline, or file, then lets users revise cards and
+      layouts with AI.
+  - id: pricing
+    label: Pricing
+    summary: Gamma provides Free, Plus, Pro, Ultra, and Business plans. Paid plans
+      add recurring AI credits, larger generations, branding controls,
+      analytics, and API access.
+  - id: limits
+    label: Limits
+    summary: Free credits do not renew and free prompts are capped at 10 slides;
+      content in individual Free, Plus, Pro, or Ultra workspaces is used to
+      train AI by default unless the user opts out.
+factLabels:
+  - id: starting-material
+    label: Start from an outline or file
+  - id: editing-workflow
+    label: Revise the generated deck
+  - id: export-formats
+    label: Export or share
+  - id: generation-limits
+    label: Check the slide limit
+  - id: ai-credits
+    label: Budget AI credits
+  - id: import-pdf-and-pptx-files
+    label: Import PDF and PPTX files
+  - id: use-advanced-ai-image-models
+    label: Use advanced AI image models
+pricingPlans:
+  - id: free
+    name: Free
+    description: For trying short presentation drafts and basic exports.
+    highlights:
+      - Create up to 10 slides per prompt
+      - Import PDF and PPTX files
+      - Export to PDF, PPTX, PNG, and Google Slides
+  - id: plus
+    name: Plus
+    description: For individuals who need longer drafts and want to remove Gamma branding.
+    billingNote: Gamma lists this as a paid plan, but the public page did not expose
+      a stable amount during verification.
+    highlights:
+      - Create up to 75 slides per prompt
+      - Remove Gamma branding
+      - Use advanced AI image models
+  - id: pro
+    name: Pro
+    description: For individuals who need premium AI models, custom branding,
+      analytics, and API access.
+    billingNote: Gamma lists this as a paid plan, but the public page did not expose
+      a stable amount during verification.
+    highlights:
+      - Premium AI image models
+      - Custom branding
+      - Advanced sharing and analytics
+      - API access
+  - id: ultra
+    name: Ultra
+    description: For individuals who need substantially more AI use and access to
+      Gamma's most advanced models.
+    billingNote: Gamma lists this as a paid plan, but the public page did not expose
+      a stable amount during verification.
+    highlights:
+      - Twenty times more AI use than Pro
+      - Advanced text, image, and video models
+      - Early access to new features
+  - id: business
+    name: Business
+    description: For teams that need centralized billing, SSO, shared credits, and
+      organization-managed workspaces.
+    billingNote: Billed annually at US$40 per member per month.
+    highlights:
+      - 6,000 monthly credits per member
+      - Shared workspace credit pool
+      - SSO and organization-managed workspace
+      - 100 custom domains
+  - id: enterprise
+    name: Enterprise
+    description: For larger organizations that need provisioning, audit logs,
+      invoiced billing, and dedicated support.
+    highlights:
+      - SCIM provisioning and audit logs
+      - Invoiced billing
+      - Dedicated support
+      - Custom workspace credit arrangement
+faq:
+  - id: source-material
+    question: Can Gamma start from an existing outline?
+    factIds:
+      - starting-material
+  - id: edit-after-generation
+    question: Can I edit the presentation after it is generated?
+    factIds:
+      - editing-workflow
+  - id: powerpoint-export
+    question: Can I export to PowerPoint?
+    factIds:
+      - export-formats
+  - id: free-limit
+    question: How long can a Free presentation be?
+    factIds:
+      - generation-limits
+  - id: credit-refresh
+    question: Do Gamma AI credits refresh?
+    factIds:
+      - ai-credits

@@ -1,0 +1,1208 @@
+---
+import type { z } from 'zod';
+import { toolPageContentSchema, type toolSharedSchema, type toolLocaleSchema } from '../domain/tool';
+import RebuildLayout from '../layouts/RebuildLayout.astro';
+import Icon from './Icon.astro';
+import ScenarioCard from './ScenarioCard.astro';
+import { contentGraph } from '../domain/content-graph';
+import { slugify, toolPath, visibleStatus } from '../domain/routes';
+import { contentAssetUrl } from '../domain/content-assets';
+interface Props {
+  shared: z.infer<typeof toolSharedSchema>;
+  locale: z.infer<typeof toolLocaleSchema>;
+  category: string;
+}
+const { category, ...content } = Astro.props as Props;
+const { shared, locale } = toolPageContentSchema.parse(content);
+const capture = shared.assets?.candidate ?? shared.assets?.approved;
+const assetUrl = (path?: string) => contentAssetUrl(path ? `tools/${path}` : undefined);
+const screenshot = capture?.screenshot;
+const graph = await contentGraph();
+const relatedScenarios = graph.relatedScenarios(shared.id);
+const categorySlug = slugify(category);
+const pagefindCategories = [slugify(shared.category)];
+const relatedTools = graph.alternatives(shared.id).map((entry) => {
+  const asset = entry.shared.assets?.candidate ?? entry.shared.assets?.approved;
+  return {
+    ...entry.locale,
+    href: toolPath(entry.shared.category, entry.locale.slug),
+    icon: assetUrl(asset?.favicon?.path),
+  };
+});
+const localizedGroups = new Map(locale.factGroups?.map((group) => [group.id, group]));
+const localizedFactLabels = new Map(locale.factLabels?.map((fact) => [fact.id, fact.label]));
+const factSections = shared.factGroups!.map((group) => ({
+  id: group.id,
+  title: localizedGroups.get(group.id)!.label,
+  summary: localizedGroups.get(group.id)!.summary,
+  facts: shared.facts.filter((fact) => fact.groupId === group.id),
+}));
+const pricingGroup = 'pricing';
+const featureGroups = factSections.filter((section) => section.id === 'features');
+const remainingGroups = factSections.filter((section) => section.id !== pricingGroup && section.id !== 'features');
+const accessSection = factSections.find((section) => section.id === pricingGroup);
+const accessFacts = accessSection?.facts ?? [];
+const accessTitle = accessSection?.title ?? 'Pricing';
+const accessSummary = accessSection?.summary;
+const pricingPlans = shared.pricingPlans.map((plan) => ({
+  ...plan,
+  ...locale.pricingPlans.find((item) => item.id === plan.id)!,
+}));
+const sources = [...new Map([...shared.facts, ...shared.pricingPlans].map((item) => [item.source, item])).values()];
+const faqs =
+  locale.faq?.map((item) => ({
+    question: item.question,
+    answers: item.answer
+      ? [item.answer]
+      : (item.factIds ?? []).map((id) => shared.facts.find((fact) => fact.id === id)!.value),
+  })) ?? [];
+const summaryAfterName = locale.summary.startsWith(`${locale.name} `)
+  ? locale.summary.slice(locale.name.length + 1)
+  : undefined;
+const directSummary = summaryAfterName
+  ? `${locale.name} is an AI tool that ${summaryAfterName.charAt(0).toLowerCase()}${summaryAfterName.slice(1)}`
+  : `${locale.name} is an AI tool for ${category.toLowerCase()} tasks. ${locale.summary}`;
+const factLabel = (fact: (typeof shared.facts)[number]) => localizedFactLabels.get(fact.id!)!;
+const formatCurrency = (plan: (typeof pricingPlans)[number]) => {
+  if (plan.price.status !== 'known') return undefined;
+  return new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency: plan.price.currency,
+    currencyDisplay: 'narrowSymbol',
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 2,
+  }).format(plan.price.amount);
+};
+const formatPrice = (plan: (typeof pricingPlans)[number]) => {
+  if (plan.price.status === 'free') return 'Free';
+  if (plan.price.status === 'custom') return 'Contact sales';
+  if (plan.price.status === 'unknown') return 'Price unverified';
+  return formatCurrency(plan)!;
+};
+const priceBadges = [
+  ...new Set(
+    pricingPlans.map((plan) => {
+      if (plan.price.status === 'free') return 'Free';
+      if (plan.price.status === 'custom') return 'Custom pricing';
+      if (plan.price.status === 'unknown') return 'Price unverified';
+      return `${formatCurrency(plan)}/${plan.price.billingPeriod}`;
+    }),
+  ),
+];
+const knownOffers = pricingPlans
+  .filter((plan) => plan.price.status === 'known')
+  .map((plan) => {
+    const price = plan.price as Extract<typeof plan.price, { status: 'known' }>;
+    return {
+      '@type': 'Offer',
+      name: plan.name,
+      price: price.amount,
+      priceCurrency: price.currency,
+      description: plan.description,
+    };
+  });
+---
+
+<RebuildLayout
+  title={`${locale.name} — Features & Use Cases | aigotools`}
+  description={locale.summary}
+  page="product"
+  bodyClass="home-directory"
+  robots={shared.review?.seo.status === 'index' ? 'index, follow' : 'noindex, follow'}
+  canonical={new URL(toolPath(category, locale.slug), Astro.site)}
+  socialImage={assetUrl(screenshot?.path ?? capture?.favicon?.path)}
+  socialImageAlt={`${locale.name} official website preview`}
+  structured={{
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: locale.name,
+    url: new URL(toolPath(category, locale.slug), Astro.site).href,
+    sameAs: shared.website,
+    description: locale.summary,
+    ...(assetUrl(screenshot?.path) ? { image: assetUrl(screenshot?.path) } : {}),
+    author: { '@type': 'Organization', name: 'aigotools', url: new URL('/', Astro.site).href },
+    publisher: { '@id': new URL('/#organization', Astro.site).href },
+    ...(shared.publishedAt ? { datePublished: shared.publishedAt, dateModified: shared.publishedAt } : {}),
+    ...(sources.length ? { citation: sources.map((source) => source.source) } : {}),
+    ...(knownOffers.length ? { offers: knownOffers } : {}),
+  }}
+>
+  <article
+    class="tool-profile"
+    data-tool-detail={shared.id}
+    data-pagefind-body={visibleStatus(shared.workflow.status) ? true : undefined}
+    data-pagefind-meta="kind:Tool"
+    data-pagefind-filter="kind:tool"
+  >
+    {pagefindCategories.map((category) => (
+      <span hidden data-pagefind-filter={`category:${category}`}></span>
+    ))}
+    <nav class="profile-breadcrumb" aria-label="Breadcrumb">
+      <a href="/" title="Go to the aigotools homepage">
+        Home
+      </a>
+      <span aria-hidden="true">/</span>
+      <a href="/tools" title="Browse all AI tools">
+        Tools
+      </a>
+      <span aria-hidden="true">/</span>
+      <a
+        href={categorySlug === 'all' ? '/tools' : `/tools/${categorySlug}`}
+        title={`Browse ${category === 'All' ? 'all' : category} AI tools`}
+      >
+        {category === 'All' ? 'All tools' : category}
+      </a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{locale.name}</span>
+    </nav>
+    <div class="profile-intro">
+      <header class="profile-hero">
+        <div class="profile-brand">
+          {assetUrl(capture?.favicon?.path) && (
+            <span class="profile-brand-icon">
+              <img
+                class="tool-favicon"
+                src={assetUrl(capture?.favicon?.path)}
+                width="40"
+                height="40"
+                alt={`${locale.name} logo`}
+                loading="lazy"
+                fetchpriority="low"
+                decoding="async"
+                data-pagefind-meta="image[src]"
+              />
+            </span>
+          )}
+          <h1 data-pagefind-meta="title, product_name">
+            <span class="profile-title-highlight">{locale.name}</span>
+          </h1>
+        </div>
+        <p class="profile-summary">{directSummary}</p>
+        {priceBadges.length > 0 && (
+          <ul class="profile-price-badges" aria-label={`${locale.name} pricing`}>
+            {priceBadges.map((price) => (
+              <li>{price}</li>
+            ))}
+          </ul>
+        )}
+        <a
+          class="profile-visit"
+          href={shared.website}
+          title={`Visit the official ${locale.name} website`}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Visit website <Icon name="arrow" />
+        </a>
+      </header>
+      {screenshot && assetUrl(screenshot.path) ? (
+        <figure class="profile-capture">
+          <a
+            href={assetUrl(screenshot.path)}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Open ${locale.name} screenshot in a new tab`}
+            title={`Open the ${locale.name} website screenshot`}
+          >
+            <img
+              src={assetUrl(screenshot.path)}
+              width={screenshot.width}
+              height={screenshot.height}
+              alt={`${locale.name} official website screenshot`}
+              loading="lazy"
+              fetchpriority="low"
+              decoding="async"
+            />
+          </a>
+          <figcaption>Website capture · {capture?.capturedAt.slice(0, 10)}</figcaption>
+        </figure>
+      ) : (
+        <p class="profile-missing">A usable website screenshot is not available yet.</p>
+      )}
+    </div>
+    <nav class="profile-nav" aria-label="On this page">
+      {featureGroups
+        .filter((g) => g.facts.length)
+        .map((g) => (
+          <a href={'#' + g.id} title={`Jump to ${g.title}`}>
+            {g.title}
+          </a>
+        ))}
+      <a href="#pricing" title={`Jump to ${accessTitle}`}>
+        {accessTitle}
+      </a>
+      {remainingGroups
+        .filter((g) => g.facts.length)
+        .map((g) => (
+          <a href={'#' + g.id} title={`Jump to ${g.title}`}>
+            {g.title}
+          </a>
+        ))}
+      {faqs.length > 0 && (
+        <a href="#faq" title="Jump to frequently asked questions">
+          FAQ
+        </a>
+      )}
+      {relatedScenarios.length > 0 && (
+        <a href="#use-cases" title="Jump to related scenarios">
+          Scenarios
+        </a>
+      )}
+      {relatedTools.length > 0 && (
+        <a href="#related-tools" title="Jump to alternative tools">
+          Alternatives
+        </a>
+      )}
+    </nav>
+    {featureGroups
+      .filter((g) => g.facts.length)
+      .map((group) => (
+        <section class="profile-section profile-facts-section" id={group.id}>
+          <h2>{group.title}</h2>
+          {group.summary && <p class="profile-section-summary">{group.summary}</p>}
+          <dl class="profile-facts">
+            {group.facts.map((f) => (
+              <div class="profile-fact">
+                <dt>{factLabel(f)}</dt>
+                <dd>{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      ))}
+    <section class="profile-section profile-pricing" id="pricing">
+      <h2>{accessTitle}</h2>
+      <div>
+        {accessSummary && <p class="profile-section-summary">{accessSummary}</p>}
+        {pricingPlans.length ? (
+          <div class="profile-pricing-plans" style={`--plan-count: ${Math.min(pricingPlans.length, 4)}`}>
+            {pricingPlans.map((plan) => (
+              <article class="profile-pricing-plan">
+                <header>
+                  <div>
+                    <h3>{plan.name}</h3>
+                    <p>{plan.description}</p>
+                  </div>
+                  <div class:list={['profile-plan-price', { 'is-text': plan.price.status !== 'known' }]}>
+                    <strong>{formatPrice(plan)}</strong>
+                    {plan.price.status === 'known' && <span>/ {plan.price.billingPeriod}</span>}
+                  </div>
+                  {plan.billingNote && <small>{plan.billingNote}</small>}
+                </header>
+                <ul>
+                  {plan.highlights.map((highlight) => (
+                    <li>{highlight}</li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        ) : (
+          <p class="profile-muted">Exact pricing is not verified. Check the provider’s current offer.</p>
+        )}
+        {pricingPlans.length === 0 && accessFacts.length > 0 && (
+          <div class="profile-price-notes">
+            <h3>Plan notes</h3>
+            <dl>
+              {accessFacts.map((f) => (
+                <div class="profile-fact">
+                  <dt>{factLabel(f)}</dt>
+                  <dd>{f.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        )}
+      </div>
+    </section>
+    {remainingGroups
+      .filter((g) => g.facts.length)
+      .map((group) => (
+        <section class="profile-section" id={group.id}>
+          <h2>{group.title}</h2>
+          {group.summary && <p class="profile-section-summary">{group.summary}</p>}
+          <dl class="profile-facts">
+            {group.facts.map((f) => (
+              <div class="profile-fact">
+                <dt>{factLabel(f)}</dt>
+                <dd>{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      ))}
+    {faqs.length > 0 && (
+      <section class="profile-section" id="faq">
+        <h2>FAQ</h2>
+        <div class="profile-faq">
+          {faqs.map(({ question, answers }) => (
+            <div>
+              <h3>{question}</h3>
+              {answers.map((answer) => (
+                <p>{answer}</p>
+              ))}
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+    {relatedScenarios.length > 0 && (
+      <section class="profile-section" id="use-cases" data-pagefind-ignore>
+        <h2>Scenarios</h2>
+        <div class="profile-scenarios">
+          {relatedScenarios.map((scenario, index) => (
+            <ScenarioCard {scenario} tools={graph.tools} {index} variant="masonry" headingLevel="h3" />
+          ))}
+        </div>
+      </section>
+    )}
+    {relatedTools.length > 0 && (
+      <section class="profile-section profile-related" id="related-tools" data-pagefind-ignore>
+        <h2>Alternatives</h2>
+        <div class="profile-related-list">
+          {relatedTools.map((tool) => (
+            <a class="profile-related-tool" href={tool.href} title={`View ${tool.name} tool details`}>
+              {tool.icon && (
+                <img
+                  class="tool-favicon"
+                  src={tool.icon}
+                  width="36"
+                  height="36"
+                  alt={`${tool.name} logo`}
+                  loading="lazy"
+                  fetchpriority="low"
+                  decoding="async"
+                />
+              )}
+              <div>
+                <h3>{tool.name}</h3>
+                <p>{tool.summary}</p>
+              </div>
+              <Icon name="arrow" />
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+    {sources.length > 0 && (
+      <footer class="profile-references" id="sources" aria-labelledby="sources-heading">
+        <div class="profile-references-copy">
+          <h2 id="sources-heading">Which official sources support this profile?</h2>
+          <p>Product facts and pricing are checked against these provider pages.</p>
+        </div>
+        <ol>
+          {sources.map((f) => (
+            <li>
+              <cite>
+                <a href={f.source} title={`Open source: ${f.sourceTitle}`} target="_blank" rel="noopener noreferrer">
+                  <span>{f.sourceTitle}</span>
+                  <Icon name="arrow" />
+                </a>
+              </cite>
+              <span class="profile-reference-date">
+                Checked <time datetime={f.verifiedAt}>{f.verifiedAt}</time>
+              </span>
+            </li>
+          ))}
+        </ol>
+      </footer>
+    )}
+  </article>
+</RebuildLayout>
+<script>
+  import '../client/tool-profile';
+</script>
+
+<style is:global>
+  .product-heading h1 {
+    font-family: var(--heading);
+    font-size: var(--type-page);
+    font-weight: 700;
+    letter-spacing: -1.68px;
+    line-height: 1.15;
+  }
+  @media (max-width: 1100px) {
+    .product-heading h1 {
+      font-size: var(--type-page);
+    }
+  }
+  @media (max-width: 740px) {
+    .product-heading h1 {
+      font-size: var(--type-page);
+    }
+  }
+
+  .product-section h2 {
+    font-family: var(--heading);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.48px;
+  }
+
+  .product-description,
+  .product-section > p {
+    max-width: 652.8px;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  body .tool-profile {
+    font-family: var(--font);
+    font-size: var(--type-body);
+    line-height: var(--leading-body);
+    letter-spacing: 0.08px;
+  }
+  body .tool-profile {
+    --profile-muted: var(--text-secondary);
+  }
+
+  body .tool-profile h1 {
+    font-size: var(--type-page);
+    font-weight: 600;
+    line-height: 1.18;
+    letter-spacing: -1.68px;
+    overflow-wrap: anywhere;
+  }
+
+  body .tool-profile .profile-title-highlight {
+    position: relative;
+    z-index: 0;
+    display: inline-block;
+    max-width: 100%;
+    color: #a77bfa;
+    font-family: Newsreader, Georgia, serif;
+    font-style: italic;
+    font-weight: 500;
+    letter-spacing: -1.2px;
+  }
+
+  body .tool-profile .profile-title-highlight::after {
+    position: absolute;
+    z-index: -1;
+    right: 0;
+    bottom: 0.96px;
+    left: 0;
+    height: 7px;
+    content: '';
+    opacity: 0.85;
+    background: #793af0;
+    border-radius: 65% 20% 70% 30%;
+    transform: rotate(-2deg);
+  }
+
+  body .tool-profile .profile-section > h2 {
+    font-size: var(--type-section);
+    font-weight: 600;
+    line-height: var(--leading-heading);
+    letter-spacing: -0.64px;
+  }
+
+  body .tool-profile .profile-section-summary {
+    width: 100%;
+    margin-bottom: 28px;
+    color: var(--text-body);
+    font-size: var(--type-body);
+    line-height: var(--leading-body);
+  }
+
+  body .tool-profile .profile-price-notes > h3 {
+    font-size: var(--type-subheading);
+    font-weight: 600;
+    line-height: 1.45;
+    letter-spacing: -0.18px;
+  }
+
+  body .tool-profile :is(.profile-fact dt, .profile-faq h3, .profile-pricing-plan h3, .profile-related-tool h3) {
+    font-size: var(--type-body);
+    line-height: 1.5;
+  }
+  body .tool-profile :is(.profile-fact dt, .profile-faq h3, .profile-related-tool h3) {
+    font-weight: 600;
+  }
+
+  body .tool-profile :is(.profile-breadcrumb, .profile-capture figcaption) {
+    font-size: var(--type-caption);
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: 0.12px;
+    color: var(--text-muted);
+  }
+
+  body .tool-profile :is(.profile-pricing-plan header p, .profile-pricing-plan li, .profile-related-tool p) {
+    font-family: var(--font);
+    font-size: var(--type-compact);
+    line-height: 1.65;
+  }
+
+  body .tool-profile :is(.profile-plan-price span, .profile-pricing-plan small) {
+    font-size: var(--type-nav);
+    line-height: 1.65;
+    color: var(--text-muted);
+  }
+
+  body .tool-profile .profile-plan-price {
+    font-variant-numeric: tabular-nums;
+  }
+  body .tool-profile .profile-plan-price strong {
+    font-size: 32px;
+    overflow-wrap: anywhere;
+  }
+  body .tool-profile .profile-plan-price.is-text strong {
+    font-size: var(--type-card);
+  }
+  body .tool-profile :is(p, dd, dt, h3, a) {
+    overflow-wrap: anywhere;
+  }
+
+  body .tool-profile :is(.profile-pricing-plan header p, .profile-pricing-plan li, .profile-related-tool p) {
+    color: var(--text-body);
+  }
+
+  body .tool-profile .profile-nav a {
+    color: var(--text-secondary);
+  }
+
+  body .tool-profile .profile-nav a:is(:hover, [aria-current]) {
+    color: var(--text-strong);
+  }
+  @media (max-width: 1100px) {
+    body .tool-profile h1 {
+      letter-spacing: -1.32px;
+    }
+  }
+  @media (max-width: 740px) {
+    body .tool-profile h1 {
+      letter-spacing: -0.96px;
+    }
+  }
+</style>
+
+<style is:global>
+  .tool-profile {
+    --profile-muted: #b5b5b8;
+    --profile-rule: #29292c;
+    --profile-surface: #111112;
+    --profile-space: 72px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px 0 64px;
+    color: #f7f8fb;
+    font:
+      400 16px/1.75 Manrope,
+      Arial,
+      sans-serif;
+    container: tool-profile / inline-size;
+  }
+  @media (max-width: 1100px) {
+    .tool-profile {
+      --profile-space: 45px;
+    }
+  }
+  @media (max-width: 740px) {
+    .tool-profile {
+      --profile-space: 40px;
+    }
+  }
+  .tool-profile :is(h1, h2, h3, p, figure, dl, dd) {
+    margin: 0;
+  }
+  .tool-profile :is(h1, h2, h3) {
+    text-wrap: balance;
+  }
+  .tool-profile ::selection {
+    background: #f7f8fb;
+    color: #070707;
+  }
+  .tool-profile a {
+    color: inherit;
+    text-decoration: none;
+  }
+  .tool-profile a:focus-visible {
+    outline: 2px solid #f7f8fb;
+    outline-offset: 5px;
+    border-radius: 4px;
+  }
+  .tool-profile .profile-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin-bottom: 28px;
+    color: var(--profile-muted);
+    font-size: 12px;
+  }
+  .profile-breadcrumb a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .profile-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 48px;
+  }
+  .profile-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+  .profile-brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+  }
+  .profile-brand-icon {
+    display: block;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .profile-brand-icon img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: inherit;
+  }
+  .tool-profile h1 {
+    font-size: 48px;
+    line-height: 1.15;
+    letter-spacing: -1.44px;
+    overflow-wrap: anywhere;
+  }
+  @media (max-width: 1100px) {
+    .tool-profile h1 {
+      font-size: 36px;
+    }
+  }
+  @media (max-width: 740px) {
+    .tool-profile h1 {
+      font-size: 32px;
+    }
+  }
+  .tool-profile .profile-summary {
+    max-width: 518.4px;
+    color: var(--profile-muted);
+    font-size: 16px;
+    line-height: 1.75;
+  }
+  .profile-price-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: -2px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .profile-price-badges li {
+    padding: 6px 10px;
+    border: 1px solid var(--profile-rule);
+    border-radius: 999px;
+    color: #f7f8fb;
+    font-size: 12px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+    white-space: nowrap;
+  }
+  .tool-profile .profile-visit {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    min-height: 44px;
+    padding: 10px 20px;
+    margin-top: 4px;
+    border-radius: 999px;
+    background: #f7f8fb;
+    color: #070707;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background-color 0.25s ease;
+  }
+  .profile-visit:hover {
+    background: #dedee1;
+  }
+  .profile-visit svg {
+    width: 18px;
+    height: 18px;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .profile-visit:hover svg {
+    transform: translate(2px, -2px);
+  }
+  .profile-capture {
+    min-width: 0;
+  }
+  .profile-capture a {
+    display: block;
+    border-radius: 24px;
+    overflow: hidden;
+  }
+  .profile-capture img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 280px;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    object-position: top;
+  }
+  .profile-capture figcaption {
+    margin-top: 8px;
+    font-size: 11px;
+    color: var(--profile-muted);
+    text-align: right;
+  }
+  .profile-missing {
+    color: var(--profile-muted);
+    padding: 32px 0;
+  }
+  .profile-nav {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    align-items: stretch;
+    gap: 28px;
+    margin-top: 36px;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #55555b #070707;
+    background: #070707;
+    border-bottom: 1px solid var(--profile-rule);
+  }
+  .tool-profile .profile-nav a {
+    position: relative;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    min-height: 60px;
+    color: var(--profile-muted);
+    font-size: 13px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+  }
+  .profile-nav a::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    content: '';
+    background: #f7f8fb;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .tool-profile .profile-nav a:is(:hover, [aria-current]) {
+    color: #fff;
+  }
+  .profile-nav a[aria-current]::after {
+    transform: scaleX(1);
+  }
+  .profile-section {
+    padding: var(--profile-space) 0;
+    border-bottom: 1px solid var(--profile-rule);
+    scroll-margin-top: 88px;
+  }
+  .tool-profile .profile-section > h2 {
+    margin-bottom: 28px;
+  }
+  .profile-facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 48px;
+  }
+  .profile-fact {
+    min-width: 0;
+  }
+  .profile-fact dt {
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+  .profile-fact dd {
+    max-width: 571.2px;
+    color: var(--profile-muted);
+    font-size: 14px;
+    line-height: 1.8;
+  }
+  .profile-facts > .profile-fact {
+    padding-top: 20px;
+  }
+  .profile-muted {
+    color: var(--profile-muted);
+    font-size: 14px;
+  }
+  .profile-price-notes {
+    margin-top: 28px;
+  }
+  .profile-price-notes > h3 {
+    font-size: 16px;
+    margin-bottom: 16px;
+  }
+  .profile-pricing-plans {
+    display: grid;
+    grid-template-columns: repeat(var(--plan-count, 4), minmax(0, 1fr));
+    gap: 0;
+    border: 1px solid var(--profile-rule);
+    border-radius: 24px;
+    overflow: hidden;
+    background: var(--profile-surface);
+  }
+  .profile-pricing-plan {
+    min-width: 0;
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 4;
+    gap: 24px;
+    padding: 28px 24px;
+  }
+  .profile-pricing-plan header {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 3;
+    gap: 16px;
+  }
+  .profile-pricing-plan h3 {
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 600;
+  }
+  .profile-pricing-plan header p {
+    margin-top: 8px;
+    min-height: 41.6px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--profile-muted);
+  }
+  .profile-plan-price {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    align-self: start;
+    font-variant-numeric: tabular-nums;
+  }
+  .profile-plan-price strong {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.96px;
+  }
+  .profile-plan-price.is-text strong {
+    font-size: 24px;
+  }
+  .profile-plan-price span,
+  .profile-pricing-plan small {
+    color: var(--profile-muted);
+    font-size: 12px;
+    line-height: 1.65;
+  }
+  .profile-pricing-plan small {
+    min-height: 52.8px;
+  }
+  .profile-pricing-plan ul {
+    grid-row: 4;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+    padding: 20px 0 0;
+    list-style: none;
+  }
+  .profile-pricing-plan li {
+    position: relative;
+    padding-left: 14px;
+    color: #c7c7ca;
+    font-size: 13px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+  .profile-pricing-plan li::before {
+    content: '';
+    position: absolute;
+    top: 11.2px;
+    left: 0;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: #85858a;
+  }
+  .profile-faq {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 48px;
+  }
+  .profile-faq > div {
+    padding-top: 20px;
+  }
+  .profile-faq h3 {
+    max-width: 432px;
+    font-size: 15px;
+    line-height: 1.6;
+    font-weight: 600;
+  }
+  .profile-faq p {
+    margin-top: 12px;
+    max-width: 571.2px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--profile-muted);
+  }
+  .profile-scenarios {
+    columns: 3;
+    column-gap: 18px;
+  }
+  .profile-scenarios > .topic-card {
+    width: 100%;
+    margin: 0 0 18px;
+    break-inside: avoid;
+    column-break-inside: avoid;
+  }
+  .profile-related-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0 32px;
+  }
+  .profile-related-tool {
+    min-width: 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 24px 0;
+  }
+  .profile-related-tool img {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    object-fit: contain;
+  }
+  .profile-related-tool > div {
+    flex: 1;
+    min-width: 0;
+  }
+  .profile-related-tool h3 {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .profile-related-tool p {
+    margin-top: 8px;
+    color: var(--profile-muted);
+    font-size: 13px;
+    line-height: 1.7;
+  }
+  .profile-related-tool svg {
+    margin-top: 4px;
+  }
+  .profile-references {
+    display: grid;
+    grid-template-columns: minmax(220px, 0.72fr) minmax(0, 1.6fr);
+    gap: 48px;
+    margin-top: var(--profile-space);
+    padding: 36px;
+    border: 1px solid var(--profile-rule);
+    border-radius: 24px;
+    background: var(--profile-surface);
+    color: var(--profile-muted);
+    scroll-margin-top: 88px;
+  }
+  body .tool-profile .profile-references h2 {
+    max-width: 320px;
+    color: var(--text-strong);
+    font-size: var(--type-card);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.48px;
+  }
+  .profile-references-copy > p {
+    max-width: 294px;
+    margin-top: 16px;
+    color: var(--text-body);
+    font-size: var(--type-compact);
+    line-height: 1.7;
+  }
+  .profile-references ol {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 32px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .profile-references li {
+    min-width: 0;
+    padding: 18px 0;
+    border-top: 1px solid var(--profile-rule);
+    overflow-wrap: anywhere;
+  }
+  .profile-references li:nth-child(-n + 2) {
+    padding-top: 0;
+    border-top: 0;
+  }
+  .profile-references cite {
+    font-style: normal;
+  }
+  .profile-references a {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    color: var(--text-strong);
+    font-size: var(--type-compact);
+    font-weight: 600;
+    line-height: 1.55;
+  }
+  .profile-references a span {
+    text-decoration: underline;
+    text-decoration-color: #55555b;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    transition: text-decoration-color 0.2s ease;
+  }
+  .profile-references a svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    margin-top: 4px;
+    color: var(--text-muted);
+    transition:
+      color 0.2s ease,
+      transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .profile-references a:hover span {
+    text-decoration-color: currentColor;
+  }
+  .profile-references a:hover svg {
+    color: var(--text-strong);
+    transform: translate(2px, -2px);
+  }
+  .profile-reference-date {
+    display: block;
+    margin-top: 8px;
+    color: var(--text-muted);
+    font-size: var(--type-caption);
+    font-weight: 500;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.5;
+  }
+  @container tool-profile (max-width: 880px) {
+    .profile-scenarios {
+      columns: 2;
+    }
+    .profile-pricing-plans {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .profile-related-list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .profile-pricing-plan:nth-child(2n) {
+      border-right: 0;
+    }
+  }
+  @container tool-profile (max-width: 700px) {
+    .profile-intro {
+      gap: 28px;
+      grid-template-columns: 1fr;
+    }
+    .profile-capture {
+      max-width: 100%;
+    }
+    .profile-capture img {
+      max-height: 240px;
+    }
+    .profile-facts,
+    .profile-faq {
+      column-gap: 28px;
+    }
+    .profile-references {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+    .profile-references-copy > p {
+      max-width: 518.4px;
+    }
+  }
+  @container tool-profile (max-width: 480px) {
+    .profile-facts,
+    .profile-faq,
+    .profile-pricing-plans,
+    .profile-related-list {
+      grid-template-columns: 1fr;
+    }
+    .profile-scenarios {
+      columns: 1;
+    }
+    .profile-pricing-plan {
+      display: flex;
+      flex-direction: column;
+      border-right: 0;
+      padding: 24px;
+    }
+    .profile-pricing-plan header {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .profile-pricing-plan header p,
+    .profile-pricing-plan small {
+      min-height: 0;
+    }
+    .profile-plan-price {
+      margin-top: 0;
+    }
+    .profile-facts,
+    .profile-faq {
+      gap: 24px;
+    }
+    .profile-references {
+      gap: 24px;
+      padding: 28px 24px;
+      border-radius: 24px;
+    }
+    .profile-references ol {
+      grid-template-columns: 1fr;
+    }
+    .profile-references li:nth-child(2) {
+      padding-top: 18px;
+      border-top: 1px solid var(--profile-rule);
+    }
+  }
+  @media (max-width: 800px) {
+    .tool-profile {
+      padding-top: 16px;
+      --profile-space: 40px;
+    }
+    .profile-nav {
+      top: 67px;
+      gap: 24px;
+      margin-top: 28px;
+    }
+    .tool-profile .profile-nav a {
+      min-height: 52px;
+      font-size: 12px;
+    }
+    .profile-section {
+      scroll-margin-top: 143px;
+    }
+    .profile-references {
+      scroll-margin-top: 143px;
+    }
+    .tool-profile .profile-section > h2 {
+      margin-bottom: 24px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tool-profile *,
+    .tool-profile *::after {
+      transition: none !important;
+    }
+  }
+</style>

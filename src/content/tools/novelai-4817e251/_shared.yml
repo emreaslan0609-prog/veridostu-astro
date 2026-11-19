@@ -1,0 +1,171 @@
+id: novelai-4817e251
+website: https://novelai.net
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: text-generation
+    groupId: features
+    key: Text generation
+    value: Continue stories with selectable prose models and generation settings.
+    source: https://docs.novelai.net/en/subscription/
+    sourceTitle: NovelAI Subscription
+    verifiedAt: 2026-09-16
+  - id: editor
+    groupId: features
+    key: Story editor
+    value: Write and revise stories in a browser-based editor.
+    source: https://docs.novelai.net/en/subscription/
+    sourceTitle: NovelAI Subscription
+    verifiedAt: 2026-09-16
+  - id: lorebook
+    groupId: features
+    key: Lorebook
+    value: Inject character, place, and world entries when matching terms appear.
+    source: https://docs.novelai.net/en/subscription/
+    sourceTitle: NovelAI Subscription
+    verifiedAt: 2026-09-16
+  - id: memory
+    groupId: features
+    key: Memory
+    value: Keep persistent story instructions in the model context.
+    source: https://docs.novelai.net/en/subscription/
+    sourceTitle: NovelAI Subscription
+    verifiedAt: 2026-09-16
+  - id: authors-note
+    groupId: features
+    key: Author's Note
+    value: Steer tone and near-term direction with a weighted note.
+    source: https://docs.novelai.net/en/subscription/
+    sourceTitle: NovelAI Subscription
+    verifiedAt: 2026-09-16
+  - id: image-generation
+    groupId: features
+    key: Image generation
+    value: Create images with the service's Anlas credit system.
+    source: https://docs.novelai.net/en/subscription/
+    sourceTitle: NovelAI Subscription
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: paper
+    price:
+      status: free
+    source: https://docs.novelai.net/en/subscription/
+    sourceTitle: NovelAI Subscription
+    verifiedAt: 2026-09-16
+  - id: tablet
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://docs.novelai.net/en/subscription/
+    sourceTitle: NovelAI Subscription
+    verifiedAt: 2026-09-16
+  - id: scroll
+    price:
+      status: known
+      amount: 15
+      currency: USD
+      billingPeriod: month
+    source: https://docs.novelai.net/en/subscription/
+    sourceTitle: NovelAI Subscription
+    verifiedAt: 2026-09-16
+  - id: opus
+    price:
+      status: known
+      amount: 25
+      currency: USD
+      billingPeriod: month
+    source: https://docs.novelai.net/en/subscription/
+    sourceTitle: NovelAI Subscription
+    verifiedAt: 2026-09-16
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu4ftm5z-6cc523a2
+    status: complete
+    exitCode: 0
+    url: https://novelai.net
+    finalUrl: https://novelai.net/
+    capturedAt: 2026-09-16T18:32:00.890Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: novelai-4817e251/mu4ftm5z-6cc523a2/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 74174
+    favicon:
+      path: novelai-4817e251/mu4ftm5z-6cc523a2/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 12405
+      sourceUrl: https://novelai.net/icons/novelai-round.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4ftm5z-6cc523a2
+    status: complete
+    exitCode: 0
+    url: https://novelai.net
+    finalUrl: https://novelai.net/
+    capturedAt: 2026-09-16T18:32:00.890Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: novelai-4817e251/mu4ftm5z-6cc523a2/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 74174
+    favicon:
+      path: novelai-4817e251/mu4ftm5z-6cc523a2/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 12405
+      sourceUrl: https://novelai.net/icons/novelai-round.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: NovelAI has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.753Z
+publishedAt: 2026-09-17T03:16:30.751Z

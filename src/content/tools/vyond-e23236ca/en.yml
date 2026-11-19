@@ -1,0 +1,85 @@
+locale: en
+name: Vyond
+slug: vyond
+summary: Vyond generates videos from prompts, scripts, documents, or web pages,
+  then lets you edit character dialogue and scenes in its video studio.
+factGroups:
+  - id: features
+    label: Features
+    summary: Vyond generates videos from prompts, scripts, documents, or web pages,
+      then lets you revise character dialogue and scenes in its video studio.
+  - id: pricing
+    label: Pricing
+    summary: Vyond lists Starter, Professional, Enterprise, and Agency plans.
+      Monthly credits increase from 10,000 on Starter to 400,000 per Agency
+      user.
+  - id: limits
+    label: Limits
+    summary: Script-to-video supports one speaker or a conversation between two
+      characters; extra characters and visual directions are ignored. Enterprise
+      and Agency are annual-only.
+factLabels:
+  - id: generation-input
+    label: Starting material
+  - id: studio-editing
+    label: Scene editing
+  - id: script-characters
+    label: Script boundaries
+  - id: recording
+    label: Recording
+  - id: annual-plans
+    label: Annual-only tiers
+  - id: screen-recording
+    label: Screen recording
+  - id: team-collaboration
+    label: Team collaboration
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Create videos as an individual.
+    billingNote: 'Annual payment. Monthly subscription: $99.'
+    highlights:
+      - 10,000 credits per month
+      - Screen recording
+  - id: professional
+    name: Professional
+    description: Create with a team.
+    billingNote: 'Annual payment. Monthly subscription: $199 per user.'
+    highlights:
+      - 20,000 credits per user per month
+      - Team collaboration
+  - id: enterprise
+    name: Enterprise
+    description: Manage enterprise branding.
+    billingNote: Annual payment; multi-seat quotes available.
+    highlights:
+      - Brand management
+      - Advanced collaboration
+  - id: agency
+    name: Agency
+    description: Produce client-facing content.
+    billingNote: Annual payment; multi-seat quotes available.
+    highlights:
+      - 400,000 credits per user per month
+      - Brand management
+faq:
+  - id: start
+    question: Can I revise the generated scenes?
+    factIds:
+      - studio-editing
+  - id: limits
+    question: Will a script generate a scene with three speakers?
+    factIds:
+      - script-characters
+  - id: capture
+    question: Can I include a screen recording?
+    factIds:
+      - recording
+  - id: billing
+    question: Can I pay monthly for Enterprise?
+    factIds:
+      - annual-plans
+  - id: question-screen-recording
+    question: Which plan includes screen recording?
+    factIds:
+      - screen-recording

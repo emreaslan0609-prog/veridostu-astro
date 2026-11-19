@@ -1,0 +1,188 @@
+id: powtoon-add1ba04
+website: https://www.powtoon.com
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: brief-input
+    groupId: features
+    key: Video brief
+    value: The AI Video Assistant uses your goal, audience, topic, and intended
+      duration to propose video ideas.
+    source: https://powtoonsupport.powtoon.com/hc/en-gb/articles/23405475458705-How-to-use-the-AI-Video-Assistant-to-create-a-Powtoon
+    sourceTitle: How to use the AI Video Assistant to create a Powtoon
+    verifiedAt: 2026-09-15
+  - id: studio-editing
+    groupId: features
+    key: Studio editing
+    value: Open the generated video in Powtoon Studio to replace backgrounds and
+      adjust its elements.
+    source: https://powtoonsupport.powtoon.com/hc/en-gb/articles/23405475458705-How-to-use-the-AI-Video-Assistant-to-create-a-Powtoon
+    sourceTitle: How to use the AI Video Assistant to create a Powtoon
+    verifiedAt: 2026-09-15
+  - id: screen-recording
+    groupId: features
+    key: Screen recording
+    value: Record your screen, camera, or both, then edit the recording in the studio.
+    source: https://www.powtoon.com/
+    sourceTitle: Powtoon official website
+    verifiedAt: 2026-09-15
+  - id: export-access
+    groupId: limits
+    key: Paid exports
+    value: Paid plans support unbranded 1080p MP4 downloads; Lite limits these to
+      five exports per month.
+    source: https://www.powtoon.com/premium/
+    sourceTitle: Powtoon plans & pricing
+    verifiedAt: 2026-09-15
+  - id: ai-credits
+    groupId: limits
+    key: AI allowances
+    value: AI credits cover generation separately from premium video exports.
+      Allowances and renewal periods depend on the billing cycle.
+    source: https://www.powtoon.com/premium/
+    sourceTitle: Powtoon plans & pricing
+    verifiedAt: 2026-09-15
+  - id: watermark-retained
+    groupId: features
+    key: Watermark retained
+    value: The Free plan includes watermark retained.
+    source: https://www.powtoon.com/premium/
+    sourceTitle: Powtoon plans & pricing
+    verifiedAt: 2026-09-16
+  - id: corporate-templates
+    groupId: features
+    key: Corporate templates
+    value: Corporate templates is available with the Enterprise plan.
+    source: https://www.powtoon.com/premium/
+    sourceTitle: Powtoon plans & pricing
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.powtoon.com/premium/
+    sourceTitle: Powtoon plans & pricing
+    verifiedAt: 2026-09-15
+  - id: lite
+    price:
+      status: known
+      amount: 15
+      currency: USD
+      billingPeriod: month
+    source: https://www.powtoon.com/premium/
+    sourceTitle: Powtoon plans & pricing
+    verifiedAt: 2026-09-15
+  - id: professional
+    price:
+      status: known
+      amount: 70
+      currency: USD
+      billingPeriod: month
+    source: https://www.powtoon.com/premium/
+    sourceTitle: Powtoon plans & pricing
+    verifiedAt: 2026-09-15
+  - id: advanced
+    price:
+      status: known
+      amount: 125
+      currency: USD
+      billingPeriod: month
+    source: https://www.powtoon.com/premium/
+    sourceTitle: Powtoon plans & pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.powtoon.com/premium/
+    sourceTitle: Powtoon plans & pricing
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu476zf6-430b0d32
+    status: complete
+    exitCode: 0
+    url: https://www.powtoon.com
+    finalUrl: https://www.powtoon.com/
+    capturedAt: 2026-09-16T14:30:28.070Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: powtoon-add1ba04/mu476zf6-430b0d32/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 53572
+    favicon:
+      path: powtoon-add1ba04/mu476zf6-430b0d32/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1959
+      sourceUrl: https://cdn.prod.website-files.com/6808941b54478d5c7d4b1b65/6829d79b26b050c111780736_favicon-3.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu476zf6-430b0d32
+    status: complete
+    exitCode: 0
+    url: https://www.powtoon.com
+    finalUrl: https://www.powtoon.com/
+    capturedAt: 2026-09-16T14:30:28.070Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: powtoon-add1ba04/mu476zf6-430b0d32/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 53572
+    favicon:
+      path: powtoon-add1ba04/mu476zf6-430b0d32/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1959
+      sourceUrl: https://cdn.prod.website-files.com/6808941b54478d5c7d4b1b65/6829d79b26b050c111780736_favicon-3.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Powtoon has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.805Z
+publishedAt: 2026-09-17T03:16:37.287Z

@@ -1,0 +1,194 @@
+id: copy-ai-d9289370
+website: https://www.copy.ai
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-chat
+    groupId: features
+    key: Multi-model chat
+    value: Use supported OpenAI, Anthropic, and Gemini models from the chat workspace.
+    source: https://www.copy.ai/prices
+    sourceTitle: Plans & Pricing | Copy.ai
+    verifiedAt: 2026-09-17
+  - id: feature-projects
+    groupId: features
+    key: Chat projects
+    value: Organize writing and research work in reusable chat projects.
+    source: https://www.copy.ai/prices
+    sourceTitle: Plans & Pricing | Copy.ai
+    verifiedAt: 2026-09-17
+  - id: feature-workflows
+    groupId: features
+    key: Custom workflows
+    value: Combine AI actions into workflows for repeatable research, drafting, and
+      content operations.
+    source: https://www.copy.ai/prices
+    sourceTitle: Plans & Pricing | Copy.ai
+    verifiedAt: 2026-09-17
+  - id: feature-research
+    groupId: features
+    key: Web research
+    value: Workflow actions can scan websites and perform internet research before
+      generating content.
+    source: https://www.copy.ai/prices
+    sourceTitle: Plans & Pricing | Copy.ai
+    verifiedAt: 2026-09-17
+  - id: feature-integrations
+    groupId: features
+    key: System integrations
+    value: Enterprise deployments support integrations and API access for connecting
+      content workflows to business systems.
+    source: https://www.copy.ai/prices
+    sourceTitle: Plans & Pricing | Copy.ai
+    verifiedAt: 2026-09-17
+  - id: feature-bulk-runs
+    groupId: features
+    key: Bulk workflow runs
+    value: Enterprise teams can run workflows in bulk through the platform and API.
+    source: https://www.copy.ai/prices
+    sourceTitle: Plans & Pricing | Copy.ai
+    verifiedAt: 2026-09-17
+  - id: limit-credits
+    groupId: limits
+    key: Workflow credit use
+    value: The credit cost of a workflow varies with the actions and generated
+      content in that run.
+    source: https://www.copy.ai/prices
+    sourceTitle: Plans & Pricing | Copy.ai
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: chat
+    price:
+      status: known
+      amount: 29
+      currency: USD
+      billingPeriod: month
+    source: https://www.copy.ai/prices
+    sourceTitle: Plans & Pricing | Copy.ai
+    verifiedAt: 2026-09-17
+  - id: growth
+    price:
+      status: known
+      amount: 1000
+      currency: USD
+      billingPeriod: month
+    source: https://www.copy.ai/prices
+    sourceTitle: Plans & Pricing | Copy.ai
+    verifiedAt: 2026-09-17
+  - id: expansion
+    price:
+      status: known
+      amount: 2000
+      currency: USD
+      billingPeriod: month
+    source: https://www.copy.ai/prices
+    sourceTitle: Plans & Pricing | Copy.ai
+    verifiedAt: 2026-09-17
+  - id: scale
+    price:
+      status: known
+      amount: 3000
+      currency: USD
+      billingPeriod: month
+    source: https://www.copy.ai/prices
+    sourceTitle: Plans & Pricing | Copy.ai
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.copy.ai/prices
+    sourceTitle: Plans & Pricing | Copy.ai
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5mutzr-68e7643f
+    status: complete
+    exitCode: 0
+    url: https://www.copy.ai
+    finalUrl: https://www.copy.ai/
+    capturedAt: 2026-09-17T14:36:41.178Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: copy-ai-d9289370/mu5mutzr-68e7643f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49074
+    favicon:
+      path: copy-ai-d9289370/mu5mutzr-68e7643f/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 480
+      sourceUrl: https://cdn.prod.website-files.com/628288c5cd3e8411b90a36a4/6793eea386b5ac27242bb8eb_favicon_32x32px%20(1).png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5mutzr-68e7643f
+    status: complete
+    exitCode: 0
+    url: https://www.copy.ai
+    finalUrl: https://www.copy.ai/
+    capturedAt: 2026-09-17T14:36:41.178Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: copy-ai-d9289370/mu5mutzr-68e7643f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49074
+    favicon:
+      path: copy-ai-d9289370/mu5mutzr-68e7643f/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 480
+      sourceUrl: https://cdn.prod.website-files.com/628288c5cd3e8411b90a36a4/6793eea386b5ac27242bb8eb_favicon_32x32px%20(1).png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: The page provides a distinct, source-backed Copy.ai profile covering
+      supported models, projects, research workflows, integrations, credit
+      behavior, and current base plans.
+  independentValue: Copy.ai has product-specific, source-backed guidance that
+    explains how chat, reusable projects, research actions, workflow automation,
+    API access, and variable credit use fit together.
+  approvedAt: 2026-09-18T02:17:46.076Z
+publishedAt: 2026-09-18T02:17:46.947Z

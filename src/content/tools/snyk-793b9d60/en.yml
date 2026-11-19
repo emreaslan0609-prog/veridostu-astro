@@ -1,0 +1,83 @@
+locale: en
+name: Snyk
+slug: snyk
+summary: AI-assisted source-code security analysis with vulnerability
+  explanations, fix suggestions, and development-workflow integrations.
+factGroups:
+  - id: features
+    label: Features
+    summary: Snyk scans code for vulnerabilities, explains findings, suggests fixes,
+      and connects security checks to IDEs, pull requests, and CI/CD workflows.
+  - id: pricing
+    label: Pricing
+    summary: Snyk prices Free, Team, Ignite, and Enterprise access per contributing
+      developer, with the selected products purchased under the same plan.
+  - id: limits
+    label: Limits
+    summary: The public pricing comparison and FAQ show conflicting Free Snyk Code
+      test allowances, so the current account allowance should be confirmed
+      before scheduling a scan batch.
+factLabels:
+  - id: analysis
+    label: Security analysis
+  - id: ai
+    label: AI remediation
+  - id: workflow
+    label: Review integration
+  - id: billing
+    label: Product pricing basis
+  - id: quota
+    label: Free code-test allowance
+  - id: custom-security-rules
+    label: Custom security rules
+  - id: ide-and-cli-integrations
+    label: IDE and CLI integrations
+pricingPlans:
+  - id: free
+    name: Free
+    description: Limited developer security scanning.
+    highlights:
+      - IDE and CLI integrations
+      - Source-code scanning access
+  - id: team
+    name: Team
+    description: Team security workflow.
+    billingNote: Starting price per contributing developer per month; price varies
+      by product.
+    highlights:
+      - Higher test allowances
+      - Jira integration
+  - id: ignite
+    name: Ignite
+    description: Platform access for organizations below 50 developers.
+    billingNote: Starting price per contributing developer per year.
+    highlights:
+      - Unlimited code tests
+      - Custom security rules
+  - id: enterprise
+    name: Enterprise
+    description: Enterprise security oversight.
+    highlights:
+      - Full lifecycle automation
+      - Custom platform scope
+faq:
+  - id: analysis
+    question: What does Snyk Code inspect?
+    factIds:
+      - analysis
+  - id: ai
+    question: How are AI remediation suggestions generated?
+    factIds:
+      - ai
+  - id: workflow
+    question: Can scanning run during pull request review?
+    factIds:
+      - workflow
+  - id: question-custom-security-rules
+    question: Which plan includes custom security rules?
+    factIds:
+      - custom-security-rules
+  - id: question-ide-and-cli-integrations
+    question: Which plan includes ide and cli integrations?
+    factIds:
+      - ide-and-cli-integrations

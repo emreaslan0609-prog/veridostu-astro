@@ -1,0 +1,81 @@
+locale: en
+name: 'UpLead'
+slug: uplead
+summary: 'Build targeted B2B contact lists with verified emails, mobile numbers, company filters, enrichment, and CRM exports in UpLead.'
+factGroups:
+  - id: features
+    label: Features
+    summary: 'UpLead supports prospect discovery, contact research, and list building through its documented workflow.'
+  - id: pricing
+    label: Pricing
+    summary: "Choose among UpLead's published plans according to prospect volume and workflow needs."
+  - id: limits
+    label: Limits
+    summary: 'Credit allowances, integrations, and administrative controls vary by plan.'
+factLabels:
+  - id: feature-1
+    label: 'Prospect search'
+  - id: feature-2
+    label: 'Contact data'
+  - id: feature-3
+    label: 'Verification'
+  - id: feature-4
+    label: 'Lead management'
+  - id: feature-5
+    label: 'Export workflow'
+  - id: feature-6
+    label: 'Integrations'
+pricingPlans:
+  - id: trial
+    name: 'Free Trial'
+    description: 'For testing UpLead with five contact credits.'
+    highlights:
+      - 'Five credits'
+      - 'Verified emails'
+      - 'Chrome extension'
+  - id: essentials
+    name: 'Essentials'
+    description: 'For one user building smaller contact lists.'
+    highlights:
+      - '170 monthly credits'
+      - 'Mobile direct dials'
+      - 'CRM integrations'
+  - id: plus
+    name: 'Plus'
+    description: 'For one user needing advanced data filters and enrichment.'
+    highlights:
+      - '400 monthly credits'
+      - 'Data enrichment'
+      - 'Technographics and suppression lists'
+  - id: professional
+    name: 'Professional'
+    description: 'For organizations needing team controls, intent data, and API access.'
+    highlights:
+      - 'Custom seats and credits'
+      - 'Full API access'
+      - 'Bi-directional CRM sync'
+faq:
+  - id: faq-1
+    question: 'How can I search for prospects?'
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: 'What contact data can I collect?'
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: 'Can I verify contact information?'
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: 'How can I organize the leads I find?'
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: 'Can I export prospect records?'
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: 'Which integrations support the workflow?'
+    factIds:
+      - feature-6

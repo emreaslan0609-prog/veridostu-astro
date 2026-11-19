@@ -1,0 +1,188 @@
+id: renderforest-a8c9e7fd
+website: https://www.renderforest.com
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: script-input
+    groupId: features
+    key: Script to scenes
+    value: Generate an explainer from a voiceover script, or begin with scenes and a
+      preset.
+    source: https://www.renderforest.com/explainer-video
+    sourceTitle: Free Explainer Video Production | Renderforest
+    verifiedAt: 2026-09-15
+  - id: scene-customization
+    groupId: features
+    key: Template editing
+    value: Customize scenes and add your own content when building a template video.
+    source: https://www.renderforest.com/explainer-video
+    sourceTitle: Free Explainer Video Production | Renderforest
+    verifiedAt: 2026-09-15
+  - id: ai-generation
+    groupId: features
+    key: AI media
+    value: Subscription credits cover AI video, image, and audio generation across
+      available models.
+    source: https://help.renderforest.com/support/solutions/articles/72000595225-a-guide-to-choosing-the-best-subscription-plan
+    sourceTitle: A Guide to Choosing the Best Subscription Plan
+    verifiedAt: 2026-09-15
+  - id: export-tiers
+    groupId: limits
+    key: Template resolution
+    value: Template exports are HD720 on Lite, HD1080 on Pro, and 4K on Business.
+    source: https://help.renderforest.com/support/solutions/articles/72000595225-a-guide-to-choosing-the-best-subscription-plan
+    sourceTitle: A Guide to Choosing the Best Subscription Plan
+    verifiedAt: 2026-09-15
+  - id: model-credits
+    groupId: limits
+    key: Credit usage
+    value: Generation costs depend on the selected model and output type.
+    source: https://help.renderforest.com/support/solutions/articles/72000595225-a-guide-to-choosing-the-best-subscription-plan
+    sourceTitle: A Guide to Choosing the Best Subscription Plan
+    verifiedAt: 2026-09-15
+  - id: hd720-template-exports
+    groupId: features
+    key: HD720 template exports
+    value: The Lite plan includes hd720 template exports.
+    source: https://api.renderforest.com/api/v1/tariff-plans/27
+    sourceTitle: Renderforest Lite pricing data used by the subscription page
+    verifiedAt: 2026-09-16
+  - id: hd1080-template-exports
+    groupId: features
+    key: HD1080 template exports
+    value: HD1080 template exports is available with the Pro plan.
+    source: https://api.renderforest.com/api/v1/tariff-plans/28
+    sourceTitle: Renderforest Pro pricing data used by the subscription page
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://help.renderforest.com/support/solutions/articles/72000595225-a-guide-to-choosing-the-best-subscription-plan
+    sourceTitle: A Guide to Choosing the Best Subscription Plan
+    verifiedAt: 2026-09-15
+  - id: lite
+    price:
+      status: known
+      amount: 8
+      currency: USD
+      billingPeriod: month
+    source: https://api.renderforest.com/api/v1/tariff-plans/27
+    sourceTitle: Renderforest Lite pricing data used by the subscription page
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 19
+      currency: USD
+      billingPeriod: month
+    source: https://api.renderforest.com/api/v1/tariff-plans/28
+    sourceTitle: Renderforest Pro pricing data used by the subscription page
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: month
+    source: https://api.renderforest.com/api/v1/tariff-plans/29
+    sourceTitle: Renderforest Business pricing data used by the subscription page
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: pricing-verification-gap
+    text: 'Verified September 15, 2026 through the public tariff-plan endpoints used
+      by the official subscription page: IDs 27 (Lite), 28 (Pro), 29 (Business).
+      The page code treats yearly.price as a monthly equivalent and multiplies
+      it by 12 for the annual total. USD base prices are stored; no checkout or
+      account-specific discounts were tested.'
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 7
+assets:
+  candidate:
+    captureId: mu4773vy-2d85a659
+    status: complete
+    exitCode: 0
+    url: https://www.renderforest.com
+    finalUrl: https://www.renderforest.com/
+    capturedAt: 2026-09-16T14:30:33.844Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: renderforest-a8c9e7fd/mu4773vy-2d85a659/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49538
+    favicon:
+      path: renderforest-a8c9e7fd/mu4773vy-2d85a659/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 10240
+      sourceUrl: https://cdn.renderforest.com/website/favicon/apple-touch-icon-180x180.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4773vy-2d85a659
+    status: complete
+    exitCode: 0
+    url: https://www.renderforest.com
+    finalUrl: https://www.renderforest.com/
+    capturedAt: 2026-09-16T14:30:33.844Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: renderforest-a8c9e7fd/mu4773vy-2d85a659/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49538
+    favicon:
+      path: renderforest-a8c9e7fd/mu4773vy-2d85a659/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 10240
+      sourceUrl: https://cdn.renderforest.com/website/favicon/apple-touch-icon-180x180.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 7
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Renderforest has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.830Z
+publishedAt: 2026-09-17T03:16:40.201Z

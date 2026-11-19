@@ -1,0 +1,194 @@
+id: ideogram-0aea8e66
+website: https://ideogram.ai
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: text-layers
+    groupId: features
+    key: Editable typography
+    value: Generate a design, then use Layerize Text to edit wording, font, and size
+      without regenerating the whole image.
+    source: https://ideogram.ai/features/text-layers/
+    sourceTitle: AI Image Generator with Editable Typography — Ideogram
+    verifiedAt: 2026-09-15
+  - id: image-editing
+    groupId: features
+    key: Image editing
+    value: Image changes use editing tools such as inpainting and Canvas.
+    source: https://ideogram.ai/features/text-layers/
+    sourceTitle: AI Image Generator with Editable Typography — Ideogram
+    verifiedAt: 2026-09-15
+  - id: typography-limit
+    groupId: limits
+    key: Text detection limits
+    value: Layerize Text is in beta; curved, decorative, and embedded lettering may
+      not be detected.
+    source: https://ideogram.ai/features/text-layers/
+    sourceTitle: AI Image Generator with Editable Typography — Ideogram
+    verifiedAt: 2026-09-15
+  - id: credits
+    groupId: limits
+    key: Credit costs
+    value: Generation costs depend on model, render speed, output count, resolution,
+      and workflow.
+    source: https://docs.ideogram.ai/plans-and-pricing/available-plans
+    sourceTitle: Available Plans
+    verifiedAt: 2026-09-15
+  - id: private-custom-models
+    groupId: features
+    key: Private custom models
+    value: The Enterprise plan includes private custom models.
+    source: https://ideogram.ai/pricing/
+    sourceTitle: Pricing — Ideogram
+    verifiedAt: 2026-09-16
+  - id: batch-generation
+    groupId: features
+    key: Batch generation
+    value: Batch generation is available with the Pro plan.
+    source: https://ideogram.ai/pricing/
+    sourceTitle: Pricing — Ideogram
+    verifiedAt: 2026-09-16
+  - id: central-billing
+    groupId: features
+    key: Central billing
+    value: Team plans provide central billing for organization members.
+    source: https://ideogram.ai/pricing/
+    sourceTitle: Pricing — Ideogram
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://ideogram.ai/pricing/
+    sourceTitle: Pricing — Ideogram
+    verifiedAt: 2026-09-15
+  - id: plus
+    price:
+      status: known
+      amount: 15
+      currency: USD
+      billingPeriod: month
+    source: https://ideogram.ai/pricing/
+    sourceTitle: Pricing — Ideogram
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 42
+      currency: USD
+      billingPeriod: month
+    source: https://ideogram.ai/pricing/
+    sourceTitle: Pricing — Ideogram
+    verifiedAt: 2026-09-15
+  - id: team
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://ideogram.ai/pricing/
+    sourceTitle: Pricing — Ideogram
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://ideogram.ai/pricing/
+    sourceTitle: Pricing — Ideogram
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap-1
+    text: The pricing FAQ and updated help documentation disagree about free
+      editing-credit eligibility. No free editing quota is asserted.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47a8lb-2483823d
+    status: complete
+    exitCode: 0
+    url: https://ideogram.ai
+    finalUrl: https://ideogram.ai/
+    capturedAt: 2026-09-16T14:32:59.910Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: ideogram-0aea8e66/mu47a8lb-2483823d/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 195810
+    favicon:
+      path: ideogram-0aea8e66/mu47a8lb-2483823d/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 48
+      height: 48
+      bytes: 3316
+      sourceUrl: https://ideogram.ai/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47a8lb-2483823d
+    status: complete
+    exitCode: 0
+    url: https://ideogram.ai
+    finalUrl: https://ideogram.ai/
+    capturedAt: 2026-09-16T14:32:59.910Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: ideogram-0aea8e66/mu47a8lb-2483823d/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 195810
+    favicon:
+      path: ideogram-0aea8e66/mu47a8lb-2483823d/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 48
+      height: 48
+      bytes: 3316
+      sourceUrl: https://ideogram.ai/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Ideogram has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.661Z
+publishedAt: 2026-09-17T03:16:21.147Z

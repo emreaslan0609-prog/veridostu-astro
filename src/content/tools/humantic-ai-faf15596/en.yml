@@ -1,0 +1,107 @@
+locale: en
+name: Humantic AI
+slug: humantic-ai
+summary: Sales account research through Agent Miia, with company, competitor,
+  and organizational context.
+factGroups:
+  - id: features
+    label: Features
+    summary: Humantic AI’s Miia agent researches company strategy, financial
+      context, competitors, and organization structure, with Light, Moderate,
+      Deep, and custom reports by plan.
+  - id: pricing
+    label: Pricing
+    summary: Humantic AI lists Miia Pro, Expert, Owner, Startup, Growth, and
+      Enterprise plans, plus a free trial whose duration is not stated. Several
+      displayed monthly and annual figures do not reconcile, so billing should
+      be confirmed.
+  - id: limits
+    label: Limits
+    summary: Miia lists CRM integration, PPTX export, and Slack or Teams
+      notifications as coming soon rather than currently included capabilities.
+factLabels:
+  - id: account
+    label: Account research
+  - id: depth
+    label: Research depth
+  - id: handoff
+    label: Report export
+  - id: trial
+    label: Trial
+  - id: price-scope
+    label: Pricing scope
+  - id: integration
+    label: Integration availability
+  - id: custom-reports
+    label: Custom reports
+  - id: light-and-moderate-reports
+    label: Light and Moderate reports
+pricingPlans:
+  - id: pro
+    name: Miia Pro
+    description: Individual Light research
+    billingNote: $40 per user per month; $480 billed annually.
+    highlights:
+      - 10 Light reports per month
+      - PDF export
+  - id: expert
+    name: Miia Expert
+    description: Individual Moderate research
+    billingNote: Displays $60 per user per month and $576 annually; confirm the
+      billing basis.
+    highlights:
+      - Light and Moderate reports
+  - id: owner
+    name: Miia Owner
+    description: Individual custom research
+    billingNote: Displays $90 per user per month and $864 annually; confirm the
+      billing basis.
+    highlights:
+      - Custom reports
+      - Competitor analysis
+  - id: startup
+    name: Miia Startup
+    description: Organization research
+    billingNote: Displays $60 per user per month and $576 annually; confirm the
+      billing basis.
+    highlights:
+      - 5–20 users
+      - Custom data inputs
+  - id: growth
+    name: Miia Growth
+    description: Organization Deep research
+    billingNote: Displays $70 per user per month and $672 annually; confirm the
+      billing basis.
+    highlights:
+      - At least 10 users
+      - Deep reports
+  - id: enterprise
+    name: Miia Enterprise
+    description: Larger organization research
+    billingNote: Displays $72 per month and $864 annually with a platform-fee note;
+      contact sales to confirm units and total cost.
+    highlights:
+      - At least 20 users
+      - SSO support
+faq:
+  - id: account
+    question: What account information does Agent Miia research?
+    factIds:
+      - account
+  - id: depth
+    question: Does every plan include Deep reports?
+    factIds:
+      - depth
+  - id: handoff
+    question: Can I export research or send it into a CRM?
+    factIds:
+      - handoff
+      - integration
+  - id: trial
+    question: Is a free trial available?
+    factIds:
+      - trial
+  - id: pricing
+    question: Why are some plan prices unconfirmed?
+    factIds:
+      - price-scope

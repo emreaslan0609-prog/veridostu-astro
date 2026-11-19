@@ -1,0 +1,187 @@
+id: jamie-dda473e4
+website: https://www.meetjamie.ai
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: desktop-capture
+    groupId: features
+    key: Desktop capture
+    value: Captures online and in-person meetings through desktop and mobile apps
+      without requiring a meeting bot.
+    source: https://www.meetjamie.ai/pricing
+    sourceTitle: Jamie pricing
+    verifiedAt: 2026-09-17
+  - id: notes-transcripts
+    groupId: features
+    key: Notes and transcripts
+    value: Produces AI meeting notes and transcripts with speaker recognition and
+      task detection.
+    source: https://www.meetjamie.ai/pricing
+    sourceTitle: Jamie pricing
+    verifiedAt: 2026-09-17
+  - id: languages
+    groupId: features
+    key: Language support
+    value: Supports notes and transcripts in more than 99 languages and accepts
+      custom vocabulary terms.
+    source: https://www.meetjamie.ai/pricing
+    sourceTitle: Jamie pricing
+    verifiedAt: 2026-09-17
+  - id: ask-jamie
+    groupId: features
+    key: Ask Jamie
+    value: Includes a chat interface for asking questions about stored meeting
+      content on eligible plans.
+    source: https://www.meetjamie.ai/pricing
+    sourceTitle: Jamie pricing
+    verifiedAt: 2026-09-17
+  - id: exports
+    groupId: features
+    key: Note destinations
+    value: Sends notes to Google Docs, Notion, and OneNote, with higher plans adding
+      sales and workflow integrations.
+    source: https://www.meetjamie.ai/pricing
+    sourceTitle: Jamie pricing
+    verifiedAt: 2026-09-17
+  - id: templates-teams
+    groupId: features
+    key: Templates and teams
+    value: Supports custom templates, while Team and Enterprise add shared
+      workspaces, shared templates, and user administration.
+    source: https://www.meetjamie.ai/pricing
+    sourceTitle: Jamie pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.meetjamie.ai/pricing
+    sourceTitle: Jamie pricing
+    verifiedAt: 2026-09-17
+  - id: plus
+    price:
+      status: known
+      amount: 21
+      currency: EUR
+      billingPeriod: month
+    source: https://www.meetjamie.ai/pricing
+    sourceTitle: Jamie pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 39
+      currency: EUR
+      billingPeriod: month
+    source: https://www.meetjamie.ai/pricing
+    sourceTitle: Jamie pricing
+    verifiedAt: 2026-09-17
+  - id: team
+    price:
+      status: known
+      amount: 33
+      currency: EUR
+      billingPeriod: month
+    source: https://www.meetjamie.ai/pricing
+    sourceTitle: Jamie pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.meetjamie.ai/pricing
+    sourceTitle: Jamie pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5o2q24-c94a3f57
+    status: complete
+    exitCode: 0
+    url: https://www.meetjamie.ai
+    finalUrl: https://www.meetjamie.ai/
+    capturedAt: 2026-09-17T15:10:48.943Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: jamie-dda473e4/mu5o2q24-c94a3f57/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 46804
+    favicon:
+      path: jamie-dda473e4/mu5o2q24-c94a3f57/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 11282
+      sourceUrl: https://www.meetjamie.ai/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5o2q24-c94a3f57
+    status: complete
+    exitCode: 0
+    url: https://www.meetjamie.ai
+    finalUrl: https://www.meetjamie.ai/
+    capturedAt: 2026-09-17T15:10:48.943Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: jamie-dda473e4/mu5o2q24-c94a3f57/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 46804
+    favicon:
+      path: jamie-dda473e4/mu5o2q24-c94a3f57/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 11282
+      sourceUrl: https://www.meetjamie.ai/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: The page provides a distinct, source-backed Jamie profile covering
+      bot-free capture, multilingual notes, transcripts, tasks, integrations,
+      templates, and complete base-plan pricing.
+  independentValue: Jamie has product-specific, source-backed guidance that
+    explains bot-free online and in-person capture, language support, task
+    detection, note destinations, collaboration controls, and meeting allowances
+    across its plans.
+  approvedAt: 2026-09-18T02:17:46.087Z
+publishedAt: 2026-09-18T02:17:47.737Z

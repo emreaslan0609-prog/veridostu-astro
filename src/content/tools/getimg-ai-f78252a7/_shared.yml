@@ -1,0 +1,181 @@
+id: getimg-ai-f78252a7
+website: https://getimg.ai
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Feature 1
+    value: Generate images from text with multiple production models.
+    source: https://getimg.ai/faq
+    sourceTitle: getimg.ai official product information
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Feature 2
+    value: Edit images with model-specific AI tools.
+    source: https://getimg.ai/faq
+    sourceTitle: getimg.ai official product information
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Feature 3
+    value: Resize and upscale generated images.
+    source: https://getimg.ai/faq
+    sourceTitle: getimg.ai official product information
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Feature 4
+    value: Generate video from text or images.
+    source: https://getimg.ai/faq
+    sourceTitle: getimg.ai official product information
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Feature 5
+    value: Use commercial rights on paid subscriptions.
+    source: https://getimg.ai/faq
+    sourceTitle: getimg.ai official product information
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Feature 6
+    value: Organize work in team spaces on eligible plans.
+    source: https://getimg.ai/faq
+    sourceTitle: getimg.ai official product information
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: entry
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://getimg.ai/pricing
+    sourceTitle: getimg.ai pricing
+    verifiedAt: 2026-09-17
+  - id: core
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://getimg.ai/pricing
+    sourceTitle: getimg.ai pricing
+    verifiedAt: 2026-09-17
+  - id: plus
+    price:
+      status: known
+      amount: 65
+      currency: USD
+      billingPeriod: month
+    source: https://getimg.ai/pricing
+    sourceTitle: getimg.ai pricing
+    verifiedAt: 2026-09-17
+  - id: ultra
+    price:
+      status: known
+      amount: 175
+      currency: USD
+      billingPeriod: month
+    source: https://getimg.ai/pricing
+    sourceTitle: getimg.ai pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5b65yk-3a9e4a53
+    status: complete
+    exitCode: 0
+    url: https://getimg.ai
+    finalUrl: https://getimg.ai/
+    capturedAt: 2026-09-17T09:09:34.519Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: getimg-ai-f78252a7/mu5b65yk-3a9e4a53/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62662
+    favicon:
+      path: getimg-ai-f78252a7/mu5b65yk-3a9e4a53/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 1328
+      sourceUrl: https://getimg.ai/icons/apple-touch-icon.png?v=20260703
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5b65yk-3a9e4a53
+    status: complete
+    exitCode: 0
+    url: https://getimg.ai
+    finalUrl: https://getimg.ai/
+    capturedAt: 2026-09-17T09:09:34.519Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: getimg-ai-f78252a7/mu5b65yk-3a9e4a53/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62662
+    favicon:
+      path: getimg-ai-f78252a7/mu5b65yk-3a9e4a53/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 1328
+      sourceUrl: https://getimg.ai/icons/apple-touch-icon.png?v=20260703
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: getimg.ai has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: getimg.ai provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.294Z
+publishedAt: 2026-09-17T13:14:39.352Z

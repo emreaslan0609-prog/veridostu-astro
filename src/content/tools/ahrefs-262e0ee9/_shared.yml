@@ -1,0 +1,199 @@
+id: ahrefs-262e0ee9
+website: https://ahrefs.com/keywords-explorer
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: ai-seeds
+    groupId: features
+    key: AI seed ideas
+    value: Generate seed keyword suggestions from a topic using AI.
+    source: https://ahrefs.com/keywords-explorer
+    sourceTitle: 'Keywords Explorer by Ahrefs: Find Winning Keyword Ideas. At Scale.'
+    verifiedAt: 2026-09-15
+  - id: intent
+    groupId: features
+    key: Search intent
+    value: Use AI to analyze the intent behind results and compare search results
+      side by side.
+    source: https://ahrefs.com/keywords-explorer
+    sourceTitle: 'Keywords Explorer by Ahrefs: Find Winning Keyword Ideas. At Scale.'
+    verifiedAt: 2026-09-15
+  - id: lists
+    groupId: features
+    key: Keyword lists
+    value: Organize ideas into lists and check keyword metrics and current ranking
+      gaps.
+    source: https://ahrefs.com/keywords-explorer
+    sourceTitle: 'Keywords Explorer by Ahrefs: Find Winning Keyword Ideas. At Scale.'
+    verifiedAt: 2026-09-15
+  - id: plan-gates
+    groupId: limits
+    key: Research plan access
+    value: AI suggestions, keyword clusters, and search intents are listed as
+      Standard additions beyond Lite.
+    source: https://ahrefs.com/pricing
+    sourceTitle: Plans & Pricing - Ahrefs
+    verifiedAt: 2026-09-15
+  - id: seats
+    groupId: limits
+    key: Included users
+    value: Lite, Standard, and Advanced each include one user; extra users cost more.
+    source: https://ahrefs.com/pricing
+    sourceTitle: Plans & Pricing - Ahrefs
+    verifiedAt: 2026-09-15
+  - id: custom-data-exports
+    groupId: features
+    key: Custom data exports
+    value: The Enterprise plan includes custom data exports.
+    source: https://ahrefs.com/pricing
+    sourceTitle: Plans & Pricing - Ahrefs
+    verifiedAt: 2026-09-16
+  - id: ai-suggestions-and-keyword-clusters
+    groupId: features
+    key: AI suggestions and keyword clusters
+    value: AI suggestions and keyword clusters is available with the Standard plan.
+    source: https://ahrefs.com/pricing
+    sourceTitle: Plans & Pricing - Ahrefs
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: lite
+    price:
+      status: known
+      amount: 119
+      currency: EUR
+      billingPeriod: month
+    source: https://ahrefs.com/pricing
+    sourceTitle: Plans & Pricing - Ahrefs
+    verifiedAt: 2026-09-15
+  - id: standard
+    price:
+      status: known
+      amount: 229
+      currency: EUR
+      billingPeriod: month
+    source: https://ahrefs.com/pricing
+    sourceTitle: Plans & Pricing - Ahrefs
+    verifiedAt: 2026-09-15
+  - id: advanced
+    price:
+      status: known
+      amount: 419
+      currency: EUR
+      billingPeriod: month
+    source: https://ahrefs.com/pricing
+    sourceTitle: Plans & Pricing - Ahrefs
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: known
+      amount: 1394
+      currency: EUR
+      billingPeriod: month
+    source: https://ahrefs.com/pricing
+    sourceTitle: Plans & Pricing - Ahrefs
+    verifiedAt: 2026-09-15
+  - id: starter
+    price:
+      status: known
+      amount: 27
+      currency: EUR
+      billingPeriod: month
+    source: https://ahrefs.com/pricing
+    sourceTitle: Plans & Pricing - Ahrefs
+    verifiedAt: 2026-09-15
+  - id: free
+    price:
+      status: free
+    source: https://ahrefs.com/pricing
+    sourceTitle: Plans & Pricing - Ahrefs
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 7
+assets:
+  candidate:
+    captureId: mu47psqe-b7cf7736
+    status: complete
+    exitCode: 0
+    url: https://ahrefs.com/keywords-explorer
+    finalUrl: https://ahrefs.com/keywords-explorer
+    capturedAt: 2026-09-16T14:45:05.862Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: ahrefs-262e0ee9/mu47psqe-b7cf7736/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 95228
+    favicon:
+      path: ahrefs-262e0ee9/mu47psqe-b7cf7736/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://static.ahrefs.com/favicon.ico?v=2
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47psqe-b7cf7736
+    status: complete
+    exitCode: 0
+    url: https://ahrefs.com/keywords-explorer
+    finalUrl: https://ahrefs.com/keywords-explorer
+    capturedAt: 2026-09-16T14:45:05.862Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: ahrefs-262e0ee9/mu47psqe-b7cf7736/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 95228
+    favicon:
+      path: ahrefs-262e0ee9/mu47psqe-b7cf7736/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://static.ahrefs.com/favicon.ico?v=2
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 7
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Ahrefs has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.491Z
+publishedAt: 2026-09-17T03:16:01.988Z

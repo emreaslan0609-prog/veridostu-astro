@@ -1,0 +1,178 @@
+id: runway-45039f99
+website: https://runwayml.com
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: image-to-video
+    groupId: features
+    key: Image to video
+    value: Generate motion from an uploaded image with supported video models.
+    source: https://runway.com
+    sourceTitle: Runway official product information
+    verifiedAt: 2026-09-17
+  - id: model-catalog
+    groupId: features
+    key: Video model catalog
+    value: Use Runway models alongside selected partner video models.
+    source: https://runway.com
+    sourceTitle: Runway official product information
+    verifiedAt: 2026-09-17
+  - id: references
+    groupId: features
+    key: Visual references
+    value: Guide subjects, styles, and scene consistency with reference inputs.
+    source: https://runway.com
+    sourceTitle: Runway official product information
+    verifiedAt: 2026-09-17
+  - id: video-editing
+    groupId: features
+    key: Video editing
+    value: Use generative tools to transform and refine video.
+    source: https://runway.com
+    sourceTitle: Runway official product information
+    verifiedAt: 2026-09-17
+  - id: upscaling
+    groupId: features
+    key: Upscaling
+    value: Increase eligible video output resolution.
+    source: https://runway.com
+    sourceTitle: Runway official product information
+    verifiedAt: 2026-09-17
+  - id: parallel-jobs
+    groupId: features
+    key: Parallel jobs
+    value: Higher tiers increase concurrent generation capacity.
+    source: https://runway.com
+    sourceTitle: Runway official product information
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://runway.com/pricing
+    sourceTitle: Runway pricing
+    verifiedAt: 2026-09-17
+  - id: standard
+    price:
+      status: known
+      amount: 15
+      currency: USD
+      billingPeriod: month
+    source: https://runway.com/pricing
+    sourceTitle: Runway pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 35
+      currency: USD
+      billingPeriod: month
+    source: https://runway.com/pricing
+    sourceTitle: Runway pricing
+    verifiedAt: 2026-09-17
+  - id: max
+    price:
+      status: known
+      amount: 95
+      currency: USD
+      billingPeriod: month
+    source: https://runway.com/pricing
+    sourceTitle: Runway pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5bvtt8-3c3e1d6f
+    status: complete
+    exitCode: 0
+    url: https://runwayml.com
+    finalUrl: https://runway.com/
+    capturedAt: 2026-09-17T09:29:31.831Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: runway-45039f99/mu5bvtt8-3c3e1d6f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62970
+    favicon:
+      path: runway-45039f99/mu5bvtt8-3c3e1d6f/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 320
+      height: 320
+      bytes: 2310
+      sourceUrl: https://runway.com/icon.png?icon.35ps9bmugbe1e.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5bvtt8-3c3e1d6f
+    status: complete
+    exitCode: 0
+    url: https://runwayml.com
+    finalUrl: https://runway.com/
+    capturedAt: 2026-09-17T09:29:31.831Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: runway-45039f99/mu5bvtt8-3c3e1d6f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62970
+    favicon:
+      path: runway-45039f99/mu5bvtt8-3c3e1d6f/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 320
+      height: 320
+      bytes: 2310
+      sourceUrl: https://runway.com/icon.png?icon.35ps9bmugbe1e.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Runway has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Runway provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.420Z
+publishedAt: 2026-09-17T13:14:56.784Z

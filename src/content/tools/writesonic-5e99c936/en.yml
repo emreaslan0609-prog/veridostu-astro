@@ -1,0 +1,103 @@
+locale: en
+name: Writesonic
+slug: writesonic
+summary: Writesonic combines AI search visibility tracking, site audits, and
+  article generation to help content teams research topics and produce
+  search-oriented drafts.
+factGroups:
+  - id: features
+    label: Features
+    summary: Writesonic combines article research, outlining, writing, and review
+      with brand or author voice controls and search and competitor inputs.
+  - id: pricing
+    label: Pricing
+    summary: Writesonic offers Basic, Growth, Enterprise, Agency Starter, and Agency
+      Enterprise plans, with annual billing for its self-serve tiers and custom
+      enterprise pricing.
+  - id: limits
+    label: Limits
+    summary: Article quotas, audit capacity, tracked AI prompts, users, and projects
+      vary by plan; workflow trials and full agentic access are tier-gated.
+factLabels:
+  - id: workflow
+    label: Article pipeline
+  - id: research
+    label: Research inputs
+  - id: voice
+    label: Writing context
+  - id: limits
+    label: Article allowance
+  - id: full-agentic-workflows
+    label: Full agentic workflows
+  - id: full-workflow-access
+    label: Full workflow access
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Track one brand and produce a small article batch.
+    billingNote: Billed annually.
+    highlights:
+      - 15 AI articles/month
+      - 1 user and 1 project
+      - 10 workflow trial runs
+  - id: basic
+    name: Basic
+    description: Expand content and audit capacity.
+    billingNote: Billed annually.
+    highlights:
+      - 25 AI articles/month
+      - 2 users and 1 project
+      - 50 workflow trial runs
+  - id: growth
+    name: Growth
+    description: Track and act on more search visibility data.
+    billingNote: Billed annually.
+    highlights:
+      - 50 AI articles/month
+      - 3 users and 2 projects
+      - 100 workflow trial runs
+  - id: enterprise
+    name: Enterprise
+    description: Set custom content and tracking capacity.
+    billingNote: Contact sales.
+    highlights:
+      - Custom article quota
+      - Custom users and projects
+      - Full workflow access
+  - id: agency-starter
+    name: Agency Starter
+    description: Prepare temporary prospect audit projects.
+    billingNote: Billed annually. Standard projects start separately at $150/project/month.
+    highlights:
+      - 20 pitch projects/month
+      - 2,000 answers/month
+      - Projects pause after 1–7 days
+  - id: agency-enterprise
+    name: Agency Enterprise
+    description: Manage ongoing client content and reporting.
+    billingNote: Contact sales.
+    highlights:
+      - Client workspaces
+      - White-label reporting
+      - Full agentic workflows
+faq:
+  - id: workflow
+    question: What does the workflow include?
+    factIds:
+      - workflow
+  - id: research
+    question: How does research fit into writing?
+    factIds:
+      - research
+  - id: voice
+    question: Can I use a consistent writing voice?
+    factIds:
+      - voice
+  - id: limits
+    question: Which article and workflow allowances depend on my plan?
+    factIds:
+      - limits
+  - id: question-full-agentic-workflows
+    question: Which plan includes full agentic workflows?
+    factIds:
+      - full-agentic-workflows

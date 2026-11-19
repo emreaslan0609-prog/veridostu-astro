@@ -1,0 +1,77 @@
+locale: en
+name: tl;dv
+slug: tl-dv
+summary: Capture team meetings, create reusable clips and reports, and route
+  action items or CRM updates into connected workflows.
+factGroups:
+  - id: features
+    label: Features
+    summary: tl;dv records team meetings, creates clips and AI reports, and sends
+      action items or CRM updates through connected workflows.
+  - id: pricing
+    label: Pricing
+    summary: tl;dv provides a Free plan plus paid plans for meeting automation,
+      cross-meeting reports, CRM workflows, and team controls. Public quota
+      details were unavailable during review.
+  - id: limits
+    label: Limits
+    summary: Confirm current paid-plan quotas in the account or with tl;dv before
+      purchase. The company states GDPR and SOC 2 coverage, while integrations
+      can distribute meeting insights.
+factLabels:
+  - id: input
+    label: Input
+  - id: capture-setup
+    label: Capture setup
+  - id: output-review
+    label: Output & review
+  - id: platforms-languages
+    label: Platforms & languages
+  - id: integrations
+    label: Integrations
+  - id: access-cost
+    label: Access & cost
+  - id: practical-limit
+    label: Practical limit
+  - id: data-sharing
+    label: Data & sharing
+pricingPlans:
+  - id: free
+    name: Free
+    description: A free-forever entry point for meeting capture.
+    highlights:
+      - Meeting recordings and transcriptions
+      - AI-generated summaries
+      - Zoom, Google Meet and Microsoft Teams support
+  - id: paid-plans
+    name: Paid plans
+    description: For broader automation, integrations and team workflows.
+    billingNote: The public paid price could not be verified during this review.
+    highlights:
+      - Expanded meeting automation
+      - CRM and follow-up workflows
+      - Cross-meeting reports and team controls
+faq:
+  - id: capture
+    question: How does tl;dv capture meetings?
+    factIds:
+      - input
+      - capture-setup
+  - id: output
+    question: What does tl;dv produce?
+    factIds:
+      - output-review
+  - id: plans
+    question: Is there a free tl;dv plan?
+    factIds:
+      - access-cost
+      - practical-limit
+  - id: support
+    question: Which meeting platforms and languages are supported?
+    factIds:
+      - platforms-languages
+      - integrations
+  - id: governance
+    question: What should teams know about sharing and compliance?
+    factIds:
+      - data-sharing

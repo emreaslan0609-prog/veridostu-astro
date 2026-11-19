@@ -1,0 +1,184 @@
+id: luma-37bdfd1b
+website: https://lumalabs.ai
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: image-to-video
+    groupId: features
+    key: Image to video
+    value: Ray models animate uploaded images into generated video.
+    source: https://lumalabs.ai/llm-info
+    sourceTitle: Luma official product information
+    verifiedAt: 2026-09-17
+  - id: keyframes
+    groupId: features
+    key: Keyframes
+    value: Use starting and ending frames to guide a shot.
+    source: https://lumalabs.ai/llm-info
+    sourceTitle: Luma official product information
+    verifiedAt: 2026-09-17
+  - id: modify-video
+    groupId: features
+    key: Modify video
+    value: Restyle or transform footage while retaining motion structure.
+    source: https://lumalabs.ai/llm-info
+    sourceTitle: Luma official product information
+    verifiedAt: 2026-09-17
+  - id: camera-control
+    groupId: features
+    key: Camera control
+    value: Prompt camera motion and cinematic shot behavior.
+    source: https://lumalabs.ai/llm-info
+    sourceTitle: Luma official product information
+    verifiedAt: 2026-09-17
+  - id: upscaling
+    groupId: features
+    key: Upscaling
+    value: Eligible workflows can produce higher-resolution video output.
+    source: https://lumalabs.ai/llm-info
+    sourceTitle: Luma official product information
+    verifiedAt: 2026-09-17
+  - id: model-access
+    groupId: features
+    key: Model access
+    value: Subscriptions provide access to Luma video and image models.
+    source: https://lumalabs.ai/llm-info
+    sourceTitle: Luma official product information
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: plus
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://lumalabs.ai/pricing
+    sourceTitle: Luma pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 90
+      currency: USD
+      billingPeriod: month
+    source: https://lumalabs.ai/pricing
+    sourceTitle: Luma pricing
+    verifiedAt: 2026-09-17
+  - id: ultra
+    price:
+      status: known
+      amount: 300
+      currency: USD
+      billingPeriod: month
+    source: https://lumalabs.ai/pricing
+    sourceTitle: Luma pricing
+    verifiedAt: 2026-09-17
+  - id: team
+    price:
+      status: custom
+    source: https://lumalabs.ai/pricing
+    sourceTitle: Luma pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://lumalabs.ai/pricing
+    sourceTitle: Luma pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5btyaj-7e445a90
+    status: complete
+    exitCode: 0
+    url: https://lumalabs.ai
+    finalUrl: https://lumalabs.ai/
+    capturedAt: 2026-09-17T09:28:04.326Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: luma-37bdfd1b/mu5btyaj-7e445a90/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 19348
+    favicon:
+      path: luma-37bdfd1b/mu5btyaj-7e445a90/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 182
+      sourceUrl: https://lumalabs.ai/favicons/favicon-black.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5btyaj-7e445a90
+    status: complete
+    exitCode: 0
+    url: https://lumalabs.ai
+    finalUrl: https://lumalabs.ai/
+    capturedAt: 2026-09-17T09:28:04.326Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: luma-37bdfd1b/mu5btyaj-7e445a90/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 19348
+    favicon:
+      path: luma-37bdfd1b/mu5btyaj-7e445a90/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 182
+      sourceUrl: https://lumalabs.ai/favicons/favicon-black.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Luma has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Luma provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.339Z
+publishedAt: 2026-09-17T13:14:45.662Z

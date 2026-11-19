@@ -1,0 +1,83 @@
+locale: en
+name: Semrush
+slug: semrush
+summary: Semrush combines keyword, competitor, backlink, and site research with
+  AI search visibility tracking and data connections for AI assistants.
+factGroups:
+  - id: features
+    label: Features
+    summary: Semrush finds related keywords with volume, difficulty, intent, and
+      CPC, groups them into topics and pages, and connects this research to AI
+      assistants through MCP.
+  - id: pricing
+    label: Pricing
+    summary: Semrush lists SEO, Starter, Pro+, Advanced, and Enterprise plans,
+      combining website tracking, keyword allowances, AI-prompt tracking, and
+      MCP access at different tiers.
+  - id: limits
+    label: Limits
+    summary: Base subscriptions do not include unlimited additional users; extra
+      users are billed as an add-on.
+factLabels:
+  - id: keyword-metrics
+    label: Keyword metrics
+  - id: keyword-groups
+    label: Page planning
+  - id: assistant-data
+    label: AI assistant connection
+  - id: tracking
+    label: Search tracking
+  - id: extra-users
+    label: Additional users
+pricingPlans:
+  - id: seo
+    name: SEO
+    description: Research and monitor a small set of websites.
+    billingNote: 'Effective monthly rate, billed annually. EUR pricing shown by the
+      official page. Month-to-month: €134.'
+    highlights:
+      - 5 monitored websites
+      - 500 tracked keywords
+  - id: starter
+    name: Starter
+    description: Combine SEO research with AI visibility.
+    billingNote: 'Billed annually. Month-to-month: €190.'
+    highlights:
+      - 5 websites
+      - 50 daily AI prompts
+      - MCP access
+  - id: pro-plus
+    name: Pro+
+    description: Research multiple sites with historical data.
+    billingNote: 'Billed annually. Month-to-month: €286.'
+    highlights:
+      - 15 websites
+      - 1,500 tracked keywords
+      - 100 daily AI prompts
+  - id: advanced
+    name: Advanced
+    description: Scale research with API integration.
+    billingNote: 'Billed annually. Month-to-month: €526.'
+    highlights:
+      - 40 websites
+      - 5,000 tracked keywords
+      - 200 daily AI prompts
+  - id: enterprise
+    name: Enterprise
+    description: Coordinate multiple brands and regions.
+    highlights:
+      - Custom limits
+      - Multi-brand AI visibility
+faq:
+  - id: keyword-metrics
+    question: Which metrics can I check beside a keyword?
+    factIds:
+      - keyword-metrics
+  - id: keyword-groups
+    question: Can I organize keywords into page topics?
+    factIds:
+      - keyword-groups
+  - id: assistant-data
+    question: Can an AI assistant use Semrush data?
+    factIds:
+      - assistant-data

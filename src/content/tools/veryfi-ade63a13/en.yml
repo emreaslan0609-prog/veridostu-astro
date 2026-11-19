@@ -1,0 +1,77 @@
+locale: en
+name: Veryfi
+slug: veryfi
+summary: Veryfi provides document extraction APIs that turn invoices, receipts,
+  and other records into structured data for applications and accounting
+  workflows.
+factGroups:
+  - id: features
+    label: Features
+    summary: Veryfi extracts invoice fields, line items, taxes, totals, OCR text,
+      and structured JSON from PDF and image documents through APIs and language
+      SDKs.
+  - id: pricing
+    label: Pricing
+    summary: Veryfi offers a Free plan for up to 100 documents per month, a
+      usage-based Starter plan, and Growth pricing for larger volumes and custom
+      controls.
+  - id: limits
+    label: Limits
+    summary: A standard API transaction covers one document of up to 15 pages;
+      longer documents require custom configuration.
+factLabels:
+  - id: invoice-data
+    label: Invoice extraction
+  - id: output
+    label: JSON output
+  - id: sdk
+    label: Developer setup
+  - id: transaction-size
+    label: Document length
+  - id: model-training
+    label: Model training
+  - id: api-hub
+    label: API Hub
+pricingPlans:
+  - id: free
+    name: Free
+    description: Development and low-volume extraction.
+    highlights:
+      - Up to 100 documents/month
+      - Limited storage
+  - id: starter
+    name: Starter
+    description: Usage-based production extraction.
+    billingNote: $500/month minimum commitment. Invoices are listed at $0.16 each;
+      add-ons cost extra.
+    highlights:
+      - All document types
+      - API Hub
+  - id: growth
+    name: Growth
+    description: Larger volumes and custom controls.
+    highlights:
+      - Volume discounts
+      - Custom retention
+      - Model training
+faq:
+  - id: question-invoice-data
+    question: What does the invoice API extract?
+    factIds:
+      - invoice-data
+  - id: question-output
+    question: What format does the API return?
+    factIds:
+      - output
+  - id: question-sdk
+    question: What does my development team need to integrate?
+    factIds:
+      - sdk
+  - id: question-transaction-size
+    question: How long can one invoice transaction be?
+    factIds:
+      - transaction-size
+  - id: question-model-training
+    question: Which plan includes model training?
+    factIds:
+      - model-training

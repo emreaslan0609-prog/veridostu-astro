@@ -1,0 +1,60 @@
+locale: en
+name: Void
+slug: void
+summary: A free, open-source AI code editor based on VS Code that connects
+  directly to local or hosted models and keeps model routing under user control.
+factGroups:
+  - id: features
+    label: Features
+    summary: Void combines autocomplete, inline editing, chat, and agent modes with
+      direct connections to local or hosted language models.
+factLabels:
+  - id: autocomplete
+    label: Tab autocomplete
+  - id: quick-edit
+    label: Quick Edit
+  - id: chat-modes
+    label: Chat modes
+  - id: vscode-base
+    label: VS Code compatibility
+  - id: local-models
+    label: Local models
+  - id: hosted-models
+    label: Hosted model providers
+pricingPlans:
+  - id: open-source
+    name: Open Source
+    description: For developers who want the editor at no software subscription cost
+      and will supply local models or their own provider access.
+    billingNote: Void is free and open source; external model or hosting charges are
+      separate.
+    highlights:
+      - Free editor
+      - Open-source codebase
+      - Local model support
+      - Bring your own provider
+faq:
+  - id: completion
+    question: Does Void provide code completion?
+    factIds:
+      - autocomplete
+  - id: inline
+    question: Can Void edit a selected code block?
+    factIds:
+      - quick-edit
+  - id: agents
+    question: Does Void include an agent mode?
+    factIds:
+      - chat-modes
+  - id: migration
+    question: Can I transfer my VS Code settings?
+    factIds:
+      - vscode-base
+  - id: local
+    question: Can Void use a local model?
+    factIds:
+      - local-models
+  - id: providers
+    question: Can Void connect directly to hosted model providers?
+    factIds:
+      - hosted-models

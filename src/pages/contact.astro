@@ -1,0 +1,20 @@
+---
+import InformationPage from '../components/InformationPage.astro';
+const sections = [
+  {
+    heading: 'Contact',
+    paragraphs: [
+      'This is an open-source directory preview. The operator must add their own contact details before accepting enquiries.',
+    ],
+  },
+];
+---
+
+<InformationPage
+  title="Contact"
+  description="Information about this open-source directory demo and its configuration."
+  intro="Open-source preview"
+  published="2026-11-18"
+  updated="2026-11-18"
+  sections={sections}
+/>

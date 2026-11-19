@@ -1,0 +1,96 @@
+locale: en
+name: Powtoon
+slug: powtoon
+summary: Powtoon combines editable animated scenes, screen recordings, and stock
+  media with AI tools for drafting videos, generating voiceovers, and creating
+  visual assets.
+factGroups:
+  - id: features
+    label: Features
+    summary: Powtoon combines editable animated scenes, screen recording, stock
+      media, AI video drafting, voiceovers, and visual-asset generation.
+  - id: pricing
+    label: Pricing
+    summary: Powtoon has Free, Lite, Professional, Advanced, and Enterprise plans.
+      Paid tiers add unbranded exports, longer videos, annual AI-credit pools,
+      and advanced rights.
+  - id: limits
+    label: Limits
+    summary: Free output is watermarked and limited to 720p and three minutes. AI
+      credits are separate from premium video-export allowances.
+factLabels:
+  - id: brief-input
+    label: Video brief
+  - id: studio-editing
+    label: Studio editing
+  - id: screen-recording
+    label: Screen recording
+  - id: export-access
+    label: Paid exports
+  - id: ai-credits
+    label: AI allowances
+  - id: watermark-retained
+    label: Watermark retained
+  - id: corporate-templates
+    label: Corporate templates
+pricingPlans:
+  - id: free
+    name: Free
+    description: Explore basic templates.
+    highlights:
+      - 720p output
+      - 3-minute video limit
+      - Watermark retained
+  - id: lite
+    name: Lite
+    description: Export occasional videos.
+    billingNote: Monthly equivalent, billed yearly.
+    highlights:
+      - 5 unbranded exports per month
+      - 10-minute video limit
+      - 300 AI credits per year
+  - id: professional
+    name: Professional
+    description: Use the full template library.
+    billingNote: Standard monthly equivalent, billed yearly. The page also displays
+      a discounted $40 rate.
+    highlights:
+      - Unlimited premium exports
+      - 20-minute video limit
+      - 500 AI credits per year
+  - id: advanced
+    name: Advanced
+    description: Customize characters for client work.
+    billingNote: Monthly equivalent, billed yearly.
+    highlights:
+      - Character lip-sync
+      - Reseller rights
+      - 1,200 AI credits per year
+  - id: enterprise
+    name: Enterprise
+    description: Manage company-wide production.
+    highlights:
+      - Corporate templates
+      - Team administration
+      - Collaboration
+faq:
+  - id: start
+    question: How much detail should I put in the brief?
+    factIds:
+      - brief-input
+  - id: limits
+    question: Are unlimited exports the same as unlimited AI generation?
+    factIds:
+      - ai-credits
+  - id: record
+    question: Can I combine a recording with edited scenes?
+    factIds:
+      - screen-recording
+  - id: download
+    question: Can Lite export an unbranded MP4?
+    factIds:
+      - export-access
+  - id: question-watermark-retained
+    question: Which plan includes watermark retained?
+    factIds:
+      - watermark-retained

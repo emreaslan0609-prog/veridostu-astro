@@ -1,0 +1,72 @@
+locale: en
+name: SEO.AI
+slug: seo-ai
+summary: SEO.AI offers an AI SEO agent for content planning, writing, and
+  publishing, plus free tools for keyword ideas and topic clusters.
+factGroups:
+  - id: features
+    label: Features
+    summary: SEO.AI generates keyword suggestions and topic clusters from a business
+      or website description, then supports automatic publishing, saved drafts,
+      or review.
+  - id: pricing
+    label: Pricing
+    summary: SEO.AI offers Single Site for one site and language, plus Multi Site
+      for several sites or languages with the same agent features per site.
+  - id: limits
+    label: Limits
+    summary: Single Site covers one website in one language, while the displayed
+      Multi Site starting configuration covers up to three. Annual payment binds
+      the subscription for the paid period.
+factLabels:
+  - id: keyword-generator
+    label: Keyword ideas
+  - id: clusters
+    label: Topic clusters
+  - id: publishing-control
+    label: Publishing review
+  - id: site-language
+    label: Site and language scope
+  - id: annual-term
+    label: Annual commitment
+  - id: same-agent-features-per-site
+    label: Same agent features per site
+  - id: content-recommendations
+    label: Content recommendations
+pricingPlans:
+  - id: single-site
+    name: Single Site
+    description: Run the agent for one site and language.
+    billingNote: Monthly rate excluding VAT.
+    highlights:
+      - Content recommendations
+      - Publishing plan
+      - Performance monitoring
+  - id: multi-site
+    name: Multi Site
+    description: Run the agent across several sites or languages.
+    billingNote: Starting monthly configuration, excluding VAT.
+    highlights:
+      - Up to 3 websites or languages in the displayed configuration
+      - Same agent features per site
+faq:
+  - id: keyword-generator
+    question: What input does the free keyword tool need?
+    factIds:
+      - keyword-generator
+  - id: clusters
+    question: Can I group keywords without buying the publishing agent?
+    factIds:
+      - clusters
+  - id: publishing-control
+    question: Can I review content before it is published?
+    factIds:
+      - publishing-control
+  - id: question-same-agent-features-per-site
+    question: Which plan includes same agent features per site?
+    factIds:
+      - same-agent-features-per-site
+  - id: question-content-recommendations
+    question: Which plan includes content recommendations?
+    factIds:
+      - content-recommendations

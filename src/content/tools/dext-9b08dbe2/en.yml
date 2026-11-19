@@ -1,0 +1,71 @@
+locale: en
+name: Dext
+slug: dext
+summary: Dext captures receipts and invoices, extracts bookkeeping data, and
+  syncs records with accounting software, with separate allowances for detailed
+  extraction.
+factGroups:
+  - id: features
+    label: Features
+    summary: Dext captures financial documents from uploads, email, and mobile,
+      extracts their data, and sends records to connected accounting software.
+  - id: pricing
+    label: Pricing
+    summary: Dext lists a Business package with 250 documents per month and five
+      users; higher-volume or multi-entity requirements use a custom quote.
+  - id: limits
+    label: Limits
+    summary: Monthly document allowances and separate line-item credits cap
+      automated extraction. Uploads can continue after the document cap, but
+      extraction waits for renewal or an upgrade.
+factLabels:
+  - id: capture
+    label: Capture and sync
+  - id: line-items
+    label: Line-item allowance
+  - id: volume
+    label: Document cap
+  - id: document-capture
+    label: Document capture
+  - id: bank-extraction
+    label: Bank-statement extraction
+  - id: accounting-connections
+    label: Accounting connections
+  - id: rules-automation
+    label: Rules and auto-publish
+pricingPlans:
+  - id: business
+    name: Business
+    description: Bookkeeping for one business.
+    billingNote: USD, excluding VAT. Billed $302.50 annually; the displayed
+      allowance can be increased.
+    highlights:
+      - 250 documents/month
+      - 5 users
+  - id: custom
+    name: Custom
+    description: Higher volume or complex organizations.
+    highlights:
+      - Bespoke volume
+      - Multi-entity requirements
+faq:
+  - id: question-capture
+    question: How does Dext connect document capture to bookkeeping?
+    factIds:
+      - capture
+  - id: question-line-items
+    question: Are line items included in the document allowance?
+    factIds:
+      - line-items
+  - id: question-volume
+    question: What happens after the monthly document cap?
+    factIds:
+      - volume
+  - id: question-document-capture
+    question: How can I add documents to Dext?
+    factIds:
+      - document-capture
+  - id: question-bank-extraction
+    question: Can Dext extract transactions from bank statements?
+    factIds:
+      - bank-extraction

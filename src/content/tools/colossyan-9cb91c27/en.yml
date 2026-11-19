@@ -1,0 +1,87 @@
+locale: en
+name: Colossyan
+slug: colossyan
+summary: Create narrated training and enablement videos with AI avatars,
+  multilingual playback, interactive elements, and course delivery tools.
+factGroups:
+  - id: features
+    label: Features
+    summary: Colossyan turns scripts into avatar-led videos and adds translation,
+      interaction, and course delivery in the same workspace.
+  - id: pricing
+    label: Pricing
+    summary: A free Starter plan supports initial creation; Professional adds
+      downloads, advanced generation, and SCORM; Enterprise is quoted.
+  - id: limits
+    label: Limits
+    summary: Generated-minute and export allowances depend on plan, and unused
+      monthly minutes do not roll over.
+factLabels:
+  - id: feature-avatars
+    label: AI avatar library
+  - id: feature-multilingual
+    label: Multilingual video
+  - id: feature-multiple-avatars
+    label: Multiple avatars
+  - id: feature-interactive
+    label: Interactive videos
+  - id: feature-courses
+    label: Course creation
+  - id: feature-scorm
+    label: SCORM export
+  - id: limit-rollover
+    label: Minute rollover
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: For individual creators exploring avatar video and course creation.
+    highlights:
+      - 20 NEO video minutes per month
+      - 300+ AI avatars
+      - 10 interactive videos per month
+      - Unlimited course creation
+  - id: professional
+    name: Professional
+    description: For professionals and small teams that need downloadable video,
+      advanced generation, and LMS export.
+    billingNote: Displayed monthly rate is based on annual billing; additional
+      editors are listed at $30 per month.
+    highlights:
+      - 30 NEO minutes per month
+      - 10 NEO2 minutes per month
+      - Unlimited MP4 downloads
+      - 5 SCORM exports per month
+  - id: enterprise
+    name: Enterprise
+    description: For organizations requiring unlimited generation, enterprise
+      controls, data residency, and managed support.
+    highlights:
+      - Unlimited video minutes
+      - Unlimited SCORM export
+      - SSO and data residency
+      - Dedicated customer success manager
+faq:
+  - id: faq-avatars
+    question: Can Colossyan create custom avatars?
+    factIds:
+      - feature-avatars
+  - id: faq-languages
+    question: How many languages does Colossyan support?
+    factIds:
+      - feature-multilingual
+  - id: faq-dialogue
+    question: Can a video include more than one avatar?
+    factIds:
+      - feature-multiple-avatars
+  - id: faq-interactive
+    question: Can Colossyan videos include quizzes or branching?
+    factIds:
+      - feature-interactive
+  - id: faq-scorm
+    question: Does Colossyan export SCORM packages?
+    factIds:
+      - feature-scorm
+  - id: faq-rollover
+    question: Do unused video minutes roll over?
+    factIds:
+      - limit-rollover

@@ -1,0 +1,136 @@
+id: sales-lead-discovery
+sourceRecordId: p1-row-235
+category:
+  primary: Sales
+  secondary: Prospecting
+toolIds:
+  - hunter-5230467b
+  - leadiq-3bfd8597
+  - uplead-a5cf6831
+  - salesintel-88fbf96e
+  - cognism-b7decb22
+  - kaspr-9f47b3f2
+  - snov-io-0b7fca0e
+  - getprospect-30139478
+workflow:
+  status: published
+  revision: 3
+cover:
+  candidates:
+    - candidateId: cover-mu5jf8rb-5cc8c841
+      src: sales-lead-discovery/cover-mu5jf8rb-5cc8c841.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: An empty sales-operations desk centered on an anonymized lead-review
+          spreadsheet
+        createdAt: 2026-09-17T12:59:37Z
+        promptVersion: scenario-cover-v2
+        humanPresence: none
+        finalPrompt: >-
+          Use case: photorealistic-natural
+
+          Asset type: AI Go Tools Scenario cover; one square multi-crop master
+          for 2:3, 4:5, 1:1, 4:3, 3:2, and 16:9 cards and an approximately 2.5:1
+          to 4.5:1 detail hero
+
+          Primary request: Create a polished editorial photograph of an
+          unoccupied sales-operations desk during a lead-list review, centered
+          on a compact laptop showing a generic, non-branded spreadsheet grid
+          with a few colored verification dots and duplicate-row highlights; no
+          readable names, emails, phone numbers, company names, or claims.
+
+          Scene/backdrop: A believable bright contemporary office desk near a
+          daylight window, with a medium-light pale blue wall and warm maple
+          work surface.
+
+          Human presence: none; the empty workspace and review artifact must
+          carry the scene.
+
+          Subject: The small laptop and its generic tabular contact-review
+          surface, with the central visible rows suggesting accepted, review,
+          and duplicate states without readable personal data.
+
+          Natural visual movement: Window light falls diagonally across the desk
+          and the spreadsheet rows recede gently in perspective; one partially
+          opened neutral folder leads the eye toward the screen.
+
+          Supporting details: A closed unbranded notebook, a small stack of
+          blank index tabs, and one capped pen, all physically plausible and
+          understated.
+
+          Reference images: none.
+
+          Style/medium: Photorealistic high-end editorial photography with
+          credible materials, subtle depth of field, and clean product-level
+          lighting.
+
+          Composition/framing: Square master. Keep the laptop and indispensable
+          verification rows deliberately small inside the central 38% of canvas
+          width and central 18% of canvas height, with generous continuous
+          office environment on all four sides. The semantic anchor must survive
+          narrow portrait crops, shifted card crops, landscape crops, and a very
+          wide centered detail hero.
+
+          Display treatment: Preserve the main read in the middle band. Use a
+          saturated teal-blue screen mass against warm maple and a pale blue
+          wall, with a clear dark laptop silhouette so the subject remains
+          distinct beneath dark top/bottom and left-side gradients.
+
+          Lighting/mood: Luminous natural daylight, calm and analytical, with
+          firm but soft-edged shadows; light background, never dark-dominant.
+
+          Color palette: Pale sky blue and warm maple as the environment,
+          saturated teal as the primary midtone, small amber and coral
+          verification accents, and charcoal for the laptop boundary; maintain
+          hue and luminance separation after a neutral dark overlay.
+
+          Materials/textures: Matte aluminum laptop, softly grained maple, paper
+          fibers, frosted window light, subtle anti-glare screen texture.
+
+          Constraints: One coherent real office exposure; generic spreadsheet
+          cells are the defining task medium; only concise non-readable grid
+          marks and colored status dots; no brand names, logos, watermarks, real
+          personal data, readable contact details, product claims, or invented
+          branded interface. No people, faces, bodies, hands, silhouettes,
+          reflections of people, portraits or photos of people, or people on
+          screens.
+
+          Avoid: Literal workflow diagrams, arrows, connector tracks, floating
+          cards, staged input-action-output sequences, symbolic machines, token
+          piles, futuristic dashboards, fake branded UI, rows of equally
+          important props, dark moody exposure, muddy gray or beige cast, neon
+          cyberpunk lighting, excessive bloom, clutter, people, faces, bodies,
+          hands, silhouettes, reflections of people, portraits or photos of
+          people, or people on screens.
+        visualInspection:
+          status: passed
+          checkedAt: 2026-09-17T12:59:37Z
+          attempt: 1
+          notes: No people, faces, bodies, hands, silhouettes, reflections, portraits, or
+            people on screen. The centered laptop and verification grid remain
+            intact in portrait, square, landscape, and very wide center crops;
+            surrounding wall and desk provide safe overlay space.
+      review:
+        status: approved
+        reviewedAt: 2026-09-17T13:00:38.987Z
+  selectedCandidateId: cover-mu5jf8rb-5cc8c841
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: Best AI Tools for Lead Discovery in 2026 is a complete task guide
+      with eight published Tool choices, original decision guidance, verified
+      references, and no remaining publication gaps.
+  independentValue: Best AI Tools for Lead Discovery in 2026 provides an
+    independently useful, source-backed workflow with eight distinct choices,
+    task-specific comparisons, practical checks, limitations, and a reviewed
+    multi-crop cover.
+  approvedAt: 2026-09-17T13:15:27.083Z
+publishedAt: 2026-09-17T13:15:35.791Z

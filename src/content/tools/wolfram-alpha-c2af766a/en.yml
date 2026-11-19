@@ -1,0 +1,78 @@
+locale: en
+name: Wolfram|Alpha
+slug: wolfram-alpha
+summary: Wolfram|Alpha computes answers, graphs, and data analyses from queries,
+  with Pro features for solution steps, practice problems, and file analysis.
+factGroups:
+  - id: features
+    label: Features
+    summary: Wolfram|Alpha Pro expands computations into step-by-step math help,
+      practice problems, and analyses of data, images, and more than 60 file
+      formats.
+  - id: pricing
+    label: Pricing
+    summary: Wolfram|Alpha has a free Basic account, Pro at US$9.99 monthly or US$60
+      annually, and Pro Premium at US$12 monthly or US$99 annually.
+  - id: limits
+    label: Limits
+    summary: Basic excludes step-by-step solutions; file uploads are capped at 2 MB
+      on Pro and 5 MB on Pro Premium.
+factLabels:
+  - id: steps
+    label: Solution steps
+  - id: practice
+    label: Practice problems
+  - id: files
+    label: File analysis
+  - id: limits
+    label: Step and upload access
+  - id: customizable-preferences
+    label: Customizable preferences
+  - id: no-step-by-step-solutions
+    label: No step-by-step solutions
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: Use a personalized account with saved preferences.
+    billingNote: Free with sign-in.
+    highlights:
+      - Customizable preferences
+      - No step-by-step solutions
+  - id: pro
+    name: Pro
+    description: Follow solution steps and analyze small files.
+    billingNote: Monthly billing. Annual billing is $60 upfront, displayed as $5/month.
+    highlights:
+      - Step-by-step solutions and practice
+      - 2 MB file uploads
+      - 2× extended computation time
+  - id: pro-premium
+    name: Pro Premium
+    description: Increase file and computation allowances.
+    billingNote: Monthly billing. Annual billing is $99 upfront, displayed as $8.25/month.
+    highlights:
+      - 5 MB file uploads
+      - 3× extended computation time
+      - Priority support
+faq:
+  - id: steps
+    question: Does the free account include solution steps?
+    factIds:
+      - limits
+  - id: practice
+    question: Can I practice after reviewing a solution?
+    factIds:
+      - practice
+  - id: files
+    question: Can I analyze my own files?
+    factIds:
+      - files
+      - limits
+  - id: billing
+    question: Is the advertised $5 price a monthly subscription?
+    answer: It is the effective monthly price for Pro when $60 is paid annually.
+      Month-to-month Pro billing is $9.99.
+  - id: question-customizable-preferences
+    question: Which plan includes customizable preferences?
+    factIds:
+      - customizable-preferences

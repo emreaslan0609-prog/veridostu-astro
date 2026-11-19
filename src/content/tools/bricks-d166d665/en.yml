@@ -1,0 +1,81 @@
+locale: en
+name: Bricks
+slug: bricks
+summary: Bricks turns uploaded tables into editable dashboards, charts, and
+  reports, with natural-language changes and spreadsheet tools.
+factGroups:
+  - id: features
+    label: Features
+    summary: Bricks turns CSV, Excel, or PDF data into editable dashboards, then
+      lets you revise the layout with manual controls or natural-language
+      requests.
+  - id: pricing
+    label: Pricing
+    summary: Bricks offers Free, Premium, Pro, and Enterprise plans. Monthly
+      AI-message allowances range from 20 on Free to unlimited on Pro, while
+      Enterprise pricing remains unverified.
+  - id: limits
+    label: Limits
+    summary: Bricks limits AI requests by plan. Free includes 20 messages per month
+      and Premium includes 200, while manual editing remains available after the
+      allowance runs out.
+factLabels:
+  - id: input
+    label: Import data
+  - id: analysis
+    label: Edit dashboards
+  - id: refresh
+    label: Refresh with new data
+  - id: export
+    label: Export files
+  - id: limits
+    label: Monthly AI messages
+pricingPlans:
+  - id: free
+    name: Free
+    description: For trying dashboards.
+    highlights:
+      - 20 AI messages per month
+      - Data visualization
+  - id: premium
+    name: Premium
+    description: For individual reporting.
+    billingNote: Annual billing is $17.50 per user/month.
+    highlights:
+      - 200 AI messages per month
+      - PDF, PPTX, XLSX, HTML export
+  - id: pro
+    name: Pro
+    description: For connected reporting.
+    billingNote: Annual billing is $70 per user/month.
+    highlights:
+      - Unlimited AI messages
+      - Advanced connectors
+      - Tableau and Power BI exports
+  - id: enterprise
+    name: Enterprise
+    description: For large organizations.
+    billingNote: No numeric offer appears in the retrieved page.
+    highlights:
+      - Mentioned in the pricing FAQ
+faq:
+  - id: input
+    question: What can I upload?
+    factIds:
+      - input
+  - id: analysis
+    question: How can I analyze my data?
+    factIds:
+      - analysis
+  - id: refresh
+    question: Can I refresh a dashboard with new data?
+    factIds:
+      - refresh
+  - id: export
+    question: How can I use the output?
+    factIds:
+      - export
+  - id: limits
+    question: What access limits should I check?
+    factIds:
+      - limits

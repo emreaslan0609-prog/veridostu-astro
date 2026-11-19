@@ -1,0 +1,183 @@
+id: keyword-insights-be2deaf0
+website: https://www.keywordinsights.ai
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: discovery
+    groupId: features
+    key: Keyword discovery
+    value: Find keyword ideas with volume, difficulty, CPC, AI filters, and CSV
+      export.
+    source: https://www.keywordinsights.ai/
+    sourceTitle: SEO Topical Authority for Google and AI Search Visibility | Keyword
+      Insights
+    verifiedAt: 2026-09-15
+  - id: clustering
+    groupId: features
+    key: Keyword clustering
+    value: Group keywords by search-result similarity and connect clusters through
+      semantic relationships.
+    source: https://www.keywordinsights.ai/
+    sourceTitle: SEO Topical Authority for Google and AI Search Visibility | Keyword
+      Insights
+    verifiedAt: 2026-09-15
+  - id: intent
+    groupId: features
+    key: Search intent
+    value: Analyze the types of pages in the top ten Google results to guide content
+      format.
+    source: https://www.keywordinsights.ai/
+    sourceTitle: SEO Topical Authority for Google and AI Search Visibility | Keyword
+      Insights
+    verifiedAt: 2026-09-15
+  - id: credit-cost
+    groupId: limits
+    key: Feature credits
+    value: Clustering, content briefs, and AI writing consume credits at different
+      rates.
+    source: https://www.keywordinsights.ai/pricing/
+    sourceTitle: Unbeatable pricing - Keyword Insights
+    verifiedAt: 2026-09-15
+  - id: trial
+    groupId: pricing
+    key: Paid trial
+    value: The seven-day trial costs $1 and downgrades to pay-as-you-go unless a
+      subscription is selected.
+    source: https://www.keywordinsights.ai/pricing/
+    sourceTitle: Unbeatable pricing - Keyword Insights
+    verifiedAt: 2026-09-15
+  - id: onboarding
+    groupId: features
+    key: Onboarding
+    value: The Enterprise plan includes onboarding.
+    source: https://www.keywordinsights.ai/pricing/
+    sourceTitle: Unbeatable pricing - Keyword Insights
+    verifiedAt: 2026-09-16
+  - id: content-briefs
+    groupId: features
+    key: Content briefs
+    value: Build content briefs from keyword clusters and search-result research.
+    source: https://www.keywordinsights.ai/pricing/
+    sourceTitle: Unbeatable pricing - Keyword Insights
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: basic
+    price:
+      status: known
+      amount: 58
+      currency: USD
+      billingPeriod: month
+    source: https://www.keywordinsights.ai/pricing/
+    sourceTitle: Unbeatable pricing - Keyword Insights
+    verifiedAt: 2026-09-15
+  - id: professional
+    price:
+      status: known
+      amount: 99
+      currency: USD
+      billingPeriod: month
+    source: https://www.keywordinsights.ai/pricing/
+    sourceTitle: Unbeatable pricing - Keyword Insights
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.keywordinsights.ai/pricing/
+    sourceTitle: Unbeatable pricing - Keyword Insights
+    verifiedAt: 2026-09-15
+  - id: pay-as-you-go
+    price:
+      status: unknown
+    source: https://www.keywordinsights.ai/pricing/
+    sourceTitle: Unbeatable pricing - Keyword Insights
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu475ygj-cec7c7ff
+    status: complete
+    exitCode: 0
+    url: https://www.keywordinsights.ai
+    finalUrl: https://www.keywordinsights.ai/
+    capturedAt: 2026-09-16T14:29:40.250Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: keyword-insights-be2deaf0/mu475ygj-cec7c7ff/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 57036
+    favicon:
+      path: keyword-insights-be2deaf0/mu475ygj-cec7c7ff/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 32
+      height: 32
+      bytes: 8254
+      sourceUrl: https://www.keywordinsights.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu475ygj-cec7c7ff
+    status: complete
+    exitCode: 0
+    url: https://www.keywordinsights.ai
+    finalUrl: https://www.keywordinsights.ai/
+    capturedAt: 2026-09-16T14:29:40.250Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: keyword-insights-be2deaf0/mu475ygj-cec7c7ff/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 57036
+    favicon:
+      path: keyword-insights-be2deaf0/mu475ygj-cec7c7ff/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 32
+      height: 32
+      bytes: 8254
+      sourceUrl: https://www.keywordinsights.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Keyword Insights has product-specific, source-backed summaries
+    for its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.683Z
+publishedAt: 2026-09-17T03:16:23.507Z

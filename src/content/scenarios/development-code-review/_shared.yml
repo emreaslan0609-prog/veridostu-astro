@@ -1,0 +1,233 @@
+id: development-code-review
+sourceRecordId: p1-row-317
+category:
+  primary: Development
+  secondary: Code Review
+toolIds:
+  - coderabbit-b2e536f5
+  - qodo-5a261388
+  - claude-5502a6be
+  - sourcery-0f55cf9d
+  - github-copilot-561b4078
+  - bito-1f9a6f14
+  - snyk-793b9d60
+  - sonarqube-server-34009b1e
+workflow:
+  status: published
+  revision: 17
+cover:
+  candidates:
+    - candidateId: cover-mu2t5crv-6f0d39c7
+      src: development-code-review/cover-mu2t5crv-6f0d39c7.webp
+      width: 1672
+      height: 941
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen
+        theme: Code changes move through review and verification
+        createdAt: 2026-09-15T15:09:30.653Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-15T15:09:40.317Z
+    - candidateId: cover-mu3lrrwo-342dd8eb
+      src: development-code-review/cover-mu3lrrwo-342dd8eb.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.49
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A bright mechanical code-inspection instrument connects a focused change,
+          concrete risk, verified test, and human decision.
+        createdAt: 2026-09-16T12:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T04:30:54.929Z
+    - candidateId: cover-mu3nztet-f9ec8471
+      src: development-code-review/cover-mu3nztet-f9ec8471.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A compact code-change emblem joins a concrete risk, verified regression
+          check, and merge decision.
+        createdAt: 2026-09-16T05:30:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T05:33:12.151Z
+    - candidateId: cover-mu3phgsm-9dd0542c
+      src: development-code-review/cover-mu3phgsm-9dd0542c.webp
+      width: 1536
+      height: 1024
+      aspectRatio: 3:2
+      focalPoint:
+        x: 0.55
+        y: 0.48
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A developer verifies a focused code change against test results before
+          making a human merge decision.
+        createdAt: 2026-09-16T13:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T06:14:56.360Z
+    - candidateId: cover-mu496voy-08537a7e
+      src: development-code-review/cover-mu496voy-08537a7e.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen built-in tool
+        theme: Focused developer checking a code change and verification notes
+        createdAt: 2026-09-16T15:26:21.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T15:26:22.919Z
+    - candidateId: cover-mu54z59q-2fbacb1e
+      src: development-code-review/cover-mu54z59q-2fbacb1e.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.45
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen built-in tool
+        theme: A centered TypeScript diff and passing tests make code review
+          unmistakable without showing a person.
+        createdAt: 2026-09-17T06:13:03.000Z
+        promptVersion: scenario-cover-v2
+        humanPresence: none
+        finalPrompt: >-
+          Use case: photorealistic-natural
+
+          Asset type: AI Go Tools Scenario cover; preview-only square multi-crop
+          master for portrait, square, landscape, shifted card crops, and a very
+          wide detail hero
+
+          Primary request: A bright photorealistic editorial close-up of an
+          unbranded code-review workspace where actual source code and a focused
+          diff are unmistakably the subject. This must read immediately as
+          development code review, not document review or generic office work.
+
+          Scene/backdrop: One believable daylight developer workspace with a
+          single central monitor, a light neutral wall, and a restrained desk
+          edge. No printed documents.
+
+          Human presence: none; strict no-human composition.
+
+          Subject: The monitor fills the central semantic anchor and shows a
+          clean, generic, unbranded code editor with a TypeScript function under
+          review. A compact side-by-side or inline diff is clearly visible: a
+          few red removed code lines, a few green added code lines, normal
+          syntax-highlighted surrounding code with braces, function names,
+          variables, and punctuation, plus a small test-results region with
+          several green pass indicators. The code is the visual subject, not
+          decorative texture. Use plausible source code such as a price-total
+          function corrected to multiply price by quantity, but no product
+          names, repository names, usernames, secrets, or branded interface
+          chrome.
+
+          Code content: concise plausible TypeScript syntax with code-shaped
+          lines, indentation, braces, parentheses, identifiers, and a clearly
+          visible red/green diff. The viewer should recognize real code review
+          even if every tiny character is not perfectly readable at thumbnail
+          size.
+
+          Natural visual movement: syntax-color rhythm, the red-to-green diff
+          contrast, editor columns, subtle screen perspective, and a diagonal
+          daylight reflection guide the eye; no arrows or workflow connectors.
+
+          Supporting details: only a slim unbranded keyboard edge and one small
+          neutral test-status light on the desk; no papers, notebooks, cards,
+          magnifying glasses, mugs, decorative tokens, or generic stationery.
+
+          Reference images: none
+
+          Style/medium: premium photorealistic editorial technology photography,
+          credible LCD pixels and screen glow, realistic matte monitor bezel,
+          subtle desk texture, restrained and modern rather than futuristic.
+
+          Composition/framing: square master, straight-on to slightly elevated
+          view. Keep the complete monitor and the meaningful diff block
+          deliberately compact and centered inside the shared crop-safe region,
+          with generous coherent wall and desk environment on every side. The
+          code diff must remain visible in a narrow portrait card and in a
+          centered 4.5:1 hero crop. Calm expendable atmosphere at top, bottom,
+          and left.
+
+          Display treatment: the bright monitor, red removed lines, green added
+          lines, and cool syntax colors create distinct central color masses and
+          luminance boundaries that remain legible beneath dark neutral
+          overlays.
+
+          Lighting/mood: clean soft daylight with controlled screen glow,
+          precise and capable, medium-light environment, no dark gaming-room
+          atmosphere.
+
+          Color palette: warm off-white environment, charcoal monitor bezel,
+          cool blue and violet syntax, clear muted red removals, clear fresh
+          green additions, balanced for a dark UI scrim.
+
+          Materials/textures: matte display glass, fine LCD texture, anodized
+          metal stand, light-grain desktop.
+
+          Constraints: source code and the diff are required task-essential
+          visual content. No editorial caption, headline, slogan, product name,
+          logo, watermark, branded software interface, personal data, secrets,
+          unsupported product claim, or fake marketing copy. Absolutely no
+          people, faces, bodies, hands, arms, silhouettes, reflections of
+          people, portraits/photos of people, or people on screens. No robots,
+          brains, AI initials, floating cards, arrows, workflow diagrams, neon
+          cyberpunk lighting, black-dominant background, bloom, or clutter.
+
+          Avoid: paper documents, generic reports, spreadsheets, magnifying
+          glasses, office stationery as the main subject, abstract bars that do
+          not look like source code, illegible fake prose, branded IDE chrome,
+          GitHub branding, developers, hands on keyboard, human reflections,
+          person-shaped shadows, multiple monitors, dark room, edge-dependent
+          code.
+        visualInspection:
+          status: passed
+          checkedAt: 2026-09-17T06:13:03.000Z
+          attempt: 3
+          notes: No people, human fragments, silhouettes, portraits, or reflections are
+            visible. The centered monitor shows a clear unbranded TypeScript
+            diff with red removals, green additions, and passing tests; the
+            semantic anchor survives portrait and centered very-wide crops under
+            the site overlays.
+      review:
+        status: approved
+        reviewedAt: 2026-09-17T06:16:18.619Z
+  selectedCandidateId: cover-mu54z59q-2fbacb1e
+review:
+  revision: 17
+  seo:
+    status: index
+    rationale: The page is a substantive code-review workflow and comparison guide
+      with eight published Tool references, explicit verification steps,
+      limitations, a review template, FAQs, and an approved Scenario cover.
+  independentValue: This guide provides independently useful, task-specific
+    guidance for evaluating AI code-review findings, reproducing issues,
+    validating fixes, recording evidence, and preserving a human merge decision
+    across eight distinct review workflows.
+  approvedAt: 2026-09-17T08:53:00.605Z
+publishedAt: 2026-09-17T08:53:00.938Z

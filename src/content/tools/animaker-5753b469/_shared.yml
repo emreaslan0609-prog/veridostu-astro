@@ -1,0 +1,190 @@
+id: animaker-5753b469
+website: https://www.animaker.com
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: prompt-input
+    groupId: features
+    key: Prompt to animation
+    value: Choose a video category, enter a prompt, and answer questions about the
+      audience, context, and tone.
+    source: https://www.animaker.com/explainer-video-software
+    sourceTitle: Free Explainer Video Maker | Get one made in 60 Seconds!
+    verifiedAt: 2026-09-15
+  - id: advanced-edit
+    groupId: features
+    key: Animation editing
+    value: Use Advanced Edit to adjust characters, text, music, and other generated
+      elements.
+    source: https://www.animaker.com/explainer-video-software
+    sourceTitle: Free Explainer Video Maker | Get one made in 60 Seconds!
+    verifiedAt: 2026-09-15
+  - id: output-formats
+    groupId: features
+    key: Export formats
+    value: Exports include MP4, GIF, and WebM, with resolution and format access
+      depending on the plan.
+    source: https://www.animaker.com/
+    sourceTitle: Animaker official website
+    verifiedAt: 2026-09-15
+  - id: watermark
+    groupId: limits
+    key: Watermark
+    value: Free exports retain the Animaker watermark; paid plans remove it.
+    source: https://app.animaker.com/pricing
+    sourceTitle: 'Animaker Pricing: Starter, Pro and Enterprise plans'
+    verifiedAt: 2026-09-15
+  - id: generation-allowances
+    groupId: limits
+    key: Separate allowances
+    value: AI video credits, generative video seconds, and premium downloads have
+      separate plan allowances.
+    source: https://app.animaker.com/pricing
+    sourceTitle: 'Animaker Pricing: Starter, Pro and Enterprise plans'
+    verifiedAt: 2026-09-15
+  - id: live-collaboration
+    groupId: features
+    key: Live collaboration
+    value: The Enterprise plan includes live collaboration.
+    source: https://app.animaker.com/pricing
+    sourceTitle: 'Animaker Pricing: Starter, Pro and Enterprise plans'
+    verifiedAt: 2026-09-16
+  - id: commercial-and-reselling-rights
+    groupId: features
+    key: Commercial and reselling rights
+    value: Commercial and reselling rights is available with the Enterprise plan.
+    source: https://app.animaker.com/pricing
+    sourceTitle: 'Animaker Pricing: Starter, Pro and Enterprise plans'
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://app.animaker.com/pricing
+    sourceTitle: 'Animaker Pricing: Starter, Pro and Enterprise plans'
+    verifiedAt: 2026-09-15
+  - id: basic
+    price:
+      status: known
+      amount: 180
+      currency: USD
+      billingPeriod: year
+    source: https://app.animaker.com/pricing
+    sourceTitle: 'Animaker Pricing: Starter, Pro and Enterprise plans'
+    verifiedAt: 2026-09-15
+  - id: starter
+    price:
+      status: known
+      amount: 300
+      currency: USD
+      billingPeriod: year
+    source: https://app.animaker.com/pricing
+    sourceTitle: 'Animaker Pricing: Starter, Pro and Enterprise plans'
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 516
+      currency: USD
+      billingPeriod: year
+    source: https://app.animaker.com/pricing
+    sourceTitle: 'Animaker Pricing: Starter, Pro and Enterprise plans'
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://app.animaker.com/pricing
+    sourceTitle: 'Animaker Pricing: Starter, Pro and Enterprise plans'
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu479sq1-bae21eb4
+    status: complete
+    exitCode: 0
+    url: https://www.animaker.com
+    finalUrl: https://www.animaker.com/
+    capturedAt: 2026-09-16T14:32:39.339Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: favicon
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: animaker-5753b469/mu475dk2-13f4c317/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 93640
+    favicon:
+      path: animaker-5753b469/mu479sq1-bae21eb4/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 16
+      height: 16
+      bytes: 512
+      sourceUrl: https://www.animaker.com/static/assets/images/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu479sq1-bae21eb4
+    status: complete
+    exitCode: 0
+    url: https://www.animaker.com
+    finalUrl: https://www.animaker.com/
+    capturedAt: 2026-09-16T14:32:39.339Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: favicon
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: animaker-5753b469/mu475dk2-13f4c317/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 93640
+    favicon:
+      path: animaker-5753b469/mu479sq1-bae21eb4/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 16
+      height: 16
+      bytes: 512
+      sourceUrl: https://www.animaker.com/static/assets/images/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Animaker has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.495Z
+publishedAt: 2026-09-17T03:16:02.397Z

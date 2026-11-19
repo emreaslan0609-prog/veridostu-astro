@@ -1,0 +1,79 @@
+locale: en
+name: Common Room
+slug: common-room
+summary: Common Room combines buyer signals, account and contact intelligence,
+  and RoomieAI research with scoring and connected sales workflows.
+factGroups:
+  - id: features
+    label: Features
+    summary: Common Room uses RoomieAI, buying-committee context, AI scoring,
+      product signals, and Prospector data to research accounts and contacts
+      across sales systems.
+  - id: pricing
+    label: Pricing
+    summary: Common Room offers Essential, Advanced, and Enterprise plans with
+      rising seats, contact capacity, and RoomieAI research-credit allowances.
+  - id: limits
+    label: Limits
+    summary: Plan allowances vary for RoomieAI research and Prospector credits.
+      Additional Prospector credits, DataAgent actions, and product-signal
+      integrations can require add-ons.
+factLabels:
+  - id: research
+    label: Account and contact research
+  - id: scoring
+    label: Research and scoring
+  - id: integrations
+    label: CRM and assistant connections
+  - id: credits
+    label: Research allowance
+  - id: addons
+    label: Optional data services
+  - id: product-signal-context
+    label: Product-signal context
+  - id: prospector-data
+    label: Prospector data
+pricingPlans:
+  - id: essential
+    name: Essential
+    description: Start a shared buyer-intelligence workflow.
+    billingNote: Billed annually. Confirm the credit reset period in the quote.
+    highlights:
+      - 5 seats
+      - Up to 100,000 contacts
+      - 5,000 RoomieAI research credits
+  - id: advanced
+    name: Advanced
+    description: Expand research and contact capacity.
+    highlights:
+      - 15 seats
+      - Up to 250,000 contacts
+      - 7,500 RoomieAI research credits
+  - id: enterprise
+    name: Enterprise
+    description: Coordinate a large research organization.
+    highlights:
+      - 30 seats
+      - Up to 750,000 contacts
+      - 10,000 RoomieAI research credits
+faq:
+  - id: research
+    question: What does RoomieAI research?
+    factIds:
+      - research
+  - id: scoring
+    question: Can research inform account scoring?
+    factIds:
+      - scoring
+  - id: integrations
+    question: Which connections are included across plans?
+    factIds:
+      - integrations
+  - id: question-product-signal-context
+    question: Can product usage become part of the buyer context?
+    factIds:
+      - product-signal-context
+  - id: question-prospector-data
+    question: What do Prospector credits provide?
+    factIds:
+      - prospector-data

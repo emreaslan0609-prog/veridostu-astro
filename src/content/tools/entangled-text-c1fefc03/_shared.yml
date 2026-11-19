@@ -1,0 +1,169 @@
+id: entangled-text-c1fefc03
+website: https://www.entangledtext.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: outline-chapters
+    groupId: features
+    key: Outline to chapters
+    value: Develop an outline and generate new chapters inside the Story Studio.
+    source: https://www.entangledtext.com/pricing
+    sourceTitle: Entangled Text Pricing
+    verifiedAt: 2026-09-17
+  - id: chapter-editing
+    groupId: features
+    key: Chapter editing
+    value: Edit generated chapters with a diff-based review flow.
+    source: https://www.entangledtext.com/pricing
+    sourceTitle: Entangled Text Pricing
+    verifiedAt: 2026-09-17
+  - id: genre-presets
+    groupId: features
+    key: Genre presets
+    value: Start from more than 26 genre presets.
+    source: https://www.entangledtext.com/pricing
+    sourceTitle: Entangled Text Pricing
+    verifiedAt: 2026-09-17
+  - id: long-outlines
+    groupId: features
+    key: Long outlines
+    value: Plan books with outlines of up to 100 chapters.
+    source: https://www.entangledtext.com/pricing
+    sourceTitle: Entangled Text Pricing
+    verifiedAt: 2026-09-17
+  - id: exports
+    groupId: features
+    key: Book export
+    value: Export EPUB, DOCX, PDF, and a Kindle-ready KDP bundle.
+    source: https://www.entangledtext.com/pricing
+    sourceTitle: Entangled Text Pricing
+    verifiedAt: 2026-09-17
+  - id: topups
+    groupId: features
+    key: Word top-ups
+    value: Purchase extra generation capacity on paid plans.
+    source: https://www.entangledtext.com/pricing
+    sourceTitle: Entangled Text Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.entangledtext.com/pricing
+    sourceTitle: Entangled Text Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 15
+      currency: USD
+      billingPeriod: month
+    source: https://www.entangledtext.com/pricing
+    sourceTitle: Entangled Text Pricing
+    verifiedAt: 2026-09-17
+  - id: ultra
+    price:
+      status: known
+      amount: 25
+      currency: USD
+      billingPeriod: month
+    source: https://www.entangledtext.com/pricing
+    sourceTitle: Entangled Text Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5ctwem-dee731a7
+    status: complete
+    exitCode: 0
+    url: https://www.entangledtext.com
+    finalUrl: https://www.entangledtext.com/
+    capturedAt: 2026-09-17T09:56:01.502Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: entangled-text-c1fefc03/mu5ctwem-dee731a7/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 61454
+    favicon:
+      path: entangled-text-c1fefc03/mu5ctwem-dee731a7/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 3652
+      sourceUrl: https://www.entangledtext.com/assets/images/apple-touch-icon.png?v=1788711951
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5ctwem-dee731a7
+    status: complete
+    exitCode: 0
+    url: https://www.entangledtext.com
+    finalUrl: https://www.entangledtext.com/
+    capturedAt: 2026-09-17T09:56:01.502Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: entangled-text-c1fefc03/mu5ctwem-dee731a7/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 61454
+    favicon:
+      path: entangled-text-c1fefc03/mu5ctwem-dee731a7/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 3652
+      sourceUrl: https://www.entangledtext.com/assets/images/apple-touch-icon.png?v=1788711951
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Entangled Text has a complete, independently useful product profile
+      with sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Entangled Text provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.272Z
+publishedAt: 2026-09-17T13:14:36.233Z

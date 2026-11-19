@@ -1,0 +1,187 @@
+id: orbit-0b4d61a8
+website: https://www.orbitscribe.ai
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: platforms
+    groupId: features
+    key: Meeting platforms
+    value: Captures meetings from Zoom, Google Meet, and Microsoft Teams integrations.
+    source: https://www.orbitscribe.ai/pricing
+    sourceTitle: Orbit Pricing
+    verifiedAt: 2026-09-17
+  - id: transcription
+    groupId: features
+    key: Transcription
+    value: Provides unlimited transcriptions within each plan's recording-hour
+      allowance.
+    source: https://www.orbitscribe.ai/pricing
+    sourceTitle: Orbit Pricing
+    verifiedAt: 2026-09-17
+  - id: summaries
+    groupId: features
+    key: Summaries
+    value: Generates unlimited summaries from recorded conversations.
+    source: https://www.orbitscribe.ai/pricing
+    sourceTitle: Orbit Pricing
+    verifiedAt: 2026-09-17
+  - id: documents
+    groupId: features
+    key: Documents
+    value: Creates unlimited documents and supports reusable documentation templates.
+    source: https://www.orbitscribe.ai/pricing
+    sourceTitle: Orbit Pricing
+    verifiedAt: 2026-09-17
+  - id: chat
+    groupId: features
+    key: AI chat
+    value: Includes unlimited AI chat and an AI template assistant across the public
+      plans.
+    source: https://www.orbitscribe.ai/pricing
+    sourceTitle: Orbit Pricing
+    verifiedAt: 2026-09-17
+  - id: collaboration
+    groupId: features
+    key: Team collaboration
+    value: Business adds user management, shared templates, and sharing for
+      recordings and documents.
+    source: https://www.orbitscribe.ai/pricing
+    sourceTitle: Orbit Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.orbitscribe.ai/pricing
+    sourceTitle: Orbit Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 12
+      currency: USD
+      billingPeriod: month
+    source: https://www.orbitscribe.ai/pricing
+    sourceTitle: Orbit Pricing
+    verifiedAt: 2026-09-17
+  - id: business
+    price:
+      status: known
+      amount: 19
+      currency: USD
+      billingPeriod: month
+    source: https://www.orbitscribe.ai/pricing
+    sourceTitle: Orbit Pricing
+    verifiedAt: 2026-09-17
+  - id: support-staff
+    price:
+      status: known
+      amount: 6
+      currency: USD
+      billingPeriod: month
+    source: https://www.orbitscribe.ai/pricing
+    sourceTitle: Orbit Pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.orbitscribe.ai/pricing
+    sourceTitle: Orbit Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5hrmjd-57737d5e
+    status: complete
+    exitCode: 0
+    url: https://www.orbitscribe.ai
+    finalUrl: https://www.orbitscribe.ai/
+    capturedAt: 2026-09-17T12:14:13.469Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: orbit-0b4d61a8/mu5hrmjd-57737d5e/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62108
+    favicon:
+      path: orbit-0b4d61a8/mu5hrmjd-57737d5e/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 201
+      height: 196
+      bytes: 9035
+      sourceUrl: https://www.orbitscribe.ai/o-logo.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5hrmjd-57737d5e
+    status: complete
+    exitCode: 0
+    url: https://www.orbitscribe.ai
+    finalUrl: https://www.orbitscribe.ai/
+    capturedAt: 2026-09-17T12:14:13.469Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: orbit-0b4d61a8/mu5hrmjd-57737d5e/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62108
+    favicon:
+      path: orbit-0b4d61a8/mu5hrmjd-57737d5e/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 201
+      height: 196
+      bytes: 9035
+      sourceUrl: https://www.orbitscribe.ai/o-logo.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Orbit has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Orbit provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.374Z
+publishedAt: 2026-09-17T13:14:50.387Z

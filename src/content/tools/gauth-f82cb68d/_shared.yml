@@ -1,0 +1,159 @@
+id: gauth-f82cb68d
+website: https://www.gauthmath.com/
+category: Education
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Question input
+    value: Type a homework question or upload an image.
+    source: https://www.gauthmath.com/
+    sourceTitle: Gauth — AI Homework Helper
+    verifiedAt: 2026-09-15
+  - id: steps
+    groupId: features
+    key: Steps and explanations
+    value: AI solutions include solving steps and explanations of how and why each
+      step works.
+    source: https://www.gauthmath.com/
+    sourceTitle: Gauth — AI Homework Helper
+    verifiedAt: 2026-09-15
+  - id: tutors
+    groupId: features
+    key: Tutor service
+    value: A separate tutor service offers personalized guidance from human tutors.
+    source: https://www.gauthmath.com/
+    sourceTitle: Gauth — AI Homework Helper
+    verifiedAt: 2026-09-15
+  - id: access
+    groupId: limits
+    key: Subscription access
+    value: The homepage trial card labels its offer Gauth PLUS and includes
+      unlimited answers and Gauth AI Pro. It does not state the trial duration
+      or paid price.
+    source: https://www.gauthmath.com/
+    sourceTitle: Gauth — AI Homework Helper
+    verifiedAt: 2026-09-15
+  - id: atlas
+    groupId: features
+    key: Visual concept exploration
+    value: Use Gauth Atlas to explore sourced visual explanations and move into more
+      detail within a subject.
+    source: https://www.gauthmath.com/
+    sourceTitle: Gauth - Best AI Homework Helper for All School Subjects
+    verifiedAt: 2026-09-16
+  - id: subject-coverage
+    groupId: features
+    key: Subject coverage
+    value: Ask questions across mathematics, statistics, physics, chemistry,
+      biology, economics, literature, business, writing, and social science.
+    source: https://www.gauthmath.com/
+    sourceTitle: Gauth - Best AI Homework Helper for All School Subjects
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: plus
+    price:
+      status: unknown
+    source: https://www.gauthmath.com/
+    sourceTitle: Gauth — AI Homework Helper
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: research-0
+    text: 'Pricing gap: live homepage screenshot mu2t0bpj-66af4bb0 clearly labels
+      the trial card Gauth PLUS, with Gauth AI Pro as an included feature. Text
+      reader omits the PLUS logo. Legacy /plus says Coming Soon. Homepage card
+      is used for current identity; free-plan inventory, numeric price and trial
+      terms remain unverified.'
+    author: Codex
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47aa4l-66af4bb0
+    status: complete
+    exitCode: 0
+    url: https://www.gauthmath.com/
+    finalUrl: https://www.gauthmath.com/
+    capturedAt: 2026-09-16T14:33:01.902Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: gauth-f82cb68d/mu47aa4l-66af4bb0/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49386
+    favicon:
+      path: gauth-f82cb68d/mu47aa4l-66af4bb0/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 40
+      height: 40
+      bytes: 1197
+      sourceUrl: https://www.gauthmath.com/logo.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47aa4l-66af4bb0
+    status: complete
+    exitCode: 0
+    url: https://www.gauthmath.com/
+    finalUrl: https://www.gauthmath.com/
+    capturedAt: 2026-09-16T14:33:01.902Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: gauth-f82cb68d/mu47aa4l-66af4bb0/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49386
+    favicon:
+      path: gauth-f82cb68d/mu47aa4l-66af4bb0/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 40
+      height: 40
+      bytes: 1197
+      sourceUrl: https://www.gauthmath.com/logo.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Gauth has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.614Z
+publishedAt: 2026-09-17T03:16:15.775Z

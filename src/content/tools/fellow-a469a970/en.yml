@@ -1,0 +1,56 @@
+locale: en
+name: Fellow
+slug: fellow
+summary: Fellow records meetings, creates multilingual transcripts and recaps, and connects the resulting notes and action items to team workflows.
+factGroups:
+  - { id: features, label: Features, summary: 'Recording, transcripts, recaps, agendas, and connected action items.' }
+  - {
+      id: pricing,
+      label: Pricing,
+      summary: 'Plans scale by seats, recording allowance, integrations, and administration.',
+    }
+  - { id: limits, label: Limits, summary: 'Review seat caps, recording quotas, upload limits, and billing terms.' }
+factLabels:
+  [
+    { id: recording, label: Meeting recording },
+    { id: transcripts, label: Transcription },
+    { id: notes, label: AI recaps },
+    { id: chat, label: Ask Fellow },
+    { id: collaboration, label: Meeting workspace },
+    { id: automation, label: Integrations },
+  ]
+pricingPlans:
+  - {
+      id: free,
+      name: Free,
+      description: 'For trying core meeting notes and recordings with a small team.',
+      highlights: [5 AI notes lifetime per user, 5 AI recordings lifetime per user, Up to 5 seats],
+    }
+  - {
+      id: team,
+      name: Team,
+      description: 'For small teams that need recurring notes and workflow integrations.',
+      billingNote: '$7 per user per month when billed annually.',
+      highlights: [10 AI notes per user monthly, 10 AI recordings per user, Up to 20 seats],
+    }
+  - {
+      id: business,
+      name: Business,
+      description: 'For organization-wide recording, sales recaps, and CRM workflows.',
+      billingNote: '$15 per user per month when billed annually.',
+      highlights: [Unlimited AI notes, Unlimited AI recordings, Up to 50 seats],
+    }
+  - {
+      id: enterprise,
+      name: Enterprise,
+      description: 'For larger organizations needing advanced permissions and security controls.',
+      billingNote: 'Listed per user per month on annual billing; starts at 10 users.',
+      highlights: [Unlimited seats, Transcript redaction, User provisioning],
+    }
+faq:
+  - { id: q1, question: Which meeting platforms can Fellow record?, factIds: [recording] }
+  - { id: q2, question: How many languages can Fellow transcribe?, factIds: [transcripts] }
+  - { id: q3, question: What does Fellow create after recording?, factIds: [notes] }
+  - { id: q4, question: Can I ask questions about a meeting?, factIds: [chat] }
+  - { id: q5, question: Does Fellow support collaborative agendas and tasks?, factIds: [collaboration] }
+  - { id: q6, question: Can meeting notes connect to other work tools?, factIds: [automation] }

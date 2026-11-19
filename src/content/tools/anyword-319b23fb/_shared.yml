@@ -1,0 +1,171 @@
+id: anyword-319b23fb
+website: https://www.anyword.com/
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: drafting
+    groupId: features
+    key: Blog input
+    value: Start Blog Wizard with a topic or keywords, then refine the generated
+      content.
+    source: https://www.anyword.com/blog-wizard
+    sourceTitle: Create Genuine, SEO-Friendly Blogs with Anyword’s AI
+    verifiedAt: 2026-09-15
+  - id: editing
+    groupId: features
+    key: Regeneration
+    value: Rephrase or regenerate the outline, headline, introduction, and body
+      paragraphs.
+    source: https://www.anyword.com/blog-wizard
+    sourceTitle: Create Genuine, SEO-Friendly Blogs with Anyword’s AI
+    verifiedAt: 2026-09-15
+  - id: voice
+    groupId: features
+    key: Brand voice
+    value: Store brand voice settings for marketing copy generation.
+    source: https://www.anyword.com/pricing
+    sourceTitle: Anyword | Pricing & Plans
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: Prediction scope
+    value: Blog performance predictions apply to headlines and introductions; they
+      are estimates of performance potential.
+    source: https://www.anyword.com/blog-wizard
+    sourceTitle: Create Genuine, SEO-Friendly Blogs with Anyword’s AI
+    verifiedAt: 2026-09-15
+  - id: custom-ai-models
+    groupId: features
+    key: Custom AI models
+    value: The Business plan includes custom ai models.
+    source: https://www.anyword.com/pricing
+    sourceTitle: Anyword | Pricing & Plans
+    verifiedAt: 2026-09-16
+  - id: private-language-model
+    groupId: features
+    key: Private language model
+    value: Private language model is available with the Enterprise plan.
+    source: https://www.anyword.com/pricing
+    sourceTitle: Anyword | Pricing & Plans
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: starter
+    price:
+      status: known
+      amount: 49
+      currency: USD
+      billingPeriod: month
+    source: https://www.anyword.com/pricing
+    sourceTitle: Anyword | Pricing & Plans
+    verifiedAt: 2026-09-15
+  - id: data-driven
+    price:
+      status: known
+      amount: 99
+      currency: USD
+      billingPeriod: month
+    source: https://www.anyword.com/pricing
+    sourceTitle: Anyword | Pricing & Plans
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: custom
+    source: https://www.anyword.com/pricing
+    sourceTitle: Anyword | Pricing & Plans
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.anyword.com/pricing
+    sourceTitle: Anyword | Pricing & Plans
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu474i3r-c0b79632
+    status: complete
+    exitCode: 0
+    url: https://www.anyword.com/
+    finalUrl: https://www.anyword.com/
+    capturedAt: 2026-09-16T14:28:32.383Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: anyword-319b23fb/mu474i3r-c0b79632/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 74684
+    favicon:
+      path: anyword-319b23fb/mu474i3r-c0b79632/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 32
+      height: 32
+      bytes: 4286
+      sourceUrl: https://cdn.prod.website-files.com/65a5365ee6f4219bc2d2f822/65e05bb0fa8c35f3c2c9fa58_Faf-icon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu474i3r-c0b79632
+    status: complete
+    exitCode: 0
+    url: https://www.anyword.com/
+    finalUrl: https://www.anyword.com/
+    capturedAt: 2026-09-16T14:28:32.383Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: anyword-319b23fb/mu474i3r-c0b79632/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 74684
+    favicon:
+      path: anyword-319b23fb/mu474i3r-c0b79632/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 32
+      height: 32
+      bytes: 4286
+      sourceUrl: https://cdn.prod.website-files.com/65a5365ee6f4219bc2d2f822/65e05bb0fa8c35f3c2c9fa58_Faf-icon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Anyword has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.500Z
+publishedAt: 2026-09-17T03:16:02.830Z

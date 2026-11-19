@@ -1,0 +1,179 @@
+id: sembly-ai-62213360
+website: https://www.sembly.ai
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: capture
+    groupId: features
+    key: Meeting capture
+    value: Captures Google Meet, Microsoft Teams, Zoom, and Webex meetings,
+      microphone recordings, and uploaded media.
+    source: https://www.sembly.ai/pricing/
+    sourceTitle: Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: languages
+    groupId: features
+    key: Languages
+    value: Transcribes more than 45 languages and supports mixed-language meetings.
+    source: https://www.sembly.ai/pricing/
+    sourceTitle: Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: notes
+    groupId: features
+    key: Structured notes
+    value: Produces searchable transcripts, meeting notes, summaries, and tasks from
+      captured conversations.
+    source: https://www.sembly.ai/pricing/
+    sourceTitle: Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: chat
+    groupId: features
+    key: Meeting chat
+    value: Provides basic AI chat on all plans and multi-meeting chat with advanced
+      search on Pro and higher tiers.
+    source: https://www.sembly.ai/pricing/
+    sourceTitle: Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: analysis
+    groupId: features
+    key: Meeting analysis
+    value: Paid team plans can add sentiment analysis, notable-event detection,
+      collections, analytics, and custom note templates.
+    source: https://www.sembly.ai/pricing/
+    sourceTitle: Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: automation
+    groupId: features
+    key: Automations
+    value: Supports Zapier automations on all plans and adds webhooks, MCP, and
+      workspace-wide automation controls on higher tiers.
+    source: https://www.sembly.ai/pricing/
+    sourceTitle: Pricing and Plans
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: basic
+    price:
+      status: known
+      amount: 17
+      currency: USD
+      billingPeriod: month
+    source: https://www.sembly.ai/pricing/
+    sourceTitle: Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 29
+      currency: USD
+      billingPeriod: month
+    source: https://www.sembly.ai/pricing/
+    sourceTitle: Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: max
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: month
+    source: https://www.sembly.ai/pricing/
+    sourceTitle: Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.sembly.ai/pricing/
+    sourceTitle: Pricing and Plans
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5hcg29-884528f7
+    status: complete
+    exitCode: 0
+    url: https://www.sembly.ai
+    finalUrl: https://www.sembly.ai/
+    capturedAt: 2026-09-17T12:02:25.236Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: sembly-ai-62213360/mu5hcg29-884528f7/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 45208
+    favicon:
+      path: sembly-ai-62213360/mu5hcg29-884528f7/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 256
+      height: 256
+      bytes: 5996
+      sourceUrl: https://www.sembly.ai/assets/favicon-256x256.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5hcg29-884528f7
+    status: complete
+    exitCode: 0
+    url: https://www.sembly.ai
+    finalUrl: https://www.sembly.ai/
+    capturedAt: 2026-09-17T12:02:25.236Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: sembly-ai-62213360/mu5hcg29-884528f7/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 45208
+    favicon:
+      path: sembly-ai-62213360/mu5hcg29-884528f7/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 256
+      height: 256
+      bytes: 5996
+      sourceUrl: https://www.sembly.ai/assets/favicon-256x256.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Sembly AI has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Sembly AI provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.428Z
+publishedAt: 2026-09-17T13:14:57.987Z

@@ -1,0 +1,94 @@
+locale: en
+name: Animaker
+slug: animaker
+summary: Animaker creates animated videos from prompts, then lets you adjust
+  characters, text, music, and scenes before exporting in a format supported by
+  your plan.
+factGroups:
+  - id: features
+    label: Features
+    summary: Animaker builds animated videos from prompts and editable scenes, then
+      lets you adjust characters, text, music, and exports within the chosen
+      plan.
+  - id: pricing
+    label: Pricing
+    summary: Animaker offers Free, Basic, Starter, Pro, and Enterprise plans. Higher
+      tiers increase video length, premium downloads, AI allowances, export
+      quality, and collaboration rights.
+  - id: limits
+    label: Limits
+    summary: Free exports include an Animaker watermark. AI video credits,
+      generative-video seconds, and premium downloads are separate allowances.
+factLabels:
+  - id: prompt-input
+    label: Prompt to animation
+  - id: advanced-edit
+    label: Animation editing
+  - id: output-formats
+    label: Export formats
+  - id: watermark
+    label: Watermark
+  - id: generation-allowances
+    label: Separate allowances
+  - id: live-collaboration
+    label: Live collaboration
+  - id: commercial-and-reselling-rights
+    label: Commercial and reselling rights
+pricingPlans:
+  - id: free
+    name: Free
+    description: Explore animation creation.
+    highlights:
+      - Watermarked exports
+  - id: basic
+    name: Basic
+    description: Make short animations.
+    billingNote: Annual payment; $15 monthly equivalent.
+    highlights:
+      - 5-minute videos
+      - 5 premium downloads per month
+      - 1,500 AI video credits per month
+  - id: starter
+    name: Starter
+    description: Export longer Full HD videos.
+    billingNote: Annual payment; $25 monthly equivalent.
+    highlights:
+      - 15-minute videos
+      - 10 premium downloads per month
+      - 90 generative video seconds per month
+  - id: pro
+    name: Pro
+    description: Create longer commercial videos.
+    billingNote: Annual payment; $43 monthly equivalent.
+    highlights:
+      - 30-minute videos
+      - 30 premium downloads per month
+      - 2K export
+  - id: enterprise
+    name: Enterprise
+    description: Collaborate with shared branding.
+    highlights:
+      - 4K export
+      - Live collaboration
+      - Commercial and reselling rights
+faq:
+  - id: start
+    question: Can I edit the generated animation?
+    factIds:
+      - advanced-edit
+  - id: limits
+    question: Why do my download and AI allowances differ?
+    factIds:
+      - generation-allowances
+  - id: format
+    question: Can I export an animation as a GIF?
+    factIds:
+      - output-formats
+  - id: watermark
+    question: Does the free plan remove the watermark?
+    factIds:
+      - watermark
+  - id: question-live-collaboration
+    question: Which plan includes live collaboration?
+    factIds:
+      - live-collaboration

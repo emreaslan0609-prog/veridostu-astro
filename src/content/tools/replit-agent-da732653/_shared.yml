@@ -1,0 +1,169 @@
+id: replit-agent-da732653
+website: https://replit.com
+category: Development
+factGroups:
+  - id: features
+facts:
+  - id: prompt-build
+    groupId: features
+    key: Prompt-to-app workflow
+    value: Builds applications from natural-language requests inside a Replit
+      workspace.
+    source: https://replit.com/ai
+    sourceTitle: Replit AI
+    verifiedAt: 2026-09-17
+  - id: plan-mode
+    groupId: features
+    key: Plan mode
+    value: Paid plans include a planning mode for structuring work before the agent
+      modifies a project.
+    source: https://replit.com/pricing
+    sourceTitle: Pricing and Plans | Replit
+    verifiedAt: 2026-09-17
+  - id: free-mode
+    groupId: features
+    key: Free Mode projects
+    value: Core includes up to 60 projects and up to 30 hours of chat on Free Mode.
+    source: https://replit.com/pricing
+    sourceTitle: Pricing and Plans | Replit
+    verifiedAt: 2026-09-17
+  - id: parallel-agents
+    groupId: features
+    key: Parallel agents
+    value: Pro supports up to 10 parallel agents for concurrent project work.
+    source: https://replit.com/pricing
+    sourceTitle: Pricing and Plans | Replit
+    verifiedAt: 2026-09-17
+  - id: collaboration
+    groupId: features
+    key: Collaboration
+    value: Pro supports up to 15 collaborators and invitations for up to 50 viewers.
+    source: https://replit.com/pricing
+    sourceTitle: Pricing and Plans | Replit
+    verifiedAt: 2026-09-17
+  - id: rollback
+    groupId: features
+    key: Database rollback
+    value: Pro includes database rollback for up to 28 days.
+    source: https://replit.com/pricing
+    sourceTitle: Pricing and Plans | Replit
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: core
+    price:
+      status: known
+      amount: 18
+      currency: USD
+      billingPeriod: month
+    source: https://replit.com/pricing
+    sourceTitle: Pricing and Plans | Replit
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 90
+      currency: USD
+      billingPeriod: month
+    source: https://replit.com/pricing
+    sourceTitle: Pricing and Plans | Replit
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://replit.com/pricing
+    sourceTitle: Pricing and Plans | Replit
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5bc4ff-71c72839
+    status: complete
+    exitCode: 0
+    url: https://replit.com
+    finalUrl: https://replit.com/
+    capturedAt: 2026-09-17T09:14:12.469Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: replit-agent-da732653/mu5bc4ff-71c72839/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 19368
+    favicon:
+      path: replit-agent-da732653/mu5bc4ff-71c72839/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 192
+      height: 192
+      bytes: 1092
+      sourceUrl: https://replit.com/public/icons/favicon-prompt-192-rebrand.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5bc4ff-71c72839
+    status: complete
+    exitCode: 0
+    url: https://replit.com
+    finalUrl: https://replit.com/
+    capturedAt: 2026-09-17T09:14:12.469Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: replit-agent-da732653/mu5bc4ff-71c72839/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 19368
+    favicon:
+      path: replit-agent-da732653/mu5bc4ff-71c72839/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 192
+      height: 192
+      bytes: 1092
+      sourceUrl: https://replit.com/public/icons/favicon-prompt-192-rebrand.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Replit Agent has a complete, independently useful product profile
+      with sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Replit Agent provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.413Z
+publishedAt: 2026-09-17T13:14:55.886Z

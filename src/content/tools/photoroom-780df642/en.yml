@@ -1,0 +1,97 @@
+locale: en
+name: Photoroom
+slug: photoroom
+summary: Edit product photos with background removal, generated scenes, brand
+  assets, and batch workflows across web and mobile.
+factGroups:
+  - id: features
+    label: Features
+    summary: Photoroom edits product photos with background removal, generated
+      scenes, brand assets, batch workflows, and web or mobile tools for
+      commerce imagery.
+  - id: pricing
+    label: Pricing
+    summary: Photoroom offers Free, Pro, Max, Ultra, and Enterprise plans. Pro
+      starts with 8,000 AI credits and 1,000 exports per month, while higher
+      tiers expand both pools.
+  - id: limits
+    label: Limits
+    summary: AI credits and export limits renew each billing cycle. API and MCP use
+      separate allowances, and exports pause after the monthly export cap is
+      reached.
+factLabels:
+  - id: backgrounds
+    label: Generate backgrounds
+  - id: image-guidance
+    label: Guide the background
+  - id: batch-consistency
+    label: Control batch consistency
+  - id: download-and-edit
+    label: Download or keep editing
+  - id: web-prompt-limit
+    label: Web prompt behavior
+  - id: credit-export-limits
+    label: Credits and exports
+pricingPlans:
+  - id: free
+    name: Free
+    description: For trying product-background editing.
+    highlights:
+      - Background removal
+      - Limited AI background access
+  - id: pro
+    name: Pro
+    description: For individual sellers.
+    billingNote: The official page did not expose a numeric price. Credit allowances
+      may vary by country or region.
+    highlights:
+      - 8,000 AI credits per month
+      - 1,000 exports per month
+      - AI Backgrounds
+  - id: max
+    name: Max
+    description: For small businesses with larger catalogs.
+    billingNote: The official page did not expose a numeric price. Credit allowances
+      may vary by country or region.
+    highlights:
+      - 25,000 AI credits per month
+      - 3,000 exports per month
+      - Shopify integration
+  - id: ultra
+    name: Ultra
+    description: For higher-volume product production.
+    billingNote: The official page did not expose a numeric price. Credit allowances
+      may vary by country or region.
+    highlights:
+      - 75,000 AI credits per month
+      - 10,000 exports per month
+      - 4K image and video output
+  - id: enterprise
+    name: Enterprise
+    description: For custom capacity and enterprise controls.
+    highlights:
+      - Tailored credits and exports
+      - Visual QA tools
+      - SSO and dedicated support
+faq:
+  - id: backgrounds
+    question: What can guide a generated background?
+    factIds:
+      - backgrounds
+      - image-guidance
+  - id: theme
+    question: Why did my web prompt stop affecting the result?
+    factIds:
+      - web-prompt-limit
+  - id: batch
+    question: Can I reduce background variation across products?
+    factIds:
+      - batch-consistency
+  - id: download
+    question: Can I edit the result before downloading?
+    factIds:
+      - download-and-edit
+  - id: limits
+    question: What happens when I use the export allowance?
+    factIds:
+      - credit-export-limits

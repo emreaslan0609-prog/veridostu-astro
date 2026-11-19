@@ -1,0 +1,151 @@
+id: mathpapa-c09a9e27
+website: https://www.mathpapa.com
+category: Education
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Equation solving
+    value: Solve supported algebra equations with MathPapa.
+    source: https://www.mathpapa.com/algebra-calculator.html
+    sourceTitle: MathPapa Algebra Calculator
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Step-by-step work
+    value: Review intermediate steps for supported problems.
+    source: https://www.mathpapa.com/algebra-calculator.html
+    sourceTitle: MathPapa Algebra Calculator
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Expression simplification
+    value: Simplify algebraic expressions and inspect the transformed result.
+    source: https://www.mathpapa.com/algebra-calculator.html
+    sourceTitle: MathPapa Algebra Calculator
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Factoring
+    value: Factor supported polynomial expressions.
+    source: https://www.mathpapa.com/algebra-calculator.html
+    sourceTitle: MathPapa Algebra Calculator
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Graph support
+    value: Use available graph or visual output to inspect relationships.
+    source: https://www.mathpapa.com/algebra-calculator.html
+    sourceTitle: MathPapa Algebra Calculator
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Practice access
+    value: Open the web calculator without installing a desktop application.
+    source: https://www.mathpapa.com/algebra-calculator.html
+    sourceTitle: MathPapa Algebra Calculator
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.mathpapa.com/algebra-calculator.html
+    sourceTitle: MathPapa Algebra Calculator
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5c1ln4-edd575ed
+    status: complete
+    exitCode: 0
+    url: https://www.mathpapa.com
+    finalUrl: https://www.mathpapa.com/
+    capturedAt: 2026-09-17T09:34:01.171Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: mathpapa-c09a9e27/mu5c1ln4-edd575ed/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 59412
+    favicon:
+      path: mathpapa-c09a9e27/mu5c1ln4-edd575ed/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 32
+      height: 32
+      bytes: 622
+      sourceUrl: https://d3643w4z47srw1.cloudfront.net/images/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5c1ln4-edd575ed
+    status: complete
+    exitCode: 0
+    url: https://www.mathpapa.com
+    finalUrl: https://www.mathpapa.com/
+    capturedAt: 2026-09-17T09:34:01.171Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: mathpapa-c09a9e27/mu5c1ln4-edd575ed/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 59412
+    favicon:
+      path: mathpapa-c09a9e27/mu5c1ln4-edd575ed/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 32
+      height: 32
+      bytes: 622
+      sourceUrl: https://d3643w4z47srw1.cloudfront.net/images/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: MathPapa has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: MathPapa provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.347Z
+publishedAt: 2026-09-17T13:14:46.835Z

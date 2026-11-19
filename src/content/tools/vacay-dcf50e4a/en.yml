@@ -1,0 +1,81 @@
+locale: en
+name: Vacay
+slug: vacay
+summary: Vacay provides conversational travel search and an itinerary builder,
+  with direct provider links, destination guides, and paid tools for travelers
+  and advisors.
+factGroups:
+  - id: features
+    label: Features
+    summary: Vacay offers conversational travel search and itinerary building, with
+      direct provider links, destination guides, and tools for travelers or
+      advisors.
+  - id: pricing
+    label: Pricing
+    summary: Vacay lists Personal, Premium, Professional, and Enterprise tiers.
+      Higher plans add enhanced assistants, saved or client itineraries, and
+      white-label content.
+  - id: limits
+    label: Limits
+    summary: Vacay's paid plans are currently limited to customers in the United States.
+factLabels:
+  - id: search
+    label: Conversational search
+  - id: planner
+    label: Itinerary builder
+  - id: links
+    label: Provider links
+  - id: region
+    label: Paid-plan region
+  - id: standard-chatbot
+    label: Standard chatbot
+  - id: chat-history
+    label: Chat history
+pricingPlans:
+  - id: personal
+    name: Personal
+    description: Occasional travel planning.
+    highlights:
+      - Standard chatbot
+      - Itinerary planner
+      - Chat history
+  - id: premium
+    name: Premium
+    description: Frequent planning and saved itineraries.
+    billingNote: Monthly billing; US customers only.
+    highlights:
+      - Enhanced assistants
+      - Saved itineraries
+  - id: professional
+    name: Professional
+    description: Travel advisors and agencies.
+    billingNote: Monthly billing; US customers only.
+    highlights:
+      - Client itineraries
+      - White-label content
+  - id: enterprise
+    name: Enterprise
+    description: Organization-specific travel tools.
+    highlights:
+      - Contact the provider
+faq:
+  - id: question-search
+    question: Can I refine travel questions in conversation?
+    factIds:
+      - search
+  - id: question-planner
+    question: Can Vacay draft an itinerary?
+    factIds:
+      - planner
+  - id: question-links
+    question: Does it link to travel providers?
+    factIds:
+      - links
+  - id: question-region
+    question: Where are paid plans available?
+    factIds:
+      - region
+  - id: question-standard-chatbot
+    question: Which plan includes standard chatbot?
+    factIds:
+      - standard-chatbot

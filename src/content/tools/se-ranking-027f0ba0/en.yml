@@ -1,0 +1,79 @@
+locale: en
+name: SE Ranking
+slug: se-ranking
+summary: SE Ranking provides keyword, competitor, and site research with rank
+  tracking and an MCP connection that supplies SEO data to AI assistants.
+factGroups:
+  - id: features
+    label: Features
+    summary: SE Ranking supplies keyword ideas, demand, trends, CPC, competition,
+      and difficulty data to compatible AI assistants through its hosted MCP
+      server.
+  - id: pricing
+    label: Pricing
+    summary: SE Ranking offers a 14-day no-card trial, then Core and Growth plans
+      with project, keyword, and API-credit allowances, plus Enterprise for
+      custom limits and integrations.
+  - id: limits
+    label: Limits
+    summary: MCP requests use the API-credit allowance included with the
+      subscription. Separate pay-as-you-go API access is also available.
+factLabels:
+  - id: ai-research
+    label: AI-assisted research
+  - id: integration
+    label: Hosted connection
+  - id: keyword-data
+    label: Keyword data
+  - id: credits
+    label: MCP allowance
+  - id: trial
+    label: Trial access
+  - id: full-api-and-advanced-integrations
+    label: Full API and advanced integrations
+  - id: custom-limits
+    label: Custom limits
+pricingPlans:
+  - id: core
+    name: Core
+    description: Research and monitor a small marketing portfolio.
+    billingNote: Billed annually; monthly billing is $129/month.
+    highlights:
+      - 10 projects and 1 manager seat
+      - 2,000 tracked keywords
+      - 25,000 API credits
+  - id: growth
+    name: Growth
+    description: Coordinate research across several clients.
+    billingNote: Billed annually; monthly billing is $279/month.
+    highlights:
+      - 30 projects and 3 manager seats
+      - 5,000 tracked keywords
+      - 100,000 API credits
+  - id: enterprise
+    name: Enterprise
+    description: Configure large-team SEO and GEO work.
+    highlights:
+      - Custom limits
+      - Full API and advanced integrations
+faq:
+  - id: ai-research
+    question: What keyword information can the MCP connection supply?
+    factIds:
+      - ai-research
+  - id: integration
+    question: What do I need to connect an AI assistant?
+    factIds:
+      - integration
+  - id: keyword-data
+    question: Which metrics can the research workflow retrieve?
+    factIds:
+      - keyword-data
+  - id: question-full-api-and-advanced-integrations
+    question: Which plan includes full api and advanced integrations?
+    factIds:
+      - full-api-and-advanced-integrations
+  - id: question-custom-limits
+    question: Which plan includes custom limits?
+    factIds:
+      - custom-limits

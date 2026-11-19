@@ -1,0 +1,171 @@
+id: plumelin-d0eaab4c
+website: https://plumelin.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: outline-scenes
+    groupId: features
+    key: Outline and scenes
+    value: Organize a book with an outline, scenes, and connected worldbuilding.
+    source: https://plumelin.com/en/pricing/
+    sourceTitle: Plumelin Pricing
+    verifiedAt: 2026-09-17
+  - id: ai-imports
+    groupId: features
+    key: AI-assisted imports
+    value: Use AI-assisted imports on the Author and Studio plans.
+    source: https://plumelin.com/en/pricing/
+    sourceTitle: Plumelin Pricing
+    verifiedAt: 2026-09-17
+  - id: suggestion-mode
+    groupId: features
+    key: Suggestion mode
+    value: Review revisions with a dedicated suggestion mode.
+    source: https://plumelin.com/en/pricing/
+    sourceTitle: Plumelin Pricing
+    verifiedAt: 2026-09-17
+  - id: exports
+    groupId: features
+    key: Publishing exports
+    value: Export DOCX, EPUB, PDF, TXT, Markdown, and HTML according to plan.
+    source: https://plumelin.com/en/pricing/
+    sourceTitle: Plumelin Pricing
+    verifiedAt: 2026-09-17
+  - id: collaboration
+    groupId: features
+    key: Collaboration
+    value: Open a project to invited collaborators on Studio.
+    source: https://plumelin.com/en/pricing/
+    sourceTitle: Plumelin Pricing
+    verifiedAt: 2026-09-17
+  - id: version-history
+    groupId: features
+    key: Version history
+    value: Keep project history while writing and revising.
+    source: https://plumelin.com/en/pricing/
+    sourceTitle: Plumelin Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://plumelin.com/en/pricing/
+    sourceTitle: Plumelin Pricing
+    verifiedAt: 2026-09-17
+  - id: author
+    price:
+      status: known
+      amount: 7
+      currency: EUR
+      billingPeriod: month
+    source: https://plumelin.com/en/pricing/
+    sourceTitle: Plumelin Pricing
+    verifiedAt: 2026-09-17
+  - id: studio
+    price:
+      status: known
+      amount: 15
+      currency: EUR
+      billingPeriod: month
+    source: https://plumelin.com/en/pricing/
+    sourceTitle: Plumelin Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5d2fg9-65e6611f
+    status: complete
+    exitCode: 0
+    url: https://plumelin.com
+    finalUrl: https://plumelin.com/fr/
+    capturedAt: 2026-09-17T10:02:39.426Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: favicon
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+        locale: en-US
+    screenshot:
+      path: plumelin-d0eaab4c/mu5cshx8-d2a7338a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 57022
+    favicon:
+      path: plumelin-d0eaab4c/mu5d2fg9-65e6611f/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 512
+      height: 512
+      bytes: 8288
+      sourceUrl: https://plumelin.com/assets/favicon.svg?v=feather-20260909
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5d2fg9-65e6611f
+    status: complete
+    exitCode: 0
+    url: https://plumelin.com
+    finalUrl: https://plumelin.com/fr/
+    capturedAt: 2026-09-17T10:02:39.426Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: favicon
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+        locale: en-US
+    screenshot:
+      path: plumelin-d0eaab4c/mu5cshx8-d2a7338a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 57022
+    favicon:
+      path: plumelin-d0eaab4c/mu5d2fg9-65e6611f/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 512
+      height: 512
+      bytes: 8288
+      sourceUrl: https://plumelin.com/assets/favicon.svg?v=feather-20260909
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Plumelin has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Plumelin provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.397Z
+publishedAt: 2026-09-17T13:14:53.543Z

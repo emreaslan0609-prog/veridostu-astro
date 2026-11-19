@@ -1,0 +1,74 @@
+locale: en
+name: Rankability
+slug: rankability
+summary: Rankability combines content optimization, AI search visibility, rank tracking, and publishing workflows for SEO teams.
+factGroups:
+  - id: features
+    label: Features
+    summary: On-page research, optimization, and monitoring capabilities.
+  - id: pricing
+    label: Pricing
+    summary: Base plans differ by projects, documents, credits, or tracked queries.
+  - id: limits
+    label: Limits
+    summary: Check the plan allowance that matches your site and publishing volume.
+factLabels:
+  - id: content-briefs
+    label: Content briefs
+  - id: copywriter
+    label: Content optimization
+  - id: daily-tracking
+    label: Daily tracking
+  - id: serena
+    label: AI teammate
+  - id: integrations
+    label: Data integrations
+  - id: publishing
+    label: Publishing workflows
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: For one workspace and a focused prompt set.
+    highlights:
+      - 60 active prompts
+      - 1 workspace
+      - Unlimited seats
+  - id: core
+    name: Core
+    description: For teams tracking more platforms and brands.
+    highlights:
+      - 125 active prompts
+      - 3 workspaces
+      - ChatGPT, Google, Claude, and Perplexity coverage
+  - id: team
+    name: Team
+    description: For agencies managing several brands and broad AI-platform coverage.
+    highlights:
+      - 250 active prompts
+      - 10 workspaces
+      - Unlimited seats
+faq:
+  - id: question-1
+    question: Can this tool help plan an optimized page?
+    factIds:
+      - content-briefs
+  - id: question-2
+    question: Can it improve existing page content?
+    factIds:
+      - copywriter
+  - id: question-3
+    question: Does it monitor search performance?
+    factIds:
+      - daily-tracking
+  - id: question-4
+    question: What automation does it provide?
+    factIds:
+      - serena
+  - id: question-5
+    question: Which integrations or exports are available?
+    factIds:
+      - integrations
+  - id: question-6
+    question: What usage limit should I check first?
+    factIds:
+      - publishing

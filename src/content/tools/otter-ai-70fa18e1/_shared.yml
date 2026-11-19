@@ -1,0 +1,194 @@
+id: otter-ai-70fa18e1
+website: https://otter.ai
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Input
+    value: Live Zoom, Microsoft Teams and Google Meet calls, in-app recordings, and
+      imported audio or video files.
+    source: https://otter.ai/pricing
+    sourceTitle: Otter.ai pricing
+    verifiedAt: 2026-09-15
+  - id: capture-setup
+    groupId: features
+    key: Capture setup
+    value: Connect a Google or Microsoft calendar to let Otter Notetaker join
+      scheduled calls, or record and import from the web, iOS or Android apps.
+    source: https://otter.ai/zoom
+    sourceTitle: Otter for Zoom
+    verifiedAt: 2026-09-15
+  - id: meeting-notes
+    groupId: features
+    key: Meeting notes
+    value: Produces a live transcript, summary, outline and action items; users can
+      highlight, comment and assign actions in the transcript.
+    source: https://otter.ai/zoom
+    sourceTitle: Otter for Zoom
+    verifiedAt: 2026-09-15
+  - id: platforms-languages
+    groupId: features
+    key: Platforms & languages
+    value: Available on the web, iOS and Android. The pricing page lists English,
+      Spanish, French, German, Japanese and Chinese transcription.
+    source: https://otter.ai/pricing
+    sourceTitle: Otter.ai pricing
+    verifiedAt: 2026-09-15
+  - id: integrations
+    groupId: features
+    key: Integrations
+    value: Works with Zoom, Microsoft Teams and Google Meet, with calendar-based
+      auto-join; paid plans add workflow integrations.
+    source: https://otter.ai/pricing
+    sourceTitle: Otter.ai pricing
+    verifiedAt: 2026-09-15
+  - id: access-cost
+    groupId: pricing
+    key: Access & cost
+    value: Basic is free with 300 transcription minutes each month and three
+      lifetime file imports. Pro is listed at $8.33 per user per month when
+      billed annually.
+    source: https://otter.ai/pricing
+    sourceTitle: Otter.ai pricing
+    verifiedAt: 2026-09-15
+  - id: practical-limit
+    groupId: limits
+    key: Practical limit
+    value: Each imported file can be up to 5 GB. Pro includes 1,200 monthly
+      transcription minutes, ten monthly imports and up to 90 minutes per
+      meeting.
+    source: https://help.otter.ai/hc/en-us/articles/360047733574-Import-an-audio-or-video-file
+    sourceTitle: Import an audio or video file
+    verifiedAt: 2026-09-15
+  - id: data-sharing
+    groupId: limits
+    key: Data & sharing
+    value: Business adds team features and unlimited storage. Enterprise lists SSO,
+      SCIM, domain capture and custom retention policies.
+    source: https://otter.ai/pricing
+    sourceTitle: Otter.ai pricing
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://otter.ai/pricing
+    sourceTitle: Otter.ai pricing
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 8.33
+      currency: USD
+      billingPeriod: user/month
+    source: https://otter.ai/pricing
+    sourceTitle: Otter.ai pricing
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 19.99
+      currency: USD
+      billingPeriod: user/month
+    source: https://otter.ai/pricing
+    sourceTitle: Otter.ai pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://otter.ai/pricing
+    sourceTitle: Otter.ai pricing
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu479551-7a471610
+    status: complete
+    exitCode: 0
+    url: https://otter.ai
+    finalUrl: https://otter.ai/
+    capturedAt: 2026-09-16T14:32:08.786Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: otter-ai-70fa18e1/mu479551-7a471610/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 42108
+    favicon:
+      path: otter-ai-70fa18e1/mu479551-7a471610/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 553
+      sourceUrl: https://cdn.prod.website-files.com/618e9316785b3582a5178502/618e94bcbca88b51e2ad81f7_favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu479551-7a471610
+    status: complete
+    exitCode: 0
+    url: https://otter.ai
+    finalUrl: https://otter.ai/
+    capturedAt: 2026-09-16T14:32:08.786Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: otter-ai-70fa18e1/mu479551-7a471610/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 42108
+    favicon:
+      path: otter-ai-70fa18e1/mu479551-7a471610/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 553
+      sourceUrl: https://cdn.prod.website-files.com/618e9316785b3582a5178502/618e94bcbca88b51e2ad81f7_favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Otter.ai has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.767Z
+publishedAt: 2026-09-17T03:16:32.870Z

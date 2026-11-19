@@ -1,0 +1,84 @@
+locale: en
+name: Rossum
+slug: rossum
+summary: Rossum extracts and validates transactional document data, routes
+  exceptions for review, and connects approved records with enterprise systems.
+factGroups:
+  - id: features
+    label: Features
+    summary: Rossum receives business documents from email, scanners, and drives,
+      validates extracted values against rules and master data, and keeps
+      searchable exception and audit records.
+  - id: pricing
+    label: Pricing
+    summary: Rossum lists Starter, Business, Enterprise, and Ultimate plans, with
+      pricing quoted for document volume, workflow complexity, and selected
+      add-ons.
+  - id: limits
+    label: Limits
+    summary: Rossum requires at least a one-year contract, and volume, workflow
+      complexity, and add-ons affect the final quote.
+factLabels:
+  - id: ingestion
+    label: Document intake
+  - id: validation
+    label: Validation
+  - id: audit
+    label: Document history
+  - id: contract
+    label: Contract term
+  - id: api-access
+    label: API access
+  - id: custom-logic
+    label: Custom logic
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Document capture and review.
+    billingNote: Starting price; request a volume-specific quote.
+    highlights:
+      - Unlimited seats
+      - Validation screen
+      - API access
+  - id: business
+    name: Business
+    description: Connected document workflows.
+    highlights:
+      - Master-data matching
+      - Duplicate handling
+      - Custom logic
+  - id: enterprise
+    name: Enterprise
+    description: Custom access and deployment needs.
+    highlights:
+      - SSO option
+      - Sandbox
+      - Cloud-location choice
+  - id: ultimate
+    name: Ultimate
+    description: Multi-document transactions at scale.
+    highlights:
+      - Embedded interface
+      - Additional sandbox
+      - Three-year archive
+faq:
+  - id: question-ingestion
+    question: How can documents enter Rossum?
+    factIds:
+      - ingestion
+  - id: question-validation
+    question: How are extracted values reviewed?
+    factIds:
+      - validation
+  - id: question-audit
+    question: Can reviewers see the document history?
+    factIds:
+      - audit
+  - id: question-contract
+    question: Is there a minimum contract term?
+    factIds:
+      - contract
+  - id: question-api-access
+    question: Which plan includes api access?
+    factIds:
+      - api-access

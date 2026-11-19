@@ -1,0 +1,165 @@
+id: sudowrite-6eb7c0cb
+website: https://sudowrite.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: brainstorm
+    groupId: features
+    key: Brainstorm
+    value: Generate options for plot points, characters, settings, and names.
+    source: https://sudowrite.com/pricing
+    sourceTitle: Sudowrite Pricing
+    verifiedAt: 2026-09-16
+  - id: write
+    groupId: features
+    key: Write
+    value: Continue a draft with prose suggestions grounded in the current manuscript.
+    source: https://sudowrite.com/pricing
+    sourceTitle: Sudowrite Pricing
+    verifiedAt: 2026-09-16
+  - id: rewrite
+    groupId: features
+    key: Rewrite
+    value: Rephrase selected text with controllable alternatives.
+    source: https://sudowrite.com/pricing
+    sourceTitle: Sudowrite Pricing
+    verifiedAt: 2026-09-16
+  - id: describe
+    groupId: features
+    key: Describe
+    value: Expand sensory detail around a selected subject.
+    source: https://sudowrite.com/pricing
+    sourceTitle: Sudowrite Pricing
+    verifiedAt: 2026-09-16
+  - id: story-bible
+    groupId: features
+    key: Story Bible
+    value: Keep synopsis, characters, world details, and outline beside the draft.
+    source: https://sudowrite.com/pricing
+    sourceTitle: Sudowrite Pricing
+    verifiedAt: 2026-09-16
+  - id: canvas
+    groupId: features
+    key: Canvas
+    value: Arrange story ideas and plot developments on a visual planning surface.
+    source: https://sudowrite.com/pricing
+    sourceTitle: Sudowrite Pricing
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: hobby-student
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://sudowrite.com/pricing
+    sourceTitle: Sudowrite Pricing
+    verifiedAt: 2026-09-16
+  - id: professional
+    price:
+      status: known
+      amount: 22
+      currency: USD
+      billingPeriod: month
+    source: https://sudowrite.com/pricing
+    sourceTitle: Sudowrite Pricing
+    verifiedAt: 2026-09-16
+  - id: max
+    price:
+      status: known
+      amount: 44
+      currency: USD
+      billingPeriod: month
+    source: https://sudowrite.com/pricing
+    sourceTitle: Sudowrite Pricing
+    verifiedAt: 2026-09-16
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu4fthzo-6c06cd3c
+    status: complete
+    exitCode: 0
+    url: https://sudowrite.com
+    finalUrl: https://sudowrite.com/
+    capturedAt: 2026-09-16T18:31:55.480Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: sudowrite-6eb7c0cb/mu4fthzo-6c06cd3c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 68844
+    favicon:
+      path: sudowrite-6eb7c0cb/mu4fthzo-6c06cd3c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 2905
+      sourceUrl: https://framerusercontent.com/images/5P8G75bSTVJjQUUwQiqbW3rrU74.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4fthzo-6c06cd3c
+    status: complete
+    exitCode: 0
+    url: https://sudowrite.com
+    finalUrl: https://sudowrite.com/
+    capturedAt: 2026-09-16T18:31:55.480Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: sudowrite-6eb7c0cb/mu4fthzo-6c06cd3c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 68844
+    favicon:
+      path: sudowrite-6eb7c0cb/mu4fthzo-6c06cd3c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 2905
+      sourceUrl: https://framerusercontent.com/images/5P8G75bSTVJjQUUwQiqbW3rrU74.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Sudowrite has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.886Z
+publishedAt: 2026-09-17T03:16:45.432Z

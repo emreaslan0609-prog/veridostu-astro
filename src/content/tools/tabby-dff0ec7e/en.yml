@@ -1,0 +1,86 @@
+locale: en
+name: Tabby
+slug: tabby
+summary: A self-hosted AI coding assistant that provides code completion, chat,
+  repository-aware answers, and team controls across supported editors.
+factGroups:
+  - id: features
+    label: Features
+    summary: Tabby combines local-first model serving with editor extensions, code
+      completion, chat, and repository context.
+  - id: pricing
+    label: Pricing
+    summary: Tabby offers a free open-source Community tier, a per-seat Team tier,
+      and custom Enterprise terms.
+  - id: limits
+    label: Limits
+    summary: Deployment, user limits, administration, and support differ by license
+      tier.
+factLabels:
+  - id: self-hosted
+    label: Self-hosted deployment
+  - id: code-completion
+    label: Code completion
+  - id: answer-engine
+    label: Answer Engine
+  - id: context-providers
+    label: Context providers
+  - id: ide-extensions
+    label: Editor extensions
+  - id: model-choice
+    label: Model choice
+  - id: team-limit
+    label: Team user limit
+  - id: enterprise-controls
+    label: Administrative controls
+pricingPlans:
+  - id: community
+    name: Community
+    description: For individuals and small teams that can operate a local Tabby deployment.
+    highlights:
+      - Up to 5 users
+      - Local deployment
+      - Code completion, Answer Engine, inline chat, and context providers
+  - id: team
+    name: Team
+    description: For growing teams that need a supported deployment and
+      organizational features.
+    highlights:
+      - Up to 50 users
+      - Flexible deployment
+      - Usage reports and analytics
+  - id: enterprise
+    name: Enterprise
+    description: For larger organizations that need unlimited users, tailored
+      deployment, and advanced administration.
+    billingNote: Customized and billed annually.
+    highlights:
+      - Unlimited users
+      - Single sign-on and authentication-domain controls
+      - Dedicated Slack support and roadmap prioritization
+faq:
+  - id: faq-self-hosted
+    question: Can Tabby run on my own infrastructure?
+    factIds:
+      - self-hosted
+  - id: faq-editors
+    question: How does Tabby connect to a coding environment?
+    factIds:
+      - ide-extensions
+  - id: faq-models
+    question: Can I choose the coding model behind Tabby?
+    factIds:
+      - model-choice
+  - id: faq-chat
+    question: Does Tabby support code questions as well as completions?
+    factIds:
+      - answer-engine
+      - code-completion
+  - id: faq-community
+    question: What does the free Community tier include?
+    answer: The Community tier supports up to five users with local deployment, code
+      completion, Answer Engine, inline chat, and context providers.
+  - id: faq-team-limit
+    question: When does a team need Enterprise rather than Team?
+    answer: Team is capped at 50 users. Enterprise adds unlimited users, tailored
+      deployment, advanced identity controls, and dedicated support.

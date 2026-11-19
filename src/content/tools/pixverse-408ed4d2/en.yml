@@ -1,0 +1,109 @@
+locale: en
+name: PixVerse
+slug: pixverse
+summary: PixVerse supports image-led video creation with generation controls, production tools, and plan-based capacity.
+factGroups:
+  - id: features
+    label: Features
+    summary: Capabilities relevant to turning still imagery into usable moving footage.
+  - id: pricing
+    label: Pricing
+    summary: Current base plans from the official pricing source.
+  - id: limits
+    label: Limits
+    summary: Credits, processing priority, resolution, and concurrency vary by plan.
+factLabels:
+  - id: image-to-video
+    label: Image to video
+  - id: model-selection
+    label: Model selection
+  - id: resolution
+    label: Resolution controls
+  - id: camera-motion
+    label: Camera movement
+  - id: concurrency
+    label: Concurrent generation
+  - id: commercial-use
+    label: Commercial use
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: Entry access for trying video generation.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Free monthly credits
+      - Standard generation queue
+      - Watermarked output may apply
+  - id: standard
+    name: Standard
+    description: Regular solo creation with more credits.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Monthly credit allowance
+      - Higher generation priority
+      - Commercial-use access
+  - id: pro
+    name: Pro
+    description: Higher-volume video generation.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - More monthly credits
+      - More concurrent jobs
+      - Higher-resolution options
+  - id: premium
+    name: Premium
+    description: Frequent creator plan with expanded capacity.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Large credit allowance
+      - Faster generation
+      - Expanded concurrency
+  - id: ultra
+    name: Ultra
+    description: High-throughput individual production.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Very large credit allowance
+      - Highest individual concurrency
+      - Priority processing
+  - id: team-ultra
+    name: Team Ultra
+    description: Per-seat production plan for teams.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Per-seat monthly price
+      - Shared team workflow
+      - High generation capacity
+  - id: enterprise
+    name: Enterprise
+    description: Entry enterprise package with organizational support.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Starts at published monthly amount
+      - Business support
+      - Organization-oriented capacity
+faq:
+  - id: question-1
+    question: Can it turn an image into video?
+    factIds:
+      - image-to-video
+  - id: question-2
+    question: What creative control does it provide?
+    factIds:
+      - model-selection
+  - id: question-3
+    question: How can it guide movement or structure?
+    factIds:
+      - resolution
+  - id: question-4
+    question: What production workflow does it support?
+    factIds:
+      - camera-motion
+  - id: question-5
+    question: How do plans affect output or capacity?
+    factIds:
+      - concurrency
+  - id: question-6
+    question: Is it suited to repeat production?
+    factIds:
+      - commercial-use

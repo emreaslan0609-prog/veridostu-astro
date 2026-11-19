@@ -1,0 +1,17 @@
+id: example-research-tool
+website: https://example.com
+category: Research
+facts:
+  - id: platform
+    groupId: features
+    key: platform
+    value: Web
+    source: https://example.com/docs
+    sourceTitle: Example documentation
+    verifiedAt: 2026-09-12
+pricingPlans: []
+workflow:
+  status: candidate
+  revision: 1
+factGroups:
+  - id: features

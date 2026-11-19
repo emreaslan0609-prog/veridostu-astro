@@ -1,0 +1,150 @@
+locale: en
+name: FireCut
+slug: firecut-ai
+summary: FireCut automates repetitive video-editing work in Premiere Pro and DaVinci Resolve, with a browser-based Shorts editor for turning footage into short clips.
+factGroups:
+  - id: features
+    label: Features
+    summary: FireCut works inside Premiere Pro and DaVinci Resolve to cut silences, add captions, edit podcasts, find B-roll, and prepare short clips from longer videos.
+  - id: pricing
+    label: Pricing
+    summary: FireCut has separate plans for its Premiere Pro plugin, DaVinci Resolve plugin, browser-based Shorts editor, and teams. Prices and usage allowances differ across these products.
+  - id: limits
+    label: Limits
+    summary: Plugin support depends on the editing software and operating system. FireCut Shorts has a free tier with video-length, monthly-count, resolution, and watermark limits.
+factLabels:
+  - id: silence-editing
+    label: Silence and pause editing
+  - id: captions-and-transcripts
+    label: Captions and transcript export
+  - id: podcast-multitrack
+    label: Podcast camera switching
+  - id: highlight-clips
+    label: Long-form highlights
+  - id: contextual-broll
+    label: Contextual B-roll
+  - id: chapter-markers
+    label: Chapters and publishing details
+  - id: premiere-requirement
+    label: Premiere Pro requirement
+  - id: resolve-requirement
+    label: DaVinci Resolve requirement
+  - id: resolve-transcription-limit
+    label: Resolve transcription quota
+  - id: shorts-free-boundary
+    label: Shorts free-plan limits
+  - id: lifetime-license-terms
+    label: Lifetime license update terms
+pricingPlans:
+  - id: premiere-starter
+    name: Starter
+    description: Use the Premiere Pro plugin for silence cutting and J-cuts.
+    billingNote: $10 per month equivalent with yearly billing; a 7-day free trial is offered. Taxes may apply.
+    highlights:
+      - One-click and advanced silence cutting
+      - J-cuts
+      - Requires Premiere Pro
+  - id: premiere-pro
+    name: Pro
+    description: Add transcription-based editing tools to the Premiere Pro plugin.
+    billingNote: $20 per month equivalent with yearly billing; a 7-day free trial is offered. Taxes may apply.
+    highlights:
+      - 25 transcription hours per month
+      - Captions in 50+ languages
+      - Podcast editing and long-form highlights
+      - B-roll, music, chapters, and zoom cuts
+  - id: premiere-max
+    name: Max
+    description: Use the Premiere Pro plugin's full editing and generation set.
+    billingNote: $39 standard monthly equivalent with yearly billing; the pricing page displays a $34 monthly equivalent offer. A 7-day free trial is offered. Taxes may apply.
+    highlights:
+      - 100 transcription hours per month
+      - Script-guided editing and Magic Cut
+      - AI voiceover and custom workflows
+      - 4K B-roll and unlimited caption templates
+  - id: team
+    name: Team
+    description: Provide both editor plugins with shared team administration.
+    billingNote: Starts at $34 per user per month, billed monthly; larger teams may receive discounts.
+    highlights:
+      - Premiere Pro and DaVinci Resolve Pro plugins
+      - Per-seat usage monitoring and team-member controls
+      - Centralized billing and priority support
+  - id: lifetime
+    name: Lifetime license
+    description: Request a one-time price for an individual FireCut plugin license.
+    billingNote: Contact FireCut for the one-time price. License terms include updates to existing features for 12 months; later updates and generative features may be excluded.
+    highlights:
+      - Includes Premiere Pro and DaVinci Resolve plugins
+      - One individual user
+  - id: shorts-free
+    name: Free
+    description: Make short clips in the browser with basic editing features.
+    highlights:
+      - 25 videos per month, up to 5 minutes each
+      - 720p output with a watermark
+      - Silence cutting, transitions, sound effects, and zoom cuts
+  - id: shorts-paid
+    name: FireCut Shorts
+    description: Create browser-based short videos with additional caption and media tools.
+    billingNote: $19 per month equivalent with yearly billing; the page displays a 50% launch offer at $9.50 per month. Taxes may apply.
+    highlights:
+      - 25 videos per month, up to 5 minutes each
+      - Captions in 50+ languages
+      - Premium B-roll, music, and audio enhancement
+      - Titles, transitions, sound effects, zoom cuts, and intro hooks
+  - id: resolve-free
+    name: Free
+    description: Use selected FireCut tools in DaVinci Resolve at no cost.
+    highlights:
+      - Unlimited silence removal
+      - Split multichannel audio
+      - Markers+ for marker management
+  - id: resolve-captions
+    name: Captions
+    description: Create styled captions in DaVinci Resolve.
+    billingNote: $12.99 per month, billed monthly; a 7-day free trial is offered. Taxes may apply.
+    highlights:
+      - 8 transcription hours per month
+      - Captions in 90+ languages
+      - Styled Fusion captions and SRT/VTT export
+  - id: resolve-pro
+    name: Pro
+    description: Use the full FireCut editing suite for DaVinci Resolve.
+    billingNote: $16 per month equivalent with yearly billing; the page also offers monthly billing. Save $60 annually at the listed yearly rate. Taxes may apply.
+    highlights:
+      - 10 transcription hours per month
+      - Multi-track editing, captions, highlights, and B-roll
+      - Remove fillers, repetition, and profanity
+  - id: resolve-max
+    name: Max
+    description: Add higher transcription allowances and generation tools in DaVinci Resolve.
+    billingNote: $49.99 per month equivalent with yearly billing; the page offers monthly and weekly billing options. Save $120 annually at the listed yearly rate. Taxes may apply.
+    highlights:
+      - 50 transcription hours per week
+      - 30,000 text-to-speech characters
+      - AI image and music generation
+      - 4K B-roll and reusable workflows
+faq:
+  - id: editors
+    question: Which video editors can I use with FireCut?
+    answer: FireCut offers plugins for Adobe Premiere Pro and DaVinci Resolve, plus a browser-based Shorts editor that does not require another editor.
+  - id: requirements
+    question: Which versions and operating systems are supported?
+    answer: The Premiere Pro plugin requires Premiere Pro 2022 or later on Windows or macOS. The DaVinci Resolve plugin requires Resolve 20 or later and supports Windows, macOS, and Linux.
+  - id: captions
+    question: Can I export captions as subtitle files?
+    answer: Yes. FireCut's caption tools can export SRT and VTT files, alongside styled or editable timeline captions.
+  - id: shorts-free-limit
+    question: What are the limits of the free Shorts plan?
+    answer: It allows 25 videos per month, up to five minutes each, at 720p with a watermark.
+  - id: transcription
+    question: How much transcription is included?
+    answer: Allowances depend on the product and plan. For example, Premiere Pro Pro includes 25 hours per month, Resolve Captions includes 8 hours per month, and Resolve Max includes 50 hours per week.
+  - id: resolve-quota
+    question: Can I keep using FireCut after reaching the Resolve transcription limit?
+    answer: Yes. FireCut says it remains usable past the quota by using DaVinci Resolve's subtitle track. An internet connection is required when using the plugin.
+  - id: lifetime-terms
+    question: How long are updates included with the lifetime license?
+    factIds:
+      - lifetime-license-terms

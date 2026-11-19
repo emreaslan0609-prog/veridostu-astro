@@ -1,0 +1,839 @@
+---
+import Icon from './Icon.astro';
+
+const { scope = 'all' } = Astro.props as { scope?: 'all' | 'tool' };
+---
+
+<dialog
+  class="command-search"
+  id="command-search"
+  data-command-search
+  data-scope={scope}
+  aria-labelledby="command-search-label"
+>
+  <div class="command-search-shell">
+    <div class="command-search-input-row">
+      <span class="command-search-input-icon" aria-hidden="true">
+        <Icon name="search" />
+      </span>
+      <label class="sr-only" id="command-search-label" for="command-search-input">
+        Search aigotools
+      </label>
+      <input
+        id="command-search-input"
+        type="search"
+        role="combobox"
+        autocomplete="off"
+        placeholder={scope === 'tool' ? 'Search tools' : 'Search scenarios and tools'}
+        aria-autocomplete="list"
+        aria-expanded="false"
+        aria-controls="command-search-results"
+        aria-describedby="command-search-status"
+      />
+    </div>
+    <div class="command-search-body">
+      <p class="sr-only" id="command-search-status" role="status" aria-live="polite">
+        Start typing to search.
+      </p>
+      <div class="command-search-results" id="command-search-results" role="listbox" aria-label="Search results"></div>
+      <div class="command-search-empty" data-command-search-empty>
+        <div class="command-search-empty-art" aria-hidden="true">
+          <span class="command-search-empty-card command-search-empty-card-back"></span>
+          <span class="command-search-empty-card command-search-empty-card-front"></span>
+          <svg viewBox="0 0 88 88" fill="none">
+            <circle cx="38" cy="38" r="21" />
+            <path d="m54 54 17 17" />
+            <path d="M29 38h18M38 29v18" />
+          </svg>
+        </div>
+        <h2 data-command-search-empty-title>{scope === 'tool' ? 'Search tools' : 'Search scenarios and tools'}</h2>
+        <p data-command-search-empty-copy>Start typing to find what you need.</p>
+      </div>
+      <div class="command-search-error" data-command-search-error hidden>
+        <h2>Search is unavailable</h2>
+        <p>Search could not connect. Check your connection and try again.</p>
+        <button type="button" data-command-search-retry>
+          Try again
+        </button>
+      </div>
+    </div>
+    <footer class="command-search-footer">
+      <span>
+        <kbd>↑</kbd>
+        <kbd>↓</kbd> Navigate
+      </span>
+      <span>
+        <kbd>↵</kbd> Open
+      </span>
+      <span>{scope === 'tool' ? 'Tools only' : 'Scenarios + tools'} · Ctrl/⌘ K</span>
+    </footer>
+  </div>
+</dialog>
+
+<script>
+  import { loadSearchIndex, warmSearchIndexAfterLoad } from '../client/search-index';
+
+  type PagefindData = {
+    url: string;
+    meta: { title?: string; kind?: string; image?: string; card_ratio?: string };
+    plain_excerpt?: string;
+  };
+  type PagefindApi = {
+    options: (options: { basePath: string }) => Promise<void>;
+    init: () => Promise<void>;
+    preload: (query: string, options?: { filters?: { kind: string } }) => Promise<void>;
+    search: (
+      query: string,
+      options?: { filters?: { kind: string } },
+    ) => Promise<{ results: Array<{ data: () => Promise<PagefindData> }> }>;
+  };
+
+  const dialog = document.querySelector<HTMLDialogElement>('[data-command-search]');
+  if (dialog) {
+    const input = dialog.querySelector<HTMLInputElement>('#command-search-input')!;
+    const results = dialog.querySelector<HTMLElement>('#command-search-results')!;
+    const status = dialog.querySelector<HTMLElement>('#command-search-status')!;
+    const empty = dialog.querySelector<HTMLElement>('[data-command-search-empty]')!;
+    const emptyTitle = dialog.querySelector<HTMLElement>('[data-command-search-empty-title]')!;
+    const emptyCopy = dialog.querySelector<HTMLElement>('[data-command-search-empty-copy]')!;
+    const error = dialog.querySelector<HTMLElement>('[data-command-search-error]')!;
+    const retry = dialog.querySelector<HTMLButtonElement>('[data-command-search-retry]')!;
+    const body = dialog.querySelector<HTMLElement>('.command-search-body')!;
+    const scope = dialog.dataset.scope === 'tool' ? 'tool' : 'all';
+    const options = scope === 'tool' ? { filters: { kind: 'tool' } } : {};
+    let timer: number | undefined;
+    let requestId = 0;
+    let activeIndex = -1;
+    let optionId = 0;
+    let activeTrigger: HTMLElement | null = null;
+    let closeTimer: number | undefined;
+    let scrollFrame = 0;
+
+    const routeHref = (value: string) => {
+      const url = new URL(value, window.location.origin);
+      if (url.pathname !== '/') url.pathname = url.pathname.replace(/\/+$/, '');
+      return `${url.pathname}${url.search}${url.hash}`;
+    };
+
+    const updateScrollFades = () => {
+      const maxScroll = body.scrollHeight - body.clientHeight;
+      body.toggleAttribute('data-scroll-up', body.scrollTop > 2);
+      body.toggleAttribute('data-scroll-down', maxScroll - body.scrollTop > 2);
+    };
+    const scheduleScrollFades = () => {
+      cancelAnimationFrame(scrollFrame);
+      scrollFrame = requestAnimationFrame(updateScrollFades);
+    };
+
+    const links = () => [...results.querySelectorAll<HTMLAnchorElement>('a')];
+    const clear = () => {
+      results.replaceChildren();
+      optionId = 0;
+      input.removeAttribute('aria-activedescendant');
+      input.setAttribute('aria-expanded', 'false');
+    };
+    const setActive = (index: number) => {
+      const items = links();
+      if (!items.length) return;
+      activeIndex = (index + items.length) % items.length;
+      items.forEach((item, itemIndex) => item.toggleAttribute('data-active', itemIndex === activeIndex));
+      const activeItem = items[activeIndex];
+      if (!activeItem) return;
+      input.setAttribute('aria-activedescendant', activeItem.id);
+      activeItem.scrollIntoView({ block: 'nearest' });
+    };
+    const load = () => loadSearchIndex<PagefindApi>();
+    const open = (trigger?: HTMLElement) => {
+      window.clearTimeout(closeTimer);
+      dialog.removeAttribute('data-closing');
+      if (!dialog.open) dialog.showModal();
+      activeTrigger = trigger ?? null;
+      activeTrigger?.setAttribute('aria-expanded', 'true');
+      requestAnimationFrame(() => input.focus());
+      scheduleScrollFades();
+      load().catch(() => {});
+    };
+    const close = () => {
+      if (!dialog.open || dialog.hasAttribute('data-closing')) return;
+      dialog.setAttribute('data-closing', '');
+      activeTrigger?.setAttribute('aria-expanded', 'false');
+      closeTimer = window.setTimeout(
+        () => {
+          dialog.close();
+          dialog.removeAttribute('data-closing');
+          activeTrigger?.focus();
+          activeTrigger = null;
+        },
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 80 : 170,
+      );
+    };
+    const renderResult = (data: PagefindData) => {
+      const link = document.createElement('a');
+      const copy = document.createElement('span');
+      const title = document.createElement('strong');
+      const excerpt = document.createElement('small');
+      const arrow = document.createElement('span');
+      const visual = document.createElement('span');
+      link.href = routeHref(data.url);
+      link.id = `command-search-result-${optionId++}`;
+      link.setAttribute('role', 'option');
+      link.className = data.meta.kind === 'Scenario' ? 'command-search-scenario' : 'command-search-tool';
+      const cardRatio = Number(data.meta.card_ratio);
+      if (data.meta.kind === 'Scenario' && Number.isFinite(cardRatio) && cardRatio > 0) {
+        link.style.aspectRatio = String(cardRatio);
+      }
+      title.textContent = data.meta.title ?? 'Untitled';
+      excerpt.textContent = data.plain_excerpt ?? '';
+      visual.className = `command-search-visual command-search-visual-${data.meta.kind === 'Scenario' ? 'scenario' : 'tool'}`;
+      if (data.meta.image) {
+        const image = document.createElement('img');
+        image.src = data.meta.image;
+        image.alt = '';
+        image.loading = 'lazy';
+        visual.append(image);
+      } else {
+        visual.textContent = (data.meta.title ?? '?').slice(0, 1);
+      }
+      arrow.className = 'command-search-arrow';
+      arrow.setAttribute('aria-hidden', 'true');
+      arrow.textContent = '→';
+      if (data.meta.kind === 'Scenario') {
+        copy.append(title);
+        link.append(visual, copy);
+      } else {
+        copy.append(title, excerpt);
+        link.append(visual, copy, arrow);
+      }
+      return link;
+    };
+    const search = async () => {
+      const id = ++requestId;
+      const query = input.value.trim();
+      clear();
+      dialog.toggleAttribute('data-loading', Boolean(query));
+      activeIndex = -1;
+      empty.hidden = true;
+      error.hidden = true;
+      if (!query) {
+        status.textContent = 'Start typing to search.';
+        emptyTitle.textContent = scope === 'tool' ? 'Search tools' : 'Search scenarios and tools';
+        emptyCopy.textContent = 'Start typing to find what you need.';
+        empty.hidden = false;
+        scheduleScrollFades();
+        return;
+      }
+      status.textContent = 'Searching…';
+      try {
+        const pagefind = await load();
+        const response = await pagefind.search(query, options);
+        const loaded = await Promise.all(response.results.slice(0, 24).map((result) => result.data()));
+        if (id !== requestId) return;
+        const exact = query.toLowerCase();
+        const exactTool = loaded.findIndex(
+          (item) => item.meta.kind === 'Tool' && item.meta.title?.toLowerCase() === exact,
+        );
+        const hasExactTool = exactTool >= 0;
+        if (exactTool > 0) {
+          const [match] = loaded.splice(exactTool, 1);
+          if (match) loaded.unshift(match);
+        }
+        if (scope === 'all') {
+          for (const group of hasExactTool ? ['Tool', 'Scenario'] : ['Scenario', 'Tool']) {
+            const matches = loaded.filter((item) => item.meta.kind === group);
+            if (!matches.length) continue;
+            const section = document.createElement('section');
+            section.className = `command-search-group-${group.toLowerCase()}`;
+            if (group === 'Tool') {
+              const heading = document.createElement('h2');
+              heading.textContent = 'Tools';
+              section.append(heading);
+            }
+            section.append(...matches.map(renderResult));
+            results.append(section);
+          }
+        } else {
+          const section = document.createElement('section');
+          section.append(...loaded.map(renderResult));
+          results.append(section);
+        }
+        status.textContent = `${loaded.length} result${loaded.length === 1 ? '' : 's'}`;
+        dialog.removeAttribute('data-loading');
+        emptyTitle.textContent = 'No matches';
+        emptyCopy.textContent = 'Try a broader task or product name.';
+        empty.hidden = loaded.length !== 0;
+        input.setAttribute('aria-expanded', String(loaded.length > 0));
+        if (loaded.length) setActive(0);
+        scheduleScrollFades();
+      } catch {
+        status.textContent = '';
+        dialog.removeAttribute('data-loading');
+        error.hidden = false;
+        scheduleScrollFades();
+      }
+    };
+    const schedule = () => {
+      requestId += 1;
+      const hasQuery = Boolean(input.value.trim());
+      status.textContent = hasQuery ? 'Searching.' : 'Start typing to search.';
+      dialog.toggleAttribute('data-loading', hasQuery);
+      empty.hidden = hasQuery;
+      if (!hasQuery) {
+        emptyTitle.textContent = scope === 'tool' ? 'Search tools' : 'Search scenarios and tools';
+        emptyCopy.textContent = 'Start typing to find what you need.';
+      }
+      window.clearTimeout(timer);
+      load()
+        .then((pagefind) => pagefind.preload(input.value.trim(), options))
+        .catch(() => {});
+      timer = window.setTimeout(search, 120);
+    };
+
+    document.querySelectorAll<HTMLElement>('[data-command-search-trigger]').forEach((trigger) => {
+      trigger.addEventListener('click', () => open(trigger));
+    });
+    document.addEventListener('keydown', (event) => {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        if (dialog.open) close();
+        else open();
+      } else if (event.key === 'Escape' && dialog.open) {
+        event.preventDefault();
+        close();
+      }
+    });
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) close();
+    });
+    dialog.addEventListener('cancel', (event) => {
+      event.preventDefault();
+      close();
+    });
+    body.addEventListener('scroll', scheduleScrollFades, { passive: true });
+    window.addEventListener('resize', scheduleScrollFades);
+    input.addEventListener('input', schedule);
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowDown') {
+        event.preventDefault();
+        setActive(activeIndex + 1);
+      }
+      if (event.key === 'ArrowUp') {
+        event.preventDefault();
+        setActive(activeIndex < 0 ? links().length - 1 : activeIndex - 1);
+      }
+      if (event.key === 'Enter' && links().length) {
+        event.preventDefault();
+        links()[activeIndex < 0 ? 0 : activeIndex]?.click();
+      }
+    });
+    retry.addEventListener('click', search);
+    warmSearchIndexAfterLoad();
+  }
+</script>
+
+<style is:global>
+  .command-search {
+    width: min(680px, calc(100% - 32px));
+    max-height: min(720px, calc(100% - 48px));
+    margin: 10vh auto 0;
+    padding: 0;
+    color: #f7f8fb;
+    background: #111114;
+    border: 1px solid #ffffff24;
+    border-radius: 24px;
+    box-shadow: 0 28px 90px #000c;
+    overflow: hidden;
+    transform-origin: 50% 0;
+  }
+  .command-search[open] {
+    animation: command-search-in 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  .command-search[open]::backdrop {
+    background: #05050580;
+    backdrop-filter: blur(5px);
+    cursor: pointer;
+    animation: command-backdrop-in 0.2s ease-out both;
+  }
+  .command-search[data-closing] {
+    animation: command-search-out 0.17s ease-in both;
+  }
+  .command-search[data-closing]::backdrop {
+    animation: command-backdrop-out 0.17s ease-in both;
+  }
+  @keyframes command-search-in {
+    from {
+      opacity: 0;
+      transform: translateY(-18px) scale(0.975);
+      filter: blur(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+      filter: blur(0);
+    }
+  }
+  @keyframes command-search-out {
+    from {
+      opacity: 1;
+      transform: none;
+      filter: blur(0);
+    }
+    to {
+      opacity: 0;
+      transform: translateY(-10px) scale(0.985);
+      filter: blur(4px);
+    }
+  }
+  @keyframes command-backdrop-in {
+    from {
+      background: #05050500;
+      backdrop-filter: blur(0);
+    }
+    to {
+      background: #05050580;
+      backdrop-filter: blur(5px);
+    }
+  }
+  @keyframes command-backdrop-out {
+    from {
+      background: #05050580;
+      backdrop-filter: blur(5px);
+    }
+    to {
+      background: #05050500;
+      backdrop-filter: blur(0);
+    }
+  }
+  .command-search-shell {
+    display: flex;
+    flex-direction: column;
+    max-height: min(720px, calc(100vh - 48px));
+  }
+  .command-search-input-row {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-height: 68px;
+    padding: 0 18px;
+    border-bottom: 1px solid #ffffff14;
+  }
+  .command-search-input-icon {
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    color: #9898a1;
+    flex: 0 0 auto;
+  }
+  .command-search-input-icon > .icon {
+    width: 21px;
+    height: 21px;
+  }
+  .command-search[data-loading] .command-search-input-icon {
+    border: 2px solid #ffffff30;
+    border-top-color: #f7f8fb;
+    border-radius: 50%;
+    animation: command-search-spin 0.7s linear infinite;
+  }
+  .command-search[data-loading] .command-search-input-icon > .icon {
+    opacity: 0;
+  }
+  @keyframes command-search-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  .command-search-input-row input {
+    min-width: 0;
+    flex: 1;
+    height: 68px;
+    padding: 0;
+    color: #f7f8fb;
+    background: transparent;
+    border: 0;
+    outline: 0;
+    font:
+      500 17px/1.4 Manrope,
+      Arial,
+      sans-serif;
+    caret-color: #f7f8fb;
+  }
+  .command-search-input-row input:focus-visible {
+    outline: 0;
+    box-shadow: none;
+  }
+  .command-search-input-row input::placeholder {
+    color: #9898a1;
+  }
+  .command-search-input-row input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+  }
+  .command-search kbd {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 24px;
+    height: 24px;
+    padding: 0 6px;
+    color: #9898a1;
+    background: #19191d;
+    border: 1px solid #ffffff18;
+    border-radius: 18px;
+    font:
+      600 13px/1 Manrope,
+      Arial,
+      sans-serif;
+    box-shadow: 0 2px 5px #0005;
+  }
+  .command-search-body {
+    max-height: 520px;
+    padding: 12px;
+    overflow-y: auto;
+    scrollbar-color: #3b3b42 transparent;
+    scrollbar-width: thin;
+  }
+  .command-search-body[data-scroll-down] {
+    -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 44px), transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 44px), transparent 100%);
+  }
+  .command-search-body[data-scroll-up] {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 44px, #000 100%);
+    mask-image: linear-gradient(to bottom, transparent 0, #000 44px, #000 100%);
+  }
+  .command-search-body[data-scroll-up][data-scroll-down] {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 44px, #000 calc(100% - 44px), transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0, #000 44px, #000 calc(100% - 44px), transparent 100%);
+  }
+  .command-search-results section + section {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #ffffff10;
+  }
+  .command-search-results .command-search-group-scenario {
+    columns: 3;
+    column-gap: 10px;
+  }
+  .command-search-results .command-search-group-scenario h2 {
+    column-span: all;
+  }
+  .command-search-results h2 {
+    margin: 0 8px 7px;
+    color: #9898a1;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+  }
+  .command-search-results a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    min-height: 76px;
+    padding: 12px 14px;
+    color: #c7c7cc;
+    border-radius: 18px;
+    outline: 0;
+    transition:
+      background-color 0.16s ease,
+      color 0.16s ease;
+  }
+  .command-search-results a:hover,
+  .command-search-results a:focus-visible,
+  .command-search-results a[data-active] {
+    color: #fff;
+    background: #1c1c21;
+  }
+  .command-search-results a > span:nth-child(2) {
+    display: grid;
+    min-width: 0;
+    gap: 3px;
+    flex: 1;
+  }
+  .command-search-visual {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    overflow: hidden;
+    color: #c7c7cc;
+    background: #24242a;
+    border-radius: 12px;
+    font-size: 17px;
+    font-weight: 700;
+    flex: 0 0 auto;
+  }
+  .command-search-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .command-search-visual-scenario {
+    width: 100%;
+    height: 100%;
+    background: #24242a;
+  }
+  .command-search-visual-scenario img {
+    object-fit: cover;
+  }
+  .command-search-results a.command-search-scenario {
+    position: relative;
+    display: block;
+    min-height: 0;
+    margin-bottom: 10px;
+    padding: 0;
+    aspect-ratio: 4/3;
+    break-inside: avoid;
+    overflow: hidden;
+    color: #fff;
+    background: #24242a;
+    isolation: isolate;
+  }
+  .command-search-results a.command-search-scenario::after {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    content: '';
+    pointer-events: none;
+    background: #2222288c;
+    transition: background-color 0.18s ease;
+  }
+  .command-search-results a.command-search-scenario:hover::after,
+  .command-search-results a.command-search-scenario:focus-visible::after,
+  .command-search-results a.command-search-scenario[data-active]::after {
+    background: #18181e70;
+  }
+  .command-search-scenario .command-search-visual {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+  }
+  .command-search-scenario .command-search-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.32s ease;
+  }
+  .command-search-results a.command-search-scenario:hover .command-search-visual img,
+  .command-search-results a.command-search-scenario:focus-visible .command-search-visual img,
+  .command-search-results a.command-search-scenario[data-active] .command-search-visual img {
+    transform: scale(1.025);
+  }
+  .command-search-results .command-search-scenario > span:nth-child(2) {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 12px;
+    padding: 15px;
+  }
+  .command-search-scenario .command-search-kind {
+    color: #d0d0d4;
+    font-size: 11px;
+    text-shadow: 0 1px 8px #000;
+  }
+  .command-search-results .command-search-scenario strong {
+    overflow: visible;
+    color: #fff;
+    font-size: 17px;
+    line-height: 1.18;
+    white-space: normal;
+    text-overflow: clip;
+    text-shadow: 0 1px 8px #000;
+  }
+  .command-search-kind {
+    color: #9898a1;
+    font-size: 13px;
+  }
+  .command-search-results strong {
+    overflow: hidden;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.35;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .command-search-results small {
+    overflow: hidden;
+    color: #9898a1;
+    font-size: 13px;
+    line-height: 1.45;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .command-search-arrow {
+    color: #73737a;
+    font-size: 20px;
+    transition: transform 0.16s ease;
+  }
+  .command-search-results a:hover .command-search-arrow,
+  .command-search-results a[data-active] .command-search-arrow {
+    transform: translateX(3px);
+  }
+  .command-search-empty,
+  .command-search-error {
+    padding: 44px 24px 52px;
+    text-align: center;
+  }
+  .command-search-empty-art {
+    position: relative;
+    width: 132px;
+    height: 108px;
+    margin: 0 auto 24px;
+  }
+  .command-search-empty-card {
+    position: absolute;
+    width: 72px;
+    height: 86px;
+    border: 1px solid #ffffff18;
+    border-radius: 18px;
+    background: #1d1d22;
+    box-shadow: 0 14px 30px #0005;
+  }
+  .command-search-empty-card-back {
+    left: 10px;
+    top: 4px;
+    transform: rotate(-9deg);
+    background: #18181c;
+  }
+  .command-search-empty-card-front {
+    left: 34px;
+    top: 10px;
+    transform: rotate(8deg);
+    background: linear-gradient(145deg, #29292f, #18181d);
+  }
+  .command-search-empty-art svg {
+    position: absolute;
+    right: 2px;
+    bottom: 0;
+    width: 74px;
+    height: 74px;
+    padding: 14px;
+    color: #d8d8dd;
+    background: #101013e8;
+    border: 1px solid #ffffff24;
+    border-radius: 50%;
+    box-shadow: 0 12px 28px #0008;
+    stroke: currentColor;
+    stroke-width: 4;
+    stroke-linecap: round;
+  }
+  .command-search-empty-art svg path:last-child {
+    stroke: #777780;
+    stroke-width: 3;
+  }
+  .command-search-empty h2,
+  .command-search-error h2 {
+    margin: 0;
+    color: #f7f8fb;
+    font-size: 20px;
+  }
+  .command-search-empty p,
+  .command-search-error p {
+    margin: 9px 0 0;
+    color: #9898a1;
+    font-size: 14px;
+  }
+  .command-search-error button {
+    margin-top: 18px;
+    padding: 10px 16px;
+    color: #111;
+    background: #fff;
+    border: 0;
+    border-radius: 999px;
+    font:
+      600 13px/1 Manrope,
+      Arial,
+      sans-serif;
+    cursor: pointer;
+  }
+  .command-search-footer {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    max-width: none;
+    min-height: 46px;
+    margin: 0;
+    padding: 0 18px;
+    box-sizing: border-box;
+    color: #9898a1;
+    background: #070707;
+    border-top: 1px solid #ffffff12;
+    font-size: 13px;
+    flex-shrink: 0;
+  }
+  .command-search-footer span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .command-search-footer span:last-child {
+    margin-left: auto;
+  }
+  @media (max-width: 740px) {
+    .command-search {
+      width: calc(100% - 20px);
+      max-height: calc(100% - 20px);
+      margin: 10px auto 0;
+      border-radius: 24px;
+    }
+    .command-search-shell {
+      max-height: calc(100vh - 20px);
+    }
+    .command-search-input-row {
+      min-height: 62px;
+      padding: 0 14px;
+    }
+    .command-search-input-row input {
+      height: 62px;
+      font-size: 16px;
+    }
+    .command-search-body {
+      max-height: calc(100vh - 130px);
+    }
+    .command-search-footer {
+      display: none;
+    }
+    .command-search-results a {
+      min-height: 72px;
+      padding: 11px 12px;
+    }
+    .command-search-results .command-search-group-scenario {
+      columns: 2;
+    }
+    .command-search-results a.command-search-scenario {
+      min-height: 0;
+      padding: 0;
+    }
+    .command-search-results .command-search-scenario > span:nth-child(2) {
+      padding: 12px;
+    }
+    .command-search-results .command-search-scenario strong {
+      font-size: 15px;
+    }
+  }
+  @media (max-width: 460px) {
+    .command-search-results .command-search-group-scenario {
+      columns: 1;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .command-search[open],
+    .command-search[data-closing],
+    .command-search[open]::backdrop,
+    .command-search[data-closing]::backdrop {
+      animation-duration: 0.08s;
+      filter: none;
+    }
+    .command-search-results a,
+    .command-search-arrow {
+      transition: none;
+    }
+  }
+</style>

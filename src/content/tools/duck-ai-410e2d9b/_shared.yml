@@ -1,0 +1,141 @@
+id: duck-ai-410e2d9b
+website: https://duck.ai
+category: Writing
+factGroups:
+  - id: features
+facts:
+  - id: writing
+    groupId: features
+    key: writing
+    value: Duck.ai can answer questions, compose text such as email, and summarize
+      text.
+    source: https://duckduckgo.com/duckduckgo-help-pages/duckai
+    sourceTitle: Duck.ai - DuckDuckGo Help Pages
+    verifiedAt: 2026-09-12
+  - id: free-models
+    groupId: features
+    key: free-models
+    value: DuckDuckGo lists several third-party chat models as available to use for
+      free, subject to usage limits.
+    source: https://duckduckgo.com/duckduckgo-help-pages/duckai
+    sourceTitle: Duck.ai - DuckDuckGo Help Pages
+    verifiedAt: 2026-09-12
+  - id: privacy
+    groupId: features
+    key: privacy
+    value: DuckDuckGo says conversations are anonymized before being sent to
+      third-party model providers and recent chats are stored locally on the
+      device.
+    source: https://duckduckgo.com/duckduckgo-help-pages/duckai
+    sourceTitle: Duck.ai - DuckDuckGo Help Pages
+    verifiedAt: 2026-09-12
+  - id: recent-chats
+    groupId: features
+    key: Private chat history
+    value: Save recent chats locally or use optional end-to-end encrypted Sync &
+      Backup across connected devices.
+    source: https://duckduckgo.com/duckduckgo-help-pages/duckai/recent-chats
+    sourceTitle: Is my Duck.ai chat history private?
+    verifiedAt: 2026-09-16
+  - id: chat-sharing
+    groupId: features
+    key: Encrypted chat sharing
+    value: Share a response or conversation through an encrypted link that expires
+      after 30 days.
+    source: https://duckduckgo.com/duckduckgo-help-pages/duckai/sharing-chats-in-duckai
+    sourceTitle: Sharing Chats in Duck.ai
+    verifiedAt: 2026-09-16
+pricingPlans: []
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu47rv5c-5aad11bb
+    status: complete
+    exitCode: 0
+    url: https://duck.ai
+    finalUrl: https://duck.ai/
+    capturedAt: 2026-09-16T14:46:42.294Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 10000
+        locale: en-US
+    screenshot:
+      path: duck-ai-410e2d9b/mu47rv5c-5aad11bb/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 22548
+    favicon:
+      path: duck-ai-410e2d9b/mu47rv5c-5aad11bb/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 12185
+      sourceUrl: https://duck.ai/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47rv5c-5aad11bb
+    status: complete
+    exitCode: 0
+    url: https://duck.ai
+    finalUrl: https://duck.ai/
+    capturedAt: 2026-09-16T14:46:42.294Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 10000
+        locale: en-US
+    screenshot:
+      path: duck-ai-410e2d9b/mu47rv5c-5aad11bb/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 22548
+    favicon:
+      path: duck-ai-410e2d9b/mu47rv5c-5aad11bb/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 12185
+      sourceUrl: https://duck.ai/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Duck.ai has product-specific, source-backed summaries for its
+    1 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.577Z
+publishedAt: 2026-09-17T03:16:12.734Z

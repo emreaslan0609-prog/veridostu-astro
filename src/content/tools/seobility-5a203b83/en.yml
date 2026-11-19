@@ -1,0 +1,74 @@
+locale: en
+name: Seobility
+slug: seobility
+summary: Seobility crawls websites for on-page issues and adds rank, backlink, keyword, and AI Overview monitoring.
+factGroups:
+  - id: features
+    label: Features
+    summary: On-page research, optimization, and monitoring capabilities.
+  - id: pricing
+    label: Pricing
+    summary: Base plans differ by projects, documents, credits, or tracked queries.
+  - id: limits
+    label: Limits
+    summary: Check the plan allowance that matches your site and publishing volume.
+factLabels:
+  - id: site-audit
+    label: Website audit
+  - id: seo-checker
+    label: SEO Checker
+  - id: rank-tracking
+    label: Rank monitoring
+  - id: ai-overviews
+    label: AI Overview tracking
+  - id: backlinks
+    label: Backlink monitoring
+  - id: competitors
+    label: Competitor monitoring
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: For one small site and occasional checks.
+    highlights:
+      - 1 website project
+      - 1,000 pages per crawl
+      - 10 tracked keywords
+  - id: premium
+    name: Premium
+    description: For small and midsize businesses with deeper monitoring.
+    highlights:
+      - 3 website projects
+      - 25,000 pages per crawl
+      - 300 tracked keywords
+  - id: agency
+    name: Agency
+    description: For agencies and larger websites.
+    highlights:
+      - 15 website projects
+      - 100,000 pages per crawl
+      - 1,500 tracked keywords
+faq:
+  - id: question-1
+    question: Can this tool help plan an optimized page?
+    factIds:
+      - site-audit
+  - id: question-2
+    question: Can it improve existing page content?
+    factIds:
+      - seo-checker
+  - id: question-3
+    question: Does it monitor search performance?
+    factIds:
+      - rank-tracking
+  - id: question-4
+    question: What automation does it provide?
+    factIds:
+      - ai-overviews
+  - id: question-5
+    question: Which integrations or exports are available?
+    factIds:
+      - backlinks
+  - id: question-6
+    question: What usage limit should I check first?
+    factIds:
+      - competitors

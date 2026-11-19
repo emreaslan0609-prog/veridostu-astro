@@ -1,0 +1,713 @@
+---
+import { getCollection } from 'astro:content';
+import RebuildLayout from '../../layouts/RebuildLayout.astro';
+import Icon from '../../components/Icon.astro';
+import CategoryGeoGuide from '../../components/CategoryGeoGuide.astro';
+import { getCategoryPresentation } from '../../domain/category-presentation';
+import { categoryStructuredData } from '../../domain/category-geo';
+import { toolDirectory } from '../../domain/tool-directory';
+import { categoryPath } from '../../domain/routes';
+const { initialCategory = '' } = Astro.props as { initialCategory?: string };
+const [directory, homes] = await Promise.all([toolDirectory(), getCollection('homeLocales')]);
+const home = homes.find((entry) => entry.id === 'en')?.data;
+const categories = home ? directory.categories : [];
+const selectedCategory = categories.find((category) => category.slug === initialCategory);
+const selectedHomeCategory = home?.categories.find((category) => category.primary === selectedCategory?.name);
+const eyebrowIcon = selectedCategory ? getCategoryPresentation(selectedCategory.name).icon : 'book';
+const initialTools = (selectedCategory ? (directory.byCategory[selectedCategory.slug] ?? []) : directory.tools).slice(
+  0,
+  24,
+);
+const initialTotal = selectedCategory
+  ? (directory.byCategory[selectedCategory.slug]?.length ?? 0)
+  : directory.tools.length;
+const totals: Record<string, number> = {
+  all: directory.tools.length,
+  ...Object.fromEntries(
+    categories.map((category) => [category.slug, directory.byCategory[category.slug]?.length ?? 0]),
+  ),
+};
+const description = selectedCategory
+  ? `Browse AI tools used across ${selectedCategory.name.toLowerCase()} scenarios.`
+  : 'Browse every AI tool profile and its documented product details.';
+const site = Astro.site ?? new URL('https://example.com');
+const canonical = new URL(selectedCategory ? `/tools/${selectedCategory.slug}` : '/tools', site);
+const structured = selectedCategory
+  ? categoryStructuredData({
+      site,
+      canonical,
+      name: selectedCategory.name,
+      description,
+      mode: 'tools',
+      items: initialTools.map((tool) => ({
+        name: tool.name,
+        url: `/tools/${tool.categorySlug}/${tool.slug}`,
+      })),
+    })
+  : undefined;
+---
+
+<RebuildLayout
+  title={selectedCategory ? `${selectedCategory.name} AI Tools — aigotools` : 'All AI Tools — aigotools'}
+  description={description}
+  canonical={canonical}
+  robots={
+    selectedCategory && home?.status === 'approved' && selectedHomeCategory?.seo === 'index'
+      ? 'index, follow'
+      : 'noindex, follow'
+  }
+  structured={structured}
+  page="tools"
+  bodyClass="home-directory tools-directory"
+  categories={categories}
+  currentCategory={selectedCategory?.slug}
+  scenarioCount={categories.reduce((total, category) => total + category.count, 0)}
+  toolCount={directory.tools.length}
+>
+  <div
+    hidden
+    data-tools-index-config
+    data-initial-category={initialCategory}
+    data-totals={JSON.stringify(totals)}
+  ></div>
+  <header class="tools-index-head">
+    <span class="eyebrow">
+      <span class="tools-eyebrow-icon" id="tools-eyebrow-icon">
+        <Icon name={eyebrowIcon} />
+      </span>
+      <span id="tools-eyebrow-label">{selectedCategory ? 'TOOL CATEGORY' : 'TOOL DIRECTORY'}</span>
+    </span>
+    <div class="tools-index-title">
+      <h1 id="tools-title">{selectedCategory ? `${selectedCategory.name} tools` : 'All tools.'}</h1>
+      <a
+        class="category-tools-button"
+        id="tools-scenarios-link"
+        href={selectedCategory ? categoryPath(selectedCategory.slug) : '/'}
+        title={selectedCategory ? `Browse ${selectedCategory.name} scenarios` : 'Browse all scenarios'}
+        hidden={!selectedCategory}
+      >
+        <span id="tools-scenarios-label">{selectedCategory?.name} Scenarios</span>
+        <Icon name="arrow" />
+      </a>
+    </div>
+    <p>Browse product profiles and find the tools that fit how you work.</p>
+    <div class="tools-index-controls">
+      <div class="tools-filter" data-active="false" data-open="false">
+        <button
+          class="tools-filter-trigger"
+          id="tool-category-trigger"
+          type="button"
+          aria-haspopup="listbox"
+          aria-expanded="false"
+          aria-controls="tool-category-menu"
+        >
+          <Icon name="grid" class="tools-filter-icon" />
+          <span id="tool-category-label">All categories</span>
+          <Icon name="chevron" class="tools-filter-chevron" />
+        </button>
+        <div
+          class="tools-filter-menu"
+          id="tool-category-menu"
+          role="listbox"
+          aria-labelledby="tool-category-trigger"
+          aria-hidden="true"
+        >
+          <button type="button" role="option" data-value="" aria-selected="true">
+            <span>All categories</span>
+            <Icon name="check" />
+          </button>
+          {categories.map((category, index) => (
+            <button
+              type="button"
+              role="option"
+              data-value={category.slug}
+              aria-selected="false"
+              style={`--option-index:${index + 1}`}
+            >
+              <span>{category.name}</span>
+              <Icon name="check" />
+            </button>
+          ))}
+        </div>
+      </div>
+      <label class="tools-search" for="tools-search-input">
+        <Icon name="search" />
+        <span class="sr-only">Search tools</span>
+        <input id="tools-search-input" type="search" autocomplete="off" placeholder="Search tools" />
+      </label>
+    </div>
+  </header>
+  <section class="all-tools-grid" aria-label="All AI tools">
+    {initialTools.map((tool) => (
+      <a class="all-tool-card" href={`/tools/${tool.categorySlug}/${tool.slug}`} title={`View ${tool.name} details`}>
+        <span class:list={['tool-index-icon', { fallback: !tool.icon }]}>
+          {tool.icon ? (
+            <img
+              class="tool-favicon"
+              src={tool.icon}
+              width="40"
+              height="40"
+              alt={`${tool.name} logo`}
+              loading="lazy"
+              fetchpriority="low"
+              decoding="async"
+            />
+          ) : (
+            <span aria-hidden="true">{tool.name.slice(0, 1)}</span>
+          )}
+        </span>
+        <span class="all-tool-copy">
+          <h2>{tool.name}</h2>
+          <p>{tool.summary}</p>
+        </span>
+        <Icon name="right" />
+      </a>
+    ))}
+  </section>
+  <div class="tools-load-more" id="tools-load-more" hidden={initialTools.length >= initialTotal}>
+    <button type="button">Load more tools</button>
+    <span id="tools-load-status" aria-live="polite"></span>
+  </div>
+  <p class="tools-empty" id="tools-empty" hidden>
+    No tools match these filters.
+  </p>
+  {selectedCategory && (
+    <CategoryGeoGuide name={selectedCategory.name} description={description} itemCount={initialTotal} mode="tools" />
+  )}
+</RebuildLayout>
+<script>
+  import '../../client/tools-index';
+</script>
+
+<style is:global>
+  .tools-index-head {
+    width: 100%;
+    max-width: var(--content-page-width, 1400px);
+    margin: 8px 0 48px;
+  }
+  .category-index-head {
+    margin-bottom: 24px;
+  }
+  .tools-index-head > .eyebrow {
+    color: #9898a1;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+    display: flex;
+  }
+  .tools-index-head > .eyebrow .icon {
+    width: 16px;
+    height: 16px;
+  }
+  .tools-index-title {
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 24px;
+    display: flex;
+  }
+  .category-tools-button {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 11px 17px;
+    border: 1px solid #fff;
+    border-radius: 999px;
+    background: #fff;
+    color: #111;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    transition:
+      background-color 0.2s ease,
+      border-color 0.2s ease;
+  }
+  .category-tools-button:hover {
+    border-color: #d8d8dc;
+    background: #d8d8dc;
+  }
+  .category-tools-button .icon {
+    width: 16px;
+    height: 16px;
+  }
+  .category-tools-button[hidden] {
+    display: none;
+  }
+  .tools-index-head h1 {
+    letter-spacing: -2.52px;
+    font-size: 72px;
+    line-height: 1.05;
+  }
+  @media (width<=1100px) {
+    .tools-index-head h1 {
+      font-size: 45px;
+    }
+  }
+  @media (width<=740px) {
+    .tools-index-head h1 {
+      font-size: 40px;
+    }
+  }
+  .tools-index-title > p {
+    color: #777;
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+    font-size: 14px;
+  }
+  .tools-index-head > p {
+    color: #929292;
+    max-width: 620px;
+    margin: 14px 0 28px;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+  .tools-index-controls {
+    grid-template-columns: minmax(190px, 0.45fr) minmax(240px, 1fr);
+    align-items: center;
+    gap: 10px;
+    display: grid;
+  }
+  .tools-search,
+  .tools-filter {
+    color: #8f8f93;
+    background: #0d0d0d;
+    border: 1px solid #ffffff17;
+    border-radius: 16px;
+    height: 48px;
+    transition:
+      border-color 0.2s,
+      background-color 0.2s,
+      box-shadow 0.2s;
+  }
+  .tools-search {
+    align-items: center;
+    gap: 10px;
+    padding: 0 15px;
+    display: flex;
+  }
+  .tools-search > .icon,
+  .tools-filter-icon {
+    flex-shrink: 0;
+    width: 17px;
+    height: 17px;
+  }
+  .tools-search input {
+    color: #e8e8e8;
+    width: 100%;
+    height: 100%;
+    font: inherit;
+    background: 0 0;
+    border: 0;
+    outline: 0;
+    font-size: 14px;
+  }
+  .tools-search input:focus-visible {
+    outline: 0;
+  }
+  .tools-search input::placeholder {
+    color: #737377;
+  }
+  .tools-search input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+  }
+  .tools-filter {
+    z-index: 6;
+    position: relative;
+  }
+  .tools-filter-trigger {
+    z-index: 2;
+    color: #c8c8cc;
+    width: 100%;
+    height: 100%;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    background: 0 0;
+    border: 0;
+    border-radius: 15px;
+    grid-template-columns: 17px minmax(0, 1fr) 15px;
+    align-items: center;
+    gap: 10px;
+    padding: 0 13px 0 15px;
+    font-size: 14px;
+    display: grid;
+    position: relative;
+  }
+  .tools-filter-icon {
+    color: #707075;
+    transition: color 0.2s;
+  }
+  .tools-filter-chevron {
+    color: #65656a;
+    pointer-events: none;
+    width: 15px;
+    height: 15px;
+    transition:
+      color 0.2s,
+      transform 0.26s cubic-bezier(0.16, 1, 0.3, 1);
+    transform: rotate(90deg);
+  }
+  .tools-filter-menu {
+    z-index: 1;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    clip-path: inset(0 0 34% round 16px);
+    transform-origin: top;
+    background: #141416fa;
+    border: 1px solid #ffffff20;
+    border-radius: 16px;
+    width: calc(100% + 2px);
+    padding: 6px;
+    transition:
+      opacity 0.14s,
+      visibility 0s linear 0.14s,
+      transform 0.14s,
+      clip-path 0.14s;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: -1px;
+    transform: translateY(-8px) scale(0.98);
+    box-shadow:
+      0 16px 38px #0000006b,
+      inset 0 1px #ffffff0c;
+  }
+  .tools-filter-menu button {
+    --option-index: 0;
+    color: #aaa;
+    width: 100%;
+    height: 40px;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    opacity: 0;
+    background: 0 0;
+    border: 0;
+    border-radius: 11px;
+    grid-template-columns: minmax(0, 1fr) 16px;
+    align-items: center;
+    padding: 0 10px;
+    font-size: 13px;
+    transition:
+      color 0.15s,
+      background-color 0.15s,
+      opacity 0.16s,
+      transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    display: grid;
+    transform: translateY(-5px);
+  }
+  .tools-filter-menu button .icon {
+    color: #d7d7dc;
+    opacity: 0;
+    width: 15px;
+    height: 15px;
+    transition:
+      opacity 0.15s,
+      transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    transform: scale(0.7);
+  }
+  .tools-filter-menu button:hover,
+  .tools-filter-menu button:focus-visible {
+    color: #fff;
+    background: #ffffff0d;
+    outline: 0;
+  }
+  .tools-filter-menu button[aria-selected='true'] {
+    color: #f0f0f2;
+    background: #ffffff12;
+  }
+  .tools-filter-menu button[aria-selected='true'] .icon {
+    opacity: 1;
+    transform: scale(1);
+  }
+  .tools-filter[data-open='true'] {
+    background: #141414;
+    border-color: #ffffff40;
+    box-shadow: 0 0 0 3px #ffffff09;
+  }
+  .tools-filter[data-open='true'] .tools-filter-chevron {
+    color: #c8c8cd;
+    transform: rotate(-90deg);
+  }
+  .tools-filter[data-open='true'] .tools-filter-menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    clip-path: inset(0 round 16px);
+    transition:
+      opacity 0.22s,
+      visibility,
+      transform 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+      clip-path 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+    transform: translateY(0) scale(1);
+  }
+  .tools-filter[data-open='true'] .tools-filter-menu button {
+    opacity: 1;
+    transition-delay: calc(var(--option-index) * 35ms);
+    transform: translateY(0);
+  }
+  .tools-search:hover,
+  .tools-filter:hover {
+    background: #101010;
+    border-color: #ffffff2b;
+  }
+  .tools-search:focus-within {
+    background: #111;
+    border-color: #ffffff4a;
+    box-shadow: 0 0 0 3px #ffffff09;
+  }
+  .tools-filter[data-active='true'] {
+    background: #141414;
+    border-color: #ffffff34;
+  }
+  .tools-filter[data-active='true'] .tools-filter-icon {
+    color: #c9c9ce;
+  }
+  .all-tools-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 40px;
+    display: grid;
+  }
+  .all-tool-card {
+    color: #e9e9e9;
+    border-radius: 18px;
+    grid-template-columns: 40px minmax(0, 1fr) 18px;
+    align-items: start;
+    gap: 16px;
+    min-width: 0;
+    padding: 22px 18px;
+    transition:
+      color 0.2s,
+      background 0.2s;
+    display: grid;
+  }
+  .all-tool-card:hover {
+    color: #fff;
+    background: #ffffff0d;
+  }
+  .tool-index-icon {
+    border-radius: 9px;
+    width: 40px;
+    height: 40px;
+    display: block;
+    overflow: hidden;
+  }
+  .tool-index-icon img {
+    object-fit: contain;
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .tool-index-icon.fallback {
+    color: #d8d8d8;
+    background: #171717;
+    place-items: center;
+    font-size: 16px;
+    font-weight: 650;
+    display: grid;
+  }
+  .all-tool-copy {
+    min-width: 0;
+  }
+  .tools-directory .all-tool-card h2 {
+    font-family: var(--font);
+    letter-spacing: -0.16px;
+    margin: 0;
+    font-size: 16px;
+    font-weight: 650;
+    line-height: 1.4;
+  }
+  .tools-directory .all-tool-card p {
+    -webkit-line-clamp: 2;
+    color: #8f8f93;
+    -webkit-box-orient: vertical;
+    margin: 6px 0 0;
+    font-size: 13px;
+    line-height: 1.6;
+    display: -webkit-box;
+    overflow: hidden;
+  }
+  .all-tool-card > .icon {
+    color: #6f6f73;
+    width: 16px;
+    height: 16px;
+    margin-top: 3px;
+    transition:
+      transform 0.2s,
+      color 0.2s;
+  }
+  .all-tool-card:hover > .icon {
+    color: #ddd;
+    transform: translate(3px);
+  }
+  .tools-empty {
+    color: #929292;
+    text-align: center;
+    border-top: 1px solid #ffffff12;
+    padding: 64px 0;
+  }
+  .tools-load-more {
+    text-align: center;
+    min-height: 88px;
+    padding: 24px 0 16px;
+  }
+  .tools-load-more[hidden] {
+    display: none;
+  }
+  .tools-load-more button {
+    color: #bdbdc2;
+    cursor: pointer;
+    background: #101010;
+    border: 1px solid #ffffff20;
+    border-radius: 999px;
+    padding: 11px 18px;
+    font: 600 13px/1.4 var(--font);
+    transition:
+      color 0.2s,
+      border-color 0.2s,
+      background-color 0.2s;
+  }
+  .tools-load-more button:hover,
+  .tools-load-more button:focus-visible {
+    color: #fff;
+    background: #171717;
+    border-color: #ffffff42;
+  }
+  .tools-load-more span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  @media (width<=740px) {
+    .tools-index-head {
+      margin: 0 0 32px;
+    }
+  }
+  @media (width<=740px) {
+    .tools-index-title {
+      align-items: end;
+    }
+  }
+  @media (width<=740px) {
+    .tools-index-head h1 {
+      font-size: 40px;
+    }
+  }
+  @media (width<=740px) {
+    .tools-index-head > p {
+      margin: 10px 0 22px;
+      font-size: 14px;
+    }
+  }
+  @media (width<=740px) {
+    .tools-index-controls {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (width<=740px) {
+    .all-tools-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (width<=740px) {
+    .all-tool-card {
+      padding: 19px 16px;
+    }
+  }
+  @media (width<=740px) {
+    .tools-directory .all-tool-card p {
+      -webkit-line-clamp: 2;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tools-filter-menu,
+    .tools-filter-menu button,
+    .tools-filter-chevron {
+      transition-duration: 0.01ms !important;
+      transition-delay: 0s !important;
+      transform: none !important;
+    }
+  }
+  @media (width<=740px) {
+    .tools-index-title {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 18px;
+    }
+  }
+  @media (width<=740px) {
+    .category-tools-button {
+      min-height: 42px;
+    }
+  }
+</style>
+
+<style is:global>
+  .all-tools-row {
+    text-align: center;
+    margin: 26px 0 44px;
+  }
+  .all-tools-row p {
+    font-size: 12px;
+    color: #9198a4;
+    margin-top: 12px;
+  }
+  @media (max-width: 740px) {
+    .all-tools-row {
+      margin-bottom: 30px;
+    }
+  }
+
+  .tools-index-head h1 {
+    font-family: var(--heading);
+    font-size: var(--type-page);
+    font-weight: 700;
+    letter-spacing: -1.68px;
+    line-height: 1.15;
+  }
+  @media (max-width: 1100px) {
+    .tools-index-head h1 {
+      font-size: var(--type-page);
+    }
+  }
+  @media (max-width: 740px) {
+    .tools-index-head h1 {
+      font-size: var(--type-page);
+    }
+  }
+  .all-tool-card h2 {
+    font-family: var(--heading);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.48px;
+  }
+  .tools-index-title > p,
+  .tools-search input,
+  .tools-filter-trigger,
+  .tools-filter-menu button {
+    font-size: var(--type-nav);
+  }
+  .tools-index-title > p,
+  .tools-index-head > p {
+    color: var(--text-muted);
+  }
+  .tools-directory .all-tool-card h2 {
+    font-weight: 600;
+  }
+  .tool-index-icon.fallback {
+    font-weight: 600;
+  }
+  .tools-directory .all-tool-card p {
+    color: var(--text-muted);
+    font-size: var(--type-nav);
+    line-height: 1.65;
+  }
+</style>

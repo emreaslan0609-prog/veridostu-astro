@@ -1,0 +1,95 @@
+locale: en
+name: 'GetProspect'
+slug: getprospect
+summary: 'Find verified B2B emails, filter contacts, enrich lists, and export prospect records to spreadsheets or CRM systems with GetProspect.'
+factGroups:
+  - id: features
+    label: Features
+    summary: 'GetProspect supports prospect discovery, contact research, and list building through its documented workflow.'
+  - id: pricing
+    label: Pricing
+    summary: "Choose among GetProspect's published plans according to prospect volume and workflow needs."
+  - id: limits
+    label: Limits
+    summary: 'Credit allowances, integrations, and administrative controls vary by plan.'
+factLabels:
+  - id: feature-1
+    label: 'Prospect search'
+  - id: feature-2
+    label: 'Contact data'
+  - id: feature-3
+    label: 'Verification'
+  - id: feature-4
+    label: 'Lead management'
+  - id: feature-5
+    label: 'Export workflow'
+  - id: feature-6
+    label: 'Integrations'
+pricingPlans:
+  - id: free
+    name: 'Free'
+    description: 'For testing email finding and verification.'
+    highlights:
+      - '50 valid emails'
+      - '100 verifications'
+      - 'LinkedIn extension'
+  - id: starter
+    name: 'Starter'
+    description: 'For smaller monthly prospect lists.'
+    highlights:
+      - '1,000 valid emails'
+      - '2,000 verifications'
+      - 'Five phone numbers'
+  - id: growth-5k
+    name: 'Growth 5k'
+    description: 'For teams finding up to 5,000 valid emails monthly.'
+    highlights:
+      - '5,000 valid emails'
+      - '10,000 verifications'
+      - 'CRM integrations'
+  - id: growth-20k
+    name: 'Growth 20k'
+    description: 'For larger recurring prospect lists.'
+    highlights:
+      - '20,000 valid emails'
+      - 'Advanced filters'
+      - 'CSV and XLSX exports'
+  - id: growth-50k
+    name: 'Growth 50k'
+    description: 'For high-volume monthly discovery.'
+    highlights:
+      - '50,000 valid emails'
+      - 'Bulk email finder'
+      - 'API access'
+  - id: custom
+    name: 'Custom'
+    description: 'For higher volume or tailored commercial terms.'
+    highlights:
+      - 'Tailored credit volume'
+      - 'Dedicated support'
+      - 'Flexible billing'
+faq:
+  - id: faq-1
+    question: 'How can I search for prospects?'
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: 'What contact data can I collect?'
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: 'Can I verify contact information?'
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: 'How can I organize the leads I find?'
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: 'Can I export prospect records?'
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: 'Which integrations support the workflow?'
+    factIds:
+      - feature-6

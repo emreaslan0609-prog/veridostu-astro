@@ -1,0 +1,83 @@
+locale: en
+name: NovelistAI
+slug: novelistai
+summary: An AI book studio for novels, short stories, gamebooks, scripts,
+  poetry, covers, illustrations, and audiobooks.
+factGroups:
+  - id: features
+    label: Features
+    summary: NovelistAI generates novels, tales, scripts, poems, and gamebooks, then
+      adds covers, images, audiobooks, and editing tools according to the
+      selected plan.
+  - id: pricing
+    label: Pricing
+    summary: NovelistAI offers Free with 10 credits monthly, Premium at US$9 with
+      500 credits, and Pro at US$36 with 2,000 credits; credit packs are sold
+      separately.
+  - id: limits
+    label: Limits
+    summary: Free accounts have minimal book setup, limited image styles and
+      standard voices, and no PDF export or editing. Commercial use is on Pro.
+factLabels:
+  - id: formats
+    label: Book formats
+  - id: generation
+    label: Page generation
+  - id: editing
+    label: Advanced editing
+  - id: covers
+    label: Cover generation
+  - id: illustrations
+    label: Page illustrations
+  - id: audiobooks
+    label: Audiobooks
+pricingPlans:
+  - id: free
+    name: Free
+    description: Personal use and minimal book setup.
+    billingNote: Free access; usage limits apply.
+    highlights:
+      - 10 credits per month
+      - No payment required
+      - Includes the plan's core story creation tools
+  - id: premium
+    name: Premium
+    description: Advanced writing, editing, HD images, PDF export, and custom voices.
+    billingNote: Monthly or annual terms may apply as shown at checkout.
+    highlights:
+      - 500 credits per month
+      - USD 9 per month
+      - Includes the plan's core story creation tools
+  - id: pro
+    name: Pro
+    description: Commercial use with the largest subscription allowance.
+    billingNote: Monthly or annual terms may apply as shown at checkout.
+    highlights:
+      - 2,000 credits per month
+      - USD 36 per month
+      - Includes the plan's core story creation tools
+faq:
+  - id: question-formats
+    question: How does book formats work?
+    factIds:
+      - formats
+  - id: question-generation
+    question: How does page generation work?
+    factIds:
+      - generation
+  - id: question-editing
+    question: How does advanced editing work?
+    factIds:
+      - editing
+  - id: question-covers
+    question: How does cover generation work?
+    factIds:
+      - covers
+  - id: question-illustrations
+    question: How does page illustrations work?
+    factIds:
+      - illustrations
+  - id: question-audiobooks
+    question: How does audiobooks work?
+    factIds:
+      - audiobooks

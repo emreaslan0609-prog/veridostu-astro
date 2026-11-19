@@ -1,0 +1,48 @@
+id: data-data-analysis
+sourceRecordId: p1-row-368
+category:
+  primary: Data
+  secondary: Data Analysis
+toolIds:
+  - julius-ai-bf4164a4
+  - bricks-d166d665
+  - numerous-ai-bf9d761e
+  - gptexcel-53bcb240
+  - genspark-3f2102e5
+  - chatgpt-516c22c5
+  - claude-5502a6be
+  - gemini-cb2468ce
+workflow:
+  status: published
+  revision: 5
+cover:
+  candidates:
+    - candidateId: cover-mu46tbu7-8d305860
+      src: data-data-analysis/cover-mu46tbu7-8d305860.webp
+      width: 1672
+      height: 941
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Printed chart checked with a ruler and source sheets
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T14:20:18.483Z
+  selectedCandidateId: cover-mu46tbu7-8d305860
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: Analyze Data and Check the Result remains a substantive task guide;
+      this revision adds explicit, schema-backed core-phrase highlighting
+      without changing its search intent.
+  independentValue: Analyze Data and Check the Result provides independently
+    useful, source-backed task guidance, tool comparison, workflow steps,
+    checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.689Z
+publishedAt: 2026-09-16T18:52:01.689Z

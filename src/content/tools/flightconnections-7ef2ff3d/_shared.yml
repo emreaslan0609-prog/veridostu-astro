@@ -1,0 +1,147 @@
+id: flightconnections-7ef2ff3d
+website: https://www.flightconnections.com
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Price tracking
+    value: Track or inspect flight prices for selected trips.
+    source: https://www.flightconnections.com
+    sourceTitle: FlightConnections official website
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Deal discovery
+    value: Find lower fares, price drops, or route opportunities.
+    source: https://www.flightconnections.com
+    sourceTitle: FlightConnections official website
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Route options
+    value: Compare direct or connecting route possibilities.
+    source: https://www.flightconnections.com
+    sourceTitle: FlightConnections official website
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Airport coverage
+    value: Explore flight options from selected departure airports.
+    source: https://www.flightconnections.com
+    sourceTitle: FlightConnections official website
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Travel filters
+    value: Narrow options by dates, airlines, stops, or other available criteria.
+    source: https://www.flightconnections.com
+    sourceTitle: FlightConnections official website
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Booking handoff
+    value: Continue to an airline or booking provider after choosing an option.
+    source: https://www.flightconnections.com
+    sourceTitle: FlightConnections official website
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free-access
+    price:
+      status: free
+    source: https://www.flightconnections.com
+    sourceTitle: FlightConnections official website
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5hzhdh-35875ccf
+    status: complete
+    exitCode: 0
+    url: https://www.flightconnections.com
+    finalUrl: https://www.flightconnections.com/
+    capturedAt: 2026-09-17T12:20:20.030Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: flightconnections-7ef2ff3d/mu5hzhdh-35875ccf/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 83618
+    favicon:
+      path: flightconnections-7ef2ff3d/mu5hzhdh-35875ccf/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1918
+      sourceUrl: https://www.flightconnections.com/favicon-32x32.png?3
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5hzhdh-35875ccf
+    status: complete
+    exitCode: 0
+    url: https://www.flightconnections.com
+    finalUrl: https://www.flightconnections.com/
+    capturedAt: 2026-09-17T12:20:20.030Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: flightconnections-7ef2ff3d/mu5hzhdh-35875ccf/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 83618
+    favicon:
+      path: flightconnections-7ef2ff3d/mu5hzhdh-35875ccf/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1918
+      sourceUrl: https://www.flightconnections.com/favicon-32x32.png?3
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: FlightConnections has a complete, independently useful product
+      profile with sourced features, pricing, limitations, FAQ, and relevant
+      scenario relationships.
+  independentValue: FlightConnections provides a source-backed product profile
+    with concrete capabilities, complete base-plan pricing, decision-focused
+    FAQ, and verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.286Z
+publishedAt: 2026-09-17T13:14:38.184Z

@@ -1,0 +1,85 @@
+locale: en
+name: Dzine
+slug: dzine
+summary: Dzine provides AI image generation and editing tools for creating, refining, and exporting visual artwork.
+factGroups:
+  - id: features
+    label: Features
+    summary: Dzine combines prompt-based image creation with editing and output controls for iterative visual work.
+  - id: pricing
+    label: Pricing
+    summary: Plans vary by credits, model access, generation speed, privacy, and output controls.
+  - id: limits
+    label: Limits
+    summary: Model access, credits, resolution, privacy, and concurrency depend on the selected plan.
+factLabels:
+  - id: feature-1
+    label: Generate images with hosted
+  - id: feature-2
+    label: Edit images with natural-language
+  - id: feature-3
+    label: Remove, replace, or generate
+  - id: feature-4
+    label: Apply generative fill to
+  - id: feature-5
+    label: Create and store consistent
+  - id: feature-6
+    label: Upscale and enhance visual
+pricingPlans:
+  - id: beginner
+    name: Beginner
+    description: Beginner access for AI art creation and editing.
+    billingNote: 1,000 credits per month.
+    highlights:
+      - 1,000 credits per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: creator
+    name: Creator
+    description: Creator access for AI art creation and editing.
+    billingNote: 6,000 credits per month.
+    highlights:
+      - 6,000 credits per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: master
+    name: Master
+    description: Master access for AI art creation and editing.
+    billingNote: 9,000 credits per month.
+    highlights:
+      - 9,000 credits per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: master-pro
+    name: Master Pro
+    description: Master Pro access for AI art creation and editing.
+    billingNote: 30,000 credits per month.
+    highlights:
+      - 30,000 credits per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+faq:
+  - id: question-feature-1
+    question: What can I create with Dzine?
+    factIds:
+      - feature-1
+  - id: question-feature-2
+    question: Does Dzine support edit images with natural-language prompts?
+    factIds:
+      - feature-2
+  - id: question-feature-3
+    question: Does Dzine support remove, replace, or generate image backgrounds?
+    factIds:
+      - feature-3
+  - id: question-feature-4
+    question: Does Dzine support apply generative fill to add or remove objects?
+    factIds:
+      - feature-4
+  - id: question-feature-5
+    question: Does Dzine support create and store consistent characters on eligible plans?
+    factIds:
+      - feature-5
+  - id: question-feature-6
+    question: Does Dzine support upscale and enhance visual outputs?
+    factIds:
+      - feature-6

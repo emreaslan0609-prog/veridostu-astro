@@ -1,0 +1,86 @@
+locale: en
+name: You.com
+slug: you-com
+summary: Run web research with source-linked answers, model choice, file
+  analysis, and configurable research agents.
+factGroups:
+  - id: features
+    label: Features
+    summary: You.com supports source-oriented online research with product-specific
+      search, review, and output controls.
+  - id: pricing
+    label: Pricing
+    summary: You.com offers the plans listed below on its official pricing material.
+  - id: limits
+    label: Limits
+    summary: Coverage, quotas, and advanced controls vary by plan and source
+      availability.
+factLabels:
+  - id: feature-1
+    label: Web answers
+  - id: feature-2
+    label: Research agents
+  - id: feature-3
+    label: Model choice
+  - id: feature-4
+    label: File analysis
+  - id: feature-5
+    label: Custom agents
+  - id: feature-6
+    label: Source controls
+pricingPlans:
+  - id: free
+    name: Free
+    description: For free access to You.com.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: pro
+    name: Pro
+    description: For pro access to You.com.
+    billingNote: Displayed monthly price; billing terms may vary by purchase option.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: max
+    name: Max
+    description: For max access to You.com.
+    billingNote: Displayed monthly price; billing terms may vary by purchase option.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: team
+    name: Team
+    description: For team access to You.com.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+faq:
+  - id: faq-1
+    question: How does You.com handle web answers?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does You.com handle research agents?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does You.com handle model choice?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does You.com handle file analysis?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does You.com handle custom agents?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does You.com handle source controls?
+    factIds:
+      - feature-6

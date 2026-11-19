@@ -1,0 +1,66 @@
+id: design-text-to-image
+sourceRecordId: p1-row-66
+category:
+  primary: Design
+  secondary: Image Generation
+toolIds:
+  - midjourney-f4fe9a3f
+  - adobe-firefly-1ec8d2f8
+  - ideogram-0aea8e66
+  - leonardo-ai-c6274668
+  - recraft-8fac460d
+  - magnific-e7082e14
+  - canva-237372fb
+  - gemini-cb2468ce
+workflow:
+  status: published
+  revision: 7
+cover:
+  candidates:
+    - candidateId: cover-mu2t1e2o-3c7f6b8b
+      src: design-text-to-image/cover-mu2t1e2o-3c7f6b8b.webp
+      width: 1672
+      height: 941
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen
+        theme: A sketched visual brief beside three balcony-garden image variations and
+          color swatches.
+        createdAt: 2026-09-15T15:04:45.989Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-15T15:06:48.982Z
+    - candidateId: cover-mu3lrqoa-36e8a7e6
+      src: design-text-to-image/cover-mu3lrqoa-36e8a7e6.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.48
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: An airy circular design lightbox transforms a visual brief into a refined
+          balcony-garden image ready for layout.
+        createdAt: 2026-09-16T12:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T04:30:53.431Z
+  selectedCandidateId: cover-mu3lrqoa-36e8a7e6
+review:
+  revision: 7
+  seo:
+    status: index
+    rationale: Turn a Visual Brief into an Image You Can Use remains a substantive
+      task guide; this revision adds explicit, schema-backed core-phrase
+      highlighting without changing its search intent.
+  independentValue: Turn a Visual Brief into an Image You Can Use provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.706Z
+publishedAt: 2026-09-16T18:52:01.706Z

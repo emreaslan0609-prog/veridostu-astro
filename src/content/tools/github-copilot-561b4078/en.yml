@@ -1,0 +1,101 @@
+locale: en
+name: GitHub Copilot
+slug: github-copilot
+summary: A coding assistant with pull request and IDE review, repository
+  instructions, and suggested fixes.
+factGroups:
+  - id: features
+    label: Features
+    summary: GitHub Copilot reviews pull requests and code in supported IDEs, while
+      agentic review can use repository context, skills, and MCP servers to
+      suggest fixes.
+  - id: pricing
+    label: Pricing
+    summary: GitHub Copilot spans Free, Pro, Pro+, Max, Business, and Enterprise.
+      Paid plans include code review, while organizational plans add policy and
+      budget controls.
+  - id: limits
+    label: Limits
+    summary: Copilot Free does not include code review, and organization access
+      depends on enabled policies. Dependency files, log files, and SVG files
+      are excluded from review.
+factLabels:
+  - id: review
+    label: Code review
+  - id: context
+    label: Project context
+  - id: access
+    label: Review eligibility
+  - id: cost
+    label: Review consumption
+  - id: excluded
+    label: Excluded files
+  - id: cloud-agent
+    label: Cloud agent
+  - id: budget-and-access-controls
+    label: Budget and access controls
+  - id: expanded-model-access
+    label: Expanded model access
+pricingPlans:
+  - id: free
+    name: Free
+    description: Limited coding assistant access.
+    highlights:
+      - 2,000 completions per month
+      - Code review not included
+  - id: pro
+    name: Pro
+    description: Individual coding and review.
+    billingNote: Per user per month.
+    highlights:
+      - Code review
+      - Cloud agent
+  - id: pro-plus
+    name: Pro+
+    description: Higher individual AI allowance.
+    billingNote: Per user per month.
+    highlights:
+      - Code review
+      - Larger included AI credit allowance
+  - id: max
+    name: Max
+    description: Highest displayed individual tier.
+    billingNote: Per user per month.
+    highlights:
+      - Code review
+      - Expanded AI credit allowance
+  - id: business
+    name: Business
+    description: Organizational policies and shared access.
+    billingNote: Per user per month; signup availability is being expanded gradually.
+    highlights:
+      - Code review
+      - Budget and access controls
+  - id: enterprise
+    name: Enterprise
+    description: Enterprise coding and review access.
+    billingNote: Per user per month; signup availability is being expanded gradually.
+    highlights:
+      - Code review
+      - Larger included allowance than Business
+faq:
+  - id: review
+    question: Where can Copilot review code?
+    factIds:
+      - review
+  - id: context
+    question: Can review use repository skills and MCP context?
+    factIds:
+      - context
+  - id: access
+    question: Does the Free plan include code review?
+    factIds:
+      - access
+  - id: question-cloud-agent
+    question: Which plan includes cloud agent?
+    factIds:
+      - cloud-agent
+  - id: question-budget-and-access-controls
+    question: Which plan includes budget and access controls?
+    factIds:
+      - budget-and-access-controls

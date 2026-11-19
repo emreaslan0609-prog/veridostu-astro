@@ -1,0 +1,169 @@
+id: rankability-f87e4f55
+website: https://www.rankability.com
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: content-briefs
+    groupId: features
+    key: Content briefs
+    value: Build search-focused content briefs for writers and editors.
+    source: https://www.rankability.com/pricing/
+    sourceTitle: Rankability Pricing
+    verifiedAt: 2026-09-17
+  - id: copywriter
+    groupId: features
+    key: Content optimization
+    value: Write and optimize pages with Rankability's Copywriter tools.
+    source: https://www.rankability.com/pricing/
+    sourceTitle: Rankability Pricing
+    verifiedAt: 2026-09-17
+  - id: daily-tracking
+    groupId: features
+    key: Daily tracking
+    value: Track prompts and search visibility daily.
+    source: https://www.rankability.com/pricing/
+    sourceTitle: Rankability Pricing
+    verifiedAt: 2026-09-17
+  - id: serena
+    groupId: features
+    key: AI teammate
+    value: Use Serena, an AI teammate for search optimization, on every plan.
+    source: https://www.rankability.com/pricing/
+    sourceTitle: Rankability Pricing
+    verifiedAt: 2026-09-17
+  - id: integrations
+    groupId: features
+    key: Data integrations
+    value: Connect Google Search Console, Google Analytics 4, Google Business
+      Profile, and YouTube.
+    source: https://www.rankability.com/pricing/
+    sourceTitle: Rankability Pricing
+    verifiedAt: 2026-09-17
+  - id: publishing
+    groupId: features
+    key: Publishing workflows
+    value: Publish through WordPress, Webflow, and GitHub pull requests.
+    source: https://www.rankability.com/pricing/
+    sourceTitle: Rankability Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: starter
+    price:
+      status: known
+      amount: 99
+      currency: USD
+      billingPeriod: month
+    source: https://www.rankability.com/pricing/
+    sourceTitle: Rankability Pricing
+    verifiedAt: 2026-09-17
+  - id: core
+    price:
+      status: known
+      amount: 199
+      currency: USD
+      billingPeriod: month
+    source: https://www.rankability.com/pricing/
+    sourceTitle: Rankability Pricing
+    verifiedAt: 2026-09-17
+  - id: team
+    price:
+      status: known
+      amount: 399
+      currency: USD
+      billingPeriod: month
+    source: https://www.rankability.com/pricing/
+    sourceTitle: Rankability Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5dk2gk-6d4df2e8
+    status: complete
+    exitCode: 0
+    url: https://www.rankability.com
+    finalUrl: https://www.rankability.com/
+    capturedAt: 2026-09-17T10:16:22.397Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: rankability-f87e4f55/mu5dk2gk-6d4df2e8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 64830
+    favicon:
+      path: rankability-f87e4f55/mu5dk2gk-6d4df2e8/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 316
+      sourceUrl: https://www.rankability.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5dk2gk-6d4df2e8
+    status: complete
+    exitCode: 0
+    url: https://www.rankability.com
+    finalUrl: https://www.rankability.com/
+    capturedAt: 2026-09-17T10:16:22.397Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: rankability-f87e4f55/mu5dk2gk-6d4df2e8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 64830
+    favicon:
+      path: rankability-f87e4f55/mu5dk2gk-6d4df2e8/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 316
+      sourceUrl: https://www.rankability.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Rankability has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Rankability provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.411Z
+publishedAt: 2026-09-17T13:14:55.488Z

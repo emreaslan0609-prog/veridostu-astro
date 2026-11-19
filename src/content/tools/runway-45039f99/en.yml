@@ -1,0 +1,85 @@
+locale: en
+name: Runway
+slug: runway
+summary: Runway supports image-led video creation with generation controls, production tools, and plan-based capacity.
+factGroups:
+  - id: features
+    label: Features
+    summary: Capabilities relevant to turning still imagery into usable moving footage.
+  - id: pricing
+    label: Pricing
+    summary: Current base plans from the official pricing source.
+  - id: limits
+    label: Limits
+    summary: Credits, processing priority, resolution, and concurrency vary by plan.
+factLabels:
+  - id: image-to-video
+    label: Image to video
+  - id: model-catalog
+    label: Video model catalog
+  - id: references
+    label: Visual references
+  - id: video-editing
+    label: Video editing
+  - id: upscaling
+    label: Upscaling
+  - id: parallel-jobs
+    label: Parallel jobs
+pricingPlans:
+  - id: free
+    name: Free
+    description: Limited credits for evaluating Runway.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - One-time credit allocation
+      - Core generation access
+      - Limited storage
+  - id: standard
+    name: Standard
+    description: Regular individual creative work.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Monthly credits
+      - Asset storage
+      - Generative video access
+  - id: pro
+    name: Pro
+    description: Frequent professional production.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - More monthly credits
+      - Expanded storage
+      - More parallel work
+  - id: max
+    name: Max
+    description: High-volume self-serve generation.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Largest self-serve credits
+      - High parallel capacity
+      - Priority model access
+faq:
+  - id: question-1
+    question: Can it turn an image into video?
+    factIds:
+      - image-to-video
+  - id: question-2
+    question: What creative control does it provide?
+    factIds:
+      - model-catalog
+  - id: question-3
+    question: How can it guide movement or structure?
+    factIds:
+      - references
+  - id: question-4
+    question: What production workflow does it support?
+    factIds:
+      - video-editing
+  - id: question-5
+    question: How do plans affect output or capacity?
+    factIds:
+      - upscaling
+  - id: question-6
+    question: Is it suited to repeat production?
+    factIds:
+      - parallel-jobs

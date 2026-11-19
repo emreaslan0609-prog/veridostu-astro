@@ -1,0 +1,44 @@
+locale: en
+name: DeepAI AI Chat
+slug: deepai-ai-chat
+summary: A browser-based AI chatbot for generating text, including stories,
+  messages, and code.
+factGroups:
+  - id: features
+    label: Features
+    summary: DeepAI AI Chat writes text, stories, messages, and code, and supports
+      file attachments, web search, dictation, and separately marked Pro model
+      choices.
+factLabels:
+  - id: writing
+    label: writing
+  - id: standard-mode
+    label: standard-mode
+  - id: file-inputs
+    label: File inputs
+  - id: online-search
+    label: Online search
+  - id: dictation
+    label: Dictation
+pricingPlans: []
+faq:
+  - id: writing
+    question: What does DeepAI AI Chat offer for writing?
+    factIds:
+      - writing
+  - id: standard-mode
+    question: What does DeepAI AI Chat offer for standard-mode?
+    factIds:
+      - standard-mode
+  - id: question-file-inputs
+    question: Can I add files to a DeepAI chat?
+    factIds:
+      - file-inputs
+  - id: question-online-search
+    question: Can AI Chat search online?
+    factIds:
+      - online-search
+  - id: question-dictation
+    question: Can I dictate a prompt?
+    factIds:
+      - dictation

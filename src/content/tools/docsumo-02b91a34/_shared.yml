@@ -1,0 +1,160 @@
+id: docsumo-02b91a34
+website: https://www.docsumo.com
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: collection
+    groupId: features
+    key: Document collection
+    value: Collect documents from email, SFTP, drive folders, scanners, portals, and
+      APIs.
+    source: https://www.docsumo.com/
+    sourceTitle: Intelligent Document Processing Meets Agentic AI | Docsumo
+    verifiedAt: 2026-09-15
+  - id: extraction
+    groupId: features
+    key: Fields and tables
+    value: Extract document fields and tables with confidence scores and source spans.
+    source: https://www.docsumo.com/
+    sourceTitle: Intelligent Document Processing Meets Agentic AI | Docsumo
+    verifiedAt: 2026-09-15
+  - id: delivery
+    groupId: features
+    key: Data delivery
+    value: The pricing page lists webhooks, APIs, and Excel downloads for extracted
+      data.
+    source: https://www.docsumo.com/pricing
+    sourceTitle: Document AI Plans & Pricing | Docsumo
+    verifiedAt: 2026-09-15
+  - id: trial
+    groupId: limits
+    key: Trial boundary
+    value: The offer labeled Free is a 14-day trial with up to 1,000 pages, not
+      verified ongoing free access.
+    source: https://www.docsumo.com/pricing
+    sourceTitle: Document AI Plans & Pricing | Docsumo
+    verifiedAt: 2026-09-15
+  - id: custom-pipelines
+    groupId: features
+    key: Custom pipelines
+    value: The Business plan includes custom pipelines.
+    source: https://www.docsumo.com/pricing
+    sourceTitle: Document AI Plans & Pricing | Docsumo
+    verifiedAt: 2026-09-16
+  - id: master-data-lookup
+    groupId: features
+    key: Master-data lookup
+    value: Master-data lookup is available with the Business plan.
+    source: https://www.docsumo.com/pricing
+    sourceTitle: Document AI Plans & Pricing | Docsumo
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: business
+    price:
+      status: custom
+    source: https://www.docsumo.com/pricing
+    sourceTitle: Document AI Plans & Pricing | Docsumo
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.docsumo.com/pricing
+    sourceTitle: Document AI Plans & Pricing | Docsumo
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap-1
+    text: The Free card explicitly offers a 14-day trial; it is described as a trial
+      rather than stored as an ongoing free subscription.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47r7vi-a2fce3f2
+    status: complete
+    exitCode: 0
+    url: https://www.docsumo.com
+    finalUrl: https://www.docsumo.com/
+    capturedAt: 2026-09-16T14:46:12.130Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: docsumo-02b91a34/mu47r7vi-a2fce3f2/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 81626
+    favicon:
+      path: docsumo-02b91a34/mu47r7vi-a2fce3f2/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1697
+      sourceUrl: https://cdn.prod.website-files.com/64be86eaa29fa71f24b00661/64be86eaa29fa71f24b00a24_favicon%2032%20px.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47r7vi-a2fce3f2
+    status: complete
+    exitCode: 0
+    url: https://www.docsumo.com
+    finalUrl: https://www.docsumo.com/
+    capturedAt: 2026-09-16T14:46:12.130Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: docsumo-02b91a34/mu47r7vi-a2fce3f2/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 81626
+    favicon:
+      path: docsumo-02b91a34/mu47r7vi-a2fce3f2/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1697
+      sourceUrl: https://cdn.prod.website-files.com/64be86eaa29fa71f24b00661/64be86eaa29fa71f24b00a24_favicon%2032%20px.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Docsumo has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.570Z
+publishedAt: 2026-09-17T03:16:11.879Z

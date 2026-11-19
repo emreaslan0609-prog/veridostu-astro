@@ -1,0 +1,229 @@
+id: chatgpt-516c22c5
+website: https://chatgpt.com
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: writing
+    groupId: features
+    key: Draft and revise text
+    value: Draft, rewrite, summarize, and develop text from natural-language
+      instructions.
+    source: https://help.openai.com/en/articles/9260256
+    sourceTitle: ChatGPT Capabilities Overview
+    verifiedAt: 2026-09-15
+  - id: editable-drafts
+    groupId: features
+    key: Edit drafts in chat
+    value: Supported writing blocks allow direct edits and requests to revise
+      selected text; available actions depend on the account and platform.
+    source: https://help.openai.com/en/articles/20001246
+    sourceTitle: Working with writing blocks and code blocks in ChatGPT
+    verifiedAt: 2026-09-15
+  - id: data-analysis
+    groupId: features
+    key: Analyze uploaded spreadsheets
+    value: Analyze XLS, XLSX, and CSV files, create tables and charts, and run
+      Python calculations. The generated code and assumptions can be reviewed.
+    source: https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt
+    sourceTitle: Data analysis with ChatGPT
+    verifiedAt: 2026-09-15
+  - id: deep-research
+    groupId: features
+    key: Research online sources
+    value: Deep research reads and synthesizes multiple online sources into cited,
+      structured outputs.
+    source: https://help.openai.com/en/articles/9260256
+    sourceTitle: ChatGPT Capabilities Overview
+    verifiedAt: 2026-09-15
+  - id: search
+    groupId: features
+    key: Search the web
+    value: Search can retrieve current information from the web for source-backed
+      responses.
+    source: https://help.openai.com/en/articles/9260256
+    sourceTitle: ChatGPT Capabilities Overview
+    verifiedAt: 2026-09-15
+  - id: study
+    groupId: features
+    key: Learn with guided questions
+    value: Study mode can use questions, layered explanations, practice problems,
+      and feedback on answers. It accepts uploaded course material.
+    source: https://help.openai.com/en/articles/11780217-chatgpt-study-mode-faq
+    sourceTitle: Using study mode in ChatGPT
+    verifiedAt: 2026-09-15
+  - id: analysis-network
+    groupId: limits
+    key: Data analysis environment
+    value: The Python data-analysis environment cannot make external web requests.
+      Upload the data or use an available connected source first.
+    source: https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt
+    sourceTitle: Data analysis with ChatGPT
+    verifiedAt: 2026-09-15
+  - id: study-context
+    groupId: limits
+    key: Study conversation types
+    value: Study is available in regular conversations, but not in Temporary Chats,
+      GPTs, or Projects.
+    source: https://help.openai.com/en/articles/11780217-chatgpt-study-mode-faq
+    sourceTitle: Using study mode in ChatGPT
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://chatgpt.com/pricing/
+    sourceTitle: Pricing | ChatGPT
+    verifiedAt: 2026-09-15
+  - id: go
+    price:
+      status: unknown
+    source: https://help.openai.com/en/articles/11989085-what-is-chatgpt-go
+    sourceTitle: What is ChatGPT Go?
+    verifiedAt: 2026-09-15
+  - id: plus
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus
+    sourceTitle: What is ChatGPT Plus?
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 100
+      currency: USD
+      billingPeriod: month
+    source: https://help.openai.com/en/articles/9793128-what-is-chatgpt-pro
+    sourceTitle: About ChatGPT Pro tiers
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 25
+      currency: USD
+      billingPeriod: user/month
+    source: https://help.openai.com/en/articles/8792828-what-is-chatgpt-business
+    sourceTitle: ChatGPT Business - Overview
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://chatgpt.com/pricing/
+    sourceTitle: Pricing | ChatGPT
+    verifiedAt: 2026-09-15
+  - id: edu
+    price:
+      status: custom
+    source: https://chatgpt.com/pricing/
+    sourceTitle: Pricing | ChatGPT
+    verifiedAt: 2026-09-15
+  - id: teachers
+    price:
+      status: free
+    source: https://chatgpt.com/pricing/
+    sourceTitle: Pricing | ChatGPT
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap
+    text: Go numeric pricing was not exposed by the retrieved pricing/help pages.
+      Pro is represented by its available $100 tier, with the paused $200 tier
+      documented in the billing note.
+    author: Codex
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47be42-9c530adb
+    status: complete
+    exitCode: 0
+    url: https://chatgpt.com
+    finalUrl: https://chatgpt.com/
+    capturedAt: 2026-09-16T14:33:53.716Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 10000
+        locale: en-US
+    screenshot:
+      path: chatgpt-516c22c5/mu47be42-9c530adb/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 24914
+    favicon:
+      path: chatgpt-516c22c5/mu47be42-9c530adb/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://chatgpt.com/unauth-mweb/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47be42-9c530adb
+    status: complete
+    exitCode: 0
+    url: https://chatgpt.com
+    finalUrl: https://chatgpt.com/
+    capturedAt: 2026-09-16T14:33:53.716Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 10000
+        locale: en-US
+    screenshot:
+      path: chatgpt-516c22c5/mu47be42-9c530adb/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 24914
+    favicon:
+      path: chatgpt-516c22c5/mu47be42-9c530adb/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://chatgpt.com/unauth-mweb/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: ChatGPT has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.527Z
+publishedAt: 2026-09-17T03:16:05.892Z

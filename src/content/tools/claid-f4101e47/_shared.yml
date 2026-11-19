@@ -1,0 +1,171 @@
+id: claid-f4101e47
+website: https://claid.ai
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: photoshoot
+    groupId: features
+    key: Control the composition
+    value: AI Photoshoot uses a product photo, aspect ratio, mode, and scene prompt.
+      Precise keeps the chosen placement; Creative lets AI choose position and
+      scale.
+    source: https://help.claid.ai/en/article/ai-photoshoot-76as8m/
+    sourceTitle: AI Photoshoot | Claid.ai HelpDesk
+    verifiedAt: 2026-09-15
+  - id: reference-modes
+    groupId: features
+    key: Use reference images
+    value: Inspiration guides the scene style, Background uses a supplied scene, and
+      Product Swap replaces the product in a reference composition.
+    source: https://help.claid.ai/en/article/ai-photoshoot-76as8m/
+    sourceTitle: AI Photoshoot | Claid.ai HelpDesk
+    verifiedAt: 2026-09-15
+  - id: background-templates
+    groupId: features
+    key: Choose background templates
+    value: Upload a photo, choose a template, adjust colors, prompts, or placement,
+      then regenerate or download the image.
+    source: https://claid.ai/background-changer
+    sourceTitle: Pro-Quality Online AI Photo Background Changer | Claid.ai
+    verifiedAt: 2026-09-15
+  - id: editing
+    groupId: features
+    key: Edit and resize
+    value: Studio includes background removal, an erase brush with a Preserve
+      product option, upscaling, and crop, resize, and outpaint controls.
+    source: https://help.claid.ai/en/article/welcome-to-claidai-general-overview-oxluuk/
+    sourceTitle: Welcome to Claid.ai (general overview) | Claid.ai HelpDesk
+    verifiedAt: 2026-09-15
+  - id: upload-limit
+    groupId: limits
+    key: Photoshoot input limit
+    value: AI Photoshoot accepts JPG, PNG, WEBP, or HEIC files up to 10 MB.
+    source: https://help.claid.ai/en/article/ai-photoshoot-76as8m/
+    sourceTitle: AI Photoshoot | Claid.ai HelpDesk
+    verifiedAt: 2026-09-15
+  - id: trial
+    groupId: pricing
+    key: Trial access
+    value: The pricing page offers a trial with 50 credits for Standard tools and a
+      separate 50-credit API starter allowance.
+    source: https://claid.ai/pricing/
+    sourceTitle: Pricing | Claid.ai
+    verifiedAt: 2026-09-15
+  - id: api-billing
+    groupId: limits
+    key: Separate API plans
+    value: Web subscriptions and API subscriptions have separate pricing pages; a
+      web plan includes an API starter allowance rather than an ongoing API
+      subscription.
+    source: https://claid.ai/pricing/
+    sourceTitle: Pricing | Claid.ai
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: essentials
+    price:
+      status: unknown
+    source: https://claid.ai/pricing/
+    sourceTitle: Pricing | Claid.ai
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: unknown
+    source: https://claid.ai/pricing/
+    sourceTitle: Pricing | Claid.ai
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: custom
+    source: https://claid.ai/pricing/
+    sourceTitle: Pricing | Claid.ai
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu47pvub-d4022ba8
+    status: complete
+    exitCode: 0
+    url: https://claid.ai
+    finalUrl: https://claid.ai/
+    capturedAt: 2026-09-16T14:45:09.887Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: claid-f4101e47/mu47pvub-d4022ba8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 57750
+    favicon:
+      path: claid-f4101e47/mu47pvub-d4022ba8/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 8897
+      sourceUrl: https://claid.ai/icons/icon-512x512.png?v=929123789de593fc4153206756197444
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47pvub-d4022ba8
+    status: complete
+    exitCode: 0
+    url: https://claid.ai
+    finalUrl: https://claid.ai/
+    capturedAt: 2026-09-16T14:45:09.887Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: claid-f4101e47/mu47pvub-d4022ba8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 57750
+    favicon:
+      path: claid-f4101e47/mu47pvub-d4022ba8/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 8897
+      sourceUrl: https://claid.ai/icons/icon-512x512.png?v=929123789de593fc4153206756197444
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Claid has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.531Z
+publishedAt: 2026-09-17T03:16:06.314Z

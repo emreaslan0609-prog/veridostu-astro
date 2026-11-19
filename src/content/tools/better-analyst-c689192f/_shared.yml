@@ -1,0 +1,181 @@
+id: better-analyst-c689192f
+website: https://betteranalyst.com
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+facts:
+  - id: csv
+    groupId: features
+    key: CSV source
+    value: Use CSV alongside spreadsheets, PDFs, databases, warehouses, and business
+      apps.
+    source: https://betteranalyst.com/
+    sourceTitle: Better Analyst
+    verifiedAt: 2026-09-17
+  - id: transform
+    groupId: features
+    key: Data transformation
+    value: Clean, standardize, merge, reshape, and organize raw data.
+    source: https://betteranalyst.com/
+    sourceTitle: Better Analyst
+    verifiedAt: 2026-09-17
+  - id: visualization
+    groupId: features
+    key: Data visualization
+    value: Create interactive charts and graphs from analyzed data.
+    source: https://betteranalyst.com/
+    sourceTitle: Better Analyst
+    verifiedAt: 2026-09-17
+  - id: code
+    groupId: features
+    key: Code transparency
+    value: Inspect and export the Python, SQL, or R code generated for requests.
+    source: https://betteranalyst.com/
+    sourceTitle: Better Analyst
+    verifiedAt: 2026-09-17
+  - id: dashboards
+    groupId: features
+    key: AI dashboards
+    value: Generate interactive dashboards and schedule automatic refreshes.
+    source: https://betteranalyst.com/
+    sourceTitle: Better Analyst
+    verifiedAt: 2026-09-17
+  - id: flows
+    groupId: features
+    key: Data Flows
+    value: Replay saved transformations and deliver refreshed results on demand or
+      on a schedule.
+    source: https://betteranalyst.com/
+    sourceTitle: Better Analyst
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://betteranalyst.com/
+    sourceTitle: Better Analyst
+    verifiedAt: 2026-09-17
+  - id: starter
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://betteranalyst.com/
+    sourceTitle: Better Analyst
+    verifiedAt: 2026-09-17
+  - id: max
+    price:
+      status: known
+      amount: 40
+      currency: USD
+      billingPeriod: user/month
+    source: https://betteranalyst.com/
+    sourceTitle: Better Analyst
+    verifiedAt: 2026-09-17
+  - id: business
+    price:
+      status: known
+      amount: 80
+      currency: USD
+      billingPeriod: user/month
+    source: https://betteranalyst.com/
+    sourceTitle: Better Analyst
+    verifiedAt: 2026-09-17
+  - id: custom
+    price:
+      status: custom
+    source: https://betteranalyst.com/
+    sourceTitle: Better Analyst
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5ixzke-fb906122
+    status: complete
+    exitCode: 0
+    url: https://betteranalyst.com
+    finalUrl: https://betteranalyst.com/
+    capturedAt: 2026-09-17T12:47:09.918Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: better-analyst-c689192f/mu5ixzke-fb906122/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 48916
+    favicon:
+      path: better-analyst-c689192f/mu5ixzke-fb906122/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 182398
+      sourceUrl: https://betteranalyst.com/brand/better-analyst/app-icon-512.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5ixzke-fb906122
+    status: complete
+    exitCode: 0
+    url: https://betteranalyst.com
+    finalUrl: https://betteranalyst.com/
+    capturedAt: 2026-09-17T12:47:09.918Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: better-analyst-c689192f/mu5ixzke-fb906122/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 48916
+    favicon:
+      path: better-analyst-c689192f/mu5ixzke-fb906122/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 182398
+      sourceUrl: https://betteranalyst.com/brand/better-analyst/app-icon-512.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Better Analyst has a complete, independently useful product profile
+      with sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Better Analyst provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.220Z
+publishedAt: 2026-09-17T13:14:29.141Z

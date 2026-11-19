@@ -1,0 +1,172 @@
+id: craiyon-fc3bdd0b
+website: https://www.craiyon.com/en
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Feature 1
+    value: Generate images from multilingual text prompts.
+    source: https://www.craiyon.com/en
+    sourceTitle: Craiyon official product information
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Feature 2
+    value: Create unlimited base-quality images.
+    source: https://www.craiyon.com/en
+    sourceTitle: Craiyon official product information
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Feature 3
+    value: Retouch images with monthly edit credits.
+    source: https://www.craiyon.com/en
+    sourceTitle: Craiyon official product information
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Feature 4
+    value: Upscale generated images for larger downloads.
+    source: https://www.craiyon.com/en
+    sourceTitle: Craiyon official product information
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Feature 5
+    value: Animate still images with paid tools.
+    source: https://www.craiyon.com/en
+    sourceTitle: Craiyon official product information
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Feature 6
+    value: Vectorize generated artwork with paid tools.
+    source: https://www.craiyon.com/en
+    sourceTitle: Craiyon official product information
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: supporter
+    price:
+      status: known
+      amount: 120
+      currency: USD
+      billingPeriod: year
+    source: https://www.craiyon.com/en/pricing
+    sourceTitle: Craiyon pricing
+    verifiedAt: 2026-09-17
+  - id: professional
+    price:
+      status: known
+      amount: 240
+      currency: USD
+      billingPeriod: year
+    source: https://www.craiyon.com/en/pricing
+    sourceTitle: Craiyon pricing
+    verifiedAt: 2026-09-17
+  - id: ultra
+    price:
+      status: known
+      amount: 840
+      currency: USD
+      billingPeriod: year
+    source: https://www.craiyon.com/en/pricing
+    sourceTitle: Craiyon pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5b5kkd-fde4261a
+    status: complete
+    exitCode: 0
+    url: https://www.craiyon.com/en
+    finalUrl: https://www.craiyon.com/en
+    capturedAt: 2026-09-17T09:09:06.797Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: craiyon-fc3bdd0b/mu5b5kkd-fde4261a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 91656
+    favicon:
+      path: craiyon-fc3bdd0b/mu5b5kkd-fde4261a/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 2508
+      sourceUrl: https://www.craiyon.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5b5kkd-fde4261a
+    status: complete
+    exitCode: 0
+    url: https://www.craiyon.com/en
+    finalUrl: https://www.craiyon.com/en
+    capturedAt: 2026-09-17T09:09:06.797Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: craiyon-fc3bdd0b/mu5b5kkd-fde4261a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 91656
+    favicon:
+      path: craiyon-fc3bdd0b/mu5b5kkd-fde4261a/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 2508
+      sourceUrl: https://www.craiyon.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Craiyon has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Craiyon provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.244Z
+publishedAt: 2026-09-17T13:14:32.311Z

@@ -1,0 +1,210 @@
+id: invideo-7b40e8aa
+website: https://invideo.io
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: storyboarding
+    groupId: features
+    key: Storyboarding
+    value: Turn a script or idea into a shot-by-shot plan and edit it before
+      generating media.
+    source: https://invideo.io/
+    sourceTitle: invideo Editor - Create videos without limits
+    verifiedAt: 2026-09-15
+  - id: timeline-editing
+    groupId: features
+    key: Timeline editing
+    value: Edit on a multitrack timeline manually or describe edits to the editing
+      agent.
+    source: https://invideo.io/
+    sourceTitle: invideo Editor - Create videos without limits
+    verifiedAt: 2026-09-15
+  - id: footage-search
+    groupId: features
+    key: Uploaded footage
+    value: Upload footage and describe a moment to find it within your clips.
+    source: https://invideo.io/
+    sourceTitle: invideo Editor - Create videos without limits
+    verifiedAt: 2026-09-15
+  - id: collaboration
+    groupId: features
+    key: Collaboration
+    value: Collaborators can edit in real time with live cursors.
+    source: https://invideo.io/
+    sourceTitle: invideo Editor - Create videos without limits
+    verifiedAt: 2026-09-15
+  - id: credit-expiry
+    groupId: limits
+    key: Credit rollover
+    value: Unused subscription credits do not roll over to the next month.
+    source: https://invideo.io/pricing/
+    sourceTitle: Pricing | invideo AI
+    verifiedAt: 2026-09-15
+  - id: model-access
+    groupId: limits
+    key: Model access
+    value: Starter has limited agent and model access; Plus and Max provide broader
+      access.
+    source: https://invideo.io/pricing/
+    sourceTitle: Pricing | invideo AI
+    verifiedAt: 2026-09-15
+  - id: plan-groups
+    groupId: pricing
+    key: Plan groups
+    value: The directly retrieved pricing page groups Starter, Plus, and Max under
+      Team plans, and Team, Scale, and Enterprise under Business plans.
+    source: https://invideo.io/pricing/
+    sourceTitle: Pricing | invideo AI
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: starter
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month per seat
+    source: https://invideo.io/pricing/
+    sourceTitle: Pricing | invideo AI
+    verifiedAt: 2026-09-15
+  - id: plus
+    price:
+      status: known
+      amount: 50
+      currency: USD
+      billingPeriod: month per seat
+    source: https://invideo.io/pricing/
+    sourceTitle: Pricing | invideo AI
+    verifiedAt: 2026-09-15
+  - id: max
+    price:
+      status: known
+      amount: 100
+      currency: USD
+      billingPeriod: month per seat
+    source: https://invideo.io/pricing/
+    sourceTitle: Pricing | invideo AI
+    verifiedAt: 2026-09-15
+  - id: team
+    price:
+      status: known
+      amount: 65
+      currency: USD
+      billingPeriod: month per seat
+    source: https://invideo.io/pricing/
+    sourceTitle: Pricing | invideo AI
+    verifiedAt: 2026-09-15
+  - id: scale
+    price:
+      status: known
+      amount: 150
+      currency: USD
+      billingPeriod: month per seat
+    source: https://invideo.io/pricing/
+    sourceTitle: Pricing | invideo AI
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: unknown
+    source: https://invideo.io/enterprise/
+    sourceTitle: Invideo - Enterprise AI Video Platform
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: pricing-verification-gap
+    text: 'Verified September 15, 2026 against the directly retrieved official
+      pricing HTML and its embedded page configuration. Team plans:
+      Starter/Plus/Max; Business plans: Team/Scale/Enterprise. The search reader
+      still returns Basic/Pro/Ultra for the same URL, so this is an observed
+      delivery difference, not a verified rename or equivalence. Stored names
+      and amounts follow the direct response. Recheck the displayed offer before
+      purchase.'
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu474y2x-f8977da3
+    status: complete
+    exitCode: 0
+    url: https://invideo.io
+    finalUrl: https://invideo.io/
+    capturedAt: 2026-09-16T14:28:53.043Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: invideo-7b40e8aa/mu474y2x-f8977da3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 41892
+    favicon:
+      path: invideo-7b40e8aa/mu474y2x-f8977da3/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://web-assets.invideo.io/favicons/prod/black_favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu474y2x-f8977da3
+    status: complete
+    exitCode: 0
+    url: https://invideo.io
+    finalUrl: https://invideo.io/
+    capturedAt: 2026-09-16T14:28:53.043Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: invideo-7b40e8aa/mu474y2x-f8977da3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 41892
+    favicon:
+      path: invideo-7b40e8aa/mu474y2x-f8977da3/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://web-assets.invideo.io/favicons/prod/black_favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: invideo has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.666Z
+publishedAt: 2026-09-17T03:16:21.578Z

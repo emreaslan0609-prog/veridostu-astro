@@ -1,0 +1,172 @@
+id: tl-dv-e0598d0c
+website: https://tldv.io
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Input
+    value: Team meetings captured from Zoom, Google Meet and Microsoft Teams.
+    source: https://tldv.io/features/meeting-recordings-transcriptions/
+    sourceTitle: tl;dv meeting recording and transcription
+    verifiedAt: 2026-09-15
+  - id: capture-setup
+    groupId: features
+    key: Capture setup
+    value: Supports meeting recording with a no-bot option advertised on the
+      official product page.
+    source: https://tldv.io/
+    sourceTitle: tl;dv official product
+    verifiedAt: 2026-09-15
+  - id: output-review
+    groupId: features
+    key: Output & review
+    value: Creates recordings, transcripts, summaries, action items, clips, reels
+      and reports that can aggregate themes across meetings.
+    source: https://tldv.io/
+    sourceTitle: tl;dv official product
+    verifiedAt: 2026-09-15
+  - id: platforms-languages
+    groupId: features
+    key: Platforms & languages
+    value: Works with Zoom, Google Meet and Microsoft Teams. The recording and
+      transcription page advertises more than 30 languages.
+    source: https://tldv.io/features/meeting-recordings-transcriptions/
+    sourceTitle: tl;dv meeting recording and transcription
+    verifiedAt: 2026-09-15
+  - id: integrations
+    groupId: features
+    key: Integrations
+    value: Can send meeting notes, CRM outcomes, action items and draft follow-ups
+      into connected work tools.
+    source: https://tldv.io/
+    sourceTitle: tl;dv official product
+    verifiedAt: 2026-09-15
+  - id: access-cost
+    groupId: pricing
+    key: Access & cost
+    value: The official site advertises a free-forever entry plan, but a current
+      public paid price was not confirmed during this review.
+    source: https://tldv.io/
+    sourceTitle: tl;dv official product
+    verifiedAt: 2026-09-15
+  - id: practical-limit
+    groupId: limits
+    key: Practical limit
+    value: Exact paid-plan quotas and entitlements should be checked in the account
+      or with tl;dv before purchase because the public pricing route was
+      unavailable during review.
+    source: https://tldv.io/
+    sourceTitle: tl;dv official product
+    verifiedAt: 2026-09-15
+  - id: data-sharing
+    groupId: limits
+    key: Data & sharing
+    value: The official site states GDPR and SOC 2 coverage; connected workflows can
+      distribute meeting insights to team apps.
+    source: https://tldv.io/
+    sourceTitle: tl;dv official product
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://tldv.io/
+    sourceTitle: tl;dv official product
+    verifiedAt: 2026-09-15
+  - id: paid-plans
+    price:
+      status: unknown
+    source: https://tldv.io/
+    sourceTitle: tl;dv official product
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu477abd-8adfb21c
+    status: complete
+    exitCode: 0
+    url: https://tldv.io
+    finalUrl: https://tldv.io/
+    capturedAt: 2026-09-16T14:30:42.181Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: tl-dv-e0598d0c/mu477abd-8adfb21c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 46166
+    favicon:
+      path: tl-dv-e0598d0c/mu477abd-8adfb21c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 635
+      sourceUrl: https://tldv.io/faviconV2.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu477abd-8adfb21c
+    status: complete
+    exitCode: 0
+    url: https://tldv.io
+    finalUrl: https://tldv.io/
+    capturedAt: 2026-09-16T14:30:42.181Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: tl-dv-e0598d0c/mu477abd-8adfb21c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 46166
+    favicon:
+      path: tl-dv-e0598d0c/mu477abd-8adfb21c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 64
+      height: 64
+      bytes: 635
+      sourceUrl: https://tldv.io/faviconV2.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: tl;dv has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.905Z
+publishedAt: 2026-09-17T03:16:47.094Z

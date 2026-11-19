@@ -1,0 +1,48 @@
+id: marketing-seo-writing
+sourceRecordId: p1-row-169
+category:
+  primary: Marketing
+  secondary: SEO
+toolIds:
+  - semrush-93d66175
+  - writesonic-5e99c936
+  - se-ranking-027f0ba0
+  - mangools-891f1e26
+  - keyword-insights-be2deaf0
+  - frase-9ac4e84b
+  - seo-ai-1cc0c7f2
+  - surfer-da2c37a8
+workflow:
+  status: published
+  revision: 6
+cover:
+  candidates:
+    - candidateId: cover-mu46tac8-92773c11
+      src: marketing-seo-writing/cover-mu46tac8-92773c11.webp
+      width: 1672
+      height: 941
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Verified source pages for search-focused writing
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T14:20:16.531Z
+  selectedCandidateId: cover-mu46tac8-92773c11
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: Write Search Content around a Verified Query remains a substantive
+      task guide; this revision adds explicit, schema-backed core-phrase
+      highlighting without changing its search intent.
+  independentValue: Write Search Content around a Verified Query provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.748Z
+publishedAt: 2026-09-16T18:52:01.748Z

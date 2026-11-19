@@ -1,0 +1,198 @@
+id: snov-io-0b7fca0e
+website: https://snov.io
+category: Sales
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Prospect search
+    value: Search contacts and companies with database filters.
+    source: https://snov.io/pricing
+    sourceTitle: Snov.io pricing
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Contact data
+    value: Find professional emails from names, domains, or online profiles.
+    source: https://snov.io/pricing
+    sourceTitle: Snov.io pricing
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Verification
+    value: Verify individual or bulk email lists.
+    source: https://snov.io/pricing
+    sourceTitle: Snov.io pricing
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Lead management
+    value: Store prospects and export collected data on paid plans.
+    source: https://snov.io/pricing
+    sourceTitle: Snov.io pricing
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Export workflow
+    value: Run email and LinkedIn multichannel sequences.
+    source: https://snov.io/pricing
+    sourceTitle: Snov.io pricing
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Integrations
+    value: Connect CRM integrations, API, webhooks, and MCP on eligible plans.
+    source: https://snov.io/pricing
+    sourceTitle: Snov.io pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: trial
+    price:
+      status: free
+    source: https://snov.io/pricing
+    sourceTitle: Snov.io pricing
+    verifiedAt: 2026-09-17
+  - id: starter
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: month
+    source: https://snov.io/pricing
+    sourceTitle: Snov.io pricing
+    verifiedAt: 2026-09-17
+  - id: pro-s
+    price:
+      status: known
+      amount: 99
+      currency: USD
+      billingPeriod: month
+    source: https://snov.io/pricing
+    sourceTitle: Snov.io pricing
+    verifiedAt: 2026-09-17
+  - id: pro-m
+    price:
+      status: known
+      amount: 189
+      currency: USD
+      billingPeriod: month
+    source: https://snov.io/pricing
+    sourceTitle: Snov.io pricing
+    verifiedAt: 2026-09-17
+  - id: pro-l
+    price:
+      status: known
+      amount: 369
+      currency: USD
+      billingPeriod: month
+    source: https://snov.io/pricing
+    sourceTitle: Snov.io pricing
+    verifiedAt: 2026-09-17
+  - id: ultra
+    price:
+      status: known
+      amount: 738
+      currency: USD
+      billingPeriod: month
+    source: https://snov.io/pricing
+    sourceTitle: Snov.io pricing
+    verifiedAt: 2026-09-17
+  - id: custom-ultra
+    price:
+      status: custom
+    source: https://snov.io/pricing
+    sourceTitle: Snov.io pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5j2zr7-83e4f626
+    status: complete
+    exitCode: 0
+    url: https://snov.io
+    finalUrl: https://snovio.cn/
+    capturedAt: 2026-09-17T12:51:03.436Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: snov-io-0b7fca0e/mu5j2zr7-83e4f626/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 66100
+    favicon:
+      path: snov-io-0b7fca0e/mu5j2zr7-83e4f626/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 7510
+      sourceUrl: https://snovio.cn/images/favicon/android-icon-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5j2zr7-83e4f626
+    status: complete
+    exitCode: 0
+    url: https://snov.io
+    finalUrl: https://snovio.cn/
+    capturedAt: 2026-09-17T12:51:03.436Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: snov-io-0b7fca0e/mu5j2zr7-83e4f626/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 66100
+    favicon:
+      path: snov-io-0b7fca0e/mu5j2zr7-83e4f626/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 7510
+      sourceUrl: https://snovio.cn/images/favicon/android-icon-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Snov.io has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Snov.io provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.443Z
+publishedAt: 2026-09-17T13:14:59.981Z

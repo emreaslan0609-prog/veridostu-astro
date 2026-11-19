@@ -1,0 +1,176 @@
+id: usergems-3050e8ba
+website: https://www.usergems.com
+category: Sales
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: signals
+    groupId: features
+    key: Buying signals
+    value: Combine job changes, hiring, company activity, and custom Research Agent
+      signals with existing data.
+    source: https://www.usergems.com/
+    sourceTitle: The AI Command Center for Outbound and ABM
+    verifiedAt: 2026-09-15
+  - id: scoring
+    groupId: features
+    key: AI scoring
+    value: Gem-E uses sales history and account signals to build an editable scoring
+      model.
+    source: https://www.usergems.com/
+    sourceTitle: The AI Command Center for Outbound and ABM
+    verifiedAt: 2026-09-15
+  - id: crm-context
+    groupId: features
+    key: Existing-workflow context
+    value: Signals and account insights can appear in Salesforce, HubSpot, and
+      supported sales-engagement tools.
+    source: https://www.usergems.com/
+    sourceTitle: The AI Command Center for Outbound and ABM
+    verifiedAt: 2026-09-15
+  - id: credits
+    groupId: limits
+    key: Data and AI actions
+    value: Pricing distinguishes credit consumption for data actions and AI actions.
+    source: https://www.usergems.com/pricing
+    sourceTitle: Pricing | UserGems
+    verifiedAt: 2026-09-15
+  - id: research-agent
+    groupId: features
+    key: Research Agent
+    value: Research Agent gathers account and contact context for outbound work.
+    source: https://www.usergems.com/pricing
+    sourceTitle: Pricing | UserGems
+    verifiedAt: 2026-09-16
+  - id: data-enrichment
+    groupId: features
+    key: Data enrichment
+    value: Data actions enrich account and contact records used by the sales workflow.
+    source: https://www.usergems.com/pricing
+    sourceTitle: Pricing | UserGems
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: core
+    price:
+      status: known
+      amount: 3333
+      currency: USD
+      billingPeriod: month
+    source: https://www.usergems.com/pricing
+    sourceTitle: Pricing | UserGems
+    verifiedAt: 2026-09-15
+  - id: advanced
+    price:
+      status: known
+      amount: 6250
+      currency: USD
+      billingPeriod: month
+    source: https://www.usergems.com/pricing
+    sourceTitle: Pricing | UserGems
+    verifiedAt: 2026-09-15
+  - id: elite
+    price:
+      status: known
+      amount: 12500
+      currency: USD
+      billingPeriod: month
+    source: https://www.usergems.com/pricing
+    sourceTitle: Pricing | UserGems
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.usergems.com/pricing
+    sourceTitle: Pricing | UserGems
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47axt2-a6b3472a
+    status: complete
+    exitCode: 0
+    url: https://www.usergems.com
+    finalUrl: https://www.usergems.com/
+    capturedAt: 2026-09-16T14:33:32.592Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: usergems-3050e8ba/mu47axt2-a6b3472a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 101568
+    favicon:
+      path: usergems-3050e8ba/mu47axt2-a6b3472a/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 32
+      height: 32
+      bytes: 391
+      sourceUrl: https://cdn.prod.website-files.com/644c4b3029d4e7eb727426fb/64c1f221914204c6389cc1bf_Favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47axt2-a6b3472a
+    status: complete
+    exitCode: 0
+    url: https://www.usergems.com
+    finalUrl: https://www.usergems.com/
+    capturedAt: 2026-09-16T14:33:32.592Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: usergems-3050e8ba/mu47axt2-a6b3472a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 101568
+    favicon:
+      path: usergems-3050e8ba/mu47axt2-a6b3472a/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 32
+      height: 32
+      bytes: 391
+      sourceUrl: https://cdn.prod.website-files.com/644c4b3029d4e7eb727426fb/64c1f221914204c6389cc1bf_Favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: UserGems has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.915Z
+publishedAt: 2026-09-17T03:16:47.977Z

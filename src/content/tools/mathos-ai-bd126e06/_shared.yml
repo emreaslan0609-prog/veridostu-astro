@@ -1,0 +1,177 @@
+id: mathos-ai-bd126e06
+website: https://www.mathos.ai/
+category: Education
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Problem input
+    value: Enter a typed problem, photograph a worksheet, or add a PDF.
+    source: https://www.mathos.ai/feature/math-solver
+    sourceTitle: Mathos AI Math Solver
+    verifiedAt: 2026-09-15
+  - id: hints
+    groupId: features
+    key: Hints and worked steps
+    value: Request a hint or a full worked solution, with explanations for each step.
+    source: https://www.mathos.ai/feature/math-solver
+    sourceTitle: Mathos AI Math Solver
+    verifiedAt: 2026-09-15
+  - id: practice
+    groupId: features
+    key: Practice materials
+    value: Solutions can become videos, flashcards, or quizzes; graphs can accompany
+      the algebra.
+    source: https://www.mathos.ai/feature/math-solver
+    sourceTitle: Mathos AI Math Solver
+    verifiedAt: 2026-09-15
+  - id: tutor
+    groupId: features
+    key: Interactive tutoring
+    value: The AI Tutor supports drawing, circling, and spoken discussion, with
+      coaching on the learner’s steps.
+    source: https://www.mathos.ai/feature/ai-tutor
+    sourceTitle: Mathos AI Tutor
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: Free access limits
+    value: The Free plan limits model, video, and image use. Paid plans increase
+      allowances; voice and PDF quotas depend on the plan.
+    source: https://www.mathos.ai/pricing
+    sourceTitle: Mathos AI Pricing
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.mathos.ai/pricing
+    sourceTitle: Mathos AI Pricing
+    verifiedAt: 2026-09-15
+  - id: basic
+    price:
+      status: known
+      amount: 5.98
+      currency: USD
+      billingPeriod: week
+    source: https://www.mathos.ai/pricing
+    sourceTitle: Mathos AI Pricing
+    verifiedAt: 2026-09-15
+  - id: prime
+    price:
+      status: known
+      amount: 9.98
+      currency: USD
+      billingPeriod: week
+    source: https://www.mathos.ai/pricing
+    sourceTitle: Mathos AI Pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.mathos.ai/pricing
+    sourceTitle: Mathos AI Pricing
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: pricing-verification
+    text: Weekly prices verified on the public pricing page. A yearly option is
+      advertised, but its total was not verified. Paid-plan trials last three
+      days; review renewal terms before starting. Product capability statements
+      are official descriptions, not hands-on accuracy results.
+    author: Codex
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu47bbdv-c11ee4f0
+    status: complete
+    exitCode: 0
+    url: https://www.mathos.ai/
+    finalUrl: https://www.mathos.ai/
+    capturedAt: 2026-09-16T14:33:50.188Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 5000
+        locale: en-US
+    screenshot:
+      path: mathos-ai-bd126e06/mu47bbdv-c11ee4f0/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 170418
+    favicon:
+      path: mathos-ai-bd126e06/mu47bbdv-c11ee4f0/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://www.mathos.ai/image/favicon/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47bbdv-c11ee4f0
+    status: complete
+    exitCode: 0
+    url: https://www.mathos.ai/
+    finalUrl: https://www.mathos.ai/
+    capturedAt: 2026-09-16T14:33:50.188Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 5000
+        locale: en-US
+    screenshot:
+      path: mathos-ai-bd126e06/mu47bbdv-c11ee4f0/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 170418
+    favicon:
+      path: mathos-ai-bd126e06/mu47bbdv-c11ee4f0/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15086
+      sourceUrl: https://www.mathos.ai/image/favicon/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Mathos AI has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.723Z
+publishedAt: 2026-09-17T03:16:27.108Z

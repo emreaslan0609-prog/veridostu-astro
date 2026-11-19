@@ -1,0 +1,162 @@
+id: nanonets-2b606f0a
+website: https://nanonets.com
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: ap-workflow
+    groupId: features
+    key: Accounts payable
+    value: Configure invoice intake, matching, coding, duplicate checks, and
+      approval routing.
+    source: https://nanonets.com/solutions/accounts-payable
+    sourceTitle: AI Accounts Payable Automation | Nanonets
+    verifiedAt: 2026-09-15
+  - id: process-input
+    groupId: features
+    key: Process documents
+    value: Import AP procedures, supplier terms, and tolerance tables as PDF, DOCX,
+      or scans.
+    source: https://nanonets.com/solutions/accounts-payable
+    sourceTitle: AI Accounts Payable Automation | Nanonets
+    verifiedAt: 2026-09-15
+  - id: review-rules
+    groupId: features
+    key: Review rules
+    value: Review generated rules against their source text before running an agent.
+    source: https://nanonets.com/solutions/accounts-payable
+    sourceTitle: AI Accounts Payable Automation | Nanonets
+    verifiedAt: 2026-09-15
+  - id: usage
+    groupId: limits
+    key: Workflow billing
+    value: Charges depend on block runs and block complexity; one invoice can
+      trigger several billable steps.
+    source: https://nanonets.com/pricing
+    sourceTitle: Pricing | Nanonets
+    verifiedAt: 2026-09-15
+  - id: api-and-email-access
+    groupId: features
+    key: API and email access
+    value: The Starter plan includes api and email access.
+    source: https://nanonets.com/pricing
+    sourceTitle: Pricing | Nanonets
+    verifiedAt: 2026-09-16
+  - id: custom-blocks
+    groupId: features
+    key: Custom blocks
+    value: Custom blocks is available with the Growth plan.
+    source: https://nanonets.com/pricing
+    sourceTitle: Pricing | Nanonets
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: starter
+    price:
+      status: known
+      amount: 100
+      currency: USD
+      billingPeriod: month
+    source: https://nanonets.com/pricing
+    sourceTitle: Pricing | Nanonets
+    verifiedAt: 2026-09-15
+  - id: growth
+    price:
+      status: custom
+    source: https://nanonets.com/pricing
+    sourceTitle: Pricing | Nanonets
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://nanonets.com/pricing
+    sourceTitle: Pricing | Nanonets
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47qaoz-b485f375
+    status: complete
+    exitCode: 0
+    url: https://nanonets.com
+    finalUrl: https://nanonets.com/
+    capturedAt: 2026-09-16T14:45:29.134Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: nanonets-2b606f0a/mu47qaoz-b485f375/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 67940
+    favicon:
+      path: nanonets-2b606f0a/mu47qaoz-b485f375/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 100
+      height: 100
+      bytes: 1908
+      sourceUrl: https://nanonets.com/icon.svg?icon.08zai12kz8owj.svg?dpl=dpl_EqUUaEQQH9qxjRNb1FeXGwcHnXjB
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47qaoz-b485f375
+    status: complete
+    exitCode: 0
+    url: https://nanonets.com
+    finalUrl: https://nanonets.com/
+    capturedAt: 2026-09-16T14:45:29.134Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: nanonets-2b606f0a/mu47qaoz-b485f375/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 67940
+    favicon:
+      path: nanonets-2b606f0a/mu47qaoz-b485f375/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 100
+      height: 100
+      bytes: 1908
+      sourceUrl: https://nanonets.com/icon.svg?icon.08zai12kz8owj.svg?dpl=dpl_EqUUaEQQH9qxjRNb1FeXGwcHnXjB
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Nanonets has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.741Z
+publishedAt: 2026-09-17T03:16:29.312Z

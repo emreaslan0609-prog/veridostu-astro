@@ -1,0 +1,81 @@
+locale: en
+name: 6sense
+slug: 6sense
+summary: 6sense combines account and buying-group data with predictive models,
+  AI account summaries, and sales intelligence for prioritizing research and
+  engagement.
+factGroups:
+  - id: features
+    label: Features
+    summary: 6sense combines account summaries, recommended actions, predictive
+      scoring, technology and intent data, and CRM or sales-platform
+      integrations for account prioritization.
+  - id: pricing
+    label: Pricing
+    summary: 6sense packages Sales Intelligence with Data Credits, Predictive AI, or
+      both. The public page describes package contents and demo routes but does
+      not expose numeric prices.
+  - id: limits
+    label: Limits
+    summary: Data Credits are needed to unlock and export contact or enriched
+      records. Predictive scores and AI account summaries are part of Predictive
+      AI packages, not Data Credits alone.
+factLabels:
+  - id: summaries
+    label: AI account summaries
+  - id: company-data
+    label: Company context
+  - id: connections
+    label: Work-system access
+  - id: credits
+    label: Data exports
+  - id: predictive-gate
+    label: Predictive package
+  - id: data-acquisition
+    label: Data acquisition
+  - id: predictive-dashboards
+    label: Predictive dashboards
+pricingPlans:
+  - id: sales-data-predictive
+    name: Sales Intelligence + Data Credits + Predictive AI
+    description: Combine predictive research with data acquisition.
+    billingNote: The page lists package contents and a demo route but no numeric price.
+    highlights:
+      - AI account summaries
+      - Data acquisition
+      - Predictive scores
+  - id: sales-data
+    name: Sales Intelligence + Data Credits
+    description: Use sales research with data credits.
+    billingNote: Price is not publicly exposed in the retrieved page.
+    highlights:
+      - Company insights
+      - Credits for data acquisition
+  - id: sales-predictive
+    name: Sales Intelligence + Predictive AI
+    description: Prioritize accounts through predictive research.
+    billingNote: Price is not publicly exposed in the retrieved page.
+    highlights:
+      - AI account summaries
+      - Predictive dashboards
+faq:
+  - id: summaries
+    question: Which package includes AI account summaries?
+    factIds:
+      - summaries
+  - id: company-data
+    question: What company information does sales intelligence include?
+    factIds:
+      - company-data
+  - id: connections
+    question: Which sales workflow connections are listed?
+    factIds:
+      - connections
+  - id: question-data-acquisition
+    question: Which plan includes data acquisition?
+    factIds:
+      - data-acquisition
+  - id: question-predictive-dashboards
+    question: Which package includes predictive dashboards?
+    factIds:
+      - predictive-dashboards

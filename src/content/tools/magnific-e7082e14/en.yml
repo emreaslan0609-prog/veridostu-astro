@@ -1,0 +1,73 @@
+locale: en
+name: Magnific
+slug: magnific
+summary: Magnific, formerly Freepik, combines image generation, editing, and
+  upscaling with multiple models, stock assets, and shared visual workflows.
+factGroups:
+  - id: features
+    label: Features
+    summary: Magnific combines AI image generation, editing, and upscaling with
+      multiple models, stock assets, and shared visual workflows in the Freepik
+      ecosystem.
+  - id: pricing
+    label: Pricing
+    summary: Magnific lists Premium, Premium+, and Pro Starter plans with annual
+      credit allocations ranging from 240,000 to 1.5 million credits.
+  - id: limits
+    label: Limits
+    summary: Credit use varies by selected model and output. Any unlimited offer
+      applies only to the named models and settings, rather than every
+      generation mode.
+factLabels:
+  - id: identity
+    label: Current product
+  - id: image-tools
+    label: Image workflow
+  - id: spaces
+    label: Shared workflows
+  - id: metering
+    label: Model usage
+  - id: video-workflow
+    label: Video workflow
+  - id: audio-workflow
+    label: Audio workflow
+pricingPlans:
+  - id: premium
+    name: Premium
+    description: Image work and stock assets.
+    billingNote: Displayed annual billing rate; excludes taxes.
+    highlights:
+      - 240,000 credits/year
+  - id: premium-plus
+    name: Premium+
+    description: More frequent creative work.
+    billingNote: Displayed annual billing rate; excludes taxes.
+    highlights:
+      - 600,000 credits/year
+  - id: pro-starter
+    name: Pro Starter
+    description: Larger production workloads.
+    billingNote: Displayed starting annual billing rate; larger credit option available.
+    highlights:
+      - Starts at 1.5 million credits/year
+faq:
+  - id: question-identity
+    question: Is Magnific the current name for Freepik?
+    factIds:
+      - identity
+  - id: question-image-tools
+    question: Can I generate, edit, and upscale in one workspace?
+    factIds:
+      - image-tools
+  - id: question-spaces
+    question: What is the Spaces canvas for?
+    factIds:
+      - spaces
+  - id: question-metering
+    question: Does unlimited generation apply to every model?
+    factIds:
+      - metering
+  - id: question-video-workflow
+    question: Can Magnific generate and edit video?
+    factIds:
+      - video-workflow

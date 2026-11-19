@@ -1,0 +1,389 @@
+locale: en
+format: structured
+title: Best AI Tools for Image to Video in 2026
+slug: ai-image-to-video
+summary: Compare eight AI image-to-video tools for camera motion, keyframes,
+  character animation, music-led visuals, editing, and production capacity.
+seo:
+  description: Compare eight AI image-to-video tools by motion control, model
+    access, editing workflow, output limits, and current pricing.
+hero:
+  title:
+    - parts:
+        - text: 'Best AI Tools for '
+        - text: Image to Video
+          highlight: true
+        - text: ' in 2026'
+  summary: Start with the motion your still image needs, then compare control,
+    output limits, and repeat-production cost.
+  cta:
+    label: Compare the tools
+    target: '#compare'
+audience: Creators, marketers, filmmakers, and visual teams turning approved
+  still images into short moving sequences.
+inputPreparation:
+  - Choose a source image you have permission to animate.
+  - Define the intended movement, camera behavior, duration, aspect ratio, and
+    delivery channel.
+  - Mark details that must remain stable, including faces, product geometry,
+    lettering, and logos.
+primaryApproach:
+  toolIds:
+    - luma-37bdfd1b
+  steps:
+    - Write one shot brief that separates subject motion from camera motion.
+    - Test the shortest useful duration at a modest resolution.
+    - Compare two visibly different motion directions before refining.
+    - Inspect the whole clip frame by frame for drift, warping, and abrupt
+      transitions.
+    - Confirm resolution, watermark, commercial-use terms, and credit cost
+      before export.
+  resultChecks: &a2
+    - The focal subject remains recognizable throughout the shot.
+    - Camera and subject movement follow the brief without distracting drift.
+    - Faces, hands, text, logos, and product geometry do not deform.
+    - The opening and ending frames cut cleanly into the surrounding edit.
+    - The selected plan supports the required resolution, usage rights, and
+      volume.
+recommendations:
+  - toolId: pixverse-408ed4d2
+    choiceReason: Choose PixVerse for model choice, prompt-directed motion, and
+      tiered concurrency.
+    applicability: Short visual concepts that need several motion options.
+    workflowRole: Multi-model motion generation
+    limitation: Credits, resolution, watermarks, and concurrent jobs vary by plan.
+    startingCheck: Test the intended model and resolution on one representative still.
+    comparisonValues:
+      fit:
+        value: Fast model comparison
+      input:
+        value: Image and prompt
+      control:
+        value: Camera and motion direction
+      output:
+        value: Short generated clip
+      cost:
+        value: Free and paid credits
+      boundary:
+        value: Plan limits
+  - toolId: pika-1ab5308c
+    choiceReason: Choose Pika when keyframes, scene combinations, swaps, or stylized
+      effects matter.
+    applicability: Social clips and transformations that need a defined visual beat.
+    workflowRole: Keyframe and effect-driven clips
+    limitation: Credit use and model access change across plans.
+    startingCheck: Confirm the effect supports the source image and final aspect ratio.
+    comparisonValues:
+      fit:
+        value: Effects and transitions
+      input:
+        value: Images and prompts
+      control:
+        value: Keyframes and effects
+      output:
+        value: Short clip
+      cost:
+        value: Free and paid credits
+      boundary:
+        value: Model access
+  - toolId: luma-37bdfd1b
+    choiceReason: Choose Luma for cinematic image animation, keyframes, and video
+      modification.
+    applicability: Shots where camera behavior and a controlled ending frame matter.
+    workflowRole: Cinematic keyframe generation
+    limitation: Generation volume and processing priority depend on plan credits.
+    startingCheck: Test start and end frames before committing to a longer sequence.
+    comparisonValues:
+      fit:
+        value: Cinematic motion
+      input:
+        value: Image, prompt, and keyframes
+      control:
+        value: Camera and endpoints
+      output:
+        value: Generated video
+      cost:
+        value: Paid credits
+      boundary:
+        value: Credit volume
+  - toolId: runway-45039f99
+    choiceReason: Choose Runway when image animation belongs inside a broader
+      generative editing workflow.
+    applicability: Production work that also needs references, editing, or upscaling.
+    workflowRole: Generation and post-production
+    limitation: Models consume credits at different rates.
+    startingCheck: Price the chosen model and duration, then test the reference setup.
+    comparisonValues:
+      fit:
+        value: Integrated production
+      input:
+        value: Image and references
+      control:
+        value: Models and editing tools
+      output:
+        value: Editable video asset
+      cost:
+        value: Free and paid credits
+      boundary:
+        value: Variable model cost
+  - toolId: domoai-1ef2e097
+    choiceReason: Choose DomoAI for stylized animation, first-and-last frames, and
+      Relax-mode volume.
+    applicability: Repeat creator work that benefits from style choices.
+    workflowRole: Stylized batch creation
+    limitation: Fast credits and Relax processing are separate constraints.
+    startingCheck: Confirm whether the job needs fast generation or can use Relax mode.
+    comparisonValues:
+      fit:
+        value: Stylized volume
+      input:
+        value: Images and frames
+      control:
+        value: Style and endpoints
+      output:
+        value: Video clip
+      cost:
+        value: Paid credits
+      boundary:
+        value: Queue mode
+  - toolId: viggle-1a732d5d
+    choiceReason: Choose Viggle when character motion should follow a reference performance.
+    applicability: Character-led clips and motion-transfer experiments.
+    workflowRole: Character motion transfer
+    limitation: Results depend heavily on clear subjects and suitable reference motion.
+    startingCheck: Use a clean full-body image and a reference clip with readable movement.
+    comparisonValues:
+      fit:
+        value: Character animation
+      input:
+        value: Character image and motion
+      control:
+        value: Motion transfer
+      output:
+        value: Animated character clip
+      cost:
+        value: Free and paid plans
+      boundary:
+        value: Source clarity
+  - toolId: neural-frames-5c23b6cc
+    choiceReason: Choose neural frames when image animation must react to music and
+      fit a timeline.
+    applicability: Music videos, cover-art motion, and audio-led visual sequences.
+    workflowRole: Audio-reactive animation
+    limitation: Credit use is tied to rendered seconds and model choice.
+    startingCheck: Test one musical section before rendering a full track.
+    comparisonValues:
+      fit:
+        value: Music-led visuals
+      input:
+        value: Image and audio
+      control:
+        value: Audio reaction and timeline
+      output:
+        value: Music video sequence
+      cost:
+        value: Paid credits
+      boundary:
+        value: Rendered seconds
+  - toolId: deevid-50e3cc0a
+    choiceReason: Choose Deevid for a straightforward hosted-model workflow with
+      templates and consistency tools.
+    applicability: Marketing and creator clips assembled from images and effects.
+    workflowRole: Template-assisted generation
+    limitation: Resolution and monthly generation volume vary by tier.
+    startingCheck: Confirm the plan covers the required resolution and number of clips.
+    comparisonValues:
+      fit:
+        value: Accessible production
+      input:
+        value: Image and prompt
+      control:
+        value: Models and templates
+      output:
+        value: Video clip
+      cost:
+        value: Paid credits
+      boundary:
+        value: Resolution
+limitations:
+  - Image-to-video models can invent motion, alter identity, or distort small
+    details between frames.
+  - A polished sample does not establish repeatability on a different subject,
+    style, or duration.
+  - Published plan prices do not reveal the exact credit cost of every model and
+    setting combination.
+  - Review rights for the source image, generated output, recognizable people,
+    brands, and music separately.
+layout: guide
+blocks:
+  - id: example
+    type: Example
+    variant: before-after
+    title: Turn a still-image request into a testable shot brief.
+    navLabel: Example
+    inputLabel: Loose request
+    inputItems:
+      - speaker: Request
+        body: Make this product photo feel cinematic.
+      - speaker: Delivery
+        body: Six-second vertical social clip.
+      - speaker: Constraint
+        body: Preserve the label and package proportions.
+    outputLabel: Working brief
+    results:
+      - type: Subject motion
+        body: Keep the product fixed while the fabric behind it moves gently.
+        status: confirmed
+      - type: Camera motion
+        body: Use one slow push-in with no orbit or sudden acceleration.
+        status: confirmed
+      - type: Preserve
+        body: Keep the label, cap shape, and package proportions unchanged.
+        status: confirmed
+    explanation: This is an authored brief example, not a measured result from a
+      listed tool.
+    disclosure: No hands-on quality benchmark is represented.
+  - id: choose
+    type: QuickPicks
+    variant: grouped
+    title: Choose by the motion problem.
+    navLabel: Choose
+    groups:
+      - id: cinematic
+        title: Cinematic shots and keyframes
+        toolIds:
+          - luma-37bdfd1b
+          - runway-45039f99
+          - pixverse-408ed4d2
+      - id: characters
+        title: Characters, styles, and effects
+        toolIds:
+          - viggle-1a732d5d
+          - pika-1ab5308c
+          - domoai-1ef2e097
+      - id: production
+        title: Music-led and template workflows
+        toolIds:
+          - neural-frames-5c23b6cc
+          - deevid-50e3cc0a
+  - id: compare
+    type: ComparisonTable
+    variant: decision
+    title: Compare each image-to-video workflow.
+    navLabel: Compare
+    toolIds: &a1
+      - pixverse-408ed4d2
+      - pika-1ab5308c
+      - luma-37bdfd1b
+      - runway-45039f99
+      - domoai-1ef2e097
+      - viggle-1a732d5d
+      - neural-frames-5c23b6cc
+      - deevid-50e3cc0a
+    dimensions:
+      - id: fit
+        label: Best fit
+      - id: input
+        label: Starting material
+      - id: control
+        label: Motion control
+      - id: output
+        label: Output
+      - id: cost
+        label: Access
+      - id: boundary
+        label: Check first
+    views:
+      - id: workflow
+        label: Workflow
+        dimensionIds:
+          - fit
+          - input
+          - control
+      - id: delivery
+        label: Delivery
+        dimensionIds:
+          - output
+          - cost
+          - boundary
+    caption: Eight tools checked against official product and pricing pages on
+      September 17, 2026.
+  - id: tool-details
+    type: ToolDetails
+    variant: showcase
+    title: Where each tool fits.
+    navLabel: Tool details
+    toolIds: *a1
+    caption: Documented capabilities and pricing are compared; output quality was
+      not benchmarked hands-on.
+  - id: workflow
+    type: Steps
+    variant: editorial
+    title: Move from one still to a checked clip.
+    navLabel: Workflow
+    items:
+      - heading: Separate camera and subject motion
+        body: Write each movement independently so the model is not asked to improvise
+          the whole shot.
+      - heading: Run a short test
+        body: Use the shortest useful duration and a modest resolution to expose drift
+          cheaply.
+      - heading: Refine one variable
+        body: Change the camera path, subject action, or prompt emphasis separately.
+      - heading: Inspect every transition
+        body: Check identity, geometry, text, edges, and motion continuity frame by
+          frame.
+      - heading: Confirm delivery
+        body: Verify resolution, aspect ratio, rights, watermark, and final credit use.
+  - id: template
+    type: Template
+    variant: review
+    title: Write an image-to-video shot brief.
+    navLabel: Template
+    body: |-
+      DELIVERY
+      Duration and ratio: [details]
+      Placement: [channel]
+
+      SOURCE
+      Focal subject: [description]
+      Preserve exactly: [identity, text, geometry]
+
+      MOTION
+      Subject movement: [description]
+      Camera movement: [description]
+      Start and end: [description]
+
+      REVIEW
+      Check: [drift, deformation, continuity, crop, rights]
+    helperText: Describe one shot, not a montage, and separate subject movement from
+      camera movement.
+    copy:
+      label: Copy template
+      successMessage: Template copied.
+    checklist:
+      title: Before export
+      items: *a2
+  - id: questions
+    type: FAQ
+    variant: flat
+    title: Questions before choosing.
+    navLabel: FAQ
+    items:
+      - question: Which tool makes the most realistic motion?
+        answer: No official source establishes a universal winner. Test the same
+          representative image and motion brief in the models you can afford.
+      - question: Do I need a start and end frame?
+        answer: Not always. End frames help when the shot must arrive at a specific
+          composition or connect to another edit.
+      - question: Why start with a short low-resolution test?
+        answer: It reveals identity drift and motion problems before higher settings
+          consume more credits.
+      - question: Can I use the result commercially?
+        answer: Check the provider plan, model terms, source-image rights, recognizable
+          people, brands, and any music separately.
+alternatives: []
+cover:
+  alts:
+    cover-mu5c4nik-2b36b78e: A sunlit editing desk with a wave photograph, a curling
+      film strip, and a projector beam suggesting motion from a still image.

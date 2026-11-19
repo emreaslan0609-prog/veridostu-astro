@@ -1,0 +1,179 @@
+id: semrush-93d66175
+website: https://www.semrush.com
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: keyword-metrics
+    groupId: features
+    key: Keyword metrics
+    value: Find related keywords with monthly volume, difficulty, search intent, and
+      CPC.
+    source: https://www.semrush.com/analytics/keywordmagic/
+    sourceTitle: 'Free Keyword Tool: Find the Right Keywords for SEO & AI Search'
+    verifiedAt: 2026-09-15
+  - id: keyword-groups
+    groupId: features
+    key: Page planning
+    value: Group related keywords into topics and map keyword groups to planned pages.
+    source: https://www.semrush.com/analytics/keywordmagic/
+    sourceTitle: 'Free Keyword Tool: Find the Right Keywords for SEO & AI Search'
+    verifiedAt: 2026-09-15
+  - id: assistant-data
+    groupId: features
+    key: AI assistant connection
+    value: Connect Semrush data to AI assistants through MCP for SEO and market
+      research.
+    source: https://www.semrush.com/
+    sourceTitle: 'Semrush: Your Unfair Advantage for Growing Brand Visibility'
+    verifiedAt: 2026-09-15
+  - id: tracking
+    groupId: features
+    key: Search tracking
+    value: Starter combines keyword research with daily keyword and AI prompt
+      tracking.
+    source: https://www.semrush.com/pricing/seo-ai-search/
+    sourceTitle: SEO & AI Search Plans and Pricing | Semrush
+    verifiedAt: 2026-09-15
+  - id: extra-users
+    groupId: limits
+    key: Additional users
+    value: Additional users are a paid add-on rather than an unlimited part of the
+      base subscription.
+    source: https://www.semrush.com/pricing/seo-ai-search/
+    sourceTitle: SEO & AI Search Plans and Pricing | Semrush
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: seo
+    price:
+      status: known
+      amount: 112.52
+      currency: EUR
+      billingPeriod: month
+    source: https://www.semrush.com/pricing/seo-ai-search/
+    sourceTitle: SEO & AI Search Plans and Pricing | Semrush
+    verifiedAt: 2026-09-15
+  - id: starter
+    price:
+      status: known
+      amount: 158.4
+      currency: EUR
+      billingPeriod: month
+    source: https://www.semrush.com/pricing/seo-ai-search/
+    sourceTitle: SEO & AI Search Plans and Pricing | Semrush
+    verifiedAt: 2026-09-15
+  - id: pro-plus
+    price:
+      status: known
+      amount: 238
+      currency: EUR
+      billingPeriod: month
+    source: https://www.semrush.com/pricing/seo-ai-search/
+    sourceTitle: SEO & AI Search Plans and Pricing | Semrush
+    verifiedAt: 2026-09-15
+  - id: advanced
+    price:
+      status: known
+      amount: 436.99
+      currency: EUR
+      billingPeriod: month
+    source: https://www.semrush.com/pricing/seo-ai-search/
+    sourceTitle: SEO & AI Search Plans and Pricing | Semrush
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.semrush.com/pricing/seo-ai-search/
+    sourceTitle: SEO & AI Search Plans and Pricing | Semrush
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu479cq3-5367ac55
+    status: complete
+    exitCode: 0
+    url: https://www.semrush.com
+    finalUrl: https://www.semrush.com/
+    capturedAt: 2026-09-16T14:32:18.607Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: semrush-93d66175/mu479cq3-5367ac55/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 70626
+    favicon:
+      path: semrush-93d66175/mu479cq3-5367ac55/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 9662
+      sourceUrl: https://www.semrush.com/__static__/favicon.d8fbaa3a030a.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu479cq3-5367ac55
+    status: complete
+    exitCode: 0
+    url: https://www.semrush.com
+    finalUrl: https://www.semrush.com/
+    capturedAt: 2026-09-16T14:32:18.607Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: semrush-93d66175/mu479cq3-5367ac55/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 70626
+    favicon:
+      path: semrush-93d66175/mu479cq3-5367ac55/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 9662
+      sourceUrl: https://www.semrush.com/__static__/favicon.d8fbaa3a030a.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Semrush has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.844Z
+publishedAt: 2026-09-17T03:16:41.865Z

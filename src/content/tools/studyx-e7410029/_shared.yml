@@ -1,0 +1,165 @@
+id: studyx-e7410029
+website: https://studyx.ai/
+category: Education
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Question input
+    value: Type or paste a question, or upload an image or PDF for homework help.
+    source: https://studyx.ai/ai-tutor
+    sourceTitle: AI Tutor — StudyX
+    verifiedAt: 2026-09-15
+  - id: followup
+    groupId: features
+    key: Follow-up explanations
+    value: Ask follow-up questions in tutor chat to clarify a solution or explore
+      the underlying concept.
+    source: https://studyx.ai/ai-tutor
+    sourceTitle: AI Tutor — StudyX
+    verifiedAt: 2026-09-15
+  - id: materials
+    groupId: features
+    key: Study materials
+    value: Create notes, flashcards, and quizzes from supplied study materials.
+    source: https://studyx.ai/
+    sourceTitle: All-in-One AI Study Tool | StudyX
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: Usage tiers
+    value: Paid Plus, Pro, and Max plans list different usage limits. The public
+      pricing page does not expose readable prices or monthly credit totals.
+    source: https://studyx.ai/plan
+    sourceTitle: StudyX Prices and Plans
+    verifiedAt: 2026-09-15
+  - id: models
+    groupId: features
+    key: Tutor models
+    value: The tutor model selector lists StudyX AI and StudyX AI Pro. These model
+      choices are separate from the subscription plan labels.
+    source: https://studyx.ai/ai-tutor
+    sourceTitle: AI Tutor — StudyX
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://studyx.ai/ai-tutor
+    sourceTitle: AI Tutor — StudyX
+    verifiedAt: 2026-09-15
+  - id: plus
+    price:
+      status: unknown
+    source: https://studyx.ai/plan
+    sourceTitle: StudyX Prices and Plans
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: unknown
+    source: https://studyx.ai/plan
+    sourceTitle: StudyX Prices and Plans
+    verifiedAt: 2026-09-15
+  - id: max
+    price:
+      status: unknown
+    source: https://studyx.ai/plan
+    sourceTitle: StudyX Prices and Plans
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: research-0
+    text: 'Pricing gap: /plan names Basic in cancellation FAQ and Plus/Pro/Max on
+      current cards, but prices and monthly credits are blank. FAQ still
+      mentions Ultra; do not add an unverified legacy Ultra offer. Basic free
+      capability is established by AI Tutor FAQ.'
+    author: Codex
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu477az8-12843529
+    status: complete
+    exitCode: 0
+    url: https://studyx.ai/
+    finalUrl: https://studyx.ai/
+    capturedAt: 2026-09-16T14:30:43.046Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: studyx-e7410029/mu477az8-12843529/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49188
+    favicon:
+      path: studyx-e7410029/mu477az8-12843529/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 89
+      height: 89
+      bytes: 9570
+      sourceUrl: https://studyx.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu477az8-12843529
+    status: complete
+    exitCode: 0
+    url: https://studyx.ai/
+    finalUrl: https://studyx.ai/
+    capturedAt: 2026-09-16T14:30:43.046Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: studyx-e7410029/mu477az8-12843529/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49188
+    favicon:
+      path: studyx-e7410029/mu477az8-12843529/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 89
+      height: 89
+      bytes: 9570
+      sourceUrl: https://studyx.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: StudyX has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.883Z
+publishedAt: 2026-09-17T03:16:44.999Z

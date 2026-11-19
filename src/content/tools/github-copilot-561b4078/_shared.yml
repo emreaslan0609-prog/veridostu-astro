@@ -1,0 +1,214 @@
+id: github-copilot-561b4078
+website: https://github.com/features/copilot
+category: Development
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: review
+    groupId: features
+    key: Code review
+    value: Reviews pull requests and code in supported IDEs, with issue feedback and
+      suggested fixes.
+    source: https://docs.github.com/en/copilot/concepts/agents/code-review
+    sourceTitle: About GitHub Copilot code review - GitHub Docs
+    verifiedAt: 2026-09-15
+  - id: context
+    groupId: features
+    key: Project context
+    value: Agentic review gathers repository context and can use relevant repository
+      skills and MCP servers.
+    source: https://docs.github.com/en/copilot/concepts/agents/code-review
+    sourceTitle: About GitHub Copilot code review - GitHub Docs
+    verifiedAt: 2026-09-15
+  - id: access
+    groupId: limits
+    key: Review eligibility
+    value: Code review is included in paid plans. Organizational access depends on
+      enabled policies; Copilot Free does not include it.
+    source: https://docs.github.com/en/copilot/concepts/agents/code-review
+    sourceTitle: About GitHub Copilot code review - GitHub Docs
+    verifiedAt: 2026-09-15
+  - id: cost
+    groupId: pricing
+    key: Review consumption
+    value: Reviews consume AI credits; agentic context gathering also uses GitHub
+      Actions resources. These are separate cost components.
+    source: https://docs.github.com/en/copilot/concepts/agents/code-review
+    sourceTitle: About GitHub Copilot code review - GitHub Docs
+    verifiedAt: 2026-09-15
+  - id: excluded
+    groupId: limits
+    key: Excluded files
+    value: Dependency management files, log files, and SVG files are excluded from
+      code review.
+    source: https://docs.github.com/en/copilot/concepts/agents/code-review
+    sourceTitle: About GitHub Copilot code review - GitHub Docs
+    verifiedAt: 2026-09-15
+  - id: cloud-agent
+    groupId: features
+    key: Cloud agent
+    value: The Pro plan includes cloud agent.
+    source: https://github.com/features/copilot
+    sourceTitle: GitHub Copilot · Your AI coding agent · GitHub
+    verifiedAt: 2026-09-16
+  - id: budget-and-access-controls
+    groupId: features
+    key: Budget and access controls
+    value: Budget and access controls is available with the Business plan.
+    source: https://github.com/features/copilot
+    sourceTitle: GitHub Copilot · Your AI coding agent · GitHub
+    verifiedAt: 2026-09-16
+  - id: expanded-model-access
+    groupId: features
+    key: Expanded model access
+    value: Pro+ adds access to a broader selection of supported AI models.
+    source: https://github.com/features/copilot
+    sourceTitle: GitHub Copilot · Your AI coding agent · GitHub
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://github.com/features/copilot
+    sourceTitle: GitHub Copilot · Your AI coding agent · GitHub
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://github.com/features/copilot
+    sourceTitle: GitHub Copilot · Your AI coding agent · GitHub
+    verifiedAt: 2026-09-15
+  - id: pro-plus
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: month
+    source: https://github.com/features/copilot
+    sourceTitle: GitHub Copilot · Your AI coding agent · GitHub
+    verifiedAt: 2026-09-15
+  - id: max
+    price:
+      status: known
+      amount: 100
+      currency: USD
+      billingPeriod: month
+    source: https://github.com/features/copilot
+    sourceTitle: GitHub Copilot · Your AI coding agent · GitHub
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 19
+      currency: USD
+      billingPeriod: month
+    source: https://github.com/features/copilot
+    sourceTitle: GitHub Copilot · Your AI coding agent · GitHub
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: month
+    source: https://github.com/features/copilot
+    sourceTitle: GitHub Copilot · Your AI coding agent · GitHub
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: research-gap-1
+    text: Review costs vary by token usage and effort. GitHub Actions charges are
+      separate. Education eligibility is a separate program and not a general
+      base subscription.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu475v5r-0c09bd05
+    status: complete
+    exitCode: 0
+    url: https://github.com/features/copilot
+    finalUrl: https://github.com/features/copilot
+    capturedAt: 2026-09-16T14:29:35.916Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: github-copilot-561b4078/mu475v5r-0c09bd05/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 43820
+    favicon:
+      path: github-copilot-561b4078/mu475v5r-0c09bd05/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 32
+      height: 32
+      bytes: 957
+      sourceUrl: https://github.githubassets.com/favicons/favicon-dark.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu475v5r-0c09bd05
+    status: complete
+    exitCode: 0
+    url: https://github.com/features/copilot
+    finalUrl: https://github.com/features/copilot
+    capturedAt: 2026-09-16T14:29:35.916Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: github-copilot-561b4078/mu475v5r-0c09bd05/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 43820
+    favicon:
+      path: github-copilot-561b4078/mu475v5r-0c09bd05/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 32
+      height: 32
+      bytes: 957
+      sourceUrl: https://github.githubassets.com/favicons/favicon-dark.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: GitHub Copilot has product-specific, source-backed summaries
+    for its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.632Z
+publishedAt: 2026-09-17T03:16:17.614Z

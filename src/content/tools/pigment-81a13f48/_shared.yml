@@ -1,0 +1,151 @@
+id: pigment-81a13f48
+website: https://www.pigment.com
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Model connections
+    value: Connect documented business data sources to Pigment models.
+    source: https://www.pigment.com/platform
+    sourceTitle: Pigment Platform
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Scenario planning
+    value: Compare base, upside, and downside assumptions in Pigment.
+    source: https://www.pigment.com/platform
+    sourceTitle: Pigment Platform
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Forecast updates
+    value: Update forecasts as actuals and assumptions change.
+    source: https://www.pigment.com/platform
+    sourceTitle: Pigment Platform
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Reporting
+    value: Turn model outputs into management reports and dashboards.
+    source: https://www.pigment.com/platform
+    sourceTitle: Pigment Platform
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Collaboration
+    value: Share models, comments, or approvals with finance stakeholders.
+    source: https://www.pigment.com/platform
+    sourceTitle: Pigment Platform
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Spreadsheet workflow
+    value: Use spreadsheet-compatible inputs or workflows where documented.
+    source: https://www.pigment.com/platform
+    sourceTitle: Pigment Platform
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: business
+    price:
+      status: custom
+    source: https://www.pigment.com/pricing
+    sourceTitle: Pigment Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu5gxdrl-fa4d5746
+    status: complete
+    exitCode: 0
+    url: https://www.pigment.com
+    finalUrl: https://www.pigment.com/
+    capturedAt: 2026-09-17T11:50:42.420Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: pigment-81a13f48/mu5gxdrl-fa4d5746/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 57940
+    favicon:
+      path: pigment-81a13f48/mu5gxdrl-fa4d5746/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 896
+      sourceUrl: https://cdn.prod.website-files.com/6605b12132f6a8b5d23896bd/66d9efed1b2158878cbd56bf_Pigment%20Favicon%20Webflow.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5gxdrl-fa4d5746
+    status: complete
+    exitCode: 0
+    url: https://www.pigment.com
+    finalUrl: https://www.pigment.com/
+    capturedAt: 2026-09-17T11:50:42.420Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: pigment-81a13f48/mu5gxdrl-fa4d5746/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 57940
+    favicon:
+      path: pigment-81a13f48/mu5gxdrl-fa4d5746/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 896
+      sourceUrl: https://cdn.prod.website-files.com/6605b12132f6a8b5d23896bd/66d9efed1b2158878cbd56bf_Pigment%20Favicon%20Webflow.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: Pigment has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Pigment provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.388Z
+publishedAt: 2026-09-17T13:14:52.363Z

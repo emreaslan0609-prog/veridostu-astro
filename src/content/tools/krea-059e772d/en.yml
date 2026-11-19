@@ -1,0 +1,93 @@
+locale: en
+name: Krea
+slug: krea
+summary: Krea provides AI image generation and editing tools for creating, refining, and exporting visual artwork.
+factGroups:
+  - id: features
+    label: Features
+    summary: Krea combines prompt-based image creation with editing and output controls for iterative visual work.
+  - id: pricing
+    label: Pricing
+    summary: Plans vary by credits, model access, generation speed, privacy, and output controls.
+  - id: limits
+    label: Limits
+    summary: Model access, credits, resolution, privacy, and concurrency depend on the selected plan.
+factLabels:
+  - id: feature-1
+    label: Generate images from text
+  - id: feature-2
+    label: Create with Krea 2
+  - id: feature-3
+    label: Edit generated or uploaded
+  - id: feature-4
+    label: Generate visuals in real
+  - id: feature-5
+    label: Train LoRA models from
+  - id: feature-6
+    label: Upscale images to plan-dependent
+pricingPlans:
+  - id: free
+    name: Free
+    description: Free access for AI art creation and editing.
+    billingNote: 100 compute units per day.
+    highlights:
+      - 100 compute units per day
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: basic
+    name: Basic
+    description: Basic access for AI art creation and editing.
+    billingNote: 5,000 compute units per month.
+    highlights:
+      - 5,000 compute units per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: pro
+    name: Pro
+    description: Pro access for AI art creation and editing.
+    billingNote: 20,000 compute units per month.
+    highlights:
+      - 20,000 compute units per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: max
+    name: Max
+    description: Max access for AI art creation and editing.
+    billingNote: 60,000 compute units per month.
+    highlights:
+      - 60,000 compute units per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: business
+    name: Business
+    description: Business access for AI art creation and editing.
+    billingNote: 80,000 compute units per month.
+    highlights:
+      - 80,000 compute units per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+faq:
+  - id: question-feature-1
+    question: What can I create with Krea?
+    factIds:
+      - feature-1
+  - id: question-feature-2
+    question: Does Krea support create with krea 2 and third-party image models?
+    factIds:
+      - feature-2
+  - id: question-feature-3
+    question: Does Krea support edit generated or uploaded images with text instructions?
+    factIds:
+      - feature-3
+  - id: question-feature-4
+    question: Does Krea support generate visuals in real time?
+    factIds:
+      - feature-4
+  - id: question-feature-5
+    question: Does Krea support train lora models from reference images?
+    factIds:
+      - feature-5
+  - id: question-feature-6
+    question: Does Krea support upscale images to plan-dependent resolutions?
+    factIds:
+      - feature-6

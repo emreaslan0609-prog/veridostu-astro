@@ -1,0 +1,86 @@
+locale: en
+name: Sourcery
+slug: sourcery
+summary: AI code review with line-level suggestions, change summaries, and
+  configurable team rules.
+factGroups:
+  - id: features
+    label: Features
+    summary: Sourcery reviews code in IDEs and Git hosting, with line comments,
+      summaries, diagrams, custom rules, and scheduled security scans on
+      supported paid plans.
+  - id: pricing
+    label: Pricing
+    summary: Sourcery offers Open Source, Pro, Team, and Enterprise plans; only
+      developers assigned paid seats are billed.
+  - id: limits
+    label: Limits
+    summary: Pro limits recurring security scanning to 10 repositories on a biweekly
+      schedule. Team expands repository coverage and adds daily scans.
+factLabels:
+  - id: review
+    label: Review output
+  - id: rules
+    label: Custom review rules
+  - id: surfaces
+    label: Working surfaces
+  - id: security
+    label: Security scan scope
+  - id: seats
+    label: Seat assignment
+  - id: review-diagrams
+    label: Review diagrams
+  - id: repository-security-scans
+    label: Repository security scans
+pricingPlans:
+  - id: open-source
+    name: Open Source
+    description: Pro access for public open-source repositories.
+    highlights:
+      - Limited scans for three repositories
+      - Biweekly security scans
+  - id: pro
+    name: Pro
+    description: Private-repository review and change summaries.
+    billingNote: The page displays $12 per seat per month with an unexplained
+      asterisk; annual versus monthly basis needs confirmation.
+    highlights:
+      - Custom rules
+      - Line-by-line comments
+  - id: team
+    name: Team
+    description: Team analytics and broader security scanning.
+    billingNote: The page displays $24 per seat per month with an unexplained
+      asterisk; billing basis needs confirmation.
+    highlights:
+      - Repository analytics
+      - Bring your own LLM
+      - Higher review rate limits
+  - id: enterprise
+    name: Enterprise
+    description: Deployment and support options.
+    highlights:
+      - Self-hosting option
+      - Invoice billing
+      - Priority support
+faq:
+  - id: review
+    question: What output does a Pro review provide?
+    factIds:
+      - review
+  - id: rules
+    question: Can I set rules for private-repository reviews?
+    factIds:
+      - rules
+  - id: surfaces
+    question: Where can I use the public-repository workflow?
+    factIds:
+      - surfaces
+  - id: question-review-diagrams
+    question: Can code reviews include explanatory diagrams?
+    factIds:
+      - review-diagrams
+  - id: question-repository-security-scans
+    question: Can Sourcery scan repositories for security issues?
+    factIds:
+      - repository-security-scans

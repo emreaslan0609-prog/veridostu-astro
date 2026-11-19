@@ -1,0 +1,174 @@
+id: ajelix-0dc2f26b
+website: https://ajelix.com
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+facts:
+  - id: excel-agent
+    groupId: features
+    key: Excel AI agent
+    value: Analyze and edit spreadsheet data through an AI Excel agent.
+    source: https://ajelix.com/agentic-analytics/
+    sourceTitle: Ajelix Agentic Analytics
+    verifiedAt: 2026-09-17
+  - id: file-analysis
+    groupId: features
+    key: File analysis
+    value: Upload files into a workspace for AI-assisted analysis.
+    source: https://ajelix.com/agentic-analytics/
+    sourceTitle: Ajelix Agentic Analytics
+    verifiedAt: 2026-09-17
+  - id: visuals
+    groupId: features
+    key: Data visualization
+    value: Turn analytical results into visual assets and presentations.
+    source: https://ajelix.com/agentic-analytics/
+    sourceTitle: Ajelix Agentic Analytics
+    verifiedAt: 2026-09-17
+  - id: automation
+    groupId: features
+    key: Workflow execution
+    value: Run analysis and automation workflows with plan-specific CPU and memory
+      allocations.
+    source: https://ajelix.com/pricing/
+    sourceTitle: Ajelix Pricing
+    verifiedAt: 2026-09-17
+  - id: asset-editor
+    groupId: features
+    key: AI Asset Editor
+    value: Paid plans include an AI editor for generated and uploaded assets.
+    source: https://ajelix.com/pricing/
+    sourceTitle: Ajelix Pricing
+    verifiedAt: 2026-09-17
+  - id: workspace
+    groupId: features
+    key: Managed workspace
+    value: Store analysis files in plan-specific managed workspace capacity.
+    source: https://ajelix.com/pricing/
+    sourceTitle: Ajelix Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: lite
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: user/month
+    source: https://ajelix.com/pricing/
+    sourceTitle: Ajelix Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 99
+      currency: USD
+      billingPeriod: user/month
+    source: https://ajelix.com/pricing/
+    sourceTitle: Ajelix Pricing
+    verifiedAt: 2026-09-17
+  - id: max
+    price:
+      status: known
+      amount: 199
+      currency: USD
+      billingPeriod: user/month
+    source: https://ajelix.com/pricing/
+    sourceTitle: Ajelix Pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://ajelix.com/pricing/
+    sourceTitle: Ajelix Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5ixzkc-1e9bc7e4
+    status: complete
+    exitCode: 0
+    url: https://ajelix.com
+    finalUrl: https://ajelix.com/
+    capturedAt: 2026-09-17T12:47:09.917Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: ajelix-0dc2f26b/mu5ixzkc-1e9bc7e4/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 51648
+    favicon:
+      path: ajelix-0dc2f26b/mu5ixzkc-1e9bc7e4/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 121
+      height: 121
+      bytes: 3825
+      sourceUrl: https://ajelix.com/wp-content/uploads/2026/02/Ajelix-FavIc-120x120-Full.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5ixzkc-1e9bc7e4
+    status: complete
+    exitCode: 0
+    url: https://ajelix.com
+    finalUrl: https://ajelix.com/
+    capturedAt: 2026-09-17T12:47:09.917Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: ajelix-0dc2f26b/mu5ixzkc-1e9bc7e4/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 51648
+    favicon:
+      path: ajelix-0dc2f26b/mu5ixzkc-1e9bc7e4/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 121
+      height: 121
+      bytes: 3825
+      sourceUrl: https://ajelix.com/wp-content/uploads/2026/02/Ajelix-FavIc-120x120-Full.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Ajelix has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Ajelix provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.206Z
+publishedAt: 2026-09-17T13:14:27.576Z

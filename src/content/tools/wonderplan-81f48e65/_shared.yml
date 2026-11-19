@@ -1,0 +1,146 @@
+id: wonderplan-81f48e65
+website: https://wonderplan.ai
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: brief
+    groupId: features
+    key: Travel preferences
+    value: Generate itineraries and accommodation suggestions from interests,
+      budget, and travel preferences.
+    source: https://wonderplan.ai/
+    sourceTitle: Wonderplan - Best AI Trip Planner, Free AI Travel Planner
+    verifiedAt: 2026-09-15
+  - id: editing
+    groupId: features
+    key: Plan editing
+    value: Reorder, add, or remove locations on one itinerary page.
+    source: https://wonderplan.ai/
+    sourceTitle: Wonderplan - Best AI Trip Planner, Free AI Travel Planner
+    verifiedAt: 2026-09-15
+  - id: pdf
+    groupId: features
+    key: Offline PDF
+    value: Download the plan as a PDF for offline access.
+    source: https://wonderplan.ai/
+    sourceTitle: Wonderplan - Best AI Trip Planner, Free AI Travel Planner
+    verifiedAt: 2026-09-15
+  - id: account
+    groupId: limits
+    key: Account access
+    value: An account is required to access all functions and services.
+    source: https://wonderplan.ai/
+    sourceTitle: Wonderplan - Best AI Trip Planner, Free AI Travel Planner
+    verifiedAt: 2026-09-15
+  - id: accommodation-recommendations
+    groupId: features
+    key: Accommodation recommendations
+    value: Generate accommodation suggestions from the traveler’s interests, budget,
+      and preferences.
+    source: https://wonderplan.ai/
+    sourceTitle: Wonderplan - Best AI Trip Planner, Free AI Travel Planner
+    verifiedAt: 2026-09-16
+  - id: trip-library
+    groupId: features
+    key: Trip organization
+    value: Keep personalized and bookmarked plans organized on one page.
+    source: https://wonderplan.ai/
+    sourceTitle: Wonderplan - Best AI Trip Planner, Free AI Travel Planner
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://wonderplan.ai/
+    sourceTitle: Wonderplan - Best AI Trip Planner, Free AI Travel Planner
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu477igx-21a858f9
+    status: complete
+    exitCode: 0
+    url: https://wonderplan.ai
+    finalUrl: https://wonderplan.ai/
+    capturedAt: 2026-09-16T14:30:52.741Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: wonderplan-81f48e65/mu477igx-21a858f9/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 67830
+    favicon:
+      path: wonderplan-81f48e65/mu477igx-21a858f9/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 11155
+      sourceUrl: https://wonderplan.ai/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu477igx-21a858f9
+    status: complete
+    exitCode: 0
+    url: https://wonderplan.ai
+    finalUrl: https://wonderplan.ai/
+    capturedAt: 2026-09-16T14:30:52.741Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: wonderplan-81f48e65/mu477igx-21a858f9/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 67830
+    favicon:
+      path: wonderplan-81f48e65/mu477igx-21a858f9/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 11155
+      sourceUrl: https://wonderplan.ai/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Wonderplan has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.942Z
+publishedAt: 2026-09-17T03:16:50.546Z

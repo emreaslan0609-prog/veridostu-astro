@@ -1,0 +1,73 @@
+locale: en
+name: Jasper
+slug: jasper
+summary: Jasper creates marketing content using brand context, writing agents,
+  and shared workflows for teams producing articles, campaigns, and other
+  assets.
+factGroups:
+  - id: features
+    label: Features
+    summary: Jasper gives marketing teams agents, content pipelines, brand context,
+      and shared governance to create and optimize on-brand content.
+  - id: pricing
+    label: Pricing
+    summary: Jasper offers Pro at US$69 monthly or US$59 with annual billing plus
+      custom-priced Business plans. Its newer pricing also uses workspace
+      credits for some premium actions.
+  - id: limits
+    label: Limits
+    summary: Grid generations, API or MCP use, and advanced agent runs consume
+      shared workspace credits; administrators can set per-user monthly credit
+      limits.
+factLabels:
+  - id: drafting
+    label: Article drafting
+  - id: voice
+    label: Brand context
+  - id: context
+    label: Knowledge assets
+  - id: limits
+    label: Team access
+  - id: custom-agents
+    label: Custom agents
+  - id: jasper-grid-and-api-access
+    label: Jasper Grid and API access
+pricingPlans:
+  - id: pro
+    name: Pro
+    description: Create marketing content as an individual.
+    billingNote: Monthly billing; annual billing is $59/seat/month, paid upfront. A
+      7-day trial is offered.
+    highlights:
+      - 1 seat
+      - 2 brand voices
+      - 5 knowledge assets and 3 audiences
+  - id: business
+    name: Business
+    description: Coordinate brand content across a team.
+    billingNote: Custom contract begins with a 12-month commitment.
+    highlights:
+      - Custom agents
+      - Jasper Grid and API access
+      - Unlimited brand context customization
+faq:
+  - id: drafting
+    question: How can I start a draft?
+    factIds:
+      - drafting
+  - id: voice
+    question: Can I use a consistent writing voice?
+    factIds:
+      - voice
+  - id: context
+    question: What kinds of reference material can I upload?
+    factIds:
+      - context
+  - id: limits
+    question: Can more than one writer use the Pro plan?
+    factIds:
+      - limits
+  - id: question-custom-agents
+    question: Which plan includes custom agents?
+    factIds:
+      - custom-agents

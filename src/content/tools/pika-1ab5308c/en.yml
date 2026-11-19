@@ -1,0 +1,85 @@
+locale: en
+name: Pika
+slug: pika
+summary: Pika supports image-led video creation with generation controls, production tools, and plan-based capacity.
+factGroups:
+  - id: features
+    label: Features
+    summary: Capabilities relevant to turning still imagery into usable moving footage.
+  - id: pricing
+    label: Pricing
+    summary: Current base plans from the official pricing source.
+  - id: limits
+    label: Limits
+    summary: Credits, processing priority, resolution, and concurrency vary by plan.
+factLabels:
+  - id: image-to-video
+    label: Image to video
+  - id: pikaframes
+    label: Pikaframes
+  - id: pikascenes
+    label: Pikascenes
+  - id: pikadditions
+    label: Pikadditions
+  - id: pikaswaps
+    label: Pikaswaps
+  - id: pikaffects
+    label: Pikaffects
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: Free access for testing core Pika generation.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Free credits
+      - Core creation tools
+      - Lower queue priority
+  - id: standard
+    name: Standard
+    description: Routine creation with a larger credit pool.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Monthly video credits
+      - Commercial-use access
+      - More generation capacity
+  - id: pro
+    name: Pro
+    description: Frequent production with faster access.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Expanded monthly credits
+      - Faster generations
+      - Broader model access
+  - id: fancy
+    name: Fancy
+    description: Highest self-serve tier for heavy use.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Largest monthly credit pool
+      - Priority generations
+      - Maximum self-serve capacity
+faq:
+  - id: question-1
+    question: Can it turn an image into video?
+    factIds:
+      - image-to-video
+  - id: question-2
+    question: What creative control does it provide?
+    factIds:
+      - pikaframes
+  - id: question-3
+    question: How can it guide movement or structure?
+    factIds:
+      - pikascenes
+  - id: question-4
+    question: What production workflow does it support?
+    factIds:
+      - pikadditions
+  - id: question-5
+    question: How do plans affect output or capacity?
+    factIds:
+      - pikaswaps
+  - id: question-6
+    question: Is it suited to repeat production?
+    factIds:
+      - pikaffects

@@ -1,0 +1,78 @@
+locale: en
+name: Replit Agent
+slug: replit-agent
+summary: A browser-based coding agent that plans, builds, and revises
+  applications inside Replit workspaces with integrated deployment and
+  collaboration tools.
+factGroups:
+  - id: features
+    label: Features
+    summary: Replit Agent works inside a hosted workspace, combining conversational
+      app creation with code editing, project planning, and deployment.
+factLabels:
+  - id: prompt-build
+    label: Prompt-to-app workflow
+  - id: plan-mode
+    label: Plan mode
+  - id: free-mode
+    label: Free Mode projects
+  - id: parallel-agents
+    label: Parallel agents
+  - id: collaboration
+    label: Collaboration
+  - id: rollback
+    label: Database rollback
+pricingPlans:
+  - id: core
+    name: Core
+    description: For individual builders who need Agent, workspaces, Plan mode, and
+      an included model-usage allowance.
+    billingNote: $18 per month when billed annually; the monthly list price shown is $20.
+    highlights:
+      - Up to 30 hours of Free Mode chat
+      - Up to 60 Free Mode projects
+      - $20 model allowance
+      - Unlimited workspaces
+  - id: pro
+    name: Pro
+    description: For heavier agent use and collaborative app development.
+    billingNote: $90 per month when billed annually; the monthly list price shown is $100.
+    highlights:
+      - 10 parallel agents
+      - $100 model allowance
+      - 15 collaborators
+      - 28-day database rollback
+  - id: enterprise
+    name: Enterprise
+    description: For organizations requiring custom security, privacy, network, and
+      seat controls.
+    highlights:
+      - SSO and SAML
+      - Advanced privacy controls
+      - Single-tenant environments
+      - Static outbound IPs
+faq:
+  - id: build
+    question: Can Replit Agent build from a written request?
+    factIds:
+      - prompt-build
+  - id: planning
+    question: Can I plan before Agent changes the project?
+    factIds:
+      - plan-mode
+  - id: free-mode
+    question: How much Free Mode usage comes with Core?
+    factIds:
+      - free-mode
+  - id: parallel
+    question: Can multiple agents work in parallel?
+    factIds:
+      - parallel-agents
+  - id: collaboration
+    question: Does Replit Agent support team collaboration?
+    factIds:
+      - collaboration
+  - id: rollback
+    question: Does Pro include database rollback?
+    factIds:
+      - rollback

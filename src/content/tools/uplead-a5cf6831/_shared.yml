@@ -1,0 +1,176 @@
+id: uplead-a5cf6831
+website: https://www.uplead.com
+category: Sales
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Prospect search
+    value: Search B2B contacts with company and role filters.
+    source: https://www.uplead.com/pricing/
+    sourceTitle: UpLead plans and pricing
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Contact data
+    value: Unlock verified emails and mobile direct dials.
+    source: https://www.uplead.com/pricing/
+    sourceTitle: UpLead plans and pricing
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Verification
+    value: Use the Chrome extension on company and professional pages.
+    source: https://www.uplead.com/pricing/
+    sourceTitle: UpLead plans and pricing
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Lead management
+    value: Export contacts to CSV or connected CRM systems.
+    source: https://www.uplead.com/pricing/
+    sourceTitle: UpLead plans and pricing
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Export workflow
+    value: Enrich contact and company records in bulk.
+    source: https://www.uplead.com/pricing/
+    sourceTitle: UpLead plans and pricing
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Integrations
+    value: Use technographics, intent data, suppression lists, and API access on
+      eligible plans.
+    source: https://www.uplead.com/pricing/
+    sourceTitle: UpLead plans and pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: trial
+    price:
+      status: free
+    source: https://www.uplead.com/pricing/
+    sourceTitle: UpLead plans and pricing
+    verifiedAt: 2026-09-17
+  - id: essentials
+    price:
+      status: known
+      amount: 99
+      currency: USD
+      billingPeriod: month
+    source: https://www.uplead.com/pricing/
+    sourceTitle: UpLead plans and pricing
+    verifiedAt: 2026-09-17
+  - id: plus
+    price:
+      status: known
+      amount: 199
+      currency: USD
+      billingPeriod: month
+    source: https://www.uplead.com/pricing/
+    sourceTitle: UpLead plans and pricing
+    verifiedAt: 2026-09-17
+  - id: professional
+    price:
+      status: custom
+    source: https://www.uplead.com/pricing/
+    sourceTitle: UpLead plans and pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5j8jp4-4e21ea86
+    status: complete
+    exitCode: 0
+    url: https://www.uplead.com
+    finalUrl: https://www.uplead.com/
+    capturedAt: 2026-09-17T12:55:22.556Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: uplead-a5cf6831/mu5j8jp4-4e21ea86/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 72298
+    favicon:
+      path: uplead-a5cf6831/mu5j8jp4-4e21ea86/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 2441
+      sourceUrl: https://www.uplead.com/wp-content/uploads/2020/02/cropped-favicon-1-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5j8jp4-4e21ea86
+    status: complete
+    exitCode: 0
+    url: https://www.uplead.com
+    finalUrl: https://www.uplead.com/
+    capturedAt: 2026-09-17T12:55:22.556Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: uplead-a5cf6831/mu5j8jp4-4e21ea86/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 72298
+    favicon:
+      path: uplead-a5cf6831/mu5j8jp4-4e21ea86/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 2441
+      sourceUrl: https://www.uplead.com/wp-content/uploads/2020/02/cropped-favicon-1-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: UpLead has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: UpLead provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.460Z
+publishedAt: 2026-09-17T13:15:01.943Z

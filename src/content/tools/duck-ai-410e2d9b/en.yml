@@ -1,0 +1,44 @@
+locale: en
+name: Duck.ai
+slug: duck-ai
+summary: DuckDuckGo's private AI chat interface for drafting, summarizing, and
+  asking questions with a choice of third-party models.
+factGroups:
+  - id: features
+    label: Features
+    summary: Duck.ai routes chats to supported AI models after DuckDuckGo removes
+      identifying metadata, with optional encrypted Sync and Backup for saved
+      conversations.
+factLabels:
+  - id: writing
+    label: writing
+  - id: free-models
+    label: free-models
+  - id: privacy
+    label: privacy
+  - id: recent-chats
+    label: Private chat history
+  - id: chat-sharing
+    label: Encrypted chat sharing
+pricingPlans: []
+faq:
+  - id: writing
+    question: What does Duck.ai offer for writing?
+    factIds:
+      - writing
+  - id: free-models
+    question: What does Duck.ai offer for free-models?
+    factIds:
+      - free-models
+  - id: privacy
+    question: What does Duck.ai offer for privacy?
+    factIds:
+      - privacy
+  - id: question-recent-chats
+    question: Can I keep Duck.ai chats across devices?
+    factIds:
+      - recent-chats
+  - id: question-chat-sharing
+    question: Can I share a Duck.ai conversation?
+    factIds:
+      - chat-sharing

@@ -1,0 +1,81 @@
+locale: en
+name: Sitechecker
+slug: sitechecker
+summary: Sitechecker audits on-page and technical SEO, tracks content changes, and connects search and analytics data for ongoing review.
+factGroups:
+  - id: features
+    label: Features
+    summary: Page auditing, search data, controlled tests, and change monitoring.
+  - id: pricing
+    label: Pricing
+    summary: Four plans scale from small teams to custom agency deployments.
+  - id: limits
+    label: Limits
+    summary: Website, page, keyword, and retention allowances vary by plan.
+factLabels:
+  - id: site-audit
+    label: Site audit
+  - id: on-page
+    label: On-page reports
+  - id: search-console
+    label: Search data
+  - id: content-changes
+    label: Content change tracking
+  - id: seo-tests
+    label: SEO tests
+  - id: exports
+    label: Data exports
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: For consultants and small teams monitoring a limited portfolio.
+    highlights:
+      - Unlimited users
+      - Unlimited recrawls
+      - GSC and GA4 insights
+  - id: standard
+    name: Standard
+    description: For small agencies that need tests, segmentation, and automation.
+    highlights:
+      - SEO tests and page segmentation
+      - Content change tracking
+      - Alerts to email and Slack
+  - id: premium
+    name: Premium
+    description: For midsize agencies with larger sites and branded delivery.
+    highlights:
+      - 50 websites
+      - 5,000 tracked keywords
+      - Custom domain and app branding
+  - id: enterprise
+    name: Enterprise
+    description: For large agencies needing custom capacity and integrations.
+    highlights:
+      - Unlimited websites and keywords
+      - Dedicated success manager
+      - Custom exports and integrations
+faq:
+  - id: question-audit
+    question: What does Sitechecker inspect on a site?
+    factIds:
+      - site-audit
+  - id: question-page
+    question: Does it provide page-level on-page guidance?
+    factIds:
+      - on-page
+  - id: question-data
+    question: Can it combine Search Console and Analytics data?
+    factIds:
+      - search-console
+  - id: question-changes
+    question: Can it track content changes over time?
+    factIds:
+      - content-changes
+  - id: question-tests
+    question: Does Sitechecker support SEO tests?
+    factIds:
+      - seo-tests
+  - id: question-export
+    question: Which report formats can I export?
+    factIds:
+      - exports

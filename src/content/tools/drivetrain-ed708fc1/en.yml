@@ -1,0 +1,62 @@
+locale: en
+name: Drivetrain
+slug: drivetrain
+summary: Plan revenue, headcount, cash, and operating scenarios in an AI-native
+  FP&A platform.
+factGroups:
+  - id: features
+    label: Features
+    summary: Drivetrain supports connected financial planning and analysis workflows.
+  - id: pricing
+    label: Pricing
+    summary: Drivetrain provides pricing through a sales conversation.
+  - id: limits
+    label: Limits
+    summary: Implementation scope, integrations, model scale, and access controls
+      depend on the selected deployment.
+factLabels:
+  - id: feature-1
+    label: Financial planning
+  - id: feature-2
+    label: Scenario analysis
+  - id: feature-3
+    label: Forecasting
+  - id: feature-4
+    label: Reporting
+  - id: feature-5
+    label: Data integrations
+  - id: feature-6
+    label: Collaboration
+pricingPlans:
+  - id: business
+    name: Business
+    description: For finance teams evaluating Drivetrain.
+    highlights:
+      - Financial modeling and forecasting
+      - Reporting and collaboration
+      - Implementation scoped with the vendor
+faq:
+  - id: faq-1
+    question: How does Drivetrain handle financial planning?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does Drivetrain handle scenario analysis?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does Drivetrain handle forecasting?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does Drivetrain handle reporting?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does Drivetrain handle data integrations?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does Drivetrain handle collaboration?
+    factIds:
+      - feature-6

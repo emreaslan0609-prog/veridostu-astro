@@ -1,0 +1,12 @@
+---
+import { contentGraph } from '../../../domain/content-graph';
+import { toolPath } from '../../../domain/routes';
+export async function getStaticPaths() {
+  const graph = await contentGraph();
+  return graph.tools.map((entry) => ({
+    params: { slug: entry.locale.slug },
+    props: { category: entry.shared.category },
+  }));
+}
+return Astro.redirect(toolPath(Astro.props.category, Astro.params.slug!), 301);
+---

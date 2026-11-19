@@ -1,0 +1,163 @@
+id: novelistai-81167880
+website: https://novelistai.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: formats
+    groupId: features
+    key: Book formats
+    value: Create novels, tales, nonfiction, gamebooks, poetry, and scripts.
+    source: https://novelistai.com/home
+    sourceTitle: NovelistAI
+    verifiedAt: 2026-09-16
+  - id: generation
+    groupId: features
+    key: Page generation
+    value: Generate a new book and continue it page by page with selectable text
+      models.
+    source: https://novelistai.com/home
+    sourceTitle: NovelistAI
+    verifiedAt: 2026-09-16
+  - id: editing
+    groupId: features
+    key: Advanced editing
+    value: Rewrite, remove, and regenerate manuscript sections on eligible plans.
+    source: https://novelistai.com/home
+    sourceTitle: NovelistAI
+    verifiedAt: 2026-09-16
+  - id: covers
+    groupId: features
+    key: Cover generation
+    value: Design AI-generated covers in available image styles.
+    source: https://novelistai.com/home
+    sourceTitle: NovelistAI
+    verifiedAt: 2026-09-16
+  - id: illustrations
+    groupId: features
+    key: Page illustrations
+    value: Add generated images to pages with supported image models.
+    source: https://novelistai.com/home
+    sourceTitle: NovelistAI
+    verifiedAt: 2026-09-16
+  - id: audiobooks
+    groupId: features
+    key: Audiobooks
+    value: Convert books to speech with standard or custom voices.
+    source: https://novelistai.com/home
+    sourceTitle: NovelistAI
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://novelistai.com/home
+    sourceTitle: NovelistAI
+    verifiedAt: 2026-09-16
+  - id: premium
+    price:
+      status: known
+      amount: 9
+      currency: USD
+      billingPeriod: month
+    source: https://novelistai.com/home
+    sourceTitle: NovelistAI
+    verifiedAt: 2026-09-16
+  - id: pro
+    price:
+      status: known
+      amount: 36
+      currency: USD
+      billingPeriod: month
+    source: https://novelistai.com/home
+    sourceTitle: NovelistAI
+    verifiedAt: 2026-09-16
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu4fw7jm-75912330
+    status: complete
+    exitCode: 0
+    url: https://novelistai.com
+    finalUrl: https://novelistai.com/
+    capturedAt: 2026-09-16T18:34:01.909Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: novelistai-81167880/mu4fw7jm-75912330/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 76294
+    favicon:
+      path: novelistai-81167880/mu4fw7jm-75912330/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://novelistai.com/bundles/project/images/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4fw7jm-75912330
+    status: complete
+    exitCode: 0
+    url: https://novelistai.com
+    finalUrl: https://novelistai.com/
+    capturedAt: 2026-09-16T18:34:01.909Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: novelistai-81167880/mu4fw7jm-75912330/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 76294
+    favicon:
+      path: novelistai-81167880/mu4fw7jm-75912330/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://novelistai.com/bundles/project/images/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: NovelistAI has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.760Z
+publishedAt: 2026-09-17T03:16:31.748Z

@@ -1,0 +1,173 @@
+id: wordtune-c383a730
+website: https://www.wordtune.com/
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: editing
+    groupId: features
+    key: Rewrite controls
+    value: Rephrase a passage, switch between formal and casual tones, and shorten
+      or lengthen text.
+    source: https://www.wordtune.com/
+    sourceTitle: Wordtune — Express yourself with confidence
+    verifiedAt: 2026-09-15
+  - id: generation
+    groupId: features
+    key: Continue writing
+    value: Continue an existing passage or request an explanation and additional
+      detail.
+    source: https://www.wordtune.com/
+    sourceTitle: Wordtune — Express yourself with confidence
+    verifiedAt: 2026-09-15
+  - id: language
+    groupId: limits
+    key: Output language
+    value: Wordtune writes in English and can translate supported source languages
+      into English.
+    source: https://www.wordtune.com/
+    sourceTitle: Wordtune — Express yourself with confidence
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: Usage counters
+    value: Rewrites reset daily and summarization allowances reset monthly on Basic
+      and Advanced.
+    source: https://www.wordtune.com/plans
+    sourceTitle: Wordtune Pricing and Plans | Choose Your Plan
+    verifiedAt: 2026-09-15
+  - id: grammar-checking
+    groupId: features
+    key: Grammar checking
+    value: Check spelling and grammar while revising English text.
+    source: https://www.wordtune.com/plans
+    sourceTitle: Wordtune Pricing and Plans | Choose Your Plan
+    verifiedAt: 2026-09-16
+  - id: summarization
+    groupId: features
+    key: Summarization
+    value: Summarize supported content with an allowance determined by the plan.
+    source: https://www.wordtune.com/plans
+    sourceTitle: Wordtune Pricing and Plans | Choose Your Plan
+    verifiedAt: 2026-09-16
+  - id: translation
+    groupId: features
+    key: Translation to English
+    value: Translate supported source languages into English.
+    source: https://www.wordtune.com/
+    sourceTitle: Wordtune — Express yourself with confidence
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://www.wordtune.com/plans
+    sourceTitle: Wordtune Pricing and Plans | Choose Your Plan
+    verifiedAt: 2026-09-15
+  - id: advanced
+    price:
+      status: known
+      amount: 6.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.wordtune.com/plans
+    sourceTitle: Wordtune Pricing and Plans | Choose Your Plan
+    verifiedAt: 2026-09-15
+  - id: unlimited
+    price:
+      status: known
+      amount: 9.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.wordtune.com/plans
+    sourceTitle: Wordtune Pricing and Plans | Choose Your Plan
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu477m2q-91ddca7f
+    status: complete
+    exitCode: 0
+    url: https://www.wordtune.com/
+    finalUrl: https://www.wordtune.com/
+    capturedAt: 2026-09-16T14:30:57.418Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: wordtune-c383a730/mu477m2q-91ddca7f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 56738
+    favicon:
+      path: wordtune-c383a730/mu477m2q-91ddca7f/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 2698
+      sourceUrl: https://cdn.prod.website-files.com/5f7e0f9d75fee6f6f546df46/64edbd73b743162bd24f64bc_favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu477m2q-91ddca7f
+    status: complete
+    exitCode: 0
+    url: https://www.wordtune.com/
+    finalUrl: https://www.wordtune.com/
+    capturedAt: 2026-09-16T14:30:57.418Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: wordtune-c383a730/mu477m2q-91ddca7f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 56738
+    favicon:
+      path: wordtune-c383a730/mu477m2q-91ddca7f/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 2698
+      sourceUrl: https://cdn.prod.website-files.com/5f7e0f9d75fee6f6f546df46/64edbd73b743162bd24f64bc_favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Wordtune has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.945Z
+publishedAt: 2026-09-17T03:16:50.992Z

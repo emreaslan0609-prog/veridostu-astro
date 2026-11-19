@@ -1,0 +1,62 @@
+locale: en
+name: Bluedot
+slug: bluedot
+summary: Bluedot records meetings from browser, desktop, and mobile capture paths, then organizes transcripts, notes, imports, and downstream workflows.
+factGroups:
+  - { id: features, label: Features, summary: 'Flexible capture, imports, notes, and workflow connections.' }
+  - {
+      id: pricing,
+      label: Pricing,
+      summary: 'Plans scale from limited free capture to video, admin controls, and company-wide pricing.',
+    }
+  - { id: limits, label: Limits, summary: 'Recording format, duration, and import allowances vary by plan.' }
+factLabels:
+  [
+    { id: capture, label: Recording modes },
+    { id: notes, label: AI notes },
+    { id: imports, label: Recording imports },
+    { id: apps, label: Apps },
+    { id: automation, label: Automation },
+    { id: admin, label: Admin controls },
+  ]
+pricingPlans:
+  - {
+      id: free,
+      name: Free,
+      description: 'For testing core capture across five lifetime meetings.',
+      highlights: [5 meetings lifetime, Chrome extension, Desktop and mobile apps],
+    }
+  - {
+      id: basic,
+      name: Basic,
+      description: 'For recurring audio-only meeting capture.',
+      billingNote: '$14 per user per month on annual billing.',
+      highlights: [Unlimited audio meetings, Unlimited storage, One-hour recording limit],
+    }
+  - {
+      id: pro,
+      name: Pro,
+      description: 'For unlimited-duration meetings with video and custom notes.',
+      billingNote: '$20 per user per month on annual billing.',
+      highlights: [Unlimited video meetings, Unlimited recording duration, Zoom and Google Drive imports],
+    }
+  - {
+      id: business,
+      name: Business,
+      description: 'For organizations needing integrations, identity controls, and retention settings.',
+      billingNote: '$32 per user per month on annual billing.',
+      highlights: [CRM and ATS integrations, SSO and SCIM, Custom data retention],
+    }
+  - {
+      id: flat-rate,
+      name: Flat rate,
+      description: 'For companies that want one negotiated price independent of user count.',
+      highlights: [Company-wide pricing, Unlimited users under the agreed contract, Quote required],
+    }
+faq:
+  - { id: q1, question: How can Bluedot record a meeting?, factIds: [capture] }
+  - { id: q2, question: Can I customize the meeting notes?, factIds: [notes] }
+  - { id: q3, question: Can I import an existing recording?, factIds: [imports] }
+  - { id: q4, question: Which devices can capture meetings?, factIds: [apps] }
+  - { id: q5, question: Can notes move into other work tools?, factIds: [automation] }
+  - { id: q6, question: Which plan adds organization controls?, factIds: [admin] }

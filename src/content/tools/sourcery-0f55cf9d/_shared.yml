@@ -1,0 +1,178 @@
+id: sourcery-0f55cf9d
+website: https://www.sourcery.ai
+category: Development
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: review
+    groupId: features
+    key: Review output
+    value: Pro includes line-by-line reviews, summaries, and diagrams of code changes.
+    source: https://www.sourcery.ai/pricing
+    sourceTitle: Sourcery Pricing
+    verifiedAt: 2026-09-15
+  - id: rules
+    groupId: features
+    key: Custom review rules
+    value: Private-repository code review and custom review rules are included with
+      Pro.
+    source: https://www.sourcery.ai/pricing
+    sourceTitle: Sourcery Pricing
+    verifiedAt: 2026-09-15
+  - id: surfaces
+    groupId: features
+    key: Working surfaces
+    value: The public-repository workflow is available in the IDE, GitHub, and GitLab.
+    source: https://www.sourcery.ai/pricing
+    sourceTitle: Sourcery Pricing
+    verifiedAt: 2026-09-15
+  - id: security
+    groupId: limits
+    key: Security scan scope
+    value: Pro includes limited security scans for 10 repositories on a biweekly
+      schedule. Team adds daily scans and broader repository coverage.
+    source: https://www.sourcery.ai/pricing
+    sourceTitle: Sourcery Pricing
+    verifiedAt: 2026-09-15
+  - id: seats
+    groupId: pricing
+    key: Seat assignment
+    value: Only developers assigned purchased seats are billed.
+    source: https://www.sourcery.ai/pricing
+    sourceTitle: Sourcery Pricing
+    verifiedAt: 2026-09-15
+  - id: review-diagrams
+    groupId: features
+    key: Review diagrams
+    value: Paid code reviews can include diagrams that explain the structure of a
+      change.
+    source: https://www.sourcery.ai/pricing
+    sourceTitle: Sourcery Pricing
+    verifiedAt: 2026-09-16
+  - id: repository-security-scans
+    groupId: features
+    key: Repository security scans
+    value: Scan eligible repositories for security issues on a recurring schedule.
+    source: https://www.sourcery.ai/pricing
+    sourceTitle: Sourcery Pricing
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: open-source
+    price:
+      status: free
+    source: https://www.sourcery.ai/pricing
+    sourceTitle: Sourcery Pricing
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: unknown
+    source: https://www.sourcery.ai/pricing
+    sourceTitle: Sourcery Pricing
+    verifiedAt: 2026-09-15
+  - id: team
+    price:
+      status: unknown
+    source: https://www.sourcery.ai/pricing
+    sourceTitle: Sourcery Pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.sourcery.ai/pricing
+    sourceTitle: Sourcery Pricing
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: research-gap-1
+    text: Numeric amounts are displayed but their billing basis is not clear in the
+      retrieved pricing page; they are not normalized as confirmed monthly
+      rates.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu4778lc-73b0efbf
+    status: complete
+    exitCode: 0
+    url: https://www.sourcery.ai
+    finalUrl: https://www.sourcery.ai/
+    capturedAt: 2026-09-16T14:30:39.970Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: sourcery-0f55cf9d/mu4778lc-73b0efbf/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 45154
+    favicon:
+      path: sourcery-0f55cf9d/mu4778lc-73b0efbf/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 1037
+      height: 1037
+      bytes: 1149
+      sourceUrl: https://www.sourcery.ai/favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4778lc-73b0efbf
+    status: complete
+    exitCode: 0
+    url: https://www.sourcery.ai
+    finalUrl: https://www.sourcery.ai/
+    capturedAt: 2026-09-16T14:30:39.970Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: sourcery-0f55cf9d/mu4778lc-73b0efbf/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 45154
+    favicon:
+      path: sourcery-0f55cf9d/mu4778lc-73b0efbf/favicon.webp
+      format: svg
+      mimeType: image/svg+xml
+      width: 1037
+      height: 1037
+      bytes: 1149
+      sourceUrl: https://www.sourcery.ai/favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Sourcery has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.872Z
+publishedAt: 2026-09-17T03:16:44.083Z

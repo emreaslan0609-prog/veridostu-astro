@@ -1,0 +1,91 @@
+locale: en
+name: Otter.ai
+slug: otter-ai
+summary: Transcribe live meetings or uploaded recordings, then review summaries,
+  outlines and assigned action items.
+factGroups:
+  - id: features
+    label: Features
+    summary: Otter.ai transcribes live meetings or uploaded recordings, then creates
+      summaries, outlines, action items, searchable notes, and team workspaces.
+  - id: pricing
+    label: Pricing
+    summary: Otter.ai offers Basic, Pro, Business, and Enterprise plans. Business
+      adds unlimited meetings and storage, while Enterprise adds API access and
+      organization policies.
+  - id: limits
+    label: Limits
+    summary: Imported files can be up to 5 GB. Pro has 1,200 monthly transcription
+      minutes, ten imports, and a 90-minute meeting maximum.
+factLabels:
+  - id: input
+    label: Input
+  - id: capture-setup
+    label: Capture setup
+  - id: meeting-notes
+    label: Meeting notes
+  - id: platforms-languages
+    label: Platforms & languages
+  - id: integrations
+    label: Integrations
+  - id: access-cost
+    label: Access & cost
+  - id: practical-limit
+    label: Practical limit
+  - id: data-sharing
+    label: Data & sharing
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: For light personal use.
+    highlights:
+      - 300 transcription minutes per month
+      - Three lifetime audio or video imports
+      - Web, iOS and Android apps
+  - id: pro
+    name: Pro
+    description: For individuals who record meetings regularly.
+    billingNote: Billed annually; regional prices and promotions may differ.
+    highlights:
+      - 1,200 transcription minutes per month
+      - Ten audio or video imports per month
+      - Up to 90 minutes per meeting
+  - id: business
+    name: Business
+    description: For teams with longer and more frequent meetings.
+    billingNote: Billed annually; regional prices and promotions may differ.
+    highlights:
+      - Unlimited meetings and in-app recordings
+      - Up to four hours per meeting
+      - Unlimited storage and team features
+  - id: enterprise
+    name: Enterprise
+    description: For organizations that need centralized controls.
+    highlights:
+      - Custom retention policies
+      - SSO, SCIM and domain capture
+      - API and webhook access
+faq:
+  - id: capture
+    question: How does Otter.ai capture meetings?
+    factIds:
+      - input
+      - capture-setup
+  - id: output
+    question: What does Otter.ai produce after a meeting?
+    factIds:
+      - meeting-notes
+  - id: plans
+    question: What do Otter.ai's free and Pro plans include?
+    factIds:
+      - access-cost
+      - practical-limit
+  - id: support
+    question: Which meeting apps and languages does Otter.ai support?
+    factIds:
+      - platforms-languages
+      - integrations
+  - id: governance
+    question: What team and governance controls are available?
+    factIds:
+      - data-sharing

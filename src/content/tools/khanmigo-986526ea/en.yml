@@ -1,0 +1,90 @@
+locale: en
+name: Khanmigo
+slug: khanmigo
+summary: Khan Academy’s AI tutor and teaching assistant guides learners through
+  schoolwork while giving parents oversight and teachers lesson-planning tools.
+factGroups:
+  - id: features
+    label: Features
+    summary: Khanmigo teaches through guided questions tied to Khan Academy content,
+      then extends that support to writing, coding, parent oversight, and
+      teacher planning.
+  - id: limits
+    label: Limits
+    summary: Individual family subscriptions require a US adult account holder and
+      billing address; teachers cannot independently grant student access unless
+      their school or district participates.
+factLabels:
+  - id: tutoring
+    label: Work through problems with guidance
+  - id: learner-tools
+    label: Practice writing, coding, and planning
+  - id: parent-controls
+    label: Supervise up to 10 children
+  - id: teacher-tools
+    label: Prepare lessons and classroom materials
+  - id: voice
+    label: Speak questions and hear responses
+  - id: learner-eligibility
+    label: Parent and learner access is US-only
+  - id: classroom-access
+    label: Student access needs a school partnership
+pricingPlans:
+  - id: learner
+    name: Learner
+    description: For an adult learner using Khanmigo for guided study, writing,
+      coding, and education or career planning.
+    billingNote: US$4 monthly or US$44 yearly, before sales tax. Individual learner
+      subscriptions require a US residence and billing address.
+    highlights:
+      - Guided tutoring tied to Khan Academy content
+      - Writing and debate support
+      - Coding feedback
+      - College and career coaching
+      - Chat history
+  - id: parent
+    name: Parent
+    description: For a parent who wants learner access for children plus supervision
+      and at-home learning tools.
+    billingNote: US$4 monthly or US$44 yearly, before sales tax. One parent
+      subscription can enable access for up to 10 children.
+    highlights:
+      - Khanmigo access for up to 10 children
+      - Child chat history
+      - Moderation alerts
+      - Assignments and progress tracking
+      - Parent learning-support tools
+  - id: teacher
+    name: Teacher Tools
+    description: For eligible educators preparing lessons, assessments, classroom
+      activities, and family communication.
+    billingNote: Free for eligible educators aged 18 or older in supported countries
+      and territories.
+    highlights:
+      - Standards-aligned lesson planning
+      - Progress summaries
+      - Rubrics, objectives, and exit tickets
+      - Activities and question generation
+      - Chat history
+faq:
+  - id: learning-style
+    question: Does Khanmigo give learners the answer?
+    answer: Khanmigo is designed to guide learners with questions and prompts
+      instead of supplying the answer. Its tutoring connects with Khan Academy
+      content across several school subjects.
+  - id: subjects
+    question: Which subjects and levels does Khanmigo support?
+    factIds:
+      - tutoring
+  - id: parent-access
+    question: Can a parent add more than one child?
+    factIds:
+      - parent-controls
+  - id: teacher-students
+    question: Can a teacher give students Khanmigo access?
+    factIds:
+      - classroom-access
+  - id: availability
+    question: Who can buy an individual learner or parent subscription?
+    factIds:
+      - learner-eligibility

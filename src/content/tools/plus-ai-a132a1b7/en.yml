@@ -1,0 +1,82 @@
+locale: en
+name: Plus AI
+slug: plus-ai
+summary: Create and revise presentations inside PowerPoint or Google Slides,
+  using a prompt or supported document as the starting material.
+factGroups:
+  - id: features
+    label: Features
+    summary: Plus AI creates, rewrites, remixes, and inserts slides directly in
+      PowerPoint and Google Slides, including drafts based on supported
+      documents.
+  - id: pricing
+    label: Pricing
+    summary: Plus AI offers Basic, Pro, Team, Max, and Enterprise plans. Annual
+      prices run from US$10 to US$200 per user monthly, with credits rising by
+      tier.
+  - id: limits
+    label: Limits
+    summary: The 7-day trial requires a card and includes 1,000 credits before
+      auto-billing. Document uploads do not extract images, charts, or diagrams.
+factLabels:
+  - id: source-inputs
+    label: Source inputs
+  - id: native-editing
+    label: Native editing
+  - id: document-conversion
+    label: Document conversion
+  - id: trial-billing
+    label: Trial billing
+  - id: slide-control
+    label: Slide-by-slide control
+  - id: source-visuals
+    label: Source visuals
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: Draft and revise slides.
+    billingNote: Per user, billed annually.
+    highlights:
+      - 1,500 monthly AI credits
+      - PowerPoint and Google Slides
+  - id: pro
+    name: Pro
+    description: Use source documents.
+    billingNote: Per user, billed annually.
+    highlights:
+      - 3,000 monthly AI credits
+      - Document uploads
+  - id: team
+    name: Team
+    description: Apply shared branding.
+    billingNote: Per user, billed annually.
+    highlights:
+      - 6,000 monthly AI credits
+      - Shared presets and branding
+  - id: max
+    name: Max
+    description: Use AI frequently.
+    billingNote: Per user, billed annually.
+    highlights:
+      - Unlimited AI credits
+      - Priority email support
+  - id: enterprise
+    name: Enterprise
+    description: Configure organization templates and access.
+    billingNote: Contact the provider for a quote; no public amount is shown.
+    highlights:
+      - Custom templates
+      - SSO and user management
+faq:
+  - id: inputs
+    question: What can I start with?
+    factIds:
+      - source-inputs
+  - id: editing
+    question: Can I edit the generated slides?
+    factIds:
+      - native-editing
+  - id: limits
+    question: What should I check before subscribing?
+    factIds:
+      - trial-billing

@@ -1,0 +1,99 @@
+id: lifestyle-travel-planning
+sourceRecordId: p1-row-537
+category:
+  primary: Lifestyle
+  secondary: Travel
+toolIds:
+  - plantrip-4b3348d4
+  - wanderlog-abdcdf60
+  - gemini-cb2468ce
+  - wonderplan-81f48e65
+  - guidegeek-fa7e8e04
+  - iplan-ai-b7d065ff
+  - vacay-dcf50e4a
+  - tripomatic-5a0796e1
+workflow:
+  status: published
+  revision: 14
+cover:
+  candidates:
+    - candidateId: cover-mu2t1dg6-55b2a724
+      src: lifestyle-travel-planning/cover-mu2t1dg6-55b2a724.webp
+      width: 1672
+      height: 941
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen
+        theme: A folded city map with three connected pins, a pencil, itinerary cards,
+          and a travel bag.
+        createdAt: 2026-09-15T15:04:05.334Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-15T15:06:48.478Z
+    - candidateId: cover-mu3lr84p-844cfb34
+      src: lifestyle-travel-planning/cover-mu3lr84p-844cfb34.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.51
+        y: 0.49
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A compact miniature itinerary island balances an efficient route with
+          meals, rest, and separate booking checks.
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T04:30:34.986Z
+    - candidateId: cover-mu3phhdv-7cb02d63
+      src: lifestyle-travel-planning/cover-mu3phhdv-7cb02d63.webp
+      width: 1536
+      height: 1024
+      aspectRatio: 3:2
+      focalPoint:
+        x: 0.5
+        y: 0.47
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A traveler traces a real map route while checking a phone and trip
+          documents before booking.
+        createdAt: 2026-09-16T13:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T06:14:56.994Z
+    - candidateId: cover-mu496x2n-503d7fd0
+      src: lifestyle-travel-planning/cover-mu496x2n-503d7fd0.webp
+      width: 1024
+      height: 1024
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen built-in tool
+        theme: Travelers shaping a practical itinerary before booking
+        createdAt: 2026-09-16T15:26:21.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T15:26:24.664Z
+  selectedCandidateId: cover-mu496x2n-503d7fd0
+review:
+  revision: 14
+  seo:
+    status: index
+    rationale: Build a Travel Plan You Can Actually Follow remains a substantive
+      task guide; this revision adds explicit, schema-backed core-phrase
+      highlighting without changing its search intent.
+  independentValue: Build a Travel Plan You Can Actually Follow provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.738Z
+publishedAt: 2026-09-16T18:52:01.738Z

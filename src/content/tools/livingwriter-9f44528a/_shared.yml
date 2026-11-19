@@ -1,0 +1,162 @@
+id: livingwriter-9f44528a
+website: https://livingwriter.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: outlines
+    groupId: features
+    key: Outline templates
+    value: Start from story structures and reusable outline templates.
+    source: https://livingwriter.com/pricing
+    sourceTitle: LivingWriter Pricing
+    verifiedAt: 2026-09-16
+  - id: board
+    groupId: features
+    key: Story board
+    value: Arrange chapters and story elements on a visual board.
+    source: https://livingwriter.com/pricing
+    sourceTitle: LivingWriter Pricing
+    verifiedAt: 2026-09-16
+  - id: elements
+    groupId: features
+    key: Story elements
+    value: Track characters, settings, objects, and other manuscript details.
+    source: https://livingwriter.com/pricing
+    sourceTitle: LivingWriter Pricing
+    verifiedAt: 2026-09-16
+  - id: editor
+    groupId: features
+    key: Cloud editor
+    value: Draft manuscripts in a browser-based writing environment.
+    source: https://livingwriter.com/pricing
+    sourceTitle: LivingWriter Pricing
+    verifiedAt: 2026-09-16
+  - id: collaboration
+    groupId: features
+    key: Collaboration
+    value: Share a manuscript and work with collaborators.
+    source: https://livingwriter.com/pricing
+    sourceTitle: LivingWriter Pricing
+    verifiedAt: 2026-09-16
+  - id: ai
+    groupId: features
+    key: AI writing tools
+    value: Generate, rewrite, analyze, summarize, and discuss manuscript text.
+    source: https://livingwriter.com/pricing
+    sourceTitle: LivingWriter Pricing
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://livingwriter.com/pricing
+    sourceTitle: LivingWriter Pricing
+    verifiedAt: 2026-09-16
+  - id: pro
+    price:
+      status: known
+      amount: 15
+      currency: USD
+      billingPeriod: month
+    source: https://livingwriter.com/pricing
+    sourceTitle: LivingWriter Pricing
+    verifiedAt: 2026-09-16
+  - id: pro-ai
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://livingwriter.com/pricing
+    sourceTitle: LivingWriter Pricing
+    verifiedAt: 2026-09-16
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu4ftxfc-994a1bcb
+    status: complete
+    exitCode: 0
+    url: https://livingwriter.com
+    finalUrl: https://livingwriter.com/
+    capturedAt: 2026-09-16T18:32:15.482Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: livingwriter-9f44528a/mu4ftxfc-994a1bcb/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 53192
+    favicon:
+      path: livingwriter-9f44528a/mu4ftxfc-994a1bcb/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 128
+      height: 128
+      bytes: 3008
+      sourceUrl: https://livingwriter.com/icons/favicon-128x128.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4ftxfc-994a1bcb
+    status: complete
+    exitCode: 0
+    url: https://livingwriter.com
+    finalUrl: https://livingwriter.com/
+    capturedAt: 2026-09-16T18:32:15.482Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: livingwriter-9f44528a/mu4ftxfc-994a1bcb/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 53192
+    favicon:
+      path: livingwriter-9f44528a/mu4ftxfc-994a1bcb/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 128
+      height: 128
+      bytes: 3008
+      sourceUrl: https://livingwriter.com/icons/favicon-128x128.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: LivingWriter has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.699Z
+publishedAt: 2026-09-17T03:16:25.250Z

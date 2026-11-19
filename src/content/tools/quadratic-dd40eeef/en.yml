@@ -1,0 +1,81 @@
+locale: en
+name: Quadratic
+slug: quadratic
+summary: Explore CSV data in a multiplayer spreadsheet with AI, formulas,
+  Python, SQL, JavaScript, and charts.
+factGroups:
+  - id: features
+    label: Features
+    summary: A programmable AI spreadsheet for file and connected-data analysis.
+  - id: pricing
+    label: Pricing
+    summary: Personal, Pro, Business, and Enterprise plans.
+factLabels:
+  - id: csv
+    label: CSV analysis
+  - id: ai
+    label: AI assistant
+  - id: python
+    label: Python cells
+  - id: sql
+    label: SQL queries
+  - id: charts
+    label: Charts
+  - id: collaboration
+    label: Multiplayer collaboration
+pricingPlans:
+  - id: personal
+    name: Personal
+    description: For individual spreadsheet exploration.
+    highlights:
+      - AI spreadsheet workspace
+      - Python and formulas
+      - Personal projects
+  - id: pro
+    name: Pro
+    description: For professional individual use.
+    billingNote: Listed per user per month when billed annually.
+    highlights:
+      - Higher AI usage
+      - Professional workflows
+      - Collaboration features
+  - id: business
+    name: Business
+    description: For teams managing shared analysis.
+    billingNote: Listed per user per month when billed annually.
+    highlights:
+      - Team administration
+      - Expanded collaboration
+      - Business controls
+  - id: enterprise
+    name: Enterprise
+    description: For organizations needing tailored deployment and support.
+    highlights:
+      - Custom terms
+      - Enterprise support
+      - Organization controls
+faq:
+  - id: faq-csv
+    question: Can Quadratic open CSV files?
+    factIds:
+      - csv
+  - id: faq-ai
+    question: How does AI help with analysis?
+    factIds:
+      - ai
+  - id: faq-python
+    question: Can I run Python in a sheet?
+    factIds:
+      - python
+  - id: faq-sql
+    question: Does Quadratic support SQL?
+    factIds:
+      - sql
+  - id: faq-charts
+    question: Can it create charts?
+    factIds:
+      - charts
+  - id: faq-collab
+    question: Can teams collaborate in a workbook?
+    factIds:
+      - collaboration

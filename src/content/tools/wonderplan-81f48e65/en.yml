@@ -1,0 +1,60 @@
+locale: en
+name: Wonderplan
+slug: wonderplan
+summary: Wonderplan turns travel preferences and a budget into an editable
+  itinerary, with accommodation suggestions and downloadable PDF plans for
+  offline reference.
+factGroups:
+  - id: features
+    label: Features
+    summary: Wonderplan turns travel preferences and budget into editable
+      itineraries, accommodation suggestions, and downloadable PDFs for offline
+      reference.
+  - id: pricing
+    label: Pricing
+    summary: Wonderplan lists a Free plan with editable itineraries and PDF
+      downloads. No separate paid-plan inventory is present in this record.
+  - id: limits
+    label: Limits
+    summary: An account is required to access all Wonderplan functions and services.
+factLabels:
+  - id: brief
+    label: Travel preferences
+  - id: editing
+    label: Plan editing
+  - id: pdf
+    label: Offline PDF
+  - id: account
+    label: Account access
+  - id: accommodation-recommendations
+    label: Accommodation recommendations
+  - id: trip-library
+    label: Trip organization
+pricingPlans:
+  - id: free
+    name: Free
+    description: Personal itinerary planning.
+    highlights:
+      - Editable itineraries
+      - PDF download
+faq:
+  - id: question-brief
+    question: Which preferences shape the itinerary?
+    factIds:
+      - brief
+  - id: question-editing
+    question: Can I reorder or remove suggested places?
+    factIds:
+      - editing
+  - id: question-pdf
+    question: Can I download a PDF for offline use?
+    factIds:
+      - pdf
+  - id: question-account
+    question: Do I need an account?
+    factIds:
+      - account
+  - id: question-accommodation-recommendations
+    question: Can Wonderplan recommend accommodation?
+    factIds:
+      - accommodation-recommendations

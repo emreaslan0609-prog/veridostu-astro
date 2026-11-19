@@ -1,0 +1,171 @@
+id: krisp-c6e305a7
+website: https://krisp.ai
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: capture
+    groupId: features
+    key: Meeting capture
+    value: Records and transcribes online or in-person meetings with bot-free,
+      bot-assisted, audio, video, and transcribe-only modes.
+    source: https://krisp.ai/ai-meeting-assistant/
+    sourceTitle: Krisp AI Meeting Assistant
+    verifiedAt: 2026-09-17
+  - id: notes
+    groupId: features
+    key: AI notes
+    value: Turns transcripts into meeting notes with key points, decisions, next
+      steps, and action items.
+    source: https://help.krisp.ai/hc/en-us/articles/8214720684956-AI-Meeting-Assistant-overview
+    sourceTitle: AI Meeting Assistant overview
+    verifiedAt: 2026-09-17
+  - id: chat
+    groupId: features
+    key: Meeting chat
+    value: Answers follow-up questions about saved meetings and can surface
+      decisions or action items.
+    source: https://help.krisp.ai/hc/en-us/articles/18440374735644-Get-meeting-insights-with-Krisp-AI-Chat
+    sourceTitle: Get meeting insights with Krisp AI Chat
+    verifiedAt: 2026-09-17
+  - id: clarity
+    groupId: features
+    key: Voice clarity
+    value: Provides background-noise cancellation and real-time accent conversion
+      alongside meeting capture.
+    source: https://krisp.ai/ai-meeting-assistant/
+    sourceTitle: Krisp AI Meeting Assistant
+    verifiedAt: 2026-09-17
+  - id: languages
+    groupId: features
+    key: Languages
+    value: Supports speaker-aware transcripts and summaries in 16 or more languages,
+      depending on the feature.
+    source: https://krisp.ai/pricing/
+    sourceTitle: Krisp Pricing Plans
+    verifiedAt: 2026-09-17
+  - id: integrations
+    groupId: features
+    key: Integrations
+    value: Connects meeting data to tools including HubSpot, Slack, Notion, Zapier,
+      Teams, API clients, and MCP-compatible assistants.
+    source: https://krisp.ai/pricing/
+    sourceTitle: Krisp Pricing Plans
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: core
+    price:
+      status: known
+      amount: 16
+      currency: USD
+      billingPeriod: month
+    source: https://krisp.ai/pricing/
+    sourceTitle: Krisp Pricing Plans
+    verifiedAt: 2026-09-17
+  - id: advanced
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://krisp.ai/pricing/
+    sourceTitle: Krisp Pricing Plans
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://krisp.ai/pricing/
+    sourceTitle: Krisp Pricing Plans
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5hd2jb-033f1a3a
+    status: complete
+    exitCode: 0
+    url: https://krisp.ai
+    finalUrl: https://krisp.ai/
+    capturedAt: 2026-09-17T12:02:54.367Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: krisp-c6e305a7/mu5hd2jb-033f1a3a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 87178
+    favicon:
+      path: krisp-c6e305a7/mu5hd2jb-033f1a3a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 8358
+      sourceUrl: https://krisp.ai/wp-content/uploads/2023/12/cropped-favicon-1-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5hd2jb-033f1a3a
+    status: complete
+    exitCode: 0
+    url: https://krisp.ai
+    finalUrl: https://krisp.ai/
+    capturedAt: 2026-09-17T12:02:54.367Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: krisp-c6e305a7/mu5hd2jb-033f1a3a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 87178
+    favicon:
+      path: krisp-c6e305a7/mu5hd2jb-033f1a3a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 8358
+      sourceUrl: https://krisp.ai/wp-content/uploads/2023/12/cropped-favicon-1-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Krisp has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Krisp provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.330Z
+publishedAt: 2026-09-17T13:14:44.485Z

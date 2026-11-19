@@ -1,0 +1,614 @@
+locale: en
+format: structured
+title: Best AI Tools for Meeting Transcription in 2026
+slug: ai-meeting-transcription
+summary: Compare 10 AI tools for meeting transcription, choose a workable path,
+  and produce a timestamped transcript checked for names, terms and speakers.
+seo:
+  description: Compare 10 AI tools for meeting transcription. Prepare a permitted
+    meeting recording and participant names, follow a reviewable workflow, and
+    check the result before using it.
+hero:
+  title:
+    - parts:
+        - text: 'Best AI Tools for '
+        - text: Meeting Transcription
+          highlight: true
+        - text: ' in 2026'
+  summary: Compare 10 tools and produce a timestamped transcript checked for
+    names, terms and speakers.
+  cta:
+    label: Explore the guide
+    target: '#example'
+audience: People who need a timestamped transcript checked for names, terms and
+  speakers and are prepared to review the evidence, constraints and final
+  output.
+inputPreparation:
+  - Prepare a permitted meeting recording and participant names.
+  - Remove or mask sensitive material that the selected service does not need.
+  - Write down the acceptance checks before generating or analyzing anything.
+primaryApproach:
+  toolIds:
+    - otter-ai-70fa18e1
+  steps:
+    - Define the task, constraints and required output.
+    - Run a small representative input before committing the full dataset or
+      brief.
+    - Check the result against the original source and acceptance criteria.
+    - Save the reviewed result separately from the generated draft.
+  resultChecks:
+    - The result answers the stated task without adding unsupported facts.
+    - Names, numbers, dates, units and source references match the input.
+    - Uncertainty, missing evidence and manual follow-up remain visible.
+alternatives:
+  - toolId: notion-e5eefade
+    bestFor: The team already works in Notion.
+    differences: The meeting record can stay beside existing project documents.
+    switchWhen: Workspace continuity matters more than a dedicated capture workspace.
+  - toolId: fireflies-ai-55595af1
+    bestFor: Teams building a searchable meeting library.
+    differences: Shared search and connected workflows are central to the product.
+    switchWhen: Several people need to revisit and reuse meeting context.
+  - toolId: fathom-392468b9
+    bestFor: Concise recaps and selected call highlights.
+    differences: Sharing useful moments is emphasized over keeping a full archive.
+    switchWhen: Someone missed the call and needs the shortest useful recap.
+  - toolId: tl-dv-e0598d0c
+    bestFor: Checked transcript tasks and customer records.
+    differences: Meeting insights can move into connected team workflows.
+    switchWhen: Notes repeatedly need to become tasks, drafts or CRM context.
+  - toolId: granola-0dcd884a
+    bestFor: People who take their own rough notes.
+    differences: Personal notes are enriched with meeting context without a bot participant.
+    switchWhen: You want a personal notepad during the conversation.
+  - toolId: read-ai-7aa4dabb
+    bestFor: Searching meeting context alongside broader workplace information.
+    differences: Search and meeting analytics extend beyond the recap itself.
+    switchWhen: The summary is usually the beginning of a broader question.
+  - toolId: avoma-0ce95022
+    bestFor: Repeatable customer-call and CRM handoffs.
+    differences: Sales and success workflows are more prominent than internal-note
+      simplicity.
+    switchWhen: Checked transcript drafts and CRM updates are part of every call.
+  - toolId: meetgeek-04c4ef77
+    bestFor: Live calls and recordings that already exist.
+    differences: Multiple input routes feed one transcript-and-summary workflow.
+    switchWhen: Meeting material arrives from several sources.
+  - toolId: notta-94689b43
+    bestFor: Multilingual transcription and translation needs.
+    differences: Language coverage is a primary part of the evaluation.
+    switchWhen: Your real meeting language pair matters as much as the summary.
+limitations:
+  - AI output for meeting transcription can be incomplete or confidently wrong;
+    verify it against the original material.
+  - Plan limits, data handling and feature availability can change. Confirm them
+    on the official site before choosing.
+layout: comparison
+recommendations:
+  - toolId: otter-ai-70fa18e1
+    choiceReason: Start with a recording or imported conversation, then turn the
+      transcript into a reviewed checked transcript.
+    applicability: You want a dedicated capture-to-checked transcript workspace,
+      separate from the documents where the team works.
+    limitation: Another workspace means deciding where the final actions should
+      live. Avoid leaving two competing versions of the notes.
+    workflowRole: Dedicated recording and transcript review.
+    startingCheck: Check recording length, import allowance and the names in the
+      first transcript.
+    comparisonValues:
+      workflow-fit:
+        value: Recording to reviewed checked transcript.
+      input:
+        value: Audio or video imports, including MP3, WAV and MP4.
+        source: https://help.otter.ai/hc/en-us/articles/360047733574-Import-an-audio-or-video-file
+      capture-setup:
+        value: Otter app or supported meeting integrations.
+        source: https://otter.ai/pricing
+      output-review:
+        value: Transcripts, summaries and transcript segments.
+        source: https://help.otter.ai/hc/en-us/articles/360047733574-Import-an-audio-or-video-file
+      access-cost:
+        value: Free Basic and paid plans; usage allowances vary.
+        source: https://otter.ai/pricing
+      practical-limit:
+        value: Imports are limited to 5 GB per file and subject to plan allowances.
+        source: https://help.otter.ai/hc/en-us/articles/360047733574-Import-an-audio-or-video-file
+      data-sharing:
+        value: Not assessed — confirm before choosing.
+  - toolId: notion-e5eefade
+    choiceReason: Keep meeting context beside project documents when your team
+      already works in Notion.
+    applicability: Your team already uses Notion and has eligible AI meeting-note access.
+    limitation: Changing the whole team’s workspace just for meeting transcription
+      adds unnecessary work. Check the capture setup first.
+    workflowRole: Meeting transcription beside existing project documents.
+    startingCheck: Test whether both sides of a remote call are captured, especially
+      when using headphones.
+    comparisonValues:
+      workflow-fit:
+        value: Meeting transcription beside Notion project docs.
+      input:
+        value: Live capture or audio upload; MP4 video uploads are not supported.
+        source: https://www.notion.com/help/ai-meeting-notes
+      capture-setup:
+        value: Desktop captures system audio and mic; browser capture is mic-only.
+        source: https://www.notion.com/help/ai-meeting-notes
+      output-review:
+        value: Meeting summaries with transcript citations.
+        source: https://www.notion.com/help/ai-meeting-notes
+      access-cost:
+        value: Business or Enterprise; eligible mobile subscriptions may qualify.
+        source: https://www.notion.com/help/ai-meeting-notes
+      practical-limit:
+        value: Browser or mobile capture may miss remote voices when using headphones.
+        source: https://www.notion.com/help/ai-meeting-notes
+      data-sharing:
+        value: Not assessed — confirm before choosing.
+  - toolId: fireflies-ai-55595af1
+    choiceReason: Build a searchable meeting library and connect the reviewed
+      checked transcript to your team’s other tools.
+    applicability: Several people need to revisit conversations and reuse their
+      context across connected work tools.
+    limitation: A shared library needs deliberate access and auto-join rules; a
+      large transcript archive is not itself a useful handoff.
+    workflowRole: Shared searchable meeting library.
+    startingCheck: Review which meetings are captured automatically, who receives
+      the recap and which AI features consume credits.
+    comparisonValues:
+      workflow-fit:
+        value: A searchable, shared meeting library.
+      input:
+        value: Live meetings and uploaded audio or video.
+        source: https://fireflies.ai
+      capture-setup:
+        value: Meeting bot, desktop app, mobile app and Chrome extension options.
+        source: https://fireflies.ai
+      output-review:
+        value: Transcripts, AI summaries and searchable meeting records.
+        source: https://fireflies.ai
+      access-cost:
+        value: Free and paid plans; summary access, storage and AI credits vary.
+        source: https://fireflies.ai/pricing
+      practical-limit:
+        value: Free-plan AI summaries and storage are limited.
+        source: https://fireflies.ai/pricing
+      data-sharing:
+        value: Custom retention and private storage are listed for Enterprise.
+        source: https://fireflies.ai/pricing
+  - toolId: fathom-392468b9
+    choiceReason: Review a call summary and share the moments that explain a
+      decision without sending the entire recording.
+    applicability: Your next step is a concise recap or a few selected highlights
+      for someone who missed the call.
+    limitation: Do not assume every summary or action-item feature is part of the
+      free plan. Team setup has separate requirements.
+    workflowRole: Concise recap and selected highlights.
+    startingCheck: Confirm your capture mode, plan entitlements and permissions on
+      the highlight you intend to share.
+    comparisonValues:
+      workflow-fit:
+        value: Recaps and selected call highlights.
+      input:
+        value: Meetings on Zoom, Google Meet and Microsoft Teams.
+        source: https://www.fathom.ai
+      capture-setup:
+        value: Bot capture or bot-free capture; bot-free is a Mac beta.
+        source: https://www.fathom.ai/pricing
+      output-review:
+        value: Transcripts and instant summaries; advanced summaries and AI transcript
+          segments are paid features.
+        source: https://www.fathom.ai/pricing
+      access-cost:
+        value: Free individual plan, Premium and paid team plans.
+        source: https://www.fathom.ai/pricing
+      practical-limit:
+        value: Team and Business plans have a two-user minimum.
+        source: https://www.fathom.ai/pricing
+      data-sharing:
+        value: Enterprise lists custom retention, SSO and SCIM.
+        source: https://www.fathom.ai/pricing
+  - toolId: tl-dv-e0598d0c
+    choiceReason: Carry meeting speaker turns into team workflows when notes need to
+      become checked transcript tasks or CRM context.
+    applicability: Meetings repeatedly produce updates that belong in the same team
+      apps or customer records.
+    limitation: Automation can spread a mistaken summary. Review destination fields
+      and draft messages before enabling routine updates.
+    workflowRole: Connected checked transcript tasks and customer context.
+    startingCheck: Validate the recording mode on your device and test one connected
+      destination with non-sensitive sample notes.
+    comparisonValues:
+      workflow-fit:
+        value: Checked transcript tasks and customer records.
+      input:
+        value: Team meetings and recorded conversation context.
+        source: https://tldv.io
+      capture-setup:
+        value: The official product offers a no-bot recording option.
+        source: https://tldv.io
+      output-review:
+        value: Meeting insights, transcript segments and draft checked transcript
+          emails.
+        source: https://tldv.io
+      access-cost:
+        value: A free entry plan is advertised; paid entitlements require confirmation.
+        source: https://tldv.io
+      practical-limit:
+        value: Not assessed — confirm before choosing.
+      data-sharing:
+        value: Meeting insights can be sent into connected team apps.
+        source: https://tldv.io
+  - toolId: granola-0dcd884a
+    choiceReason: Keep your own rough notes and let meeting context fill the gaps,
+      without adding a bot participant.
+    applicability: You prefer a personal notepad during the conversation and want
+      clearer notes afterward.
+    limitation: A bot-free workflow still needs permission and correct audio
+      capture. Personal notes need an explicit sharing step.
+    workflowRole: Personal notes enriched by meeting context.
+    startingCheck: Confirm microphone and system-audio access, available meeting
+      history and who can open a shared note.
+    comparisonValues:
+      workflow-fit:
+        value: Your rough notes, enriched by meeting context.
+      input:
+        value: Your typed notes plus meeting audio.
+        source: https://www.granola.ai
+      capture-setup:
+        value: Uses computer audio without inviting a meeting bot.
+        source: https://www.granola.ai
+      output-review:
+        value: Enhanced notes, transcript segments and checked transcripts informed by
+          meeting context.
+        source: https://www.granola.ai
+      access-cost:
+        value: Free Basic and paid Business and Enterprise plans.
+        source: https://www.granola.ai/pricing
+      practical-limit:
+        value: Basic provides only limited meeting history.
+        source: https://www.granola.ai/pricing
+      data-sharing:
+        value: Notes are private by default and can be shared intentionally.
+        source: https://www.granola.ai
+  - toolId: read-ai-7aa4dabb
+    choiceReason: Find meeting context alongside broader workplace search when a
+      recap is only the start of the question.
+    applicability: You need to revisit discussions and search related context,
+      rather than only download a transcript.
+    limitation: Extra analytics and search connections broaden the evaluation. A
+      team that only needs a short recap may not need them.
+    workflowRole: Meeting context within workplace search.
+    startingCheck: Inspect Assistant participation, connected data sources and
+      report recipients before your first real meeting.
+    comparisonValues:
+      workflow-fit:
+        value: Meeting context within workplace search.
+      input:
+        value: Zoom, Teams and Google Meet meetings.
+        source: https://www.read.ai/plans-pricing
+      capture-setup:
+        value: Add Read Assistant to a supported meeting.
+        source: https://www.read.ai/plans-pricing
+      output-review:
+        value: Transcripts, summaries, search and meeting metrics.
+        source: https://www.read.ai/plans-pricing
+      access-cost:
+        value: Free includes five meeting transcripts per month; paid plans expand
+          access.
+        source: https://www.read.ai/plans-pricing
+      practical-limit:
+        value: File upload credits and premium integrations depend on plan.
+        source: https://www.read.ai/plans-pricing
+      data-sharing:
+        value: Managed workspaces require paid licenses.
+        source: https://www.read.ai/plans-pricing
+  - toolId: avoma-0ce95022
+    choiceReason: Connect customer-call notes, checked transcript drafts and CRM
+      updates in a repeatable sales or success workflow.
+    applicability: Customer-facing calls need a consistent handoff into CRM records
+      and checked transcript email drafts.
+    limitation: Sales coaching and revenue workflows can be excessive for an
+      occasional internal sync; check separate add-on costs.
+    workflowRole: Customer-call handoff and CRM update.
+    startingCheck: Map one sample call to the correct customer record and confirm
+      the distinction between recorder and viewer seats.
+    comparisonValues:
+      workflow-fit:
+        value: Customer-call handoffs and CRM updates.
+      input:
+        value: Meetings on Zoom, Teams, Google Meet and other supported conferencing
+          services.
+        source: https://www.avoma.com/pricing
+      capture-setup:
+        value: Bot-based and bot-less native recording are listed.
+        source: https://www.avoma.com/pricing
+      output-review:
+        value: Transcripts, summary notes, checked transcript email drafts and CRM note
+          updates.
+        source: https://www.avoma.com/pricing
+      access-cost:
+        value: Paid recorder seats, free viewer seats and a 14-day trial.
+        source: https://www.avoma.com/pricing
+      practical-limit:
+        value: Conversation and revenue intelligence are separate add-ons.
+        source: https://www.avoma.com/pricing
+      data-sharing:
+        value: Enterprise lists access controls, SSO and retention policies.
+        source: https://www.avoma.com/pricing
+  - toolId: meetgeek-04c4ef77
+    choiceReason: Process live calls and recordings you already have, then collect
+      highlights and actions in one place.
+    applicability: Your meeting material arrives from different sources and you want
+      a common transcript-and-summary workflow.
+    limitation: The original recording and its transcript may have different storage
+      windows. Plan how reviewed records will be kept.
+    workflowRole: One flow for live calls and existing recordings.
+    startingCheck: Test one live capture and one existing file; check export access
+      and storage limits before relying on an archive.
+    comparisonValues:
+      workflow-fit:
+        value: One workflow for live calls and existing files.
+      input:
+        value: Live meetings or uploaded audio and video files.
+        source: https://meetgeek.ai
+      capture-setup:
+        value: Meeting recording, browser extension and desktop no-bot options.
+        source: https://meetgeek.ai/pricing
+      output-review:
+        value: Transcripts, summaries, highlights and transcript segments.
+        source: https://meetgeek.ai
+      access-cost:
+        value: Free Basic and paid Pro, Business and Enterprise plans.
+        source: https://meetgeek.ai/pricing
+      practical-limit:
+        value: Basic limits transcription hours and transcript/audio storage periods.
+        source: https://meetgeek.ai/pricing
+      data-sharing:
+        value: Sharing and organization controls vary by plan.
+        source: https://meetgeek.ai/pricing
+  - toolId: notta-94689b43
+    choiceReason: Start with transcription and translation when language support is
+      part of the meeting task.
+    applicability: You need to evaluate a multilingual conversation or turn an
+      existing recording into an editable transcript.
+    limitation: Supported languages do not guarantee correct names, terminology or
+      mixed-language accuracy in your own recording.
+    workflowRole: Multilingual transcription and translation.
+    startingCheck: Try your actual language pair and technical vocabulary; check
+      separate transcription, summary and translation quotas.
+    comparisonValues:
+      workflow-fit:
+        value: Transcription with translation needs.
+      input:
+        value: Online or in-person meetings and imported files.
+        source: https://www.notta.ai/en
+      capture-setup:
+        value: Web, desktop, mobile and Chrome extension options.
+        source: https://www.notta.ai/en
+      output-review:
+        value: Transcription, translation and AI-generated meeting summaries.
+        source: https://www.notta.ai/en/pricing
+      access-cost:
+        value: Free, Pro, Business and Enterprise plans.
+        source: https://www.notta.ai/en/pricing
+      practical-limit:
+        value: Transcription, AI summary and bilingual usage allowances vary.
+        source: https://www.notta.ai/en/pricing
+      data-sharing:
+        value: Sharing, export and workspace capabilities vary by plan.
+        source: https://www.notta.ai/en/pricing
+blocks:
+  - id: example
+    title: From a permitted meeting recording and participant names to a reviewable
+      result.
+    navLabel: Example
+    type: Example
+    variant: before-after
+    inputLabel: Conversation
+    inputItems:
+      - speaker: Maya
+        body: I can send the draft on Friday.
+      - speaker: Leo
+        body: We still need to decide who reviews it.
+      - speaker: Team
+        body: Keep the existing launch date for now.
+    outputLabel: Checked transcript
+    results:
+      - type: Action item
+        body: Send the draft
+        supplementary: 'Owner: Maya · Due: Friday'
+        status: pending
+        pending: Calendar date needs confirmation
+      - type: Open question
+        body: Who reviews the draft?
+        status: pending
+        pending: Owner not assigned
+      - type: Decision
+        body: Keep the existing launch date.
+        status: confirmed
+    explanation: The reviewer is still unknown. Do not turn a discussion about
+      ownership into an invented assignment.
+    disclosure: Illustrative example, not a product run or measured result.
+  - id: choose
+    title: 10 tools. Find your starting point.
+    navLabel: Choose a tool
+    type: QuickPicks
+    variant: grouped
+    groups:
+      - id: recordings
+        title: Start with a recording or another language
+        toolIds:
+          - otter-ai-70fa18e1
+          - meetgeek-04c4ef77
+          - notta-94689b43
+      - id: notes
+        title: Work in your notes and documents
+        toolIds:
+          - granola-0dcd884a
+          - notion-e5eefade
+      - id: team-context
+        title: Share highlights and revisit team context
+        toolIds:
+          - fathom-392468b9
+          - fireflies-ai-55595af1
+          - read-ai-7aa4dabb
+      - id: checked-transcript
+        title: Move checked transcripts into team workflows
+        toolIds:
+          - tl-dv-e0598d0c
+          - avoma-0ce95022
+  - id: compare
+    title: Compare what changes your decision.
+    navLabel: Compare
+    type: ComparisonTable
+    variant: decision
+    toolIds: &a1
+      - otter-ai-70fa18e1
+      - notion-e5eefade
+      - fireflies-ai-55595af1
+      - fathom-392468b9
+      - tl-dv-e0598d0c
+      - granola-0dcd884a
+      - read-ai-7aa4dabb
+      - avoma-0ce95022
+      - meetgeek-04c4ef77
+      - notta-94689b43
+    dimensions:
+      - id: workflow-fit
+        label: Workflow fit
+      - id: input
+        label: Input
+      - id: capture-setup
+        label: Capture setup
+      - id: output-review
+        label: Output & review
+      - id: access-cost
+        label: Access & cost
+      - id: practical-limit
+        label: Practical limit
+      - id: data-sharing
+        label: Data & sharing
+    caption: 10 tools for meeting transcription · official sources rechecked
+      September 16, 2026
+    views:
+      - id: setup
+        label: Fit & input
+        dimensionIds:
+          - workflow-fit
+          - input
+          - capture-setup
+      - id: results
+        label: Output & limits
+        dimensionIds:
+          - output-review
+          - practical-limit
+      - id: access
+        label: Cost & sharing
+        dimensionIds:
+          - access-cost
+          - data-sharing
+  - id: tool-details
+    title: A closer look at 10 tools.
+    navLabel: Tool details
+    type: ToolDetails
+    variant: showcase
+    toolIds: *a1
+    caption: To test your shortlist, use the same short, permitted sample in two or
+      three tools. Compare missed speaker turns, incorrect owners and dates, and
+      the edits needed before sharing.
+  - id: workflow
+    title: How to turn a transcript into transcript segments.
+    navLabel: Workflow
+    type: Steps
+    variant: editorial
+    items:
+      - heading: Capture and generate a first draft
+        body: After consent and access checks, capture or import the meeting in your
+          chosen tool. Keep the original material available while you review its
+          summary.
+      - heading: Separate the record
+        body: Split speaker turns, actions and open questions. They are not
+          interchangeable.
+      - heading: Confirm owners and dates
+        body: Ask the relevant person to resolve missing fields. Convert relative dates
+          only after confirming the meeting date.
+      - heading: Link back to context
+        body: Keep enough context for a teammate to check what was actually agreed.
+      - heading: Review recipients
+        body: Share only with the intended audience after checking confidential details.
+  - id: template
+    title: A meeting checked transcript template to make your own.
+    navLabel: Template
+    type: Template
+    variant: review
+    body: |-
+      Meeting: [title and date]
+
+      DECISIONS
+      - [What was agreed, with context]
+
+      ACTION ITEMS
+      - Task: [specific next step]
+        Owner: [confirmed name, or unassigned]
+        Due: [confirmed calendar date, or not agreed]
+
+      OPEN QUESTIONS
+      - [What still needs a decision]
+
+      SOURCE
+      - [Link to the permitted meeting record]
+    helperText: Copy this structure into your notes. Fill in only what was agreed;
+      leave missing owners and dates explicit.
+    copy:
+      label: Copy template
+      successMessage: Template copied.
+    checklist:
+      title: Before you share
+      items:
+        - Names and commitments match the meeting record.
+        - Owners and calendar dates have been confirmed.
+        - Open questions are kept separate from speaker turns.
+        - Recipients and confidential details have been checked.
+  - id: questions
+    title: A few things worth clarifying.
+    navLabel: FAQ
+    type: FAQ
+    variant: flat
+    items:
+      - question: Which meeting setup should I choose?
+        answer: 'Start with how you already meet: a live call, an existing recording, or
+          notes in your workspace. Use the comparison table to check capture
+          setup and language support, then test two or three candidates with the
+          same short sample.'
+      - question: Can I share the AI summary without editing it?
+        answer: Check speaker turns, names, owners and dates against the original
+          record. Keep unanswered questions and unassigned work visible; an
+          inferred commitment still needs confirmation.
+      - question: Should I keep the full transcript?
+        answer: Keep what your team needs and is permitted to retain. Check who can
+          access the recording, transcript and shared notes before uploading or
+          sharing them.
+      - question: What should I check for multilingual meetings?
+        answer: Check support for the languages your team actually speaks, including
+          language switching within one meeting. Test a short sample with your
+          team’s accents and terminology, and check transcription separately
+          from summary translation.
+      - question: Do I need a separate tool for recording and organizing notes?
+        answer: Start with one tool that fits your meeting setup. Add a second only when
+          your team needs the reviewed notes in an existing workspace. Check the
+          export or integration first so you do not create extra copying and
+          cleanup work.
+cover:
+  alts:
+    cover-mty2v2r1-6ef576bc: Editorial test cover for an AI tool scenario guide
+    cover-mty3gr80-d88cd766: Meeting notebook, clock, tabs and neatly arranged action cards
+    cover-mu3j1hbv-f9a83306: A meeting transcript becomes three assigned action
+      cards with due dates and completion checks on a bright desk
+    cover-mu3o1ef1-d673b157: A conference microphone separates a confirmed decision,
+      an assigned action, and an unresolved question into three vivid tokens
+    cover-mu3ofuj2-3b699c69: A conference microphone organizes a confirmed decision,
+      an assigned action, and an unresolved question.
+    cover-mu3oux6z-c0cb50bf: Colleagues review meeting transcription and confirm an
+      action against a calendar.
+    cover-mu46tb3q-2ea89c4f: A meeting microphone sits beside transcript pages with
+      colored speaker tabs.

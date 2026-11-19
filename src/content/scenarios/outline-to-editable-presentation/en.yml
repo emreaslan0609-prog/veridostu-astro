@@ -1,0 +1,593 @@
+locale: en
+format: structured
+title: Best AI Tools for Presentation Generation in 2026
+slug: outline-to-editable-presentation
+summary: Compare eight AI presentation makers and turn a checked outline into
+  slides you can revise, share, and export.
+seo:
+  description: Compare eight AI presentation tools by outline control, native
+    editing, PowerPoint export, source-document support, and plan limits.
+hero:
+  title:
+    - parts:
+        - text: 'Best AI Tools for '
+        - text: Presentation Generation
+          highlight: true
+        - text: ' in 2026'
+  summary: Choose among eight tools by where you want to edit, how closely the
+    deck must follow your outline, and the file you need to deliver.
+  cta:
+    label: Compare the tools
+    target: '#compare'
+audience: People who already have an outline, brief, or source document and need
+  a presentation they can edit before sharing.
+inputPreparation:
+  - Remove confidential material that the chosen service is not approved to
+    process.
+  - Write the audience, presentation goal, target length, and required call to
+    action above the outline.
+  - Mark claims, numbers, quotations, and image requirements that must remain
+    exact.
+  - Decide whether the final handoff needs PPTX, PDF, a live link, or continued
+    editing in the original service.
+primaryApproach:
+  toolIds:
+    - gamma-c4f21000
+  steps:
+    - Paste the checked outline or import the permitted source file.
+    - Set the audience, purpose, slide count, tone, and visual constraints
+      before generating.
+    - Review the proposed structure before spending time on design details.
+    - Compare every claim and number with the source material.
+    - Export one draft early and open it in the software the recipient will use.
+  resultChecks:
+    - Every required section from the outline appears in the deck.
+    - Claims, numbers, names, and quotations match the supplied source material.
+    - Each slide has one clear job and remains readable at presentation size.
+    - The exported file opens correctly and keeps the text, charts, fonts,
+      notes, and media needed for the handoff.
+alternatives:
+  - toolId: beautiful-ai-990fb002
+    bestFor: Reviewing a slide-by-slide story before applying an adaptive layout.
+    differences: The workflow emphasizes outline approval and Smart Slide layouts
+      that adjust around existing content.
+    switchWhen: Exact copy and numbers have already been approved and layout changes
+      should preserve them.
+  - toolId: canva-237372fb
+    bestFor: Building slides inside a broader visual design workspace with a large
+      asset and template library.
+    differences: Presentation generation sits beside Canva's general design, media,
+      and brand tools.
+    switchWhen: The deck needs substantial visual editing or the team already keeps
+      brand assets in Canva.
+  - toolId: adobe-express-5c59bc01
+    bestFor: Turning several document formats into a presentation and continuing in
+      Adobe Express.
+    differences: It accepts up to ten supported source documents and exposes
+      audience, length, and detail controls before generation.
+    switchWhen: The source material spans documents, spreadsheets, captions, or web
+      links and fits the documented limits.
+  - toolId: pitch-8cc756cb
+    bestFor: Teams creating branded decks together in a presentation workspace.
+    differences: Pitch Agent works from a chosen template, supports chat-based
+      revisions, and connects generation to team collaboration and sharing.
+    switchWhen: Brand templates, roles, and shared review matter more than a solo
+      drafting flow.
+  - toolId: plus-ai-a132a1b7
+    bestFor: Your outline has a fixed slide sequence and the final file must stay in
+      an existing presentation workflow.
+    differences: Build the deck directly in PowerPoint or Google Slides when the
+      recipient needs to keep editing there.
+    switchWhen: Check add-in access, choose a plan with uploads if needed, and keep
+      source visuals ready to insert.
+  - toolId: slidesai-09647db6
+    bestFor: You want a notes-first workflow with a free tier and several editing
+      destinations.
+    differences: Review a slide-by-slide outline from rough notes, then choose the
+      web editor, Google Slides, or PowerPoint.
+    switchWhen: Count the source characters and choose the editing destination
+      before starting.
+  - toolId: presentations-ai-bd3efe5e
+    bestFor: You need a branded draft from written material and will review the
+      exported PowerPoint file.
+    differences: Start from an existing outline and apply website-derived branding
+      before handing off an editable deck.
+    switchWhen: Confirm export access and inspect the colors, fonts, and logo
+      imported by Brand Sync.
+limitations:
+  - Official product pages establish available workflows and plan boundaries,
+    but this guide does not claim that one generator preserves every source
+    equally well.
+  - AI-generated structure, copy, charts, and images still require review
+    against the supplied material and the needs of the audience.
+  - PowerPoint export can change fonts, media, animations, notes, or chart
+    formatting; test the actual handoff format before the presentation date.
+  - Pricing and AI allowances can depend on billing cycle, workspace size,
+    region, and consumption. Recheck the official plan page before purchase.
+layout: comparison
+recommendations:
+  - toolId: gamma-c4f21000
+    choiceReason: Start with an outline or document, shape the generated deck in a
+      visual editor, and choose among several common export formats.
+    applicability: You want a fast route from organized source material to a
+      shareable first draft.
+    limitation: Free generation is capped at ten slides per prompt, and AI actions
+      draw from a credit balance.
+    workflowRole: Generate the first editable deck and test the intended export.
+    startingCheck: Confirm the target slide count and export format before
+      generating the full deck.
+    comparisonValues:
+      workflow-fit:
+        value: Fast outline-to-deck workflow with several sharing formats.
+      starting-input:
+        value: Prompt, pasted outline, PDF, PPTX, or other imported content.
+        source: https://gamma.app/
+      outline-control:
+        value: Edit the outline before generation in the available creation flows.
+        source: https://help.gamma.app/en/articles/15002203-how-do-i-create-with-agent-in-gamma
+      slide-editing:
+        value: Edit layouts, text, images, themes, and translations in Gamma.
+        source: https://gamma.app/
+      export-handoff:
+        value: PPTX, PDF, PNG, Google Slides, or a shared link.
+        source: https://gamma.app/pricing
+      access-cost:
+        value: Free plan plus paid individual, team, business, and enterprise options.
+        source: https://gamma.app/pricing
+      practical-limit:
+        value: Free creates up to 10 slides per prompt; Plus creates up to 75.
+        source: https://gamma.app/pricing
+  - toolId: beautiful-ai-990fb002
+    choiceReason: Review the slide-by-slide outline before design, then use adaptive
+      layouts to refine slides without rewriting approved copy.
+    applicability: The story and exact wording need approval before the visual pass.
+    limitation: There is no ongoing free plan; the 14-day trial requires a card and
+      converts to a subscription unless canceled.
+    workflowRole: Lock the narrative first, then adapt layouts around the content.
+    startingCheck: Confirm the approved copy and numbers before trying alternate
+      Smart Slide layouts.
+    comparisonValues:
+      workflow-fit:
+        value: Outline-first generation with adaptive slide layouts.
+      starting-input:
+        value: Topic prompt, pasted outline, files, or links.
+        source: https://www.beautiful.ai/ai-presentations
+      outline-control:
+        value: Review and revise a slide-by-slide outline before generation.
+        source: https://www.beautiful.ai/ai-presentations
+      slide-editing:
+        value: Smart Slides, themes, brand settings, stock media, and AI revisions.
+        source: https://www.beautiful.ai/ai-presentations
+      export-handoff:
+        value: Editable PowerPoint and PDF exports.
+        source: https://www.beautiful.ai/pricing
+      access-cost:
+        value: Paid Pro, Teams, and Enterprise plans with a 14-day trial.
+        source: https://www.beautiful.ai/pricing
+      practical-limit:
+        value: Trial requires a card and renews as paid unless canceled before day 14.
+        source: https://www.beautiful.ai/pricing
+  - toolId: canva-237372fb
+    choiceReason: Generate a draft and continue with Canva's templates, media
+      library, brand elements, and collaborative editor.
+    applicability: The presentation is part of a larger visual campaign or already
+      uses Canva brand assets.
+    limitation: AI tools share a plan allowance, so the number of generations varies
+      with the features and complexity used.
+    workflowRole: Combine draft generation with hands-on visual editing and asset reuse.
+    startingCheck: Check whether the current plan's AI allowance and Brand Kit
+      access fit the project.
+    comparisonValues:
+      workflow-fit:
+        value: Presentation drafting inside a broad visual design workspace.
+      starting-input:
+        value: A short text prompt for Magic Design for Presentations.
+        source: https://www.canva.com/create/ai-presentations/
+      outline-control:
+        value: Generated slides include an outline and content that can be edited
+          afterward.
+        source: https://www.canva.com/create/ai-presentations/
+      slide-editing:
+        value: Drag-and-drop editing, media assets, branding, and collaboration.
+        source: https://www.canva.com/create/ai-presentations/
+      export-handoff:
+        value: PPTX, PDF, PNG, JPEG, Google Slides, or direct presentation from Canva.
+        source: https://www.canva.com/create/powerpoint-alternative/
+      access-cost:
+        value: Free, Pro, Business, and Enterprise plans.
+        source: https://www.canva.com/pricing/
+      practical-limit:
+        value: AI features draw from a shared allowance that varies by plan and task.
+        source: https://www.canva.com/pricing/
+  - toolId: adobe-express-5c59bc01
+    choiceReason: Use several supported source formats, review the generated
+      outline, and finish the slides in Adobe Express.
+    applicability: Your source material includes documents, spreadsheets, captions,
+      presentations, or web links.
+    limitation: Generation is limited to English and French, excludes K–12 accounts,
+      and applies source-document limits.
+    workflowRole: Convert mixed source material into an editable presentation draft.
+    startingCheck: Count the source documents and total pages, then confirm the
+      generation language.
+    comparisonValues:
+      workflow-fit:
+        value: Document-to-presentation generation with Adobe Express editing.
+      starting-input:
+        value: Prompt plus PDF, DOCX, PPTX, TXT, RTF, XLS, VTT, or web links.
+        source: https://helpx.adobe.com/sg/express/web/documents-and-presentations/create-presentations-with-generative-ai.html
+      outline-control:
+        value: Edit and reorder the outline before generating slides.
+        source: https://helpx.adobe.com/sg/express/web/documents-and-presentations/create-presentations-with-generative-ai.html
+      slide-editing:
+        value: Change content, design, and layout in Adobe Express.
+        source: https://helpx.adobe.com/sg/express/web/documents-and-presentations/create-presentations-with-generative-ai.html
+      export-handoff:
+        value: PDF, JPG, PowerPoint, or direct presentation from Adobe Express.
+        source: https://www.adobe.com/express/create/presentation
+      access-cost:
+        value: Free, Premium, Creative Cloud Pro, Teams, Enterprise, and eligible
+          higher-education access; plan details vary by market.
+        source: https://www.adobe.com/express/pricing
+      practical-limit:
+        value: Up to 10 source documents and 150 combined pages; PowerPoint export omits
+          some media and notes.
+        source: https://helpx.adobe.com/sg/express/web/documents-and-presentations/create-presentations-with-generative-ai.html
+  - toolId: pitch-8cc756cb
+    choiceReason: Generate from a prompt, source files, and a chosen template, then
+      revise the result with AI or teammates.
+    applicability: The deck belongs in a shared, template-led workspace with brand
+      and review controls.
+    limitation: PowerPoint export is a paid feature and does not preserve every
+      media or animation element.
+    workflowRole: Build and review a branded team deck in one workspace.
+    startingCheck: Choose the template and confirm whether the final delivery needs
+      an unbranded PPTX.
+    comparisonValues:
+      workflow-fit:
+        value: Template-led generation for collaborative, branded decks.
+      starting-input:
+        value: Prompt, uploaded source files, and a selected template.
+        source: https://help.pitch.com/en/articles/14981091-pitch-agent
+      outline-control:
+        value: Refine or restructure content through chat after generation.
+        source: https://pitch.com/use-cases/ai-presentation-maker
+      slide-editing:
+        value: Full workspace editing with layouts, media, AI actions, and
+          collaboration.
+        source: https://pitch.com/use-cases/ai-presentation-maker
+      export-handoff:
+        value: PPTX or PDF on eligible plans, plus link sharing.
+        source: https://pitch.com/pricing
+      access-cost:
+        value: Free, Plus, Team, Business, and Enterprise plans.
+        source: https://pitch.com/pricing
+      practical-limit:
+        value: PPTX export can omit recordings, uploaded videos, and animations, and
+          must be run online outside the mobile app.
+        source: https://help.pitch.com/en/articles/6713988-export-a-presentation-to-power-point
+  - toolId: plus-ai-a132a1b7
+    choiceReason: Build the deck directly in PowerPoint or Google Slides when the
+      recipient needs to keep editing there.
+    applicability: Your outline has a fixed slide sequence and the final file must
+      stay in an existing presentation workflow.
+    limitation: Document upload does not extract source images, charts, or diagrams;
+      add those separately.
+    workflowRole: Generate native slides and refine the wording or layout in place.
+    startingCheck: Check add-in access, choose a plan with uploads if needed, and
+      keep source visuals ready to insert.
+    comparisonValues:
+      workflow-fit:
+        value: Native PowerPoint or Google Slides drafting.
+      starting-input:
+        value: Prompt, slide-by-slide content, or supported uploads on Pro and higher
+          plans.
+        source: https://plusai.com/pricing
+      outline-control:
+        value: Set each slide title, content, and optional layout before generation.
+        source: https://guide.plusai.com/ai-for-presentations/generate-a-presentation/slide-by-slide.md
+      slide-editing:
+        value: Edit directly in PowerPoint or Google Slides; use AI to rewrite or remix.
+        source: https://guide.plusai.com/ai-for-presentations/generate-a-presentation/slide-by-slide.md
+      export-handoff:
+        value: Native slides; share or export through the host presentation app.
+        source: https://guide.plusai.com/ai-for-presentations/generate-a-presentation/slide-by-slide.md
+      access-cost:
+        value: Paid plans; seven-day card-required trial with automatic billing.
+        source: https://plusai.com/pricing
+      practical-limit:
+        value: Uploaded documents do not supply their images, charts, or diagrams.
+        source: https://guide.plusai.com/ai-for-presentations/generate-a-presentation/upload-a-file.md
+  - toolId: slidesai-09647db6
+    choiceReason: Review a slide-by-slide outline from rough notes, then choose the
+      web editor, Google Slides, or PowerPoint.
+    applicability: You want a notes-first workflow with a free tier and several
+      editing destinations.
+    limitation: The free plan accepts only 1,000 input characters; longer notes
+      require trimming or a paid plan.
+    workflowRole: Organize short notes into a deck with an outline review before design.
+    startingCheck: Count the source characters and choose the editing destination
+      before starting.
+    comparisonValues:
+      workflow-fit:
+        value: Notes-to-outline drafting with several editing destinations.
+      starting-input:
+        value: Notes, text, prompts, or documents.
+        source: https://www.slidesai.io/
+      outline-control:
+        value: Review and edit slide titles and descriptions before choosing a theme.
+        source: https://help.slidesai.io/generate-from-notes-bg6p8
+      slide-editing:
+        value: Use the web editor or continue in Google Slides or PowerPoint.
+        source: https://help.slidesai.io/generate-from-notes-bg6p8
+      export-handoff:
+        value: Download PPTX, or save the native PowerPoint presentation.
+        source: https://help.slidesai.io/export-as-a-powerpoint-file-s95ww
+      access-cost:
+        value: Basic is free; Pro and Premium add larger input allowances.
+        source: https://www.slidesai.io/pricing
+      practical-limit:
+        value: 'Basic: 1,000 characters per presentation and 12 presentations per year.'
+        source: https://www.slidesai.io/pricing
+  - toolId: presentations-ai-bd3efe5e
+    choiceReason: Start from an existing outline and apply website-derived branding
+      before handing off an editable deck.
+    applicability: You need a branded draft from written material and will review
+      the exported PowerPoint file.
+    limitation: Export eligibility is plan-dependent in the FAQ; confirm access in
+      the account before relying on it.
+    workflowRole: Turn the approved narrative into branded slides for later editing.
+    startingCheck: Confirm export access and inspect the colors, fonts, and logo
+      imported by Brand Sync.
+    comparisonValues:
+      workflow-fit:
+        value: Outline-based drafting with website-derived branding.
+      starting-input:
+        value: Outline, text, PDF, Word, URL, Google Doc, or Excel.
+        source: https://www.presentations.ai/faq
+      outline-control:
+        value: The Outline to PPT entry point uses an existing bullet-point structure.
+        source: https://www.presentations.ai/faq
+      slide-editing:
+        value: Revise text, charts, shapes, visuals, and layouts after generation.
+        source: https://www.presentations.ai/faq
+      export-handoff:
+        value: Editable PPTX on eligible plans; check the destination file.
+        source: https://www.presentations.ai/faq
+      access-cost:
+        value: Starter, Pro, and Gold; published US prices vary by country.
+        source: https://www.presentations.ai/pricing
+      practical-limit:
+        value: Starter has 100 credits and up to 20 slides.
+        source: https://www.presentations.ai/pricing
+blocks:
+  - id: example
+    title: From outline notes to a slide plan.
+    navLabel: Example
+    type: Example
+    variant: before-after
+    inputLabel: Supplied outline
+    inputItems:
+      - body: 'Audience: department leads. Goal: approve a six-week pilot.'
+      - body: 'Problem: support requests wait two days for triage.'
+      - body: 'Proposal: test an assisted routing workflow with one team.'
+      - body: 'Evidence: use the approved baseline table; do not invent savings.'
+    outputLabel: Slide jobs
+    results:
+      - type: Opening
+        body: Ask for a decision on the six-week pilot.
+        status: confirmed
+      - type: Problem
+        body: Show the approved two-day triage baseline and its source.
+        status: confirmed
+      - type: Proposal
+        body: Explain the pilot scope, owner, timeline, and review point.
+        status: confirmed
+      - type: Evidence
+        body: Use the supplied table and leave unsupported savings out.
+        status: confirmed
+    explanation: The slide plan keeps the decision, baseline, scope, and evidence
+      boundary visible before visual design begins.
+    disclosure: Illustrative editorial example, not output from a product run.
+  - id: choose
+    title: Choose by the work that comes after generation.
+    navLabel: Choose a tool
+    type: QuickPicks
+    variant: grouped
+    groups:
+      - id: fast-draft
+        title: Move quickly from an outline to a shareable draft
+        toolIds:
+          - gamma-c4f21000
+      - id: outline-first
+        title: Approve the story before refining layouts
+        toolIds:
+          - beautiful-ai-990fb002
+          - adobe-express-5c59bc01
+      - id: visual-workspace
+        title: Continue with broad visual editing and brand assets
+        toolIds:
+          - canva-237372fb
+      - id: team-workspace
+        title: Build and review branded decks with a team
+        toolIds:
+          - pitch-8cc756cb
+          - presentations-ai-bd3efe5e
+      - id: native-editing
+        title: Keep editing in PowerPoint or Google Slides
+        toolIds:
+          - plus-ai-a132a1b7
+          - slidesai-09647db6
+  - id: compare
+    title: Compare what changes the handoff.
+    navLabel: Compare
+    type: ComparisonTable
+    variant: decision
+    toolIds:
+      - gamma-c4f21000
+      - beautiful-ai-990fb002
+      - canva-237372fb
+      - adobe-express-5c59bc01
+      - pitch-8cc756cb
+      - plus-ai-a132a1b7
+      - slidesai-09647db6
+      - presentations-ai-bd3efe5e
+    dimensions:
+      - id: workflow-fit
+        label: Workflow fit
+      - id: starting-input
+        label: Starting input
+      - id: outline-control
+        label: Outline control
+      - id: slide-editing
+        label: Slide editing
+      - id: export-handoff
+        label: Export & handoff
+      - id: access-cost
+        label: Access & cost
+      - id: practical-limit
+        label: Practical limit
+    caption: Eight presentation makers · official sources checked September 15, 2026
+    views:
+      - id: start
+        label: Start & structure
+        dimensionIds:
+          - workflow-fit
+          - starting-input
+          - outline-control
+      - id: finish
+        label: Edit & hand off
+        dimensionIds:
+          - slide-editing
+          - export-handoff
+      - id: access
+        label: Cost & limits
+        dimensionIds:
+          - access-cost
+          - practical-limit
+  - id: tool-details
+    title: A closer look at eight presentation makers.
+    navLabel: Tool details
+    type: ToolDetails
+    variant: showcase
+    toolIds:
+      - gamma-c4f21000
+      - beautiful-ai-990fb002
+      - canva-237372fb
+      - adobe-express-5c59bc01
+      - pitch-8cc756cb
+      - plus-ai-a132a1b7
+      - slidesai-09647db6
+      - presentations-ai-bd3efe5e
+    caption: Shortlist two tools, use the same permitted outline, and compare the
+      edits needed before sharing or exporting.
+  - id: workflow
+    title: How to turn an outline into slides you can hand off.
+    navLabel: Workflow
+    type: Steps
+    variant: editorial
+    items:
+      - heading: Fix the brief before the layout
+        body: State the audience, decision or learning goal, target length, and required
+          final format. Mark exact claims and numbers in the outline.
+      - heading: Generate structure first
+        body: Review the proposed slide sequence before polishing visuals. Remove
+          repeated setup and make each slide serve one purpose.
+      - heading: Check every factual slide
+        body: Compare names, dates, numbers, quotations, and charts with the source
+          material. Add citations or source notes where the audience needs them.
+      - heading: Edit for the room
+        body: Shorten text, enlarge labels, and check contrast at presentation size.
+          Replace decorative visuals that compete with the message.
+      - heading: Test the handoff early
+        body: Export a draft and open it in the recipient's software. Check fonts,
+          charts, notes, animations, media, and links while there is time to
+          repair them.
+  - id: template
+    title: A presentation-generation brief to make your own.
+    navLabel: Template
+    type: Template
+    variant: review
+    body: |-
+      AUDIENCE
+      [Who will see this and what do they already know?]
+
+      PURPOSE
+      [What should they understand, decide, or do?]
+
+      FORMAT
+      [Target slide count, speaking time, aspect ratio, and final file type]
+
+      OUTLINE
+      1. [Opening and context]
+      2. [Problem or question]
+      3. [Evidence]
+      4. [Recommendation or teaching point]
+      5. [Next step]
+
+      EXACT MATERIAL
+      - [Names, dates, numbers, quotations, and approved wording]
+
+      VISUAL RULES
+      - [Brand, image, chart, accessibility, and citation requirements]
+
+      DO NOT ADD
+      - [Unsupported claims, invented examples, or confidential details]
+    helperText: Paste the brief with the permitted source material. Keep exact facts
+      clearly marked so they can be checked after generation.
+    copy:
+      label: Copy brief
+      successMessage: Brief copied.
+    checklist:
+      title: Before you share or present
+      items:
+        - The deck follows the approved outline and audience goal.
+        - Claims, names, numbers, and quotations match the source.
+        - Charts have readable labels and a stated source.
+        - Slides remain legible at presentation size.
+        - The exported file preserves the required fonts, media, notes, and
+          links.
+  - id: questions
+    title: Questions to settle before choosing.
+    navLabel: FAQ
+    type: FAQ
+    variant: flat
+    items:
+      - question: Should I start from a prompt, an outline, or a document?
+        answer: Use a checked outline when the sequence matters. Add source documents
+          when the tool supports them and the material is permitted, but keep
+          exact claims marked so you can verify the result.
+      - question: How should I choose a tool for an editable PowerPoint handoff?
+        answer: Start with a product that explicitly supports PPTX export, then test one
+          representative deck. Official support does not guarantee that every
+          font, chart, animation, note, or media element will survive unchanged.
+      - question: Can I trust an AI-generated chart or statistic?
+        answer: Keep the approved data table as the source of truth. Rebuild or correct
+          any chart whose values, labels, units, or time period do not match it.
+      - question: How many tools should I test?
+        answer: Test two tools that fit the intended editing and export workflow. Use
+          the same short outline and compare factual corrections, layout
+          repairs, and handoff problems.
+      - question: When should I keep editing in the original service?
+        answer: Keep editing there when the team uses its templates, comments, links, or
+          brand controls. Export earlier when the recipient requires PowerPoint,
+          offline delivery, or another long-term file format.
+      - question: Which tools let me keep working in PowerPoint or Google Slides?
+        answer: Plus AI and SlidesAI offer add-ins for these editors. Plus AI has a
+          slide-by-slide mode for specifying the sequence; SlidesAI offers an
+          outline review in its notes workflow. Confirm that your organization
+          permits the required add-in.
+  - id: related
+    title: Find another writing workflow.
+    type: RelatedScenarios
+    variant: cards
+    pinnedScenarioIds: []
+    strategy: shared-category
+    limit: 3
+cover:
+  alts:
+    cover-mu2mwfw0-c5ee1ff6: A paper outline becomes a set of editable presentation
+      slides with a chart and text blocks.
+    cover-mu3lrjm7-112f1147: A checked paper outline unfolds into editable
+      presentation panels with movable charts and image blocks.
+    cover-mu3picwc-c05b7e75: A presentation designer compares a checked outline with
+      editable slides on a desktop monitor.

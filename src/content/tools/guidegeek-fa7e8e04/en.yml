@@ -1,0 +1,48 @@
+locale: en
+name: GuideGeek
+slug: guidegeek
+summary: GuideGeek answers travel questions in chat, suggests destinations,
+  compares travel options, and provides maps and local guidance through web and
+  messaging channels.
+factGroups:
+  - id: features
+    label: Features
+    summary: GuideGeek answers travel questions in chat, compares options, suggests
+      destinations, and delivers maps and local guidance through web and
+      messaging channels.
+  - id: pricing
+    label: Pricing
+    summary: GuideGeek does not list a public plan inventory or price on the
+      reviewed official site, so this page does not infer a subscription model.
+  - id: limits
+    label: Limits
+    summary: The official site did not publish a current usage allowance or
+      feature-quota table during review. Check the active chat channel for
+      availability and service terms.
+factLabels:
+  - id: discovery
+    label: Travel discovery
+  - id: comparison
+    label: Travel options
+  - id: channels
+    label: Messaging channels
+  - id: maps
+    label: Maps and local tips
+pricingPlans: []
+faq:
+  - id: question-discovery
+    question: What can I ask GuideGeek about a trip?
+    factIds:
+      - discovery
+  - id: question-comparison
+    question: Can it help compare travel options?
+    factIds:
+      - comparison
+  - id: question-channels
+    question: Which messaging apps can I use?
+    factIds:
+      - channels
+  - id: question-maps
+    question: Does it include maps and local suggestions?
+    factIds:
+      - maps

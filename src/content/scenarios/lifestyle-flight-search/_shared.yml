@@ -1,0 +1,75 @@
+id: lifestyle-flight-search
+sourceRecordId: p1-row-539
+category:
+  primary: Lifestyle
+  secondary: Travel
+toolIds:
+  - kayak-ebe25d96
+  - hopper-eb4ee084
+  - google-flights-d670a88f
+  - imean-938085d5
+  - tripplanner-ai-3ea9de32
+  - going-a79b17b6
+  - flightconnections-7ef2ff3d
+  - momondo-ea7fb233
+workflow:
+  status: published
+  revision: 3
+cover:
+  candidates:
+    - candidateId: cover-mu5it6u8-5ce50d07
+      src: lifestyle-flight-search/cover-mu5it6u8-5ce50d07.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A physical flight-comparison map with three route alternatives
+        createdAt: 2026-09-17T12:43:25.702Z
+        promptVersion: scenario-cover-v2
+        humanPresence: none
+        finalPrompt: 'Create a premium editorial cover for an English guide titled “Best
+          AI Tools for Flight Search in 2026”. Square 1:1 high-resolution
+          master, composed to survive center crops at 16:9, 4:3, 3:2, and 2:3.
+          No people, hands, faces, logos, brand interfaces, readable words, or
+          watermarks. Visual concept: a refined physical flight-comparison board
+          on a pale studio table. At the center, one crisp unbranded route card
+          links two abstract airport markers across a softly embossed world map;
+          three slender translucent itinerary ribbons branch through different
+          stop patterns and reunite at a final arrival marker. Small understated
+          tokens indicate a carry-on bag, clock, connection, and total fare
+          without text or currency symbols. Keep every essential route and
+          comparison marker in the central safe area, with generous calm margins
+          on all sides. Bright high-key daylight, clean shadows, editorial
+          product photography, precise cartographic geometry, restrained sky
+          blue, deep navy, coral, and warm ivory. Avoid airplanes dominating the
+          image, passport clichés, tourism postcards, generic floating UI cards,
+          neon, robots, glowing brains, clutter, and tiny fake text.'
+        visualInspection:
+          status: passed
+          checkedAt: 2026-09-17T12:43:25.702Z
+          attempt: 1
+          notes: No people, hands, faces, logos, or watermarks are visible. Both airport
+            markers, the three route alternatives, and the comparison tokens
+            remain intact in the inspected 16:9 and 2:3 center crops.
+      review:
+        status: approved
+        reviewedAt: 2026-09-17T12:43:31.788Z
+  selectedCandidateId: cover-mu5it6u8-5ce50d07
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: Best AI Tools for Flight Search in 2026 is a complete task guide with
+      eight published Tool choices, original decision guidance, verified
+      references, and no remaining publication gaps.
+  independentValue: Best AI Tools for Flight Search in 2026 provides an
+    independently useful, source-backed workflow with eight distinct choices,
+    task-specific comparisons, practical checks, limitations, and a reviewed
+    multi-crop cover.
+  approvedAt: 2026-09-17T13:15:27.224Z
+publishedAt: 2026-09-17T13:15:38.778Z

@@ -1,0 +1,93 @@
+locale: en
+name: Consensus
+slug: consensus
+summary: Search peer-reviewed research and generate cited answers, study
+  snapshots, and deeper evidence reviews.
+factGroups:
+  - id: features
+    label: Features
+    summary: Consensus supports source-oriented online research with
+      product-specific search, review, and output controls.
+  - id: pricing
+    label: Pricing
+    summary: Consensus offers the plans listed below on its official pricing material.
+  - id: limits
+    label: Limits
+    summary: Coverage, quotas, and advanced controls vary by plan and source
+      availability.
+factLabels:
+  - id: feature-1
+    label: Academic search
+  - id: feature-2
+    label: Cited answers
+  - id: feature-3
+    label: Study snapshots
+  - id: feature-4
+    label: Deep reviews
+  - id: feature-5
+    label: Research filters
+  - id: feature-6
+    label: API and MCP
+pricingPlans:
+  - id: free
+    name: Free
+    description: For free access to Consensus.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: pro
+    name: Pro
+    description: For pro access to Consensus.
+    billingNote: Displayed monthly price; billing terms may vary by purchase option.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: deep
+    name: Deep
+    description: For deep access to Consensus.
+    billingNote: Displayed monthly price; billing terms may vary by purchase option.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: teams
+    name: Teams
+    description: For teams access to Consensus.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: enterprise
+    name: Enterprise
+    description: For enterprise access to Consensus.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+faq:
+  - id: faq-1
+    question: How does Consensus handle academic search?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does Consensus handle cited answers?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does Consensus handle study snapshots?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does Consensus handle deep reviews?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does Consensus handle research filters?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does Consensus handle api and mcp?
+    factIds:
+      - feature-6

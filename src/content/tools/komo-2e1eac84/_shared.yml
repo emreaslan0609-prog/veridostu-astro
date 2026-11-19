@@ -1,0 +1,175 @@
+id: komo-2e1eac84
+website: https://komo.ai
+category: Research
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: AI search
+    value: Answer natural-language queries from current web sources.
+    source: https://komo.ai
+    sourceTitle: Komo Features
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Explore mode
+    value: Browse related pages and perspectives around a topic.
+    source: https://komo.ai
+    sourceTitle: Komo Features
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Discussion mode
+    value: Continue a topic through conversational follow-up questions.
+    source: https://komo.ai
+    sourceTitle: Komo Features
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Source links
+    value: Attach source links to claims in generated search responses.
+    source: https://komo.ai
+    sourceTitle: Komo Features
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Image search
+    value: Include image-oriented results when a query calls for visual discovery.
+    source: https://komo.ai
+    sourceTitle: Komo Features
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Query suggestions
+    value: Suggest related questions to extend a research trail.
+    source: https://komo.ai
+    sourceTitle: Komo Features
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://komo.ai/pricing
+    sourceTitle: Komo Pricing
+    verifiedAt: 2026-09-17
+  - id: basic
+    price:
+      status: known
+      amount: 15
+      currency: USD
+      billingPeriod: month
+    source: https://komo.ai/pricing
+    sourceTitle: Komo Pricing
+    verifiedAt: 2026-09-17
+  - id: premium
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://komo.ai/pricing
+    sourceTitle: Komo Pricing
+    verifiedAt: 2026-09-17
+  - id: business
+    price:
+      status: custom
+    source: https://komo.ai/pricing
+    sourceTitle: Komo Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5b1m85-3f2dd65a
+    status: complete
+    exitCode: 0
+    url: https://komo.ai
+    finalUrl: https://komo.ai/
+    capturedAt: 2026-09-17T09:06:02.331Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: komo-2e1eac84/mu5b1m85-3f2dd65a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 19758
+    favicon:
+      path: komo-2e1eac84/mu5b1m85-3f2dd65a/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 256
+      height: 256
+      bytes: 2016
+      sourceUrl: https://komo.ai/icon.svg?1643ef06d74c21cb
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5b1m85-3f2dd65a
+    status: complete
+    exitCode: 0
+    url: https://komo.ai
+    finalUrl: https://komo.ai/
+    capturedAt: 2026-09-17T09:06:02.331Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: komo-2e1eac84/mu5b1m85-3f2dd65a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 19758
+    favicon:
+      path: komo-2e1eac84/mu5b1m85-3f2dd65a/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 256
+      height: 256
+      bytes: 2016
+      sourceUrl: https://komo.ai/icon.svg?1643ef06d74c21cb
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Komo has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Komo provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.325Z
+publishedAt: 2026-09-17T13:14:43.697Z

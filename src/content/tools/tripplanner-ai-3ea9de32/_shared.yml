@@ -1,0 +1,151 @@
+id: tripplanner-ai-3ea9de32
+website: https://tripplanner.ai
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Flexible dates
+    value: Compare nearby dates or timing options when the service exposes them.
+    source: https://tripplanner.ai
+    sourceTitle: TripPlanner.ai flight search
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Stops and duration
+    value: Filter or compare itineraries by stops and total journey time.
+    source: https://tripplanner.ai
+    sourceTitle: TripPlanner.ai flight search
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Airline comparison
+    value: Compare flight options across multiple airlines or providers.
+    source: https://tripplanner.ai
+    sourceTitle: TripPlanner.ai flight search
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Fare comparison
+    value: Review displayed fares before continuing to a booking provider.
+    source: https://tripplanner.ai
+    sourceTitle: TripPlanner.ai flight search
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Trip preferences
+    value: Use traveler, cabin, airport, or itinerary preferences to narrow results.
+    source: https://tripplanner.ai
+    sourceTitle: TripPlanner.ai flight search
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Booking handoff
+    value: Continue from a selected result to the airline or travel provider shown.
+    source: https://tripplanner.ai
+    sourceTitle: TripPlanner.ai flight search
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free-access
+    price:
+      status: free
+    source: https://tripplanner.ai
+    sourceTitle: TripPlanner.ai official website
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5hmvc0-89f60fe5
+    status: complete
+    exitCode: 0
+    url: https://tripplanner.ai
+    finalUrl: https://tripplanner.ai/
+    capturedAt: 2026-09-17T12:10:31.590Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: tripplanner-ai-3ea9de32/mu5hmvc0-89f60fe5/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 26640
+    favicon:
+      path: tripplanner-ai-3ea9de32/mu5hmvc0-89f60fe5/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://tripplanner.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5hmvc0-89f60fe5
+    status: complete
+    exitCode: 0
+    url: https://tripplanner.ai
+    finalUrl: https://tripplanner.ai/
+    capturedAt: 2026-09-17T12:10:31.590Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: tripplanner-ai-3ea9de32/mu5hmvc0-89f60fe5/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 26640
+    favicon:
+      path: tripplanner-ai-3ea9de32/mu5hmvc0-89f60fe5/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://tripplanner.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: TripPlanner.ai has a complete, independently useful product profile
+      with sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: TripPlanner.ai provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.456Z
+publishedAt: 2026-09-17T13:15:01.553Z

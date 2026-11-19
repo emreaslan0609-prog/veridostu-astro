@@ -1,0 +1,194 @@
+id: tavily-0be64258
+website: https://tavily.com
+category: Research
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Search API
+    value: Search the web through an API designed for AI agents and retrieval
+      workflows.
+    source: https://docs.tavily.com/documentation/api-reference/endpoint/search
+    sourceTitle: Tavily Search API
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Search depth
+    value: Choose basic or advanced search depth for different retrieval needs.
+    source: https://docs.tavily.com/documentation/api-reference/endpoint/search
+    sourceTitle: Tavily Search API
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Domain filters
+    value: Include or exclude selected domains in a search request.
+    source: https://docs.tavily.com/documentation/api-reference/endpoint/search
+    sourceTitle: Tavily Search API
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Topic controls
+    value: Use general or news-oriented topic settings for result selection.
+    source: https://docs.tavily.com/documentation/api-reference/endpoint/search
+    sourceTitle: Tavily Search API
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Content extraction
+    value: Return cleaned page content with search results.
+    source: https://docs.tavily.com/documentation/api-reference/endpoint/search
+    sourceTitle: Tavily Search API
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Answer generation
+    value: Request an answer synthesized from the retrieved web results.
+    source: https://docs.tavily.com/documentation/api-reference/endpoint/search
+    sourceTitle: Tavily Search API
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: researcher
+    price:
+      status: free
+    source: https://tavily.com/#pricing
+    sourceTitle: Tavily Pricing
+    verifiedAt: 2026-09-17
+  - id: project
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://tavily.com/#pricing
+    sourceTitle: Tavily Pricing
+    verifiedAt: 2026-09-17
+  - id: bootstrap
+    price:
+      status: known
+      amount: 100
+      currency: USD
+      billingPeriod: month
+    source: https://tavily.com/#pricing
+    sourceTitle: Tavily Pricing
+    verifiedAt: 2026-09-17
+  - id: startup
+    price:
+      status: known
+      amount: 220
+      currency: USD
+      billingPeriod: month
+    source: https://tavily.com/#pricing
+    sourceTitle: Tavily Pricing
+    verifiedAt: 2026-09-17
+  - id: growth
+    price:
+      status: known
+      amount: 500
+      currency: USD
+      billingPeriod: month
+    source: https://tavily.com/#pricing
+    sourceTitle: Tavily Pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://tavily.com/#pricing
+    sourceTitle: Tavily Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5bcxnp-d2b4a885
+    status: complete
+    exitCode: 0
+    url: https://tavily.com
+    finalUrl: https://www.tavily.com/
+    capturedAt: 2026-09-17T09:14:50.346Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: tavily-0be64258/mu5bcxnp-d2b4a885/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 35830
+    favicon:
+      path: tavily-0be64258/mu5bcxnp-d2b4a885/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 55
+      height: 55
+      bytes: 660
+      sourceUrl: https://www.tavily.com/icon.svg?icon.0v6b1ltlljvdd.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5bcxnp-d2b4a885
+    status: complete
+    exitCode: 0
+    url: https://tavily.com
+    finalUrl: https://www.tavily.com/
+    capturedAt: 2026-09-17T09:14:50.346Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: tavily-0be64258/mu5bcxnp-d2b4a885/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 35830
+    favicon:
+      path: tavily-0be64258/mu5bcxnp-d2b4a885/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 55
+      height: 55
+      bytes: 660
+      sourceUrl: https://www.tavily.com/icon.svg?icon.0v6b1ltlljvdd.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Tavily has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Tavily provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.453Z
+publishedAt: 2026-09-17T13:15:01.164Z

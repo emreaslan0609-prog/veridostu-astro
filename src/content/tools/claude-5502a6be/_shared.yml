@@ -1,0 +1,195 @@
+id: claude-5502a6be
+website: https://claude.com
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: creation
+    groupId: features
+    key: Create from prompts
+    value: Use prompts to write, edit, create content, generate code, and visualize
+      data.
+    source: https://claude.com/pricing
+    sourceTitle: Pricing | Claude
+    verifiedAt: 2026-09-15
+  - id: attachments
+    groupId: features
+    key: Analyze uploaded material
+    value: Upload CSV, TSV, and other data files for analysis and visualization.
+    source: https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude
+    sourceTitle: Create and edit files with Claude
+    verifiedAt: 2026-09-15
+  - id: file-creation
+    groupId: features
+    key: Create editable files
+    value: Claude can execute code to create downloadable XLSX, DOCX, PPTX, and PDF
+      files, including spreadsheets with formulas.
+    source: https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude
+    sourceTitle: Create and edit files with Claude
+    verifiedAt: 2026-09-15
+  - id: research
+    groupId: features
+    key: Use web search and Research
+    value: Web search is available across plans. Pro and higher plans include
+      Research.
+    source: https://claude.com/pricing
+    sourceTitle: Pricing | Claude
+    verifiedAt: 2026-09-15
+  - id: file-limits
+    groupId: limits
+    key: File size and usage
+    value: File creation documentation lists a 30 MB upload/download limit per file.
+      Creating files draws from the same plan usage allowance as chat.
+    source: https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude
+    sourceTitle: Create and edit files with Claude
+    verifiedAt: 2026-09-15
+  - id: research-workflow
+    groupId: features
+    key: Research with citations
+    value: Enable web search, then choose Research from the chat tools. Research
+      runs multiple searches and returns cited findings; it consumes the same
+      usage allowance as chat.
+    source: https://support.claude.com/en/articles/11088861-use-research-on-claude
+    sourceTitle: Use research on Claude
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://claude.com/pricing
+    sourceTitle: Pricing | Claude
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://claude.com/pricing
+    sourceTitle: Pricing | Claude
+    verifiedAt: 2026-09-15
+  - id: max
+    price:
+      status: known
+      amount: 100
+      currency: USD
+      billingPeriod: month
+    source: https://claude.com/pricing
+    sourceTitle: Pricing | Claude
+    verifiedAt: 2026-09-15
+  - id: team
+    price:
+      status: known
+      amount: 25
+      currency: USD
+      billingPeriod: seat/month
+    source: https://claude.com/pricing
+    sourceTitle: Pricing | Claude
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: unknown
+    source: https://claude.com/pricing
+    sourceTitle: Pricing | Claude
+    verifiedAt: 2026-09-15
+  - id: education
+    price:
+      status: custom
+    source: https://claude.com/pricing
+    sourceTitle: Pricing | Claude
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap
+    text: Enterprise combines a $20 seat charge with metered usage; no complete
+      total or clear seat billing period was exposed. The Max entry represents
+      the published starting price, not every usage tier.
+    author: Codex
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu4759k9-4c0afa9c
+    status: complete
+    exitCode: 0
+    url: https://claude.com
+    finalUrl: https://claude.com/
+    capturedAt: 2026-09-16T14:29:07.892Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: claude-5502a6be/mu4759k9-4c0afa9c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 27830
+    favicon:
+      path: claude-5502a6be/mu4759k9-4c0afa9c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1198
+      sourceUrl: https://assets.claude.com/95a868946ac8a31e5ff832e2899f294aa368b836.png?w=32&h=32
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4759k9-4c0afa9c
+    status: complete
+    exitCode: 0
+    url: https://claude.com
+    finalUrl: https://claude.com/
+    capturedAt: 2026-09-16T14:29:07.892Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: claude-5502a6be/mu4759k9-4c0afa9c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 27830
+    favicon:
+      path: claude-5502a6be/mu4759k9-4c0afa9c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1198
+      sourceUrl: https://assets.claude.com/95a868946ac8a31e5ff832e2899f294aa368b836.png?w=32&h=32
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Claude has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.535Z
+publishedAt: 2026-09-17T03:16:06.776Z

@@ -1,0 +1,62 @@
+locale: en
+name: Calculator.net
+slug: calculator-net
+summary: Use browser-based algebra calculators and supporting references from
+  Calculator.net.
+factGroups:
+  - id: features
+    label: Features
+    summary: Calculator.net combines browser calculators with algebra reference
+      material.
+  - id: pricing
+    label: Pricing
+    summary: Calculator.net provides free browser access.
+  - id: limits
+    label: Limits
+    summary: Available steps and accepted notation depend on the selected calculator.
+factLabels:
+  - id: feature-1
+    label: Equation calculators
+  - id: feature-2
+    label: Expression input
+  - id: feature-3
+    label: Worked results
+  - id: feature-4
+    label: Algebra topics
+  - id: feature-5
+    label: Reference material
+  - id: feature-6
+    label: Browser access
+pricingPlans:
+  - id: free
+    name: Free
+    description: For browser-based calculations with Calculator.net.
+    highlights:
+      - Algebra calculators
+      - Reference material
+      - Browser access
+faq:
+  - id: faq-1
+    question: How does Calculator.net handle equation calculators?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does Calculator.net handle expression input?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does Calculator.net handle worked results?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does Calculator.net handle algebra topics?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does Calculator.net handle reference material?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does Calculator.net handle browser access?
+    factIds:
+      - feature-6

@@ -1,0 +1,94 @@
+locale: en
+name: Julius AI
+slug: julius-ai
+summary: Julius turns questions and uploaded data into calculations, charts, and
+  downloadable reports, with spreadsheet analysis and connected-source
+  workflows.
+factGroups:
+  - id: features
+    label: Features
+    summary: Julius AI analyzes uploaded spreadsheets or linked Google Sheets with
+      natural-language prompts to clean data, create formulas and charts, run
+      models, and export CSV or Excel files.
+  - id: pricing
+    label: Pricing
+    summary: Julius AI offers Free daily credits, Plus, Pro, and Max plans with
+      rising monthly credit allowances, plus Business and Enterprise options for
+      shared analysis.
+  - id: limits
+    label: Limits
+    summary: Free access uses daily credits; paid tiers raise the credit allowance
+      for continued analysis and creation.
+factLabels:
+  - id: input
+    label: Upload spreadsheets
+  - id: analysis
+    label: Ask data questions
+  - id: export
+    label: Download results
+  - id: limits
+    label: Credit allowance
+  - id: research
+    label: Research with sources
+pricingPlans:
+  - id: free
+    name: Free
+    description: For exploring file analysis.
+    highlights:
+      - Daily credits
+      - Google Drive connector
+  - id: plus
+    name: Plus
+    description: For recurring individual projects.
+    billingNote: Annual billing is advertised at $16/month.
+    highlights:
+      - 2,000 credits per month
+      - One seat
+  - id: pro
+    name: Pro
+    description: For larger individual analyses.
+    billingNote: Annual billing is advertised at $37/month.
+    highlights:
+      - 5,000 credits per month
+      - Expanded context
+  - id: max
+    name: Max
+    description: For heavy individual usage.
+    billingNote: Starting tier; annual billing advertised at $166/month.
+    highlights:
+      - 25,000 credits per month
+      - Permanent file storage
+  - id: business
+    name: Business
+    description: For shared analysis.
+    billingNote: Starting tier; annual billing advertised at $375/month.
+    highlights:
+      - 60,000 credits per month
+      - Up to 50 team members
+  - id: enterprise
+    name: Enterprise
+    description: For organization-specific deployment.
+    highlights:
+      - Custom integrations
+      - Administrative controls
+faq:
+  - id: input
+    question: What can I upload?
+    factIds:
+      - input
+  - id: analysis
+    question: How can I analyze my data?
+    factIds:
+      - analysis
+  - id: export
+    question: How can I use the output?
+    factIds:
+      - export
+  - id: limits
+    question: What access limits should I check?
+    factIds:
+      - limits
+  - id: research
+    question: How do I use it for research?
+    factIds:
+      - research

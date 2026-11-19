@@ -1,0 +1,181 @@
+id: dzine-cc95a9f4
+website: https://www.dzine.ai
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Feature 1
+    value: Generate images with hosted image models.
+    source: https://www.dzine.ai/tools/ai-image-editor/
+    sourceTitle: Dzine official product information
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Feature 2
+    value: Edit images with natural-language prompts.
+    source: https://www.dzine.ai/tools/ai-image-editor/
+    sourceTitle: Dzine official product information
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Feature 3
+    value: Remove, replace, or generate image backgrounds.
+    source: https://www.dzine.ai/tools/ai-image-editor/
+    sourceTitle: Dzine official product information
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Feature 4
+    value: Apply generative fill to add or remove objects.
+    source: https://www.dzine.ai/tools/ai-image-editor/
+    sourceTitle: Dzine official product information
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Feature 5
+    value: Create and store consistent characters on eligible plans.
+    source: https://www.dzine.ai/tools/ai-image-editor/
+    sourceTitle: Dzine official product information
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Feature 6
+    value: Upscale and enhance visual outputs.
+    source: https://www.dzine.ai/tools/ai-image-editor/
+    sourceTitle: Dzine official product information
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: beginner
+    price:
+      status: known
+      amount: 8.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.dzine.ai/pricing/
+    sourceTitle: Dzine pricing
+    verifiedAt: 2026-09-17
+  - id: creator
+    price:
+      status: known
+      amount: 24.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.dzine.ai/pricing/
+    sourceTitle: Dzine pricing
+    verifiedAt: 2026-09-17
+  - id: master
+    price:
+      status: known
+      amount: 59.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.dzine.ai/pricing/
+    sourceTitle: Dzine pricing
+    verifiedAt: 2026-09-17
+  - id: master-pro
+    price:
+      status: known
+      amount: 149.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.dzine.ai/pricing/
+    sourceTitle: Dzine pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5b6zfm-fba17dfa
+    status: complete
+    exitCode: 0
+    url: https://www.dzine.ai
+    finalUrl: https://www.dzine.ai/
+    capturedAt: 2026-09-17T09:10:12.717Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: dzine-cc95a9f4/mu5b6zfm-fba17dfa/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 68568
+    favicon:
+      path: dzine-cc95a9f4/mu5b6zfm-fba17dfa/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 128
+      height: 128
+      bytes: 2282
+      sourceUrl: https://staticglobal.dzine.ai/static/images/favicon/g-favicon-d.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5b6zfm-fba17dfa
+    status: complete
+    exitCode: 0
+    url: https://www.dzine.ai
+    finalUrl: https://www.dzine.ai/
+    capturedAt: 2026-09-17T09:10:12.717Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: dzine-cc95a9f4/mu5b6zfm-fba17dfa/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 68568
+    favicon:
+      path: dzine-cc95a9f4/mu5b6zfm-fba17dfa/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 128
+      height: 128
+      bytes: 2282
+      sourceUrl: https://staticglobal.dzine.ai/static/images/favicon/g-favicon-d.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Dzine has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Dzine provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.266Z
+publishedAt: 2026-09-17T13:14:35.440Z

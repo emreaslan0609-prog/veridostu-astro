@@ -1,0 +1,133 @@
+id: product-photos-to-listing-images
+sourceRecordId: p1-row-73
+category:
+  primary: Design
+  secondary: Image Generation
+toolIds:
+  - photoroom-780df642
+  - pixelcut-e34015ae
+  - pebblely-f654d604
+  - flair-ai-f9b61df7
+  - claid-f4101e47
+  - canva-237372fb
+  - adobe-express-5c59bc01
+  - adobe-photoshop-5c59bc01
+workflow:
+  status: published
+  revision: 22
+cover:
+  candidates:
+    - candidateId: cover-mu2d02oy-20851518
+      src: product-photos-to-listing-images/cover-mu2d02oy-20851518.webp
+      width: 1600
+      height: 900
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: aigotools editorial cover template v1
+        theme: Product scenes, listing layouts, and precise edits
+        createdAt: 2026-09-15T07:37:31.041Z
+      review:
+        status: rejected
+        reason: Centered crop cuts off the cover title in the detail-page card.
+        reviewedAt: 2026-09-15T07:40:21.242Z
+    - candidateId: cover-mu2d3il1-e07e10f6
+      src: product-photos-to-listing-images/cover-mu2d3il1-e07e10f6.webp
+      width: 1600
+      height: 900
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.35
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: aigotools editorial cover template v1
+        theme: Product scenes, listing layouts, and precise edits
+        createdAt: 2026-09-15T07:40:11.604Z
+      review:
+        status: rejected
+        reason: The detail-page crop still cuts off the beginning of the cover title.
+        reviewedAt: 2026-09-15T07:41:04.427Z
+    - candidateId: cover-mu2d4ivo-ab79eb00
+      src: product-photos-to-listing-images/cover-mu2d4ivo-ab79eb00.webp
+      width: 1600
+      height: 900
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.15
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: aigotools editorial cover template v1
+        theme: Product scenes, listing layouts, and precise edits
+        createdAt: 2026-09-15T07:40:58.643Z
+      review:
+        status: rejected
+        reason: Replaced by the operator-requested imagegen raster cover.
+        reviewedAt: 2026-09-15T07:47:38.533Z
+    - candidateId: cover-mu2dcwyg-91c7c445
+      src: product-photos-to-listing-images/cover-mu2dcwyg-91c7c445.webp
+      width: 1672
+      height: 941
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: One product photo presented across six coherent ecommerce scenes
+        createdAt: 2026-09-15T07:45:07Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-15T07:47:38.893Z
+    - candidateId: cover-mu3lrkmc-4b269a45
+      src: product-photos-to-listing-images/cover-mu3lrkmc-4b269a45.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.47
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: One real product remains unchanged while its plain source setting becomes
+          a bright listing-ready studio scene
+        createdAt: 2026-09-16T12:02:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T04:30:49.465Z
+    - candidateId: cover-mu3nztrv-928d7753
+      src: product-photos-to-listing-images/cover-mu3nztrv-928d7753.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: One unchanged product anchors three tightly nested listing-ready photo
+          environments.
+        createdAt: 2026-09-16T05:30:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T05:33:12.463Z
+  selectedCandidateId: cover-mu3nztrv-928d7753
+review:
+  revision: 22
+  seo:
+    status: index
+    rationale: 8 AI Tools for Turning Product Photos into Listing Images remains a
+      substantive task guide; this revision adds explicit, schema-backed
+      core-phrase highlighting without changing its search intent.
+  independentValue: 8 AI Tools for Turning Product Photos into Listing Images
+    provides independently useful, source-backed task guidance, tool comparison,
+    workflow steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.775Z
+publishedAt: 2026-09-16T18:52:01.775Z

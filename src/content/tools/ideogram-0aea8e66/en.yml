@@ -1,0 +1,91 @@
+locale: en
+name: Ideogram
+slug: ideogram
+summary: Ideogram generates visual designs and images, with tools to extract
+  editable text layers, revise image content, and control private or batch
+  generation by plan.
+factGroups:
+  - id: features
+    label: Features
+    summary: Ideogram generates visual designs and images, including editable text
+      layers, image reference, character consistency, batch generation, and
+      app-based editing tools.
+  - id: pricing
+    label: Pricing
+    summary: Ideogram offers Free, Plus, Pro, Team, and Enterprise plans. Paid tiers
+      add priority credits, private generation, larger queues, and, on Pro and
+      Team, batch generation.
+  - id: limits
+    label: Limits
+    summary: Generation cost changes with model, speed, output count, resolution,
+      and workflow. Layerize Text remains beta and can miss curved, decorative,
+      or embedded lettering.
+factLabels:
+  - id: text-layers
+    label: Editable typography
+  - id: image-editing
+    label: Image editing
+  - id: typography-limit
+    label: Text detection limits
+  - id: credits
+    label: Credit costs
+  - id: private-custom-models
+    label: Private custom models
+  - id: batch-generation
+    label: Batch generation
+  - id: central-billing
+    label: Central billing
+pricingPlans:
+  - id: free
+    name: Free
+    description: Public image exploration.
+    highlights:
+      - Weekly slow credits for eligible accounts
+  - id: plus
+    name: Plus
+    description: Private image work.
+    billingNote: Billed $180 annually.
+    highlights:
+      - 1,000 credits/month
+      - Unlimited slow credits
+  - id: pro
+    name: Pro
+    description: Batch image production.
+    billingNote: Billed $504 annually.
+    highlights:
+      - 3,500 credits/month
+      - Batch generation
+  - id: team
+    name: Team
+    description: Shared team administration.
+    billingNote: Per user/month, billed annually; minimum two users.
+    highlights:
+      - 1,500 credits/user/month
+      - Central billing
+  - id: enterprise
+    name: Enterprise
+    description: Custom models and scale.
+    highlights:
+      - Custom credits
+      - Private custom models
+faq:
+  - id: question-text-layers
+    question: Can I make generated lettering editable?
+    factIds:
+      - text-layers
+  - id: question-image-editing
+    question: Can I refine an existing image in the editor?
+    factIds:
+      - image-editing
+  - id: question-typography-limit
+    question: What can prevent Layerize from detecting text?
+    factIds:
+      - typography-limit
+  - id: question-credits
+    question: Do different actions use different credit amounts?
+    factIds:
+      - credits
+  - id: question-private-custom-models
+    question: Which plan includes private custom models?
+    factIds:
+      - private-custom-models

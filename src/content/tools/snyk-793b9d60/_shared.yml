@@ -1,0 +1,193 @@
+id: snyk-793b9d60
+website: https://snyk.io
+category: Development
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: analysis
+    groupId: features
+    key: Security analysis
+    value: Snyk Code scans source code for vulnerabilities and provides
+      context-specific explanations and suggested fixes.
+    source: https://snyk.io/product/snyk-code/
+    sourceTitle: Snyk Code | SAST Code Scanning Tool | Code Security Analysis & Fixes | Snyk
+    verifiedAt: 2026-09-15
+  - id: ai
+    groupId: features
+    key: AI remediation
+    value: Agent Fix uses AI models with Snyk security guidance to generate
+      remediation suggestions.
+    source: https://snyk.io/product/snyk-code/
+    sourceTitle: Snyk Code | SAST Code Scanning Tool | Code Security Analysis & Fixes | Snyk
+    verifiedAt: 2026-09-15
+  - id: workflow
+    groupId: features
+    key: Review integration
+    value: Supports IDE feedback, pull request scanning, and CI/CD security checks.
+    source: https://snyk.io/product/snyk-code/
+    sourceTitle: Snyk Code | SAST Code Scanning Tool | Code Security Analysis & Fixes | Snyk
+    verifiedAt: 2026-09-15
+  - id: billing
+    groupId: pricing
+    key: Product pricing basis
+    value: Prices are per contributing developer and vary by product. Products must
+      be purchased within the same plan.
+    source: https://snyk.io/plans/
+    sourceTitle: Snyk Plans and Pricing | Try for Free or from $25/month | Get a
+      Custom Quote | Snyk
+    verifiedAt: 2026-09-15
+  - id: quota
+    groupId: limits
+    key: Free code-test allowance
+    value: The pricing comparison and FAQ show conflicting Free Snyk Code test
+      limits. Confirm the allowance in the account before planning a batch.
+    source: https://snyk.io/plans/
+    sourceTitle: Snyk Plans and Pricing | Try for Free or from $25/month | Get a
+      Custom Quote | Snyk
+    verifiedAt: 2026-09-15
+  - id: custom-security-rules
+    groupId: features
+    key: Custom security rules
+    value: The Ignite plan includes custom security rules.
+    source: https://snyk.io/plans/
+    sourceTitle: Snyk Plans and Pricing | Try for Free or from $25/month | Get a
+      Custom Quote | Snyk
+    verifiedAt: 2026-09-16
+  - id: ide-and-cli-integrations
+    groupId: features
+    key: IDE and CLI integrations
+    value: IDE and CLI integrations is available with the Free plan.
+    source: https://snyk.io/plans/
+    sourceTitle: Snyk Plans and Pricing | Try for Free or from $25/month | Get a
+      Custom Quote | Snyk
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://snyk.io/plans/
+    sourceTitle: Snyk Plans and Pricing | Try for Free or from $25/month | Get a
+      Custom Quote | Snyk
+    verifiedAt: 2026-09-15
+  - id: team
+    price:
+      status: known
+      amount: 25
+      currency: USD
+      billingPeriod: month
+    source: https://snyk.io/plans/
+    sourceTitle: Snyk Plans and Pricing | Try for Free or from $25/month | Get a
+      Custom Quote | Snyk
+    verifiedAt: 2026-09-15
+  - id: ignite
+    price:
+      status: known
+      amount: 1260
+      currency: USD
+      billingPeriod: year
+    source: https://snyk.io/plans/
+    sourceTitle: Snyk Plans and Pricing | Try for Free or from $25/month | Get a
+      Custom Quote | Snyk
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://snyk.io/plans/
+    sourceTitle: Snyk Plans and Pricing | Try for Free or from $25/month | Get a
+      Custom Quote | Snyk
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: research-gap-1
+    text: Snyk Code is a security-focused complement to behavioral code review. Free
+      test quota is unresolved because the current pricing table and FAQ
+      disagree.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu477cdy-9d4abb5b
+    status: complete
+    exitCode: 0
+    url: https://snyk.io
+    finalUrl: https://snyk.io/
+    capturedAt: 2026-09-16T14:30:44.859Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: snyk-793b9d60/mu477cdy-9d4abb5b/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 80230
+    favicon:
+      path: snyk-793b9d60/mu477cdy-9d4abb5b/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 32
+      height: 32
+      bytes: 4286
+      sourceUrl: https://snyk.io/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu477cdy-9d4abb5b
+    status: complete
+    exitCode: 0
+    url: https://snyk.io
+    finalUrl: https://snyk.io/
+    capturedAt: 2026-09-16T14:30:44.859Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: snyk-793b9d60/mu477cdy-9d4abb5b/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 80230
+    favicon:
+      path: snyk-793b9d60/mu477cdy-9d4abb5b/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 32
+      height: 32
+      bytes: 4286
+      sourceUrl: https://snyk.io/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Snyk has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.859Z
+publishedAt: 2026-09-17T03:16:43.259Z

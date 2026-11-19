@@ -1,0 +1,98 @@
+locale: en
+name: Story.com
+slug: story-com
+summary: Generate interactive stories, short fiction, illustrated storybooks,
+  and story-to-video projects with configurable characters and narrative
+  choices.
+factGroups:
+  - id: features
+    label: Features
+    summary: Story.com links AI story drafting to interactive, illustrated, and
+      video formats.
+  - id: pricing
+    label: Pricing
+    summary: The service starts free and charges richer generation from a prepaid
+      wallet.
+  - id: limits
+    label: Limits
+    summary: Generation costs vary by model and product and are shown before each
+      paid action.
+factLabels:
+  - id: feature-story-generator
+    label: AI story generation
+  - id: feature-interactive-choices
+    label: Interactive choices
+  - id: feature-short-stories
+    label: Short story generator
+  - id: feature-storybooks
+    label: Storybook publishing
+  - id: feature-story-video
+    label: Story to video
+  - id: feature-free-seed
+    label: Free story seed
+  - id: limit-wallet-costs
+    label: Variable generation costs
+pricingPlans:
+  - id: free
+    name: Free start
+    description: For planning, drafting, reading, and sharing an initial AI story
+      before paid generation.
+    highlights:
+      - Free account start
+      - Story planning and drafting
+      - Interactive reading and sharing
+      - No subscription required
+  - id: wallet-10
+    name: $10 wallet top-up
+    description: A one-time prepaid balance for occasional AI generation.
+    billingNote: One-time wallet purchase; generation charges vary by product and model.
+    highlights:
+      - $10 prepaid balance
+      - No recurring subscription
+      - Funds do not expire
+      - Cost shown before generation
+  - id: wallet-20
+    name: $20 wallet top-up
+    description: The highlighted one-time balance option for ongoing story and media
+      generation.
+    billingNote: One-time wallet purchase; generation charges vary by product and model.
+    highlights:
+      - $20 prepaid balance
+      - No recurring subscription
+      - Funds do not expire
+      - Supports multiple Story.com products
+  - id: wallet-50
+    name: $50 wallet top-up
+    description: A larger one-time balance for more frequent generation across
+      stories, books, and video.
+    billingNote: One-time wallet purchase; generation charges vary by product and model.
+    highlights:
+      - $50 prepaid balance
+      - No recurring subscription
+      - Funds do not expire
+      - Shared wallet across generation products
+faq:
+  - id: faq-generate
+    question: Can Story.com generate a story from an idea?
+    factIds:
+      - feature-story-generator
+  - id: faq-interactive
+    question: Can readers make choices inside a story?
+    factIds:
+      - feature-interactive-choices
+  - id: faq-short
+    question: Does it support short fiction?
+    factIds:
+      - feature-short-stories
+  - id: faq-storybooks
+    question: Can a story become an illustrated book?
+    factIds:
+      - feature-storybooks
+  - id: faq-video
+    question: Can I turn a written story into a video?
+    factIds:
+      - feature-story-video
+  - id: faq-costs
+    question: How are paid generations charged?
+    factIds:
+      - limit-wallet-costs

@@ -1,0 +1,81 @@
+locale: en
+name: 'Cognism'
+slug: cognism
+summary: 'Build B2B prospect lists, reveal contact data, prioritize accounts with signals, and enrich CRM records with Cognism.'
+factGroups:
+  - id: features
+    label: Features
+    summary: 'Cognism supports prospect discovery, contact research, and list building through its documented workflow.'
+  - id: pricing
+    label: Pricing
+    summary: "Choose among Cognism's published plans according to prospect volume and workflow needs."
+  - id: limits
+    label: Limits
+    summary: 'Credit allowances, integrations, and administrative controls vary by plan.'
+factLabels:
+  - id: feature-1
+    label: 'Prospect search'
+  - id: feature-2
+    label: 'Contact data'
+  - id: feature-3
+    label: 'Verification'
+  - id: feature-4
+    label: 'Lead management'
+  - id: feature-5
+    label: 'Export workflow'
+  - id: feature-6
+    label: 'Integrations'
+pricingPlans:
+  - id: standard
+    name: 'Standard'
+    description: 'For teams using core prospecting workflows with five included seats.'
+    highlights:
+      - 'Contact and company data'
+      - 'AI search and research'
+      - 'CSV enrichment'
+  - id: pro
+    name: 'Pro'
+    description: 'For teams needing intent data and on-demand mobile verification.'
+    highlights:
+      - 'Everything in Standard'
+      - 'Intent data'
+      - 'On-demand mobile verification'
+  - id: crm-enrichment
+    name: 'CRM Enrichment'
+    description: 'For maintaining and enriching CRM records.'
+    highlights:
+      - 'Standalone or add-on'
+      - 'Usage-based quote'
+      - 'Ongoing record maintenance'
+  - id: data-service
+    name: 'Data-as-a-Service'
+    description: 'For API or bulk delivery into internal systems.'
+    highlights:
+      - 'API delivery'
+      - 'Bulk delivery'
+      - 'Volume-based quote'
+faq:
+  - id: faq-1
+    question: 'How can I search for prospects?'
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: 'What contact data can I collect?'
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: 'Can I verify contact information?'
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: 'How can I organize the leads I find?'
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: 'Can I export prospect records?'
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: 'Which integrations support the workflow?'
+    factIds:
+      - feature-6

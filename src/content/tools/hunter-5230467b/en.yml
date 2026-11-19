@@ -1,0 +1,88 @@
+locale: en
+name: 'Hunter'
+slug: hunter
+summary: 'Find, verify, organize, and contact B2B prospects with Hunter’s company database and email tools.'
+factGroups:
+  - id: features
+    label: Features
+    summary: 'Hunter supports prospect discovery, contact research, and list building through its documented workflow.'
+  - id: pricing
+    label: Pricing
+    summary: "Choose among Hunter's published plans according to prospect volume and workflow needs."
+  - id: limits
+    label: Limits
+    summary: 'Credit allowances, integrations, and administrative controls vary by plan.'
+factLabels:
+  - id: feature-1
+    label: 'Prospect search'
+  - id: feature-2
+    label: 'Contact data'
+  - id: feature-3
+    label: 'Verification'
+  - id: feature-4
+    label: 'Lead management'
+  - id: feature-5
+    label: 'Export workflow'
+  - id: feature-6
+    label: 'Integrations'
+pricingPlans:
+  - id: free
+    name: 'Free'
+    description: 'Test lead discovery with 50 monthly credits.'
+    highlights:
+      - '50 credits per month'
+      - 'Basic Discover filters'
+      - 'One connected email account'
+  - id: starter
+    name: 'Starter'
+    description: 'For initial prospecting and outreach workflows.'
+    highlights:
+      - '24,000 credits per year'
+      - 'Three connected email accounts'
+      - 'Advanced Discover filters'
+  - id: growth
+    name: 'Growth'
+    description: 'For growing outreach volume.'
+    highlights:
+      - '120,000 credits per year'
+      - 'Ten connected email accounts'
+      - 'Priority support'
+  - id: scale
+    name: 'Scale'
+    description: 'For higher-volume prospecting teams.'
+    highlights:
+      - '300,000 credits per year'
+      - 'Twenty connected email accounts'
+      - 'Account manager support'
+  - id: enterprise
+    name: 'Enterprise'
+    description: 'For organizations that need custom credits and account limits.'
+    highlights:
+      - 'Custom credit allocation'
+      - 'Custom connected accounts'
+      - 'Unlimited team members'
+faq:
+  - id: faq-1
+    question: 'How can I search for prospects?'
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: 'What contact data can I collect?'
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: 'Can I verify contact information?'
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: 'How can I organize the leads I find?'
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: 'Can I export prospect records?'
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: 'Which integrations support the workflow?'
+    factIds:
+      - feature-6

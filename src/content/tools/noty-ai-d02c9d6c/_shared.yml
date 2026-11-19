@@ -1,0 +1,172 @@
+id: noty-ai-d02c9d6c
+website: https://noty.ai
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: transcription
+    groupId: features
+    key: Transcription
+    value: Transcribes recorded meetings in 90 supported languages, including a set
+      of beta language variants.
+    source: https://noty.ai/pricing
+    sourceTitle: Pricing and plans
+    verifiedAt: 2026-09-17
+  - id: summaries
+    groupId: features
+    key: Meeting summaries
+    value: Creates meeting summaries that users can customize for different
+      follow-up needs.
+    source: https://noty.ai/pricing
+    sourceTitle: Pricing and plans
+    verifiedAt: 2026-09-17
+  - id: actions
+    groupId: features
+    key: Action tracking
+    value: Turns meeting content into follow-ups and a Kanban-style task view.
+    source: https://noty.ai/pricing
+    sourceTitle: Pricing and plans
+    verifiedAt: 2026-09-17
+  - id: search
+    groupId: features
+    key: Global search
+    value: Searches across stored meeting data rather than limiting lookup to a
+      single transcript.
+    source: https://noty.ai/pricing
+    sourceTitle: Pricing and plans
+    verifiedAt: 2026-09-17
+  - id: exports
+    groupId: features
+    key: Exports
+    value: Exports meeting outputs to Google Docs, PDF, and plain text formats.
+    source: https://noty.ai/pricing
+    sourceTitle: Pricing and plans
+    verifiedAt: 2026-09-17
+  - id: storage
+    groupId: features
+    key: Meeting library
+    value: The Pro plan includes unlimited storage and continued access to saved
+      meetings.
+    source: https://noty.ai/pricing
+    sourceTitle: Pricing and plans
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: pro
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: month
+    source: https://noty.ai/pricing
+    sourceTitle: Pricing and plans
+    verifiedAt: 2026-09-17
+  - id: impact
+    price:
+      status: known
+      amount: 40
+      currency: USD
+      billingPeriod: year
+    source: https://noty.ai/pricing
+    sourceTitle: Pricing and plans
+    verifiedAt: 2026-09-17
+  - id: pay-as-you-go
+    price:
+      status: known
+      amount: 1
+      currency: USD
+      billingPeriod: hour
+    source: https://noty.ai/pricing
+    sourceTitle: Pricing and plans
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5hcamf-6e549f6b
+    status: complete
+    exitCode: 0
+    url: https://noty.ai
+    finalUrl: https://noty.ai/
+    capturedAt: 2026-09-17T12:02:18.187Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: noty-ai-d02c9d6c/mu5hcamf-6e549f6b/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 56340
+    favicon:
+      path: noty-ai-d02c9d6c/mu5hcamf-6e549f6b/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 72
+      height: 72
+      bytes: 1200
+      sourceUrl: https://framerusercontent.com/images/hNMh7sEviDVNHMuB0vIB07ozNpM.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5hcamf-6e549f6b
+    status: complete
+    exitCode: 0
+    url: https://noty.ai
+    finalUrl: https://noty.ai/
+    capturedAt: 2026-09-17T12:02:18.187Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: noty-ai-d02c9d6c/mu5hcamf-6e549f6b/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 56340
+    favicon:
+      path: noty-ai-d02c9d6c/mu5hcamf-6e549f6b/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 72
+      height: 72
+      bytes: 1200
+      sourceUrl: https://framerusercontent.com/images/hNMh7sEviDVNHMuB0vIB07ozNpM.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Noty.ai has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Noty.ai provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.362Z
+publishedAt: 2026-09-17T13:14:48.833Z

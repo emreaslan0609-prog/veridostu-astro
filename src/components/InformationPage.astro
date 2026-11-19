@@ -1,0 +1,347 @@
+---
+import RebuildLayout from '../layouts/RebuildLayout.astro';
+
+type Section = {
+  heading: string;
+  paragraphs?: string[];
+  items?: string[];
+};
+
+type Citation = {
+  quote: string;
+  sourceName: string;
+  sourceUrl: string;
+  context: string;
+};
+
+const { title, description, intro, sections, published, updated, citation } = Astro.props as {
+  title: string;
+  description: string;
+  intro: string;
+  sections: Section[];
+  published: string;
+  updated: string;
+  citation?: Citation;
+};
+const canonicalPath = Astro.url.pathname.replace(/\.html$/, '');
+const canonicalUrl = new URL(canonicalPath, Astro.site).href;
+const informationNavigation = [
+  { href: '/about', label: 'About' },
+  { href: '/contact', label: 'Contact' },
+  { href: '/privacy', label: 'Privacy' },
+  { href: '/terms', label: 'Terms' },
+];
+const structured = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  '@id': `${canonicalUrl}#article`,
+  headline: title,
+  description,
+  url: canonicalUrl,
+  mainEntityOfPage: canonicalUrl,
+  author: { '@id': new URL('/#organization', Astro.site).href },
+  publisher: { '@id': new URL('/#organization', Astro.site).href },
+  datePublished: published,
+  dateModified: updated,
+  citation: citation?.sourceUrl,
+};
+---
+
+<RebuildLayout
+  title={`${title} — aigotools`}
+  description={description}
+  canonical={new URL(canonicalPath, Astro.site)}
+  robots="index, follow"
+  page="information"
+  bodyClass="home-directory information-page"
+  structured={structured}
+>
+  <article class="information-content">
+    <header class="information-hero">
+      <nav class="information-navigation" aria-label="About and legal pages">
+        {informationNavigation.map((item) => (
+          <a
+            href={item.href}
+            title={`${item.label} — aigotools`}
+            aria-current={canonicalPath === item.href ? 'page' : undefined}
+          >
+            {item.label}
+          </a>
+        ))}
+      </nav>
+      <h1>{title}</h1>
+      <p>{intro}</p>
+      <p class="information-updated">
+        By{' '}
+        <a href="/about" rel="author" title="About the aigotools editorial team">
+          aigotools editorial team
+        </a>{' '}
+        · Last updated: <time datetime={updated}>{updated}</time>
+      </p>
+    </header>
+    <div class="information-sections">
+      {sections.map((section) => (
+        <section>
+          <h2>{section.heading}</h2>
+          <div class="information-section-body">
+            {section.paragraphs?.map((paragraph) => (
+              <p set:html={paragraph} />
+            ))}
+            {section.items && (
+              <ul>
+                {section.items.map((item) => (
+                  <li set:html={item} />
+                ))}
+              </ul>
+            )}
+          </div>
+        </section>
+      ))}
+      {citation && (
+        <section class="information-citation" aria-labelledby="information-citation-heading">
+          <h2 id="information-citation-heading">Which external source supports this page?</h2>
+          <div>
+            <blockquote cite={citation.sourceUrl}>
+              <p>
+                <q>{citation.quote}</q>
+              </p>
+              <footer>
+                <span aria-hidden="true">— </span>
+                <cite>
+                  <a
+                    href={citation.sourceUrl}
+                    title={`Read ${citation.sourceName}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {citation.sourceName}
+                  </a>
+                </cite>
+              </footer>
+            </blockquote>
+            <p>{citation.context}</p>
+          </div>
+        </section>
+      )}
+    </div>
+  </article>
+</RebuildLayout>
+
+<style is:global>
+  .information-page,
+  .information-page .page-shell {
+    background: #070707;
+    color: #f2f2f2;
+  }
+  .information-page .information-navigation,
+  .information-page .information-hero,
+  .information-page .information-sections section {
+    border-color: #252525;
+  }
+  .information-page .information-navigation a {
+    color: #828282;
+  }
+  .information-page .information-navigation a:hover,
+  .information-page .information-navigation a[aria-current='page'] {
+    color: #f1f1f1;
+  }
+  .information-page .information-navigation a[aria-current='page']::after {
+    background: #a77bfa;
+  }
+  .information-page .information-hero > p:not(.information-updated),
+  .information-page .information-sections p,
+  .information-page .information-sections li {
+    color: #aaa;
+  }
+  .information-page .information-hero .information-updated {
+    color: #727272;
+  }
+  .information-page .information-hero .information-updated a {
+    color: #b591ff;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .information-page .information-sections li::marker,
+  .information-page .information-sections a {
+    color: #b591ff;
+  }
+  .information-page .footer-links a[aria-current='page'] {
+    color: #eee;
+    text-decoration-color: #a77bfa;
+  }
+  .information-page ::selection {
+    background: #5d3f91;
+    color: #fff;
+  }
+</style>
+
+<style is:global>
+  .information-content {
+    width: min(100%, 900px);
+    margin: 0 auto;
+    padding: 64px 24px 112px;
+  }
+  .information-hero {
+    padding-bottom: 46px;
+    border-bottom: 1px solid var(--line);
+  }
+  .information-navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 54px;
+    border-bottom: 1px solid var(--line);
+  }
+  .information-navigation a {
+    position: relative;
+    padding: 0 0 13px;
+    color: #747d89;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.15s;
+  }
+  .information-navigation a:hover {
+    color: var(--ink);
+  }
+  .information-navigation a[aria-current='page'] {
+    color: var(--ink);
+  }
+  .information-navigation a[aria-current='page']::after {
+    position: absolute;
+    right: 0;
+    bottom: -1px;
+    left: 0;
+    height: 2px;
+    background: var(--blue);
+    content: '';
+  }
+  .information-hero h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1;
+    letter-spacing: -0.04em;
+    text-wrap: balance;
+  }
+  .information-hero > p:not(.information-updated) {
+    max-width: 66ch;
+    margin-top: 24px;
+    color: #535d6a;
+    font-size: 19px;
+    line-height: 1.65;
+  }
+  .information-hero .information-updated {
+    margin-top: 18px;
+    color: #8a929e;
+    font-size: 12px;
+    letter-spacing: 0.02em;
+  }
+  .information-sections {
+    display: grid;
+    gap: 0;
+  }
+  .information-sections section {
+    display: grid;
+    grid-template-columns: minmax(185px, 0.34fr) minmax(0, 0.66fr);
+    gap: 48px;
+    padding: 38px 0 40px;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 24px;
+  }
+  .information-sections h2 {
+    font-size: 18px;
+    letter-spacing: -0.025em;
+    line-height: 1.4;
+  }
+  .information-sections p,
+  .information-sections li {
+    max-width: 68ch;
+    color: #535d6a;
+    font-size: 16px;
+    line-height: 1.72;
+  }
+  .information-sections p + p {
+    margin-top: 14px;
+  }
+  .information-section-body {
+    min-width: 0;
+  }
+  .information-section-body > ul:not(:first-child) {
+    margin-top: 16px;
+  }
+  .information-sections ul {
+    margin: 0;
+    padding-left: 20px;
+  }
+  .information-sections li + li {
+    margin-top: 9px;
+  }
+  .information-sections li::marker {
+    color: var(--blue);
+  }
+  .information-citation blockquote {
+    margin: 0 0 16px;
+    padding: 18px 20px;
+    border-left: 3px solid #8d61df;
+    border-radius: 0 12px 12px 0;
+    background: #101010;
+  }
+  .information-citation blockquote p {
+    color: #d0d0d0;
+  }
+  .information-citation blockquote footer {
+    display: block;
+    margin: 8px 0 0;
+    padding: 0;
+    border: 0;
+    color: #858585;
+    font-size: 13px;
+  }
+  .information-citation cite {
+    display: inline;
+    font-style: normal;
+  }
+  .information-sections a {
+    color: var(--blue);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+  .information-sections a:hover {
+    text-decoration-thickness: 2px;
+  }
+  .information-page ::selection {
+    background: #dce5ff;
+    color: #17275d;
+  }
+  @media (max-width: 740px) {
+    .information-content {
+      padding: 44px 0 76px;
+    }
+  }
+  @media (max-width: 740px) {
+    .information-navigation {
+      gap: 24px;
+      margin-bottom: 38px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+  }
+  @media (max-width: 740px) {
+    .information-navigation::-webkit-scrollbar {
+      display: none;
+    }
+  }
+  @media (max-width: 740px) {
+    .information-navigation a {
+      min-height: 44px;
+      padding-top: 13px;
+      white-space: nowrap;
+    }
+  }
+  @media (max-width: 740px) {
+    .information-sections section {
+      grid-template-columns: 1fr;
+      gap: 14px;
+      padding: 30px 0 32px;
+    }
+  }
+</style>

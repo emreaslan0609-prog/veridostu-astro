@@ -1,0 +1,93 @@
+locale: en
+name: Luma
+slug: luma
+summary: Luma supports image-led video creation with generation controls, production tools, and plan-based capacity.
+factGroups:
+  - id: features
+    label: Features
+    summary: Capabilities relevant to turning still imagery into usable moving footage.
+  - id: pricing
+    label: Pricing
+    summary: Current base plans from the official pricing source.
+  - id: limits
+    label: Limits
+    summary: Credits, processing priority, resolution, and concurrency vary by plan.
+factLabels:
+  - id: image-to-video
+    label: Image to video
+  - id: keyframes
+    label: Keyframes
+  - id: modify-video
+    label: Modify video
+  - id: camera-control
+    label: Camera control
+  - id: upscaling
+    label: Upscaling
+  - id: model-access
+    label: Model access
+pricingPlans:
+  - id: plus
+    name: Plus
+    description: Creator access to Luma generation.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Monthly generation credits
+      - Commercial-use eligibility
+      - Ray video access
+  - id: pro
+    name: Pro
+    description: Higher-volume professional generation.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Larger credit pool
+      - Priority processing
+      - Expanded production capacity
+  - id: ultra
+    name: Ultra
+    description: Heavy individual or studio use.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Largest self-serve credits
+      - High-priority processing
+      - High-volume workflows
+  - id: team
+    name: Team
+    description: Collaborative plan for production teams.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Custom team pricing
+      - Shared workflows
+      - Team administration
+  - id: enterprise
+    name: Enterprise
+    description: Custom deployment and support.
+    billingNote: Monthly USD price; annual billing may be discounted where offered.
+    highlights:
+      - Custom terms
+      - Enterprise support
+      - Organization controls
+faq:
+  - id: question-1
+    question: Can it turn an image into video?
+    factIds:
+      - image-to-video
+  - id: question-2
+    question: What creative control does it provide?
+    factIds:
+      - keyframes
+  - id: question-3
+    question: How can it guide movement or structure?
+    factIds:
+      - modify-video
+  - id: question-4
+    question: What production workflow does it support?
+    factIds:
+      - camera-control
+  - id: question-5
+    question: How do plans affect output or capacity?
+    factIds:
+      - upscaling
+  - id: question-6
+    question: Is it suited to repeat production?
+    factIds:
+      - model-access

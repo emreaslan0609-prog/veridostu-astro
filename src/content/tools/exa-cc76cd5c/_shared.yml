@@ -1,0 +1,167 @@
+id: exa-cc76cd5c
+website: https://exa.ai
+category: Research
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Neural search
+    value: Match concepts and meaning rather than relying only on keyword overlap.
+    source: https://docs.exa.ai/reference/search
+    sourceTitle: Exa Features
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Web search API
+    value: Send structured search requests and receive ranked web results through an
+      API.
+    source: https://docs.exa.ai/reference/search
+    sourceTitle: Exa Features
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Content retrieval
+    value: Return page text and extracted contents alongside search results.
+    source: https://docs.exa.ai/reference/search
+    sourceTitle: Exa Features
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Date and domain filters
+    value: Restrict results by domains, publication dates, and other search
+      parameters.
+    source: https://docs.exa.ai/reference/search
+    sourceTitle: Exa Features
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Research endpoint
+    value: Run multi-step research requests that gather and synthesize sources.
+    source: https://docs.exa.ai/reference/search
+    sourceTitle: Exa Features
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Find similar
+    value: Use a URL as the seed for discovering semantically similar pages.
+    source: https://docs.exa.ai/reference/search
+    sourceTitle: Exa Features
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://exa.ai/pricing
+    sourceTitle: Exa Pricing
+    verifiedAt: 2026-09-17
+  - id: pay-as-you-go
+    price:
+      status: known
+      amount: 5
+      currency: USD
+      billingPeriod: 1,000 searches
+    source: https://exa.ai/pricing
+    sourceTitle: Exa Pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://exa.ai/pricing
+    sourceTitle: Exa Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5b2okf-2441bc4c
+    status: complete
+    exitCode: 0
+    url: https://exa.ai
+    finalUrl: https://exa.ai/
+    capturedAt: 2026-09-17T09:06:52.011Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: exa-cc76cd5c/mu5b2okf-2441bc4c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 30220
+    favicon:
+      path: exa-cc76cd5c/mu5b2okf-2441bc4c/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 32
+      height: 32
+      bytes: 446
+      sourceUrl: https://exa.ai/images/favicon-32x32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5b2okf-2441bc4c
+    status: complete
+    exitCode: 0
+    url: https://exa.ai
+    finalUrl: https://exa.ai/
+    capturedAt: 2026-09-17T09:06:52.011Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: exa-cc76cd5c/mu5b2okf-2441bc4c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 30220
+    favicon:
+      path: exa-cc76cd5c/mu5b2okf-2441bc4c/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 32
+      height: 32
+      bytes: 446
+      sourceUrl: https://exa.ai/images/favicon-32x32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Exa has a complete, independently useful product profile with sourced
+      features, pricing, limitations, FAQ, and relevant scenario relationships.
+  independentValue: Exa provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.277Z
+publishedAt: 2026-09-17T13:14:37.018Z

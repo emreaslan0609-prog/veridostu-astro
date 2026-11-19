@@ -1,0 +1,79 @@
+locale: en
+name: Zed
+slug: zed
+summary: A high-performance collaborative code editor with AI edit prediction,
+  inline transformations, agent workflows, hosted models, and
+  bring-your-own-provider options.
+factGroups:
+  - id: features
+    label: Features
+    summary: Zed blends language-server completion with AI edit prediction, inline
+      assistance, agents, and configurable model providers.
+factLabels:
+  - id: edit-prediction
+    label: Edit prediction
+  - id: provider-choice
+    label: Prediction providers
+  - id: partial-accept
+    label: Partial acceptance
+  - id: inline-assistant
+    label: Inline Assistant
+  - id: parallel-agents
+    label: Parallel agents
+  - id: privacy
+    label: AI privacy
+pricingPlans:
+  - id: personal
+    name: Personal
+    description: For developers using the editor, collaboration, and a limited
+      monthly allowance of Zeta edit predictions.
+    highlights:
+      - Free editor
+      - 2,000 accepted edit predictions
+      - Multiplayer collaboration
+      - Bring your own provider
+  - id: pro
+    name: Pro
+    description: For individuals who need unlimited edit predictions and
+      hosted-model access.
+    billingNote: $10 per month plus usage beyond the included $5 token credit.
+    highlights:
+      - Unlimited edit predictions
+      - $5 hosted-model credit
+      - Hosted models
+      - Usage-based overage
+  - id: business
+    name: Business
+    description: For organizations adding centralized administration and policy
+      controls to individual editor access.
+    billingNote: $30 per member per month; individual Pro subscriptions remain separate.
+    highlights:
+      - Organization administration
+      - AI policy controls
+      - Data-sharing controls
+      - Team governance
+faq:
+  - id: predictions
+    question: How does Zed complete code?
+    factIds:
+      - edit-prediction
+  - id: providers
+    question: Can I choose a different prediction provider?
+    factIds:
+      - provider-choice
+  - id: partial
+    question: Can I accept only part of a prediction?
+    factIds:
+      - partial-accept
+  - id: inline
+    question: How is Inline Assistant different from edit prediction?
+    factIds:
+      - inline-assistant
+  - id: agents
+    question: Can Zed run several agent tasks at once?
+    factIds:
+      - parallel-agents
+  - id: retention
+    question: Does Zed retain code sent to hosted AI models?
+    factIds:
+      - privacy

@@ -1,0 +1,68 @@
+locale: en
+name: Orbit
+slug: orbit
+summary: Orbit records calls from major meeting platforms and turns them into transcripts, summaries, reusable documents, and searchable AI conversations.
+factGroups:
+  - {
+      id: features,
+      label: Features,
+      summary: 'Meeting capture, transcripts, summaries, document templates, and AI chat.',
+    }
+  - {
+      id: pricing,
+      label: Pricing,
+      summary: 'Plans scale recording hours, storage, retention, collaboration, and security.',
+    }
+  - {
+      id: limits,
+      label: Limits,
+      summary: 'Compare monthly recording hours, storage capacity, retention, and meeting length.',
+    }
+factLabels:
+  [
+    { id: platforms, label: Meeting platforms },
+    { id: transcription, label: Transcription },
+    { id: summaries, label: Summaries },
+    { id: documents, label: Documents },
+    { id: chat, label: AI chat },
+    { id: collaboration, label: Team collaboration },
+  ]
+pricingPlans:
+  - {
+      id: free,
+      name: Free,
+      description: 'For trying recording and documentation with short meetings.',
+      highlights: [3 recording hours monthly, 9 hours storage, 45-minute meeting limit],
+    }
+  - {
+      id: pro,
+      name: Pro,
+      description: 'For individuals with a regular meeting workload.',
+      highlights: [25 recording hours monthly, 150 hours storage, 2-hour meeting limit],
+    }
+  - {
+      id: business,
+      name: Business,
+      description: 'For teams that need shared templates and managed collaboration.',
+      billingNote: 'Price is per seat per month.',
+      highlights: [100 recording hours per seat monthly, Unlimited storage and retention, 3-hour meeting limit],
+    }
+  - {
+      id: support-staff,
+      name: Support Staff,
+      description: 'For limited-permission teammates who help manage documents and customers.',
+      highlights: [Limited permissions, Document and customer assistance, Team add-on role],
+    }
+  - {
+      id: enterprise,
+      name: Enterprise,
+      description: 'For organizations requiring custom usage and advanced identity controls.',
+      highlights: [Custom recording limits, SSO integration, Dedicated account manager],
+    }
+faq:
+  - { id: q1, question: Which meeting services can Orbit capture?, factIds: [platforms] }
+  - { id: q2, question: Are transcriptions capped by count?, factIds: [transcription] }
+  - { id: q3, question: Does Orbit create meeting summaries?, factIds: [summaries] }
+  - { id: q4, question: Can it turn conversations into reusable documents?, factIds: [documents] }
+  - { id: q5, question: Can I ask questions about meeting content?, factIds: [chat] }
+  - { id: q6, question: Which plan adds shared team controls?, factIds: [collaboration] }

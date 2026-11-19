@@ -1,0 +1,48 @@
+id: education-math-solver
+sourceRecordId: p1-row-439
+category:
+  primary: Education
+  secondary: Math
+toolIds:
+  - khanmigo-986526ea
+  - claude-5502a6be
+  - photomath-fa7e8c79
+  - wolfram-alpha-c2af766a
+  - mathos-ai-bd126e06
+  - studyx-e7410029
+  - gauth-f82cb68d
+  - chatgpt-516c22c5
+workflow:
+  status: published
+  revision: 6
+cover:
+  candidates:
+    - candidateId: cover-mu46tcli-b0d9fca7
+      src: education-math-solver/cover-mu46tcli-b0d9fca7.webp
+      width: 1672
+      height: 941
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Math notebook checked step by step with ruler and compass
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T14:20:19.365Z
+  selectedCandidateId: cover-mu46tcli-b0d9fca7
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: Solve a Math Problem and Verify Each Step remains a substantive task
+      guide; this revision adds explicit, schema-backed core-phrase highlighting
+      without changing its search intent.
+  independentValue: Solve a Math Problem and Verify Each Step provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.724Z
+publishedAt: 2026-09-16T18:52:01.724Z

@@ -1,0 +1,157 @@
+id: presentations-ai-bd3efe5e
+website: https://www.presentations.ai/
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: source-inputs
+    groupId: features
+    key: Source inputs
+    value: Use an outline, text, PDF, Word document, URL, Google Doc, or Excel file.
+    source: https://www.presentations.ai/faq
+    sourceTitle: 'Presentations.AI FAQ: Everything You Need to Know'
+    verifiedAt: 2026-09-15
+  - id: editing
+    groupId: features
+    key: Editing
+    value: Revise text, layouts, charts, shapes, and images after generation.
+    source: https://www.presentations.ai/faq
+    sourceTitle: 'Presentations.AI FAQ: Everything You Need to Know'
+    verifiedAt: 2026-09-15
+  - id: brand-sync
+    groupId: features
+    key: Website branding
+    value: Brand Sync can extract a logo, fonts, and colors from a website URL.
+    source: https://www.presentations.ai/
+    sourceTitle: Presentations.AI - The AI Presentation Platform
+    verifiedAt: 2026-09-15
+  - id: powerpoint
+    groupId: features
+    key: PowerPoint export
+    value: Download native, editable PPTX files on eligible plans. Review the file
+      in its destination software before presenting.
+    source: https://www.presentations.ai/faq
+    sourceTitle: 'Presentations.AI FAQ: Everything You Need to Know'
+    verifiedAt: 2026-09-15
+  - id: plan-boundary
+    groupId: limits
+    key: Export eligibility
+    value: The FAQ qualifies PowerPoint export by plan. Confirm the intended export
+      in your account before preparing a full deck.
+    source: https://www.presentations.ai/faq
+    sourceTitle: 'Presentations.AI FAQ: Everything You Need to Know'
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: starter
+    price:
+      status: free
+    source: https://www.presentations.ai/pricing
+    sourceTitle: Pricing | Presentations.AI
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://www.presentations.ai/pricing
+    sourceTitle: Pricing | Presentations.AI
+    verifiedAt: 2026-09-15
+  - id: gold
+    price:
+      status: known
+      amount: 100
+      currency: USD
+      billingPeriod: month
+    source: https://www.presentations.ai/pricing
+    sourceTitle: Pricing | Presentations.AI
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu47p4cw-b3e874b3
+    status: complete
+    exitCode: 0
+    url: https://www.presentations.ai/
+    finalUrl: https://www.presentations.ai/zh
+    capturedAt: 2026-09-16T14:44:34.263Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: presentations-ai-bd3efe5e/mu47p4cw-b3e874b3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 38546
+    favicon:
+      path: presentations-ai-bd3efe5e/mu47p4cw-b3e874b3/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 208006
+      sourceUrl: https://cdn.prod.website-files.com/63ca9a05fdc83042565f605c/6a5f123d5c9306bfd17aab0d_pai_flat.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47p4cw-b3e874b3
+    status: complete
+    exitCode: 0
+    url: https://www.presentations.ai/
+    finalUrl: https://www.presentations.ai/zh
+    capturedAt: 2026-09-16T14:44:34.263Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: presentations-ai-bd3efe5e/mu47p4cw-b3e874b3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 38546
+    favicon:
+      path: presentations-ai-bd3efe5e/mu47p4cw-b3e874b3/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 208006
+      sourceUrl: https://cdn.prod.website-files.com/63ca9a05fdc83042565f605c/6a5f123d5c9306bfd17aab0d_pai_flat.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Presentations.AI has product-specific, source-backed summaries
+    for its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.809Z
+publishedAt: 2026-09-17T03:16:37.706Z

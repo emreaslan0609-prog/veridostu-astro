@@ -1,0 +1,68 @@
+locale: en
+name: ShyEditor
+slug: shyeditor
+summary: ShyEditor combines novel planning, a knowledge base, AI-assisted drafting, grammar checks, and whole-book feedback in one workspace.
+factGroups:
+  - id: features
+    label: Features
+    summary: Fiction-focused planning, drafting, and revision capabilities.
+  - id: pricing
+    label: Pricing
+    summary: Base plans and the usage limits that affect a full manuscript.
+  - id: limits
+    label: Limits
+    summary: AI allowances, project caps, and export access vary by plan.
+factLabels:
+  - id: story-engine
+    label: Story Engine
+  - id: ai-assistant
+    label: AI assistance
+  - id: grammar
+    label: Grammar and style
+  - id: book-feedback
+    label: Full-book feedback
+  - id: goals
+    label: Writing goals
+  - id: exports
+    label: Document export
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: For writing full projects with a modest recurring AI allowance.
+    highlights:
+      - Unlimited projects
+      - 20 AI credits each month after 100 starter credits
+      - TXT export
+  - id: pro
+    name: Pro
+    description: For larger AI use, book-level feedback, and richer exports.
+    billingNote: Price shown is billed annually; monthly billing is also offered.
+    highlights:
+      - 500 AI credits per month
+      - Full-book feedback
+      - DOCX, PDF, and Markdown export
+faq:
+  - id: question-1
+    question: How does this tool help plan a novel?
+    factIds:
+      - story-engine
+  - id: question-2
+    question: Can it assist with drafting prose?
+    factIds:
+      - ai-assistant
+  - id: question-3
+    question: What revision support does it provide?
+    factIds:
+      - grammar
+  - id: question-4
+    question: How does it handle story context?
+    factIds:
+      - book-feedback
+  - id: question-5
+    question: Which export options are available?
+    factIds:
+      - goals
+  - id: question-6
+    question: What should I check before choosing a plan?
+    factIds:
+      - exports

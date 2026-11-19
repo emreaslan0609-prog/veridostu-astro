@@ -1,0 +1,167 @@
+id: dext-9b08dbe2
+website: https://dext.com/en
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: capture
+    groupId: features
+    key: Capture and sync
+    value: Capture receipts and invoices, extract their data, and sync records with
+      accounting software.
+    source: https://dext.com/en/business/pricing
+    sourceTitle: Dext Pricing | Plans for Every Business | Dext
+    verifiedAt: 2026-09-15
+  - id: line-items
+    groupId: limits
+    key: Line-item allowance
+    value: Line-item extraction has separate credits; the displayed business package
+      includes five documents.
+    source: https://dext.com/en/business/pricing
+    sourceTitle: Dext Pricing | Plans for Every Business | Dext
+    verifiedAt: 2026-09-15
+  - id: volume
+    groupId: limits
+    key: Document cap
+    value: After the monthly document allowance is reached, uploads remain possible
+      but extraction waits for renewal or upgrade.
+    source: https://dext.com/en/business/pricing
+    sourceTitle: Dext Pricing | Plans for Every Business | Dext
+    verifiedAt: 2026-09-15
+  - id: document-capture
+    groupId: features
+    key: Document capture
+    value: Capture receipts, invoices, and other financial documents through
+      uploads, email, or the mobile app.
+    source: https://help.dext.com/en/articles/416741-ways-to-add-documents-to-dext
+    sourceTitle: Ways to add documents to Dext
+    verifiedAt: 2026-09-16
+  - id: bank-extraction
+    groupId: features
+    key: Bank-statement extraction
+    value: Upload PDF or TIFF bank statements and extract their transactions into
+      the Bank workspace.
+    source: https://help.dext.com/en/articles/455059-how-to-upload-bank-statements-in-dext
+    sourceTitle: How to upload bank statements in Dext
+    verifiedAt: 2026-09-16
+  - id: accounting-connections
+    groupId: features
+    key: Accounting connections
+    value: Connect supported accounting software to import account data and publish
+      extracted records.
+    source: https://help.dext.com/en/articles/416705-getting-started-with-dext-for-businesses
+    sourceTitle: Getting started with Dext for businesses
+    verifiedAt: 2026-09-16
+  - id: rules-automation
+    groupId: features
+    key: Rules and auto-publish
+    value: Apply supplier, customer, and payment rules, then auto-publish qualifying
+      items after extraction.
+    source: https://help.dext.com/en/articles/416741-ways-to-add-documents-to-dext
+    sourceTitle: Ways to add documents to Dext
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: business
+    price:
+      status: known
+      amount: 25.21
+      currency: USD
+      billingPeriod: month
+    source: https://dext.com/en/business/pricing
+    sourceTitle: Dext Pricing | Plans for Every Business | Dext
+    verifiedAt: 2026-09-15
+  - id: custom
+    price:
+      status: custom
+    source: https://dext.com/en/business/pricing
+    sourceTitle: Dext Pricing | Plans for Every Business | Dext
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47plxv-ebcbc9dd
+    status: complete
+    exitCode: 0
+    url: https://dext.com/en
+    finalUrl: https://dext.com/en
+    capturedAt: 2026-09-16T14:44:57.051Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: dext-9b08dbe2/mu47plxv-ebcbc9dd/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 87430
+    favicon:
+      path: dext-9b08dbe2/mu47plxv-ebcbc9dd/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1145
+      sourceUrl: https://dext.com/favicon.ico?600cf7518582c87a
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47plxv-ebcbc9dd
+    status: complete
+    exitCode: 0
+    url: https://dext.com/en
+    finalUrl: https://dext.com/en
+    capturedAt: 2026-09-16T14:44:57.051Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: dext-9b08dbe2/mu47plxv-ebcbc9dd/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 87430
+    favicon:
+      path: dext-9b08dbe2/mu47plxv-ebcbc9dd/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1145
+      sourceUrl: https://dext.com/favicon.ico?600cf7518582c87a
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Dext has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.559Z
+publishedAt: 2026-09-17T03:16:10.498Z

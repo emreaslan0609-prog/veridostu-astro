@@ -1,0 +1,172 @@
+id: qodo-5a261388
+website: https://www.qodo.ai
+category: Development
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: review
+    groupId: features
+    key: Agentic review
+    value: Provides pull request code review with rules, Git and IDE integrations,
+      and pre-PR review skills.
+    source: https://www.qodo.ai/pricing/
+    sourceTitle: Qodo Plans & Pricing | Free to Start
+    verifiedAt: 2026-09-15
+  - id: context
+    groupId: features
+    key: Codebase context
+    value: Specialized review agents use codebase context to identify bugs, rule
+      violations, and requirements gaps.
+    source: https://www.qodo.ai/
+    sourceTitle: 'AI Code Review – Qodo: Deploy with confidence'
+    verifiedAt: 2026-09-15
+  - id: admin
+    groupId: limits
+    key: Installation access
+    value: Repository installation requires administrator access.
+    source: https://www.qodo.ai/pricing/
+    sourceTitle: Qodo Plans & Pricing | Free to Start
+    verifiedAt: 2026-09-15
+  - id: trial
+    groupId: pricing
+    key: Trial and ongoing access
+    value: A 14-day trial is available without a credit card. Reviews pause
+      afterward until a paid plan is selected; qualified open-source projects
+      may apply for free access.
+    source: https://www.qodo.ai/pricing/
+    sourceTitle: Qodo Plans & Pricing | Free to Start
+    verifiedAt: 2026-09-15
+  - id: credits
+    groupId: limits
+    key: Monthly review credits
+    value: Reviews consume pooled credits according to size and complexity. Unused
+      credits expire each month; overage is controlled by a customer-set cap.
+    source: https://www.qodo.ai/pricing/
+    sourceTitle: Qodo Plans & Pricing | Free to Start
+    verifiedAt: 2026-09-15
+  - id: shared-rules
+    groupId: features
+    key: Shared rules
+    value: The Pro Team plan includes shared rules.
+    source: https://www.qodo.ai/pricing/
+    sourceTitle: Qodo Plans & Pricing | Free to Start
+    verifiedAt: 2026-09-16
+  - id: sso-and-audit-logs
+    groupId: features
+    key: SSO and audit logs
+    value: SSO and audit logs is available with the Enterprise plan.
+    source: https://www.qodo.ai/pricing/
+    sourceTitle: Qodo Plans & Pricing | Free to Start
+    verifiedAt: 2026-09-16
+  - id: byok
+    groupId: features
+    key: BYOK
+    value: The Enterprise plan includes byok.
+    source: https://www.qodo.ai/pricing/
+    sourceTitle: Qodo Plans & Pricing | Free to Start
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: pro-team
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://www.qodo.ai/pricing/
+    sourceTitle: Qodo Plans & Pricing | Free to Start
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.qodo.ai/pricing/
+    sourceTitle: Qodo Plans & Pricing | Free to Start
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu476yn2-a5b447e6
+    status: complete
+    exitCode: 0
+    url: https://www.qodo.ai
+    finalUrl: https://www.qodo.ai/
+    capturedAt: 2026-09-16T14:30:27.049Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: qodo-5a261388/mu476yn2-a5b447e6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52816
+    favicon:
+      path: qodo-5a261388/mu476yn2-a5b447e6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 300
+      height: 300
+      bytes: 15908
+      sourceUrl: https://www.qodo.ai/wp-content/uploads/2025/03/qodo-fav-300x300.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu476yn2-a5b447e6
+    status: complete
+    exitCode: 0
+    url: https://www.qodo.ai
+    finalUrl: https://www.qodo.ai/
+    capturedAt: 2026-09-16T14:30:27.049Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: qodo-5a261388/mu476yn2-a5b447e6/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52816
+    favicon:
+      path: qodo-5a261388/mu476yn2-a5b447e6/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 300
+      height: 300
+      bytes: 15908
+      sourceUrl: https://www.qodo.ai/wp-content/uploads/2025/03/qodo-fav-300x300.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Qodo has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.815Z
+publishedAt: 2026-09-17T03:16:38.550Z

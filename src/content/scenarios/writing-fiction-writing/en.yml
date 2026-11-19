@@ -1,0 +1,407 @@
+locale: en
+format: structured
+title: Best AI Tools for Fiction Writing in 2026
+slug: ai-fiction-writing
+summary: Compare eight AI fiction-writing tools for story planning, chapter
+  drafting, continuity, revision, collaboration, and manuscript export.
+seo:
+  description: Compare eight AI tools for fiction writing by drafting approach,
+    story memory, revision workflow, export formats, and current pricing.
+hero:
+  title:
+    - parts:
+        - text: 'Best AI Tools for '
+        - text: Fiction Writing
+          highlight: true
+        - text: ' in 2026'
+  summary: Choose the writing workflow first, then test how each tool handles
+    voice, continuity, revision, and a complete manuscript.
+  cta:
+    label: Compare the tools
+    target: '#compare'
+audience: Fiction writers and author teams choosing AI support for planning,
+  drafting, revising, or checking novels and series.
+inputPreparation:
+  - Define the premise, genre, point of view, intended length, and
+    non-negotiable story facts.
+  - Prepare a short style sample and a compact story bible covering characters,
+    setting, timeline, and unresolved threads.
+  - Decide whether the AI may draft prose, offer suggestions only, or analyze
+    text without writing it.
+primaryApproach:
+  toolIds:
+    - novarrium-09d7b9c3
+  steps:
+    - Write a one-page story brief before opening a generation tool.
+    - Test one difficult scene that depends on character history or world rules.
+    - Compare the draft against your voice sample and story bible.
+    - Revise in small passes for structure, continuity, prose, and line-level
+      errors.
+    - Export early and inspect headings, scene breaks, notes, and ownership
+      conditions.
+  resultChecks: &a2
+    - Character goals and relationships remain consistent across scenes.
+    - Point of view, tense, and narrative distance match the brief.
+    - New plot events do not contradict the timeline or world rules.
+    - The prose does not imitate a named living author or reproduce source
+      passages.
+    - The final export preserves chapter order, scene breaks, and revision
+      decisions.
+recommendations:
+  - toolId: novarrium-09d7b9c3
+    choiceReason: Choose Novarrium when chapter generation must follow a structured
+      story bible.
+    applicability: Novel drafting from a locked outline and lore.
+    workflowRole: Story-bible-driven drafting
+    limitation: Monthly chapter allowances shape drafting pace.
+    startingCheck: Build the story bible before generating a representative chapter.
+    comparisonValues:
+      fit:
+        value: Story-bible drafting
+      input:
+        value: Outline and lore
+      control:
+        value: Logic-Locking
+      output:
+        value: EPUB, PDF, TXT
+      cost:
+        value: Paid chapter plans
+      boundary:
+        value: Chapter quota
+  - toolId: plumelin-d0eaab4c
+    choiceReason: Choose Plumelin for a manuscript workspace that joins scenes,
+      worldbuilding, review, and collaboration.
+    applicability: Writers who want structure before extensive generation.
+    workflowRole: Structured writing workspace
+    limitation: AI-assisted imports are limited by plan.
+    startingCheck: Test an import and the export format you intend to deliver.
+    comparisonValues:
+      fit:
+        value: Planning and collaboration
+      input:
+        value: Draft or import
+      control:
+        value: Scenes and suggestions
+      output:
+        value: DOCX, EPUB, PDF
+      cost:
+        value: Free and paid plans
+      boundary:
+        value: Import allowance
+  - toolId: pendraic-140abf1f
+    choiceReason: Choose Pendraic for long-form continuity work with your own AI account.
+    applicability: Long novels where voice and continuity matter.
+    workflowRole: BYOK continuity editor
+    limitation: Paid access requires a separate AI account for model usage.
+    startingCheck: Confirm your preferred AI provider works with the intended review flow.
+    comparisonValues:
+      fit:
+        value: Long-form continuity
+      input:
+        value: Draft manuscript
+      control:
+        value: Rewrite and review
+      output:
+        value: Word and Markdown
+      cost:
+        value: Subscription plus AI
+      boundary:
+        value: BYOK cost
+  - toolId: entangled-text-c1fefc03
+    choiceReason: Choose Entangled Text for an outline-to-chapter workflow with
+      book-ready exports.
+    applicability: Writers who want included AI and a guided path to Kindle files.
+    workflowRole: Guided novel production
+    limitation: Free exports include attribution pages outside the KDP bundle.
+    startingCheck: Draft one chapter and inspect the exact export package.
+    comparisonValues:
+      fit:
+        value: Guided generation
+      input:
+        value: Outline
+      control:
+        value: Draft and diff review
+      output:
+        value: EPUB, DOCX, KDP
+      cost:
+        value: Free and paid pools
+      boundary:
+        value: Daily or monthly pool
+  - toolId: draftonaut-65a8264b
+    choiceReason: Choose Draftonaut when worldbuilding data should remain available
+      to the AI assistant.
+    applicability: Projects with characters, timelines, threads, and recurring context.
+    workflowRole: Context-aware writing studio
+    limitation: AI calls reset monthly and differ sharply by tier.
+    startingCheck: Create a small world model and test one context-dependent edit.
+    comparisonValues:
+      fit:
+        value: World-aware drafting
+      input:
+        value: Scenes and lore
+      control:
+        value: Codex and AI menu
+      output:
+        value: DOCX, PDF, EPUB
+      cost:
+        value: Free and paid calls
+      boundary:
+        value: Monthly AI calls
+  - toolId: shyeditor-fffda2b0
+    choiceReason: Choose ShyEditor for a clean novel workspace with grammar checks
+      and whole-book feedback.
+    applicability: Writers balancing daily drafting with later structural review.
+    workflowRole: Drafting and book feedback
+    limitation: Full-book feedback and richer exports require Pro.
+    startingCheck: Import or draft a representative section and inspect the feedback scope.
+    comparisonValues:
+      fit:
+        value: Book feedback
+      input:
+        value: Project and notes
+      control:
+        value: Story Engine
+      output:
+        value: TXT or document export
+      cost:
+        value: Free or Pro
+      boundary:
+        value: Credit allowance
+  - toolId: firequill-77825303
+    choiceReason: Choose FireQuill for assisted planning, passage revision, and
+      directed book generation.
+    applicability: Authors who want AI support from setup through a complete draft.
+    workflowRole: Directed book production
+    limitation: Included conversations, checks, and full productions have fair-use limits.
+    startingCheck: Run the setup wizard and verify how much control each story
+      decision retains.
+    comparisonValues:
+      fit:
+        value: End-to-end production
+      input:
+        value: Story setup
+      control:
+        value: Director’s Path
+      output:
+        value: Markdown, Word, EPUB
+      cost:
+        value: Paid AI tiers
+      boundary:
+        value: Fair-use limits
+  - toolId: novelium-00fdebae
+    choiceReason: Choose Novelium for analysis across a novel or connected series.
+    applicability: Series writers checking characters, worlds, and timelines across books.
+    workflowRole: Series continuity analysis
+    limitation: The product analyzes and organizes text rather than writing the book
+      for you.
+    startingCheck: Check a representative draft against the analysis-word allowance.
+    comparisonValues:
+      fit:
+        value: Series analysis
+      input:
+        value: Existing draft
+      control:
+        value: Cross-book intelligence
+      output:
+        value: Private export
+      cost:
+        value: Free and paid plans
+      boundary:
+        value: Analysis words
+limitations:
+  - AI-generated prose can introduce continuity errors, flatten voice, or invent
+    details that were never approved.
+  - Long-context claims do not guarantee reliable recall across an entire novel
+    or series.
+  - Usage credits, external model fees, and chapter allowances can make a full
+    manuscript cost more than a short trial suggests.
+  - Review originality, rights, privacy terms, and disclosure requirements
+    before publishing.
+layout: guide
+blocks:
+  - id: example
+    type: Example
+    variant: before-after
+    title: Turn a vague novel idea into a useful writing brief.
+    navLabel: Example
+    inputLabel: Loose idea
+    inputItems:
+      - speaker: Premise
+        body: A cartographer discovers that her maps erase places from memory.
+      - speaker: Problem
+        body: The draft keeps changing the rules of the magic.
+      - speaker: Goal
+        body: Write a tense opening chapter without losing the protagonist's restrained
+          voice.
+    outputLabel: Working brief
+    results:
+      - type: Rule
+        body: A mapped place fades from other people's memory only after the map is
+          published.
+        status: confirmed
+      - type: Voice
+        body: Close third person, concrete sensory detail, no explanatory monologues.
+        status: confirmed
+      - type: Scene test
+        body: The protagonist notices a familiar street missing from both the city and
+          her colleague's memory.
+        status: confirmed
+    explanation: This is an authored planning example, not output measured from a
+      listed tool.
+    disclosure: No hands-on prose-quality benchmark is represented.
+  - id: choose
+    type: QuickPicks
+    variant: grouped
+    title: Choose by the job you need done.
+    navLabel: Choose
+    groups:
+      - id: generation
+        title: Outline and chapter generation
+        toolIds:
+          - novarrium-09d7b9c3
+          - entangled-text-c1fefc03
+          - firequill-77825303
+      - id: continuity
+        title: Continuity and series analysis
+        toolIds:
+          - pendraic-140abf1f
+          - draftonaut-65a8264b
+          - novelium-00fdebae
+      - id: workspace
+        title: Structured drafting and review
+        toolIds:
+          - plumelin-d0eaab4c
+          - shyeditor-fffda2b0
+  - id: compare
+    type: ComparisonTable
+    variant: decision
+    title: Compare each fiction-writing workflow.
+    navLabel: Compare
+    toolIds: &a1
+      - novarrium-09d7b9c3
+      - plumelin-d0eaab4c
+      - pendraic-140abf1f
+      - entangled-text-c1fefc03
+      - draftonaut-65a8264b
+      - shyeditor-fffda2b0
+      - firequill-77825303
+      - novelium-00fdebae
+    dimensions:
+      - id: fit
+        label: Best fit
+      - id: input
+        label: Starting material
+      - id: control
+        label: Main control
+      - id: output
+        label: Export
+      - id: cost
+        label: Access
+      - id: boundary
+        label: Check first
+    views:
+      - id: workflow
+        label: Workflow
+        dimensionIds:
+          - fit
+          - input
+          - control
+      - id: delivery
+        label: Delivery
+        dimensionIds:
+          - output
+          - cost
+          - boundary
+    caption: Eight tools checked against official product and pricing pages on
+      September 17, 2026.
+  - id: tool-details
+    type: ToolDetails
+    variant: showcase
+    title: Where each tool fits.
+    navLabel: Tool details
+    toolIds: *a1
+    caption: Documented workflows and prices are compared; prose quality was not
+      benchmarked hands-on.
+  - id: workflow
+    type: Steps
+    variant: editorial
+    title: Test a fiction-writing tool without handing over the whole novel.
+    navLabel: Workflow
+    items:
+      - heading: Lock the story contract
+        body: Record voice, point of view, timeline, character motives, and world rules
+          before generation.
+      - heading: Test a continuity-heavy scene
+        body: Choose a scene that depends on earlier facts instead of an isolated
+          descriptive passage.
+      - heading: Separate drafting from review
+        body: Generate or revise one pass at a time so structural and prose decisions
+          stay visible.
+      - heading: Track every accepted change
+        body: Update the story bible only after you deliberately accept a new fact.
+      - heading: Export before committing
+        body: Check that the manuscript leaves the platform in the format and structure
+          you need.
+  - id: template
+    type: Template
+    variant: review
+    title: Prepare a fiction-writing test brief.
+    navLabel: Template
+    body: |-
+      STORY
+      Premise: [one sentence]
+      Genre and length: [details]
+      Point of view and tense: [details]
+
+      CANON
+      Characters: [goals, relationships, secrets]
+      World rules: [non-negotiable facts]
+      Timeline: [events this scene depends on]
+
+      TASK
+      Draft or review: [one scene]
+      Preserve: [voice and facts]
+      Avoid: [contradictions and unwanted style]
+
+      CHECK
+      Review: [continuity, voice, pacing, originality, export]
+    helperText: Test one scene that depends on established context before trusting a
+      full-book workflow.
+    copy:
+      label: Copy template
+      successMessage: Template copied.
+    checklist:
+      title: Before keeping the result
+      items: *a2
+  - id: questions
+    type: FAQ
+    variant: flat
+    title: Questions before choosing.
+    navLabel: FAQ
+    items:
+      - question: Which tool writes the best fiction?
+        answer: Official pages cannot establish a universal winner. Test the same scene
+          brief and judge voice, continuity, revision effort, and total
+          manuscript cost.
+      - question: Should the AI draft or only review?
+        answer: Set that boundary before choosing. Some tools center chapter generation,
+          while others focus on organization, continuity, or analysis.
+      - question: What should I put in a story bible?
+        answer: Include character goals and relationships, setting rules, timeline
+          anchors, point of view, and any fact the draft must not contradict.
+      - question: Why test a difficult scene first?
+        answer: A context-dependent scene exposes continuity and voice failures that a
+          generic opening paragraph can hide.
+      - question: Do listed subscription prices include every AI cost?
+        answer: Not always. Bring-your-own-key products require a separate model
+          account, while other tools use credits, calls, words, or chapter
+          allowances.
+      - question: Can I publish AI-assisted fiction?
+        answer: Review the provider terms, model terms, originality, source rights,
+          privacy, and any platform or publisher disclosure rules before
+          release.
+alternatives: []
+cover:
+  alts:
+    cover-mu5ddw2q-f1e6ffce: A sunlit writing desk with an open blank manuscript, a
+      fountain pen, and tabbed index cards.

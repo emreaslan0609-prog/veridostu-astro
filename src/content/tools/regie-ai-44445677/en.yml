@@ -1,0 +1,80 @@
+locale: en
+name: Regie.ai
+slug: regie-ai
+summary: Regie.ai provides a sales workspace for account research, enrichment,
+  message drafting, and calling, with agents that use business context and
+  account signals.
+factGroups:
+  - id: features
+    label: Features
+    summary: Regie.ai agents research accounts, rank prospects, enrich data, draft
+      outreach, prepare calls, and combine those workflows with a dialer and
+      RegieGO CRM.
+  - id: pricing
+    label: Pricing
+    summary: Regie.ai offers Free with one-time credits, Pro with 5,000 monthly
+      credits, and Enterprise for team workspaces, custom CRM sync, and volume
+      credits.
+  - id: limits
+    label: Limits
+    summary: Research, drafting, enrichment, and dialing consume credits. Pro
+      credits do not roll over, and credit-consuming work pauses when the
+      balance is exhausted.
+factLabels:
+  - id: research
+    label: Account research
+  - id: workspace
+    label: Sales workspace
+  - id: crm
+    label: CRM access
+  - id: credits
+    label: Credit allowance
+  - id: exhaustion
+    label: Exhausted credits
+  - id: research-workspace
+    label: Research workspace
+  - id: custom-crm-sync
+    label: Custom CRM sync
+pricingPlans:
+  - id: free
+    name: Free
+    description: Explore RegieGO individually.
+    highlights:
+      - 250 one-time credits
+      - Single user
+      - Research workspace
+  - id: pro
+    name: Pro
+    description: Use recurring research and prospecting capacity.
+    billingNote: Monthly billing; annual billing offers a separate discount.
+    highlights:
+      - 5,000 monthly credits
+      - No charge for empty enrichment
+  - id: enterprise
+    name: Enterprise
+    description: Coordinate shared team workflows.
+    highlights:
+      - Team workspaces
+      - Custom CRM sync
+      - Volume credits
+faq:
+  - id: research
+    question: Can agents prepare research before a call?
+    factIds:
+      - research
+  - id: workspace
+    question: What work sits alongside research in the workspace?
+    factIds:
+      - workspace
+  - id: crm
+    question: Does RegieGO connect with HubSpot?
+    factIds:
+      - crm
+  - id: question-research-workspace
+    question: Which plan includes research workspace?
+    factIds:
+      - research-workspace
+  - id: question-custom-crm-sync
+    question: Which plan includes custom crm sync?
+    factIds:
+      - custom-crm-sync

@@ -1,0 +1,115 @@
+id: marketing-keyword-research
+sourceRecordId: p1-row-168
+category:
+  primary: Marketing
+  secondary: SEO
+toolIds:
+  - semrush-93d66175
+  - writesonic-5e99c936
+  - se-ranking-027f0ba0
+  - mangools-891f1e26
+  - keyword-insights-be2deaf0
+  - frase-9ac4e84b
+  - seo-ai-1cc0c7f2
+  - surfer-da2c37a8
+workflow:
+  status: published
+  revision: 14
+cover:
+  candidates:
+    - candidateId: cover-mu2su1eq-ea7a87d2
+      src: marketing-keyword-research/cover-mu2su1eq-ea7a87d2.webp
+      width: 1672
+      height: 941
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen
+        theme: Keyword ideas grouped into topic clusters and a content plan
+        createdAt: 2026-09-15T15:00:42.609Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-15T15:01:35.598Z
+    - candidateId: cover-mu3lra2f-2a5de686
+      src: marketing-keyword-research/cover-mu3lra2f-2a5de686.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.48
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A circular research instrument filters seed ideas into intent clusters
+          and a selective evidence-backed page queue.
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T04:30:35.412Z
+    - candidateId: cover-mu3n2dw3-b5f06f18
+      src: marketing-keyword-research/cover-mu3n2dw3-b5f06f18.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.54
+        y: 0.47
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A content strategist reviews search-intent clusters on a glass wall and
+          turns the strongest evidence into a focused page queue.
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T05:07:10.719Z
+    - candidateId: cover-mu3nlxc6-aff0ed32
+      src: marketing-keyword-research/cover-mu3nlxc6-aff0ed32.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A tactile content atlas gathers search questions into evidence-backed
+          intent clusters and a focused page plan.
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T05:22:22.939Z
+    - candidateId: cover-mu496xqj-f57d5617
+      src: marketing-keyword-research/cover-mu496xqj-f57d5617.webp
+      width: 1024
+      height: 1024
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen built-in tool
+        theme: Content strategist selecting evidence-backed topics for an editorial plan
+        createdAt: 2026-09-16T15:26:21.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T15:26:25.554Z
+  selectedCandidateId: cover-mu496xqj-f57d5617
+review:
+  revision: 14
+  seo:
+    status: index
+    rationale: Turn Keyword Ideas into a Content Plan remains a substantive task
+      guide; this revision adds explicit, schema-backed core-phrase highlighting
+      without changing its search intent.
+  independentValue: Turn Keyword Ideas into a Content Plan provides independently
+    useful, source-backed task guidance, tool comparison, workflow steps,
+    checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.743Z
+publishedAt: 2026-09-16T18:52:01.743Z

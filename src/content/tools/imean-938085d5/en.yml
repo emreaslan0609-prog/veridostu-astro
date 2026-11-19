@@ -1,0 +1,69 @@
+locale: en
+name: iMean
+slug: imean
+summary: Compare flight options, fares, and itinerary tradeoffs with iMean.
+factGroups:
+  - id: features
+    label: Features
+    summary: iMean helps travelers narrow flight options and continue to booking.
+  - id: pricing
+    label: Pricing
+    summary: iMean offers free daily access and a paid unlimited tier.
+  - id: limits
+    label: Limits
+    summary: Displayed fares, availability, included baggage, and booking terms can
+      change at the provider checkout.
+factLabels:
+  - id: feature-1
+    label: Flexible dates
+  - id: feature-2
+    label: Stops and duration
+  - id: feature-3
+    label: Airline comparison
+  - id: feature-4
+    label: Fare comparison
+  - id: feature-5
+    label: Trip preferences
+  - id: feature-6
+    label: Booking handoff
+pricingPlans:
+  - id: free-access
+    name: Flight search access
+    description: For travelers comparing available flight options.
+    highlights:
+      - Search and compare itineraries
+      - Apply available filters
+      - Continue to a booking provider
+  - id: premium
+    name: Premium
+    description: For unlimited iMean trip planning.
+    billingNote: Monthly subscription.
+    highlights:
+      - Unlimited trip planning
+      - Flight and hotel suggestions
+      - Personalized itinerary assistance
+faq:
+  - id: faq-1
+    question: How does iMean handle flexible dates?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does iMean handle stops and duration?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does iMean handle airline comparison?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does iMean handle fare comparison?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does iMean handle trip preferences?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does iMean handle booking handoff?
+    factIds:
+      - feature-6

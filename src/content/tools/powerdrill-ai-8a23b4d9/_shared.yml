@@ -1,0 +1,187 @@
+id: powerdrill-ai-8a23b4d9
+website: https://powerdrill.ai
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+facts:
+  - id: uploads
+    groupId: features
+    key: CSV uploads
+    value: Upload Excel, CSV, PDF, and document files for analysis.
+    source: https://powerdrill.ai/pricing
+    sourceTitle: Powerdrill Bloom Pricing
+    verifiedAt: 2026-09-17
+  - id: insights
+    groupId: features
+    key: Generated insights
+    value: Generate insights, charts, and summaries from uploaded or discovered data.
+    source: https://powerdrill.ai/pricing
+    sourceTitle: Powerdrill Bloom Pricing
+    verifiedAt: 2026-09-17
+  - id: search
+    groupId: features
+    key: Open-data search
+    value: Search built-in open data sources and use advanced retrieval on paid plans.
+    source: https://powerdrill.ai/pricing
+    sourceTitle: Powerdrill Bloom Pricing
+    verifiedAt: 2026-09-17
+  - id: skills
+    groupId: features
+    key: Agent skills
+    value: Run built-in skills, with custom agent skills available on paid plans.
+    source: https://powerdrill.ai/pricing
+    sourceTitle: Powerdrill Bloom Pricing
+    verifiedAt: 2026-09-17
+  - id: outputs
+    groupId: features
+    key: Office outputs
+    value: Create slides, documents, sheets, and images from agent work.
+    source: https://powerdrill.ai/pricing
+    sourceTitle: Powerdrill Bloom Pricing
+    verifiedAt: 2026-09-17
+  - id: scheduling
+    groupId: features
+    key: Scheduled tasks
+    value: Schedule recurring agent tasks, with one task on Free and twenty on paid
+      individual plans.
+    source: https://powerdrill.ai/pricing
+    sourceTitle: Powerdrill Bloom Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://powerdrill.ai/pricing
+    sourceTitle: Powerdrill Bloom Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 199
+      currency: USD
+      billingPeriod: year
+    source: https://powerdrill.ai/pricing
+    sourceTitle: Powerdrill Bloom Pricing
+    verifiedAt: 2026-09-17
+  - id: plus
+    price:
+      status: known
+      amount: 399
+      currency: USD
+      billingPeriod: year
+    source: https://powerdrill.ai/pricing
+    sourceTitle: Powerdrill Bloom Pricing
+    verifiedAt: 2026-09-17
+  - id: premium
+    price:
+      status: known
+      amount: 1990
+      currency: USD
+      billingPeriod: year
+    source: https://powerdrill.ai/pricing
+    sourceTitle: Powerdrill Bloom Pricing
+    verifiedAt: 2026-09-17
+  - id: team-pro
+    price:
+      status: known
+      amount: 199
+      currency: USD
+      billingPeriod: seat/year
+    source: https://powerdrill.ai/pricing
+    sourceTitle: Powerdrill Bloom Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5j0uv8-4b06e8fd
+    status: complete
+    exitCode: 0
+    url: https://powerdrill.ai
+    finalUrl: https://powerdrill.ai/
+    capturedAt: 2026-09-17T12:49:23.788Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: powerdrill-ai-8a23b4d9/mu5j0uv8-4b06e8fd/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 53248
+    favicon:
+      path: powerdrill-ai-8a23b4d9/mu5j0uv8-4b06e8fd/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://powerdrill.ai/favicon.ico?favicon.3-yuflv4u4-fa.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5j0uv8-4b06e8fd
+    status: complete
+    exitCode: 0
+    url: https://powerdrill.ai
+    finalUrl: https://powerdrill.ai/
+    capturedAt: 2026-09-17T12:49:23.788Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: powerdrill-ai-8a23b4d9/mu5j0uv8-4b06e8fd/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 53248
+    favicon:
+      path: powerdrill-ai-8a23b4d9/mu5j0uv8-4b06e8fd/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://powerdrill.ai/favicon.ico?favicon.3-yuflv4u4-fa.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Powerdrill AI has a complete, independently useful product profile
+      with sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Powerdrill AI provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.400Z
+publishedAt: 2026-09-17T13:14:53.935Z

@@ -1,0 +1,162 @@
+id: layla-5a40bd14
+website: https://layla.ai/
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: brief
+    groupId: features
+    key: Travel inputs
+    value: Provide dates, destinations, budget, and travel style for a day-by-day
+      plan.
+    source: https://layla.ai/
+    sourceTitle: 'Meet Layla: AI Trip Planner 2026 | Trusted by Millions'
+    verifiedAt: 2026-09-15
+  - id: editing
+    groupId: features
+    key: Itinerary changes
+    value: Refine the plan in conversation, including multi-city and road-trip
+      arrangements.
+    source: https://layla.ai/
+    sourceTitle: 'Meet Layla: AI Trip Planner 2026 | Trusted by Millions'
+    verifiedAt: 2026-09-15
+  - id: expert
+    groupId: features
+    key: Human expert option
+    value: Human travel experts can plan, book, and manage trips alongside the AI
+      workflow.
+    source: https://layla.ai/
+    sourceTitle: 'Meet Layla: AI Trip Planner 2026 | Trusted by Millions'
+    verifiedAt: 2026-09-15
+  - id: accommodation-discovery
+    groupId: features
+    key: Accommodation discovery
+    value: Find accommodation ideas that fit the destination, dates, budget, and
+      travel style.
+    source: https://layla.ai/
+    sourceTitle: 'Meet Layla: AI Trip Planner 2026 | Trusted by Millions'
+    verifiedAt: 2026-09-16
+  - id: booking-support
+    groupId: features
+    key: Booking support
+    value: Move from an itinerary into booking and trip management with Layla or a
+      human travel expert.
+    source: https://layla.ai/
+    sourceTitle: 'Meet Layla: AI Trip Planner 2026 | Trusted by Millions'
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://layla.ai/
+    sourceTitle: 'Meet Layla: AI Trip Planner 2026 | Trusted by Millions'
+    verifiedAt: 2026-09-15
+  - id: premium
+    price:
+      status: known
+      amount: 49
+      currency: USD
+      billingPeriod: year
+    source: https://layla.ai/
+    sourceTitle: 'Meet Layla: AI Trip Planner 2026 | Trusted by Millions'
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap-1
+    text: Tripplanner.ai sends its create-trip workflow to Layla, so it is not
+      counted as a separate alternative.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 7
+assets:
+  candidate:
+    captureId: mu47s673-334c3193
+    status: complete
+    exitCode: 0
+    url: https://layla.ai/
+    finalUrl: https://layla.ai/
+    capturedAt: 2026-09-16T14:46:56.613Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 10000
+        locale: en-US
+    screenshot:
+      path: layla-5a40bd14/mu47s673-334c3193/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 71014
+    favicon:
+      path: layla-5a40bd14/mu47s673-334c3193/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 393
+      height: 393
+      bytes: 27294
+      sourceUrl: https://layla.ai/theme/layla/new-favicon.webp
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47s673-334c3193
+    status: complete
+    exitCode: 0
+    url: https://layla.ai/
+    finalUrl: https://layla.ai/
+    capturedAt: 2026-09-16T14:46:56.613Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 10000
+        locale: en-US
+    screenshot:
+      path: layla-5a40bd14/mu47s673-334c3193/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 71014
+    favicon:
+      path: layla-5a40bd14/mu47s673-334c3193/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 393
+      height: 393
+      bytes: 27294
+      sourceUrl: https://layla.ai/theme/layla/new-favicon.webp
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 7
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Layla has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.690Z
+publishedAt: 2026-09-17T03:16:24.347Z

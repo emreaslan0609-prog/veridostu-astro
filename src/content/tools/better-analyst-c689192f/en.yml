@@ -1,0 +1,89 @@
+locale: en
+name: Better Analyst
+slug: better-analyst
+summary: Connect CSV and business data, ask analytical questions, build
+  dashboards, and automate recurring transformations and delivery.
+factGroups:
+  - id: features
+    label: Features
+    summary: An end-to-end AI analytics workspace for files and connected sources.
+  - id: pricing
+    label: Pricing
+    summary: Free access plus Starter, Max, Business, and custom options.
+factLabels:
+  - id: csv
+    label: CSV source
+  - id: transform
+    label: Data transformation
+  - id: visualization
+    label: Data visualization
+  - id: code
+    label: Code transparency
+  - id: dashboards
+    label: AI dashboards
+  - id: flows
+    label: Data Flows
+pricingPlans:
+  - id: free
+    name: Free
+    description: For starting analysis without a credit card.
+    highlights:
+      - Free forever access
+      - File analysis
+      - Core conversational workflow
+  - id: starter
+    name: Starter
+    description: For premium file analysis and recurring work.
+    billingNote: First month $10, then regular monthly price $20.
+    highlights:
+      - 250 chat messages per month
+      - 2,500 AI actions
+      - Two automated dashboards
+  - id: max
+    name: Max
+    description: For power users and teams with connected data.
+    billingNote: First month $20 per user, then regular monthly price $40 per user.
+    highlights:
+      - Unlimited chat messages
+      - 5,000 AI actions per user
+      - Ten connected data sources
+  - id: business
+    name: Business
+    description: For advanced organizational and embedded analytics.
+    billingNote: First month $40 per user, then regular monthly price $80 per user.
+    highlights:
+      - 15,000 AI actions per user
+      - 20 automated dashboards
+      - Row-level security and white-label embeds
+  - id: custom
+    name: Custom
+    description: For tailored usage, connectors, dashboards, and embeds.
+    highlights:
+      - Custom AI action volumes
+      - Custom data connectors
+      - Expanded embed controls
+faq:
+  - id: faq-csv
+    question: Can Better Analyst use CSV files?
+    factIds:
+      - csv
+  - id: faq-clean
+    question: Can it clean and reshape data?
+    factIds:
+      - transform
+  - id: faq-chart
+    question: Can it create charts?
+    factIds:
+      - visualization
+  - id: faq-code
+    question: Can I inspect generated analysis code?
+    factIds:
+      - code
+  - id: faq-dashboard
+    question: Can it build dashboards?
+    factIds:
+      - dashboards
+  - id: faq-flow
+    question: Can recurring data work be automated?
+    factIds:
+      - flows

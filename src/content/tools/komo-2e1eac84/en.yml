@@ -1,0 +1,86 @@
+locale: en
+name: Komo
+slug: komo
+summary: Search, explore, and discuss web topics through cited AI answers and
+  linked discovery results.
+factGroups:
+  - id: features
+    label: Features
+    summary: Komo supports source-oriented online research with product-specific
+      search, review, and output controls.
+  - id: pricing
+    label: Pricing
+    summary: Komo offers the plans listed below on its official pricing material.
+  - id: limits
+    label: Limits
+    summary: Coverage, quotas, and advanced controls vary by plan and source
+      availability.
+factLabels:
+  - id: feature-1
+    label: AI search
+  - id: feature-2
+    label: Explore mode
+  - id: feature-3
+    label: Discussion mode
+  - id: feature-4
+    label: Source links
+  - id: feature-5
+    label: Image search
+  - id: feature-6
+    label: Query suggestions
+pricingPlans:
+  - id: free
+    name: Free
+    description: For free access to Komo.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: basic
+    name: Basic
+    description: For basic access to Komo.
+    billingNote: Displayed monthly price; billing terms may vary by purchase option.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: premium
+    name: Premium
+    description: For premium access to Komo.
+    billingNote: Displayed monthly price; billing terms may vary by purchase option.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+  - id: business
+    name: Business
+    description: For business access to Komo.
+    highlights:
+      - Access to the product workflow
+      - Plan-specific usage allowance
+      - Official support and account controls
+faq:
+  - id: faq-1
+    question: How does Komo handle ai search?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does Komo handle explore mode?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does Komo handle discussion mode?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does Komo handle source links?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does Komo handle image search?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does Komo handle query suggestions?
+    factIds:
+      - feature-6

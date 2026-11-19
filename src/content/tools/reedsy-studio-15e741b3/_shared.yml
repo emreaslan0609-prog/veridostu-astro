@@ -1,0 +1,184 @@
+id: reedsy-studio-15e741b3
+website: https://reedsy.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-plot-generator
+    groupId: features
+    key: AI plot generator
+    value: Generate structured plot ideas by genre, tone, ending type, story
+      framework, protagonist, conflict, and stakes.
+    source: https://reedsy.com/studio/generators/plot/
+    sourceTitle: Reedsy Plot Generator
+    verifiedAt: 2026-09-17
+  - id: feature-title-generator
+    groupId: features
+    key: Book title generators
+    value: Create genre-specific book-title options with an explanation of what each
+      suggestion captures.
+    source: https://reedsy.com/studio/generators/
+    sourceTitle: Reedsy Writing Generators
+    verifiedAt: 2026-09-17
+  - id: feature-character-names
+    groupId: features
+    key: Character name generators
+    value: Filter character-name ideas by archetype, personality, genre, and
+      setting, with meanings and etymology.
+    source: https://reedsy.com/studio/generators/
+    sourceTitle: Reedsy Writing Generators
+    verifiedAt: 2026-09-17
+  - id: feature-boards
+    groupId: features
+    key: Planning Boards
+    value: Organize outlines, characters, research, locations, and worldbuilding
+      notes on flexible Boards.
+    source: https://reedsy.com/studio/
+    sourceTitle: Reedsy Studio
+    verifiedAt: 2026-09-17
+  - id: feature-collaboration
+    groupId: features
+    key: Live collaboration
+    value: Invite co-authors, editors, or proofreaders to edit, comment, and respond
+      inside the manuscript.
+    source: https://reedsy.com/studio/
+    sourceTitle: Reedsy Studio
+    verifiedAt: 2026-09-17
+  - id: feature-export
+    groupId: features
+    key: Book export
+    value: Typeset and export manuscripts as EPUB files or print-ready PDFs using
+      book templates.
+    source: https://reedsy.com/studio/
+    sourceTitle: Reedsy Studio
+    verifiedAt: 2026-09-17
+  - id: limit-ai-scope
+    groupId: limits
+    key: AI scope
+    value: The AI generators produce options and story structures; they do not write
+      a complete novel or make creative decisions for the author.
+    source: https://reedsy.com/studio/generators/
+    sourceTitle: Reedsy Writing Generators
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://reedsy.com/studio/pricing/
+    sourceTitle: Reedsy Studio Pricing
+    verifiedAt: 2026-09-17
+  - id: craft
+    price:
+      status: known
+      amount: 4.99
+      currency: USD
+      billingPeriod: month
+    source: https://reedsy.com/studio/resources/book-writing-software-faq/
+    sourceTitle: Reedsy Studio FAQ
+    verifiedAt: 2026-09-17
+  - id: outlining
+    price:
+      status: known
+      amount: 7.99
+      currency: USD
+      billingPeriod: month
+    source: https://reedsy.com/studio/resources/book-writing-software-faq/
+    sourceTitle: Reedsy Studio FAQ
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5ns1uo-7ba42386
+    status: complete
+    exitCode: 0
+    url: https://reedsy.com
+    finalUrl: https://reedsy.com/
+    capturedAt: 2026-09-17T15:02:31.014Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: reedsy-studio-15e741b3/mu5ns1uo-7ba42386/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 24432
+    favicon:
+      path: reedsy-studio-15e741b3/mu5ns1uo-7ba42386/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 6517
+      sourceUrl: https://assets-cdn.reedsy.com/assets/icons/favicon/favicon-192x192-d4b34b04ac49987d0184b404d0cef318e1dac50fcfad922563884e1ff34b947f.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5ns1uo-7ba42386
+    status: complete
+    exitCode: 0
+    url: https://reedsy.com
+    finalUrl: https://reedsy.com/
+    capturedAt: 2026-09-17T15:02:31.014Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: reedsy-studio-15e741b3/mu5ns1uo-7ba42386/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 24432
+    favicon:
+      path: reedsy-studio-15e741b3/mu5ns1uo-7ba42386/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 6517
+      sourceUrl: https://assets-cdn.reedsy.com/assets/icons/favicon/favicon-192x192-d4b34b04ac49987d0184b404d0cef318e1dac50fcfad922563884e1ff34b947f.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: The page provides a distinct, source-backed Reedsy Studio profile
+      covering planning generators, boards, manuscript collaboration,
+      typesetting, exports, pricing, and creative limitations.
+  independentValue: Reedsy Studio has product-specific, source-backed guidance
+    that separates its idea generators from its manuscript planning,
+    collaboration, typesetting, and publishing-export workflows while stating
+    the limits of the AI assistance.
+  approvedAt: 2026-09-18T02:17:46.098Z
+publishedAt: 2026-09-18T02:17:48.537Z

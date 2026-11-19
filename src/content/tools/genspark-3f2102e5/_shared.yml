@@ -1,0 +1,199 @@
+id: genspark-3f2102e5
+website: https://www.genspark.ai
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: sheets
+    groupId: features
+    key: Spreadsheet analysis
+    value: AI Sheets accepts Excel and other uploaded files, combines data
+      collection with cleaning and formulas, and exposes the code and
+      calculation logic.
+    source: https://www.genspark.ai/helpcenter/ai-sheets
+    sourceTitle: AI Sheets | Genspark Help Center
+    verifiedAt: 2026-09-15
+  - id: export
+    groupId: features
+    key: Workbook editing and export
+    value: Edit cells manually or by prompt, ask for answers with cell references,
+      and export XLSX files with formulas and formatting.
+    source: https://www.genspark.ai/helpcenter/ai-sheets
+    sourceTitle: AI Sheets | Genspark Help Center
+    verifiedAt: 2026-09-15
+  - id: research
+    groupId: features
+    key: Multi-step research
+    value: Super Agent plans a request, selects tools, and works through research,
+      analysis, and content tasks using files and connected context.
+    source: https://www.genspark.ai/helpcenter/super-agent
+    sourceTitle: Super Agent | Genspark Help Center
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: Spreadsheet compatibility
+    value: Mobile access is view-only. AI Sheets does not execute VBA or support
+      Power Query, Power Pivot, or legacy Excel data connections.
+    source: https://www.genspark.ai/helpcenter/ai-sheets
+    sourceTitle: AI Sheets | Genspark Help Center
+    verifiedAt: 2026-09-15
+  - id: credits
+    groupId: limits
+    key: Credit limits
+    value: Paid credit allocations reset each month without rollover. Plus and Pro
+      offer several credit tiers; specific task costs depend on the agent used.
+    source: https://www.genspark.ai/helpcenter/membership-plans
+    sourceTitle: Membership Plans | Genspark Help Center
+    verifiedAt: 2026-09-15
+  - id: ai-slides
+    groupId: features
+    key: Presentation generation
+    value: AI Slides researches, structures, designs, and generates presentations
+      from prompts or uploaded documents.
+    source: https://www.genspark.ai/helpcenter/ai-slides
+    sourceTitle: AI Slides | Genspark Help Center
+    verifiedAt: 2026-09-16
+  - id: slide-export
+    groupId: features
+    key: Presentation export
+    value: Export generated decks as PDF, PPTX, or Google Slides on supported plans.
+    source: https://www.genspark.ai/helpcenter/ai-slides
+    sourceTitle: AI Slides | Genspark Help Center
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.genspark.ai/helpcenter/membership-plans
+    sourceTitle: Membership Plans | Genspark Help Center
+    verifiedAt: 2026-09-15
+  - id: plus
+    price:
+      status: unknown
+    source: https://www.genspark.ai/helpcenter/membership-plans
+    sourceTitle: Membership Plans | Genspark Help Center
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: unknown
+    source: https://www.genspark.ai/helpcenter/membership-plans
+    sourceTitle: Membership Plans | Genspark Help Center
+    verifiedAt: 2026-09-15
+  - id: team
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://www.genspark.ai/helpcenter/team-enterprise-plans
+    sourceTitle: Team & Enterprise Plans | Genspark Help Center
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.genspark.ai/helpcenter/team-enterprise-plans
+    sourceTitle: Team & Enterprise Plans | Genspark Help Center
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: pricing-verification
+    text: The official membership page confirms Free, Plus, Pro and variable paid
+      credit tiers, but the linked purchase page redirects to login. Plus and
+      Pro numeric prices remain unverified. Cloud Computer is a separate runtime
+      subscription, not required for the spreadsheet/research workflow.
+    author: Codex
+workflow:
+  status: published
+  revision: 8
+assets:
+  candidate:
+    captureId: mu6e2etc-71b17a98
+    status: complete
+    exitCode: 0
+    url: https://www.genspark.ai
+    finalUrl: https://www.genspark.ai/
+    capturedAt: 2026-09-18T03:18:24.388Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: genspark-3f2102e5/mu6e2etc-71b17a98/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 8486
+    favicon:
+      path: genspark-3f2102e5/mu6e2etc-71b17a98/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 2004
+      sourceUrl: https://www.genspark.ai/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu6e2etc-71b17a98
+    status: complete
+    exitCode: 0
+    url: https://www.genspark.ai
+    finalUrl: https://www.genspark.ai/
+    capturedAt: 2026-09-18T03:18:24.388Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: genspark-3f2102e5/mu6e2etc-71b17a98/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 8486
+    favicon:
+      path: genspark-3f2102e5/mu6e2etc-71b17a98/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 2004
+      sourceUrl: https://www.genspark.ai/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 8
+  seo:
+    status: index
+    rationale: Genspark has an independently useful profile with sourced
+      capabilities, pricing, limitations, FAQ, and published Scenario
+      relationships.
+  independentValue: Genspark provides a source-backed product profile covering AI
+    Sheets and Super Agent workflows, current plan details, decision-focused
+    FAQ, limitations, and verified official-site assets.
+  approvedAt: 2026-09-18T05:13:38.140Z
+publishedAt: 2026-09-18T05:13:38.603Z

@@ -1,0 +1,166 @@
+id: rytr-4f3dc408
+website: https://rytr.me/
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: drafting
+    groupId: features
+    key: Blog outlines
+    value: Generate a blog outline from a topic using its blog idea and outline use
+      case.
+    source: https://rytr.me/use-cases/blog-idea-outline
+    sourceTitle: Blog Outline Generator | Use Cases | Rytr
+    verifiedAt: 2026-09-15
+  - id: editing
+    groupId: features
+    key: Text editing
+    value: Expand, shorten, reword, or continue a passage and improve grammar and
+      tone.
+    source: https://rytr.me/
+    sourceTitle: Free AI Writer, Content Generator & Writing Assistant | Rytr
+    verifiedAt: 2026-09-15
+  - id: voice
+    groupId: features
+    key: Tone matching
+    value: Use a writing sample to create a personalized tone; available tones
+      depend on the plan.
+    source: https://rytr.me/
+    sourceTitle: Free AI Writer, Content Generator & Writing Assistant | Rytr
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: Generation allowance
+    value: Free includes 10,000 generated characters per month. The paid tiers
+      provide unlimited generation.
+    source: https://rytr.me/pricing
+    sourceTitle: Pricing - Rytr
+    verifiedAt: 2026-09-15
+  - id: no-custom-tone-match
+    groupId: features
+    key: No custom tone match
+    value: The Free plan includes no custom tone match.
+    source: https://rytr.me/pricing
+    sourceTitle: Pricing - Rytr
+    verifiedAt: 2026-09-16
+  - id: multiple-tone-matches
+    groupId: features
+    key: Multiple tone matches
+    value: Multiple tone matches is available with the Premium plan.
+    source: https://rytr.me/pricing
+    sourceTitle: Pricing - Rytr
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://rytr.me/pricing
+    sourceTitle: Pricing - Rytr
+    verifiedAt: 2026-09-15
+  - id: unlimited
+    price:
+      status: known
+      amount: 7.5
+      currency: USD
+      billingPeriod: month
+    source: https://rytr.me/pricing
+    sourceTitle: Pricing - Rytr
+    verifiedAt: 2026-09-15
+  - id: premium
+    price:
+      status: known
+      amount: 24.16
+      currency: USD
+      billingPeriod: month
+    source: https://rytr.me/pricing
+    sourceTitle: Pricing - Rytr
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu478ruj-b8d7d427
+    status: complete
+    exitCode: 0
+    url: https://rytr.me/
+    finalUrl: https://rytr.me/
+    capturedAt: 2026-09-16T14:31:51.581Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: rytr-4f3dc408/mu478ruj-b8d7d427/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 54546
+    favicon:
+      path: rytr-4f3dc408/mu478ruj-b8d7d427/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://rytr.me/favicon.ico?favicon.704b343f.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu478ruj-b8d7d427
+    status: complete
+    exitCode: 0
+    url: https://rytr.me/
+    finalUrl: https://rytr.me/
+    capturedAt: 2026-09-16T14:31:51.581Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: rytr-4f3dc408/mu478ruj-b8d7d427/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 54546
+    favicon:
+      path: rytr-4f3dc408/mu478ruj-b8d7d427/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://rytr.me/favicon.ico?favicon.704b343f.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Rytr has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.835Z
+publishedAt: 2026-09-17T03:16:41.028Z

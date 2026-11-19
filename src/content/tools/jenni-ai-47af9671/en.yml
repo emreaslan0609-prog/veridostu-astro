@@ -1,0 +1,79 @@
+locale: en
+name: Jenni AI
+slug: jenni-ai
+summary: Draft and revise documents with AI autocomplete, PDF-based research, citations, chat, and structured export options.
+factGroups:
+  - id: features
+    label: Features
+    summary: Jenni combines document drafting, source uploads, citations, editing, and research chat.
+  - id: pricing
+    label: Pricing
+    summary: Three plans increase monthly AI allowances, upload limits, export access, and support.
+  - id: limits
+    label: Limits
+    summary: Usage and PDF size or page limits depend on the selected plan.
+factLabels:
+  - id: feature-autocomplete
+    label: AI autocomplete
+  - id: feature-editing
+    label: AI editing
+  - id: feature-chat
+    label: Document chat
+  - id: feature-pdf-upload
+    label: PDF uploads
+  - id: feature-citations
+    label: Citations
+  - id: feature-export
+    label: Document export
+  - id: limit-usage
+    label: Usage limits
+pricingPlans:
+  - id: free
+    name: Free
+    description: For trying Jenni with small daily or one-time AI allowances.
+    highlights:
+      - 10 AI autocompletes per day
+      - 10 PDF uploads
+      - 5 AI chat messages
+      - Body-content export
+  - id: plus
+    name: Plus
+    description: For regular drafting and research with larger monthly allowances.
+    highlights:
+      - 5,000 autocompletes per month
+      - 500 AI edits per month
+      - 500 AI chat messages per month
+      - Unlimited PDF uploads
+  - id: pro
+    name: Pro
+    description: For heavy document work that needs uncapped core AI features.
+    highlights:
+      - Unlimited AI autocomplete
+      - Unlimited AI edits and chat
+      - Unlimited reviews
+      - Priority support
+faq:
+  - id: faq-autocomplete
+    question: How does Jenni continue a draft?
+    factIds:
+      - feature-autocomplete
+  - id: faq-editing
+    question: Can Jenni revise selected text?
+    factIds:
+      - feature-editing
+  - id: faq-chat
+    question: Can I ask questions while working with a document?
+    factIds:
+      - feature-chat
+  - id: faq-pdfs
+    question: Can I upload PDFs to Jenni?
+    factIds:
+      - feature-pdf-upload
+  - id: faq-citations
+    question: Does Jenni support formatted citations?
+    factIds:
+      - feature-citations
+  - id: faq-export
+    question: What can I export from Jenni?
+    factIds:
+      - feature-export

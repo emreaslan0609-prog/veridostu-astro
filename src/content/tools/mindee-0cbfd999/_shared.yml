@@ -1,0 +1,165 @@
+id: mindee-0cbfd999
+website: https://www.mindee.com
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: extract
+    groupId: features
+    key: Input and output
+    value: Convert photos, PDFs, and handwritten documents into structured JSON
+      through the API.
+    source: https://www.mindee.com/
+    sourceTitle: AI Document Processing API - Mindee
+    verifiedAt: 2026-09-15
+  - id: preprocessing
+    groupId: features
+    key: Document preparation
+    value: Split batches, classify documents, and crop multiple records from a page
+      before extraction.
+    source: https://www.mindee.com/
+    sourceTitle: AI Document Processing API - Mindee
+    verifiedAt: 2026-09-15
+  - id: chaining
+    groupId: features
+    key: API chaining
+    value: Combine document preparation and extraction models in one API call.
+    source: https://www.mindee.com/
+    sourceTitle: AI Document Processing API - Mindee
+    verifiedAt: 2026-09-15
+  - id: credits
+    groupId: limits
+    key: Page billing
+    value: The pricing page defines one processed page as one credit; Enterprise
+      starts at 500,000 credits per year.
+    source: https://www.mindee.com/pricing
+    sourceTitle: OCR API Pricing - Mindee
+    verifiedAt: 2026-09-15
+  - id: live-chat
+    groupId: features
+    key: Live chat
+    value: The Pro plan includes live chat.
+    source: https://www.mindee.com/pricing
+    sourceTitle: OCR API Pricing - Mindee
+    verifiedAt: 2026-09-16
+  - id: custom-requirements
+    groupId: features
+    key: Custom requirements
+    value: Custom requirements is available with the Enterprise plan.
+    source: https://www.mindee.com/pricing
+    sourceTitle: OCR API Pricing - Mindee
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: starter
+    price:
+      status: unknown
+    source: https://www.mindee.com/pricing
+    sourceTitle: OCR API Pricing - Mindee
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: unknown
+    source: https://www.mindee.com/pricing
+    sourceTitle: OCR API Pricing - Mindee
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.mindee.com/pricing
+    sourceTitle: OCR API Pricing - Mindee
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap-1
+    text: The retrieved price page exposes amounts but omits currency and contains
+      unresolved platform-fee placeholders. Starter and Pro numeric prices
+      remain unverified.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47q0ii-b792fe40
+    status: complete
+    exitCode: 0
+    url: https://www.mindee.com
+    finalUrl: https://www.mindee.com/
+    capturedAt: 2026-09-16T14:45:15.941Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: mindee-0cbfd999/mu47q0ii-b792fe40/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 75934
+    favicon:
+      path: mindee-0cbfd999/mu47q0ii-b792fe40/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 414
+      sourceUrl: https://cdn.prod.website-files.com/67e9eeb19d0cc4c32feb7410/67ef7c3fd895da684ed9951e_favicon-mindee.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47q0ii-b792fe40
+    status: complete
+    exitCode: 0
+    url: https://www.mindee.com
+    finalUrl: https://www.mindee.com/
+    capturedAt: 2026-09-16T14:45:15.941Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: mindee-0cbfd999/mu47q0ii-b792fe40/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 75934
+    favicon:
+      path: mindee-0cbfd999/mu47q0ii-b792fe40/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 414
+      sourceUrl: https://cdn.prod.website-files.com/67e9eeb19d0cc4c32feb7410/67ef7c3fd895da684ed9951e_favicon-mindee.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Mindee has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.738Z
+publishedAt: 2026-09-17T03:16:28.859Z

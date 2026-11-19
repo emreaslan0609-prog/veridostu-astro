@@ -1,0 +1,86 @@
+locale: en
+name: JetBrains AI Assistant
+slug: jetbrains-ai-assistant
+summary: IDE-native AI assistance for JetBrains products, including contextual
+  completion, chat, code generation, explanations, refactoring help, and coding
+  agents.
+factGroups:
+  - id: features
+    label: Features
+    summary: JetBrains AI Assistant works inside JetBrains IDEs with project
+      context, inline completion, chat, editing actions, and flexible model
+      configuration.
+factLabels:
+  - id: completion
+    label: Contextual completion
+  - id: accept-controls
+    label: Suggestion controls
+  - id: local-cloud
+    label: Local and cloud models
+  - id: chat
+    label: Project-aware chat
+  - id: agents
+    label: Coding agents
+  - id: automation
+    label: Routine automation
+pricingPlans:
+  - id: free
+    name: AI Free
+    description: For light IDE-native completion and occasional AI assistance.
+    highlights:
+      - 3 AI Credits per 30 days
+      - Cloud code completion
+      - IDE integration
+      - No subscription fee
+  - id: pro
+    name: AI Pro
+    description: For regular AI-enhanced IDE workflows and occasional agent use.
+    billingNote: $100 per user per year for individuals on annual billing.
+    highlights:
+      - 10 AI Credits per 30 days
+      - Credit top-ups
+      - AI chat
+      - Coding agents
+  - id: ultimate
+    name: AI Ultimate
+    description: For frequent use of coding agents and other credit-consuming AI features.
+    billingNote: $300 per user per year for individuals on annual billing.
+    highlights:
+      - 35 AI Credits per 30 days
+      - Credit top-ups
+      - Frequent agent use
+      - All core AI features
+  - id: enterprise
+    name: AI Enterprise
+    description: For organizations requiring enterprise security, administration,
+      and custom AI integrations.
+    highlights:
+      - Enterprise security
+      - Custom AI integrations
+      - Organization controls
+      - Higher resource allocation
+faq:
+  - id: completion
+    question: Can AI Assistant complete whole functions?
+    factIds:
+      - completion
+  - id: partial-accept
+    question: Can I accept only part of a suggestion?
+    factIds:
+      - accept-controls
+  - id: models
+    question: Can completion use a local or custom model?
+    factIds:
+      - local-cloud
+  - id: context
+    question: Does chat understand project context?
+    factIds:
+      - chat
+  - id: agents
+    question: Can it handle changes across several files?
+    factIds:
+      - agents
+  - id: automation
+    question: Which routine development artifacts can it generate?
+    factIds:
+      - automation

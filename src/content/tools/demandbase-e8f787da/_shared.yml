@@ -1,0 +1,165 @@
+id: demandbase-e8f787da
+website: https://www.demandbase.com
+category: Sales
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: ai-priority
+    groupId: features
+    key: Account prioritization
+    value: AI analyzes signals and buying-group activity to prioritize accounts.
+    source: https://www.demandbase.com/
+    sourceTitle: ABM Platform for B2B Sales & Marketing Success | Demandbase
+    verifiedAt: 2026-09-15
+  - id: account-view
+    groupId: features
+    key: Shared account context
+    value: Connect account, buying-group, and engagement data for sales and
+      marketing work.
+    source: https://www.demandbase.com/
+    sourceTitle: ABM Platform for B2B Sales & Marketing Success | Demandbase
+    verifiedAt: 2026-09-15
+  - id: pricing-model
+    groupId: pricing
+    key: Platform and user fees
+    value: Demandbase One pricing includes a platform fee plus a flat per-user fee.
+    source: https://www.demandbase.com/pricing/
+    sourceTitle: Pricing | Demandbase
+    verifiedAt: 2026-09-15
+  - id: packaging
+    groupId: limits
+    key: Combined platform
+    value: Demandbase One is sold as a combined Sales and Marketing platform rather
+      than separate standalone versions.
+    source: https://www.demandbase.com/pricing/
+    sourceTitle: Pricing | Demandbase
+    verifiedAt: 2026-09-15
+  - id: tailored-configuration
+    groupId: features
+    key: Tailored configuration
+    value: The Demandbase One plan includes tailored configuration.
+    source: https://www.demandbase.com/pricing/
+    sourceTitle: Pricing | Demandbase
+    verifiedAt: 2026-09-16
+  - id: shared-platform
+    groupId: features
+    key: Shared platform
+    value: Shared platform is available with the Demandbase One plan.
+    source: https://www.demandbase.com/pricing/
+    sourceTitle: Pricing | Demandbase
+    verifiedAt: 2026-09-16
+  - id: standalone-advertising-option
+    groupId: features
+    key: Standalone advertising option
+    value: The Advertising plan includes standalone advertising option.
+    source: https://www.demandbase.com/pricing/
+    sourceTitle: Pricing | Demandbase
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: demandbase-one
+    price:
+      status: custom
+    source: https://www.demandbase.com/pricing/
+    sourceTitle: Pricing | Demandbase
+    verifiedAt: 2026-09-15
+  - id: advertising
+    price:
+      status: custom
+    source: https://www.demandbase.com/pricing/
+    sourceTitle: Pricing | Demandbase
+    verifiedAt: 2026-09-15
+  - id: data
+    price:
+      status: custom
+    source: https://www.demandbase.com/pricing/
+    sourceTitle: Pricing | Demandbase
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu4754re-42017392
+    status: complete
+    exitCode: 0
+    url: https://www.demandbase.com
+    finalUrl: https://www.demandbase.com/
+    capturedAt: 2026-09-16T14:29:01.673Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: demandbase-e8f787da/mu4754re-42017392/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62684
+    favicon:
+      path: demandbase-e8f787da/mu4754re-42017392/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 150
+      height: 150
+      bytes: 13729
+      sourceUrl: https://www.demandbase.com/wp-content/uploads/2026/04/Favicon_512x512-150x150.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4754re-42017392
+    status: complete
+    exitCode: 0
+    url: https://www.demandbase.com
+    finalUrl: https://www.demandbase.com/
+    capturedAt: 2026-09-16T14:29:01.673Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: demandbase-e8f787da/mu4754re-42017392/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62684
+    favicon:
+      path: demandbase-e8f787da/mu4754re-42017392/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 150
+      height: 150
+      bytes: 13729
+      sourceUrl: https://www.demandbase.com/wp-content/uploads/2026/04/Favicon_512x512-150x150.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Demandbase has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.556Z
+publishedAt: 2026-09-17T03:16:09.993Z

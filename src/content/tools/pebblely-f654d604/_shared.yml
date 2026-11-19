@@ -1,0 +1,160 @@
+id: pebblely-f654d604
+website: https://www.pebblely.com
+category: Design
+factGroups:
+  - id: features
+  - id: limits
+facts:
+  - id: product-scenes
+    groupId: features
+    key: Product scenes
+    value: Upload a product image and generate a new background around it; Pebblely
+      adds shadows and reflections to match the scene.
+    source: https://www.pebblely.com/faq/
+    sourceTitle: Frequently Asked Questions | Pebblely
+    verifiedAt: 2026-09-15
+  - id: templates
+    groupId: features
+    key: Example templates
+    value: The website provides more than 100 example templates for product scenes.
+    source: https://www.pebblely.com/
+    sourceTitle: Pebblely AI Product Photography
+    verifiedAt: 2026-09-15
+  - id: themes-prompts
+    groupId: features
+    key: Themes and prompts
+    value: Lite, Basic, and Pro include 40+ background themes and custom prompts.
+    source: https://www.pebblely.com/pricing/
+    sourceTitle: Pricing | Pebblely
+    verifiedAt: 2026-09-15
+  - id: bulk-generation
+    groupId: features
+    key: Bulk generation
+    value: Basic and Pro include bulk generation for multiple product images, with
+      similar or varied backgrounds.
+    source: https://www.pebblely.com/pricing/
+    sourceTitle: Pricing | Pebblely
+    verifiedAt: 2026-09-15
+  - id: monthly-credits
+    groupId: limits
+    key: Monthly image allowance
+    value: 'Each paid plan has a monthly image allowance: 30 on Lite, 200 on Basic,
+      or 500 on Pro.'
+    source: https://www.pebblely.com/pricing/
+    sourceTitle: Pricing | Pebblely
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: lite
+    price:
+      status: known
+      amount: 9
+      currency: USD
+      billingPeriod: month
+    source: https://www.pebblely.com/pricing/
+    sourceTitle: Pricing | Pebblely
+    verifiedAt: 2026-09-15
+  - id: basic
+    price:
+      status: known
+      amount: 19
+      currency: USD
+      billingPeriod: month
+    source: https://www.pebblely.com/pricing/
+    sourceTitle: Pricing | Pebblely
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: month
+    source: https://www.pebblely.com/pricing/
+    sourceTitle: Pricing | Pebblely
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu47q92g-0d4e02a9
+    status: complete
+    exitCode: 0
+    url: https://www.pebblely.com
+    finalUrl: https://www.pebblely.com/
+    capturedAt: 2026-09-16T14:45:27.026Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: pebblely-f654d604/mu47q92g-0d4e02a9/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 98614
+    favicon:
+      path: pebblely-f654d604/mu47q92g-0d4e02a9/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 6306
+      sourceUrl: https://www.pebblely.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47q92g-0d4e02a9
+    status: complete
+    exitCode: 0
+    url: https://www.pebblely.com
+    finalUrl: https://www.pebblely.com/
+    capturedAt: 2026-09-16T14:45:27.026Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: pebblely-f654d604/mu47q92g-0d4e02a9/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 98614
+    favicon:
+      path: pebblely-f654d604/mu47q92g-0d4e02a9/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 6306
+      sourceUrl: https://www.pebblely.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Pebblely has product-specific, source-backed summaries for its
+    2 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.775Z
+publishedAt: 2026-09-17T03:16:33.856Z

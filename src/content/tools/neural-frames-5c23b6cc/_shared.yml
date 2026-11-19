@@ -1,0 +1,172 @@
+id: neural-frames-5c23b6cc
+website: https://www.neuralframes.com
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: image-to-video
+    groupId: features
+    key: Image to video
+    value: Animate uploaded artwork or photos with hosted video models.
+    source: https://www.neuralframes.com/image-to-video-ai
+    sourceTitle: neural frames official product information
+    verifiedAt: 2026-09-17
+  - id: audio-reactive
+    groupId: features
+    key: Audio-reactive motion
+    value: Map visual motion and effects to music.
+    source: https://www.neuralframes.com/image-to-video-ai
+    sourceTitle: neural frames official product information
+    verifiedAt: 2026-09-17
+  - id: model-choice
+    groupId: features
+    key: Model choice
+    value: Access multiple hosted video models from one workspace.
+    source: https://www.neuralframes.com/image-to-video-ai
+    sourceTitle: neural frames official product information
+    verifiedAt: 2026-09-17
+  - id: timeline-editor
+    groupId: features
+    key: Timeline editor
+    value: Adjust clips, prompts, timing, and scene development.
+    source: https://www.neuralframes.com/image-to-video-ai
+    sourceTitle: neural frames official product information
+    verifiedAt: 2026-09-17
+  - id: upscaling
+    groupId: features
+    key: Upscaling
+    value: All plans include 1080p upscaling; higher tiers add 4K.
+    source: https://www.neuralframes.com/image-to-video-ai
+    sourceTitle: neural frames official product information
+    verifiedAt: 2026-09-17
+  - id: autopilot
+    groupId: features
+    key: Autopilot
+    value: Generate complete music-video structures from a song.
+    source: https://www.neuralframes.com/image-to-video-ai
+    sourceTitle: neural frames official product information
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: neural-knight
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: month
+    source: https://play.neuralframes.com/pricing
+    sourceTitle: neural frames pricing
+    verifiedAt: 2026-09-17
+  - id: neural-ninja
+    price:
+      status: known
+      amount: 99
+      currency: USD
+      billingPeriod: month
+    source: https://play.neuralframes.com/pricing
+    sourceTitle: neural frames pricing
+    verifiedAt: 2026-09-17
+  - id: neural-nirvana
+    price:
+      status: known
+      amount: 299
+      currency: USD
+      billingPeriod: month
+    source: https://play.neuralframes.com/pricing
+    sourceTitle: neural frames pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5bu28p-e64f84af
+    status: complete
+    exitCode: 0
+    url: https://www.neuralframes.com
+    finalUrl: https://www.neuralframes.com/
+    capturedAt: 2026-09-17T09:28:09.448Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: neural-frames-5c23b6cc/mu5bu28p-e64f84af/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 150930
+    favicon:
+      path: neural-frames-5c23b6cc/mu5bu28p-e64f84af/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 4866
+      sourceUrl: https://www.neuralframes.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5bu28p-e64f84af
+    status: complete
+    exitCode: 0
+    url: https://www.neuralframes.com
+    finalUrl: https://www.neuralframes.com/
+    capturedAt: 2026-09-17T09:28:09.448Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: neural-frames-5c23b6cc/mu5bu28p-e64f84af/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 150930
+    favicon:
+      path: neural-frames-5c23b6cc/mu5bu28p-e64f84af/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 180
+      height: 180
+      bytes: 4866
+      sourceUrl: https://www.neuralframes.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: neural frames has a complete, independently useful product profile
+      with sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: neural frames provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.359Z
+publishedAt: 2026-09-17T13:14:48.439Z

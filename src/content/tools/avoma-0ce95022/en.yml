@@ -1,0 +1,87 @@
+locale: en
+name: Avoma
+slug: avoma
+summary: Turn customer calls into transcripts, structured notes, follow-up
+  emails and CRM updates, with optional coaching and revenue add-ons.
+factGroups:
+  - id: features
+    label: Features
+    summary: Avoma turns customer calls into transcripts, structured notes,
+      follow-up emails, CRM updates, and optional coaching or
+      revenue-intelligence workflows.
+  - id: pricing
+    label: Pricing
+    summary: Avoma sells Startup, Organization, and Enterprise recorder seats, while
+      viewers and collaborators are free. Conversation Intelligence and Revenue
+      Intelligence are separate add-ons.
+  - id: limits
+    label: Limits
+    summary: Startup supports up to 25 paid recorder seats. Enterprise requires at
+      least ten paid seats and adds access controls, SSO, retention policies,
+      and signed DPAs.
+factLabels:
+  - id: input
+    label: Input
+  - id: capture-setup
+    label: Capture setup
+  - id: output-review
+    label: Output & review
+  - id: platforms-languages
+    label: Languages & mobile
+  - id: integrations
+    label: Integrations
+  - id: access-cost
+    label: Access & cost
+  - id: practical-limit
+    label: Practical limit
+  - id: data-sharing
+    label: Data & sharing
+pricingPlans:
+  - id: startup
+    name: Startup
+    description: For small teams that need the meeting assistant and scheduling.
+    billingNote: Billed annually; viewers are free.
+    highlights:
+      - Up to 25 paid recorder seats
+      - Unlimited transcription and AI summaries
+      - Follow-up emails and CRM note sync
+  - id: organization
+    name: Organization
+    description: For growing teams that need custom workflows.
+    billingNote: Billed annually; viewers are free.
+    highlights:
+      - Up to 100 paid recorder seats
+      - Custom AI topics and templates
+      - API, webhooks and organization policies
+  - id: enterprise
+    name: Enterprise
+    description: For teams with strict access and compliance requirements.
+    billingNote: Annual plan only; minimum ten paid seats.
+    highlights:
+      - Team-specific access controls
+      - SAML or OIDC SSO
+      - Retention policies and mutually signed DPAs
+faq:
+  - id: capture
+    question: How does Avoma capture meetings?
+    factIds:
+      - input
+      - capture-setup
+  - id: output
+    question: What does Avoma produce after a call?
+    factIds:
+      - output-review
+  - id: plans
+    question: How does Avoma charge for recorder and viewer seats?
+    factIds:
+      - access-cost
+      - practical-limit
+  - id: support
+    question: Which languages and integrations does Avoma support?
+    factIds:
+      - platforms-languages
+      - integrations
+  - id: enterprise
+    question: What enterprise controls are available?
+    factIds:
+      - data-sharing

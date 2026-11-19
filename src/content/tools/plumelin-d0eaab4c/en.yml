@@ -1,0 +1,76 @@
+locale: en
+name: Plumelin
+slug: plumelin
+summary: Plumelin organizes manuscripts, scenes, and worldbuilding with AI-assisted imports, review tools, collaboration, and publication-ready exports.
+factGroups:
+  - id: features
+    label: Features
+    summary: Fiction-focused planning, drafting, and revision capabilities.
+  - id: pricing
+    label: Pricing
+    summary: Base plans and the usage limits that affect a full manuscript.
+  - id: limits
+    label: Limits
+    summary: AI allowances, project caps, and export access vary by plan.
+factLabels:
+  - id: outline-scenes
+    label: Outline and scenes
+  - id: ai-imports
+    label: AI-assisted imports
+  - id: suggestion-mode
+    label: Suggestion mode
+  - id: exports
+    label: Publishing exports
+  - id: collaboration
+    label: Collaboration
+  - id: version-history
+    label: Version history
+pricingPlans:
+  - id: free
+    name: Free
+    description: For solo drafting and core project organization.
+    highlights:
+      - Synced projects
+      - Outline, scenes, and worldbuilding
+      - TXT, Markdown, and HTML exports
+  - id: author
+    name: Author
+    description: For authors who need review tools and publication formats.
+    billingNote: Annual billing is available at a 30% discount.
+    highlights:
+      - 5 AI-assisted imports per month
+      - Suggestion mode
+      - DOCX and EPUB exports
+  - id: studio
+    name: Studio
+    description: For collaborative manuscript and worldbuilding work.
+    billingNote: Annual billing is available at a 30% discount.
+    highlights:
+      - Real-time collaboration
+      - Roles, comments, and notifications
+      - Shared manuscript and worldbuilding
+faq:
+  - id: question-1
+    question: How does this tool help plan a novel?
+    factIds:
+      - outline-scenes
+  - id: question-2
+    question: Can it assist with drafting prose?
+    factIds:
+      - ai-imports
+  - id: question-3
+    question: What revision support does it provide?
+    factIds:
+      - suggestion-mode
+  - id: question-4
+    question: How does it handle story context?
+    factIds:
+      - exports
+  - id: question-5
+    question: Which export options are available?
+    factIds:
+      - collaboration
+  - id: question-6
+    question: What should I check before choosing a plan?
+    factIds:
+      - version-history

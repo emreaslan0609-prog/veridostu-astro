@@ -1,0 +1,82 @@
+id: outline-to-editable-presentation
+sourceRecordId: p1-row-60
+category:
+  primary: Writing
+  secondary: Presentation
+toolIds:
+  - gamma-c4f21000
+  - beautiful-ai-990fb002
+  - canva-237372fb
+  - adobe-express-5c59bc01
+  - pitch-8cc756cb
+  - plus-ai-a132a1b7
+  - slidesai-09647db6
+  - presentations-ai-bd3efe5e
+workflow:
+  status: published
+  revision: 10
+cover:
+  candidates:
+    - candidateId: cover-mu2mwfw0-c5ee1ff6
+      src: outline-to-editable-presentation/cover-mu2mwfw0-c5ee1ff6.webp
+      width: 1672
+      height: 941
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: ImageGen
+        theme: An approved outline transformed into editable presentation slides
+        createdAt: 2026-09-15T12:14:21.673Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-15T12:14:54.990Z
+    - candidateId: cover-mu3lrjm7-112f1147
+      src: outline-to-editable-presentation/cover-mu3lrjm7-112f1147.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.48
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A checked outline unfolds as a handcrafted accordion of editable
+          presentation slides
+        createdAt: 2026-09-16T12:01:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T04:30:48.935Z
+    - candidateId: cover-mu3picwc-c05b7e75
+      src: outline-to-editable-presentation/cover-mu3picwc-c05b7e75.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.52
+        y: 0.48
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A presentation designer turns a checked paper outline into an editable
+          slide deck in a real workspace
+        createdAt: 2026-09-16T06:15:24.815406Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T06:15:32.987Z
+  selectedCandidateId: cover-mu3picwc-c05b7e75
+review:
+  revision: 10
+  seo:
+    status: index
+    rationale: Turn an Outline into an Editable Presentation remains a substantive
+      task guide; this revision adds explicit, schema-backed core-phrase
+      highlighting without changing its search intent.
+  independentValue: Turn an Outline into an Editable Presentation provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.768Z
+publishedAt: 2026-09-16T18:52:01.768Z

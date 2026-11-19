@@ -1,0 +1,15 @@
+locale: en
+name: Example Research Tool
+slug: example-research-tool
+summary: Researches public examples.
+factGroups:
+  - id: features
+    label: Features
+factLabels:
+  - id: platform
+    label: platform
+faq:
+  - id: platform
+    question: What does Example Research Tool offer for platform?
+    factIds:
+      - platform

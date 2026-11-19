@@ -1,0 +1,72 @@
+locale: en
+name: Symbolab
+slug: symbolab
+summary: A browser and mobile math solver for worked solutions, graphing,
+  practice, quizzes, and organized study across algebra, calculus, geometry, and
+  more.
+factGroups:
+  - id: features
+    label: Features
+    summary: Symbolab provides problem solving, subject-specific calculators, and
+      graphing across many math topics, plus practice, saved notebooks, and
+      sharing.
+  - id: limits
+    label: Limits
+    summary: Full solution steps, full AI Chat access, ad-free use, and unlimited
+      storage require Symbolab Pro.
+factLabels:
+  - id: math-solutions
+    label: Follow worked solution steps
+  - id: calculator-range
+    label: Choose a subject-specific calculator
+  - id: graphing
+    label: Plot and inspect equations
+  - id: practice
+    label: Practice and build quizzes
+  - id: notebook
+    label: Save problems and notes
+  - id: pro-access
+    label: Full steps and AI Chat require Pro
+pricingPlans:
+  - id: free
+    name: Free
+    description: For entering problems, using calculators, and trying Symbolab’s
+      math tools before subscribing.
+    highlights:
+      - AI Math Calculator
+      - Subject-specific calculators
+      - Graphing tools
+      - Access on the web
+  - id: pro
+    name: Pro
+    description: For learners who need complete solution steps, AI Chat, practice,
+      and saved work across devices.
+    billingNote: US$9.95 billed monthly. The official checkout also lists US$39.95
+      yearly and US$32.95 every six months.
+    highlights:
+      - Full solution steps
+      - Full AI Chat access
+      - Practice tools
+      - No ads
+      - Unlimited storage
+faq:
+  - id: input
+    question: How do I enter a math problem?
+    factIds:
+      - math-solutions
+  - id: topics
+    question: Which kinds of math can Symbolab handle?
+    factIds:
+      - calculator-range
+  - id: graphs
+    question: Does Symbolab include a graphing calculator?
+    factIds:
+      - graphing
+  - id: study
+    question: Can I practice instead of only viewing solutions?
+    factIds:
+      - practice
+  - id: pro-requirement
+    question: What does Symbolab Pro unlock?
+    factIds:
+      - pro-access

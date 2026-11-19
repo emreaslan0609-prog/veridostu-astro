@@ -1,0 +1,181 @@
+id: photoroom-780df642
+website: https://www.photoroom.com
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: backgrounds
+    groupId: features
+    key: Generate backgrounds
+    value: Generate backgrounds around an uploaded product image using text prompts
+      or preset themes.
+    source: https://www.photoroom.com/tools/instant-backgrounds
+    sourceTitle: 'AI Backgrounds Generator: Realistic & Unique Backgrounds | Photoroom'
+    verifiedAt: 2026-09-15
+  - id: image-guidance
+    groupId: features
+    key: Guide the background
+    value: The Web App can use an uploaded inspiration image or assisted and manual
+      prompts to guide a generated background.
+    source: https://help.photoroom.com/en/articles/6741465-how-to-use-ai-backgrounds
+    sourceTitle: How to use AI Backgrounds | Photoroom Help Center
+    verifiedAt: 2026-09-15
+  - id: batch-consistency
+    groupId: features
+    key: Control batch consistency
+    value: The Batch and Shopify Products editors offer a consistency setting that
+      reduces background changes between images.
+    source: https://help.photoroom.com/en/articles/6741465-how-to-use-ai-backgrounds
+    sourceTitle: How to use AI Backgrounds | Photoroom Help Center
+    verifiedAt: 2026-09-15
+  - id: download-and-edit
+    groupId: features
+    key: Download or keep editing
+    value: Download a generated image or open it in the main editor for further
+      changes.
+    source: https://help.photoroom.com/en/articles/6741465-how-to-use-ai-backgrounds
+    sourceTitle: How to use AI Backgrounds | Photoroom Help Center
+    verifiedAt: 2026-09-15
+  - id: web-prompt-limit
+    groupId: limits
+    key: Web prompt behavior
+    value: On the Web App, choosing a theme after entering a prompt overrides that
+      prompt. Mobile behavior can differ.
+    source: https://help.photoroom.com/en/articles/6741465-how-to-use-ai-backgrounds
+    sourceTitle: How to use AI Backgrounds | Photoroom Help Center
+    verifiedAt: 2026-09-15
+  - id: credit-export-limits
+    groupId: limits
+    key: Credits and exports
+    value: AI credits and export allowances renew each billing cycle. API and MCP
+      use separate allowances; exports pause when the monthly export limit is
+      reached.
+    source: https://www.photoroom.com/pricing
+    sourceTitle: 'Photoroom Pricing: Plans, Prices & Free Trial | Photoroom'
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.photoroom.com/tools/instant-backgrounds
+    sourceTitle: 'AI Backgrounds Generator: Realistic & Unique Backgrounds | Photoroom'
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: unknown
+    source: https://www.photoroom.com/pricing
+    sourceTitle: 'Photoroom Pricing: Plans, Prices & Free Trial | Photoroom'
+    verifiedAt: 2026-09-15
+  - id: max
+    price:
+      status: unknown
+    source: https://www.photoroom.com/pricing
+    sourceTitle: 'Photoroom Pricing: Plans, Prices & Free Trial | Photoroom'
+    verifiedAt: 2026-09-15
+  - id: ultra
+    price:
+      status: unknown
+    source: https://www.photoroom.com/pricing
+    sourceTitle: 'Photoroom Pricing: Plans, Prices & Free Trial | Photoroom'
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.photoroom.com/pricing
+    sourceTitle: 'Photoroom Pricing: Plans, Prices & Free Trial | Photoroom'
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47uo1h-db6f9c0e
+    status: complete
+    exitCode: 0
+    url: https://www.photoroom.com
+    finalUrl: https://www.photoroom.com/
+    capturedAt: 2026-09-16T14:48:53.052Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 5000
+        locale: en-US
+    screenshot:
+      path: photoroom-780df642/mu47uo1h-db6f9c0e/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 35994
+    favicon:
+      path: photoroom-780df642/mu47uo1h-db6f9c0e/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 9489
+      sourceUrl: https://www.photoroom.com/favicons/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47uo1h-db6f9c0e
+    status: complete
+    exitCode: 0
+    url: https://www.photoroom.com
+    finalUrl: https://www.photoroom.com/
+    capturedAt: 2026-09-16T14:48:53.052Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 5000
+        locale: en-US
+    screenshot:
+      path: photoroom-780df642/mu47uo1h-db6f9c0e/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 35994
+    favicon:
+      path: photoroom-780df642/mu47uo1h-db6f9c0e/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 9489
+      sourceUrl: https://www.photoroom.com/favicons/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Photoroom has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.782Z
+publishedAt: 2026-09-17T03:16:34.751Z

@@ -1,0 +1,85 @@
+locale: en
+name: Rows
+slug: rows
+summary: Build connected spreadsheet models and automate analysis, reporting,
+  and data refreshes with AI.
+factGroups:
+  - id: features
+    label: Features
+    summary: Rows combines spreadsheet modeling with connected analysis.
+  - id: pricing
+    label: Pricing
+    summary: Rows offers Free, Plus, Pro, and custom Enterprise plans.
+  - id: limits
+    label: Limits
+    summary: Data volume, automation frequency, integrations, and service scope
+      depend on the selected plan.
+factLabels:
+  - id: feature-1
+    label: AI Analyst
+  - id: feature-2
+    label: Data Tables
+  - id: feature-3
+    label: Integrations
+  - id: feature-4
+    label: Automations
+  - id: feature-5
+    label: Charts and embeds
+  - id: feature-6
+    label: API access
+pricingPlans:
+  - id: free
+    name: Free
+    description: For individual exploration and light analysis.
+    highlights:
+      - Five AI tasks per month
+      - Manual Data Table imports
+      - Up to three guests
+  - id: plus
+    name: Plus
+    description: For users automating recurring data work.
+    billingNote: Monthly billing; per-user charges may also apply where stated.
+    highlights:
+      - Two hundred AI tasks per month
+      - Daily Data Table automation
+      - Up to ten guests
+  - id: pro
+    name: Pro
+    description: For teams with larger-scale automation needs.
+    billingNote: Monthly billing; per-user charges may also apply where stated.
+    highlights:
+      - One thousand AI tasks per month
+      - Minute-level Data Table automation
+      - Video support
+  - id: enterprise
+    name: Enterprise
+    description: For organizations evaluating Rows.
+    highlights:
+      - Connected financial analysis
+      - Shared workbooks and dashboards
+      - Implementation scoped with the vendor
+faq:
+  - id: faq-1
+    question: How does Rows handle ai analyst?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does Rows handle data tables?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does Rows handle integrations?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does Rows handle automations?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does Rows handle charts and embeds?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does Rows handle api access?
+    factIds:
+      - feature-6

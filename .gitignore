@@ -1,0 +1,32 @@
+node_modules/
+dist/
+.release-site/
+.releases/
+.scale-benchmark/
+.astro/
+.local-search/
+.local-content/
+.local-*/
+/local-content/
+.tmp/
+.DS_Store
+
+# Local credentials and developer sessions
+.env
+.env.*
+!.env.example
+!.env.*.example
+.impeccable/live/
+
+# Local review captures and source reconnaissance
+.impeccable/review/
+probe/
+
+# Files from the separate Next.js development branch
+.next/
+test-results/
+playwright-report/
+*.tsbuildinfo
+
+# Generated card-sized image variants
+public/content-thumbnails/

@@ -1,0 +1,93 @@
+locale: en
+name: ImagineArt
+slug: imagineart
+summary: ImagineArt provides AI image generation and editing tools for creating, refining, and exporting visual artwork.
+factGroups:
+  - id: features
+    label: Features
+    summary: ImagineArt combines prompt-based image creation with editing and output controls for iterative visual work.
+  - id: pricing
+    label: Pricing
+    summary: Plans vary by credits, model access, generation speed, privacy, and output controls.
+  - id: limits
+    label: Limits
+    summary: Model access, credits, resolution, privacy, and concurrency depend on the selected plan.
+factLabels:
+  - id: feature-1
+    label: Generate images with more
+  - id: feature-2
+    label: Use text prompts and
+  - id: feature-3
+    label: Keep generations private from
+  - id: feature-4
+    label: Run several image generations
+  - id: feature-5
+    label: Access premium models on
+  - id: feature-6
+    label: Upscale outputs and export
+pricingPlans:
+  - id: free
+    name: Free
+    description: Free access for AI art creation and editing.
+    billingNote: 100 sign-up credits with daily refresh.
+    highlights:
+      - 100 sign-up credits with daily refresh
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: basic
+    name: Basic
+    description: Basic access for AI art creation and editing.
+    billingNote: 2,000 credits per month.
+    highlights:
+      - 2,000 credits per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: standard
+    name: Standard
+    description: Standard access for AI art creation and editing.
+    billingNote: 8,000 credits per month.
+    highlights:
+      - 8,000 credits per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: ultimate
+    name: Ultimate
+    description: Ultimate access for AI art creation and editing.
+    billingNote: 16,000 credits per month.
+    highlights:
+      - 16,000 credits per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: creator
+    name: Creator
+    description: Creator access for AI art creation and editing.
+    billingNote: 100,000 credits per month.
+    highlights:
+      - 100,000 credits per month
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+faq:
+  - id: question-feature-1
+    question: What can I create with ImagineArt?
+    factIds:
+      - feature-1
+  - id: question-feature-2
+    question: Does ImagineArt support use text prompts and image references as generation inputs?
+    factIds:
+      - feature-2
+  - id: question-feature-3
+    question: Does ImagineArt support keep generations private from the standard plan?
+    factIds:
+      - feature-3
+  - id: question-feature-4
+    question: Does ImagineArt support run several image generations concurrently by tier?
+    factIds:
+      - feature-4
+  - id: question-feature-5
+    question: Does ImagineArt support access premium models on paid plans?
+    factIds:
+      - feature-5
+  - id: question-feature-6
+    question: Does ImagineArt support upscale outputs and export higher-resolution files by plan?
+    factIds:
+      - feature-6

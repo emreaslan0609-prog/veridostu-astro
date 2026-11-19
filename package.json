@@ -1,0 +1,65 @@
+{
+  "name": "aigotools-astro-community",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "precomponents": "bun run search:local",
+    "components": "ASTROBOOK=true CONTENT_PREVIEW=true astro dev --ignore-lock --host 127.0.0.1 --port 4322",
+    "search:local": "CONTENT_PREVIEW=true astro build --outDir .local-search/site",
+    "predev": "bun run search:local",
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "lint": "bun run lint:code && bun run lint:styles && bun run lint:seo",
+    "lint:code": "eslint .",
+    "lint:seo": "CONTENT_PREVIEW=false astro build --outDir .local-seo/site && tsx scripts/seo-lint.ts --site .local-seo/site",
+    "lint:styles": "stylelint \"src/**/*.css\" --allow-empty-input",
+    "lint:fix": "bun run lint:code -- --fix && bun run lint:styles -- --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "format:content": "prettier --write \"src/content/**/*.{yml,yaml}\"",
+    "format:content:check": "prettier --check \"src/content/**/*.{yml,yaml}\"",
+    "content": "tsx scripts/content.ts",
+    "assets:cdn": "tsx scripts/cdn-assets.ts",
+    "release": "tsx scripts/release.ts",
+    "scale": "tsx scripts/scale-benchmark.ts",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.3.1",
+    "astro": "7.3.2",
+    "motion": "^13.2.0",
+    "sharp": "0.35.4",
+    "yaml": "2.9.0",
+    "zod": "4.6.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.10",
+    "@aws-sdk/client-s3": "^3.1133.0",
+    "@eslint/js": "^10.0.1",
+    "@junpenn/screenshot-cli": "^0.1.2",
+    "@types/node": "22.20.2",
+    "astrobook": "^0.13.3",
+    "eslint": "^10.10.0",
+    "eslint-plugin-astro": "^3.1.0",
+    "globals": "^17.12.0",
+    "pagefind": "1.5.2",
+    "prettier": "^3.9.6",
+    "prettier-plugin-astro": "^1.0.0",
+    "puppeteer-core": "25.10.0",
+    "stylelint": "^17.15.0",
+    "stylelint-config-recommended": "^18.0.0",
+    "tsx": "4.23.13",
+    "typescript": "6.0.3",
+    "typescript-eslint": "^8.70.0",
+    "wrangler": "4.131.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  },
+  "packageManager": "bun@1.4.4"
+}

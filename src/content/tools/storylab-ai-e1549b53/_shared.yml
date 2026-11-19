@@ -1,0 +1,162 @@
+id: storylab-ai-e1549b53
+website: https://storylab.ai
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: content-ideas
+    groupId: features
+    key: Content ideas
+    value: Generate starting points for written, social, and video content.
+    source: https://storylab.ai/ai-content-creation-platform/
+    sourceTitle: StoryLab.ai Content Creation Platform
+    verifiedAt: 2026-09-16
+  - id: ebook-outlines
+    groupId: features
+    key: eBook outlines
+    value: Draft eBook structures, chapter titles, and section plans.
+    source: https://storylab.ai/ai-ebook-generator/
+    sourceTitle: StoryLab.ai eBook Generator
+    verifiedAt: 2026-09-16
+  - id: chapter-drafts
+    groupId: features
+    key: Chapter drafts
+    value: Generate introductions, sections, summaries, and chapter copy.
+    source: https://storylab.ai/ai-ebook-generator/
+    sourceTitle: StoryLab.ai eBook Generator
+    verifiedAt: 2026-09-16
+  - id: sentence-expansion
+    groupId: features
+    key: Sentence expansion
+    value: Turn a short sentence into a longer passage for further editing.
+    source: https://storylab.ai/ai-text-content-sentence-expander/
+    sourceTitle: StoryLab.ai Sentence Expander
+    verifiedAt: 2026-09-16
+  - id: text-editor
+    groupId: features
+    key: Text editor
+    value: Write and save drafts inside the content creation platform.
+    source: https://storylab.ai/ai-content-creation-platform/
+    sourceTitle: StoryLab.ai Content Creation Platform
+    verifiedAt: 2026-09-16
+  - id: visual-generation
+    groupId: features
+    key: Visual generation
+    value: Create images to accompany blog posts, eBooks, and other content.
+    source: https://storylab.ai/ai-text-to-image-generator/
+    sourceTitle: StoryLab.ai Text-to-Image Generator
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://storylab.ai/ai-content-creation-platform/
+    sourceTitle: StoryLab.ai Content Creation Platform
+    verifiedAt: 2026-09-16
+  - id: pro
+    price:
+      status: known
+      amount: 15
+      currency: USD
+      billingPeriod: month
+    source: https://storylab.ai/ai-content-creation-platform/
+    sourceTitle: StoryLab.ai Content Creation Platform
+    verifiedAt: 2026-09-16
+  - id: unlimited
+    price:
+      status: known
+      amount: 19
+      currency: USD
+      billingPeriod: month
+    source: https://storylab.ai/ai-content-creation-platform/
+    sourceTitle: StoryLab.ai Content Creation Platform
+    verifiedAt: 2026-09-16
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu4fxh5m-2e88d425
+    status: complete
+    exitCode: 0
+    url: https://storylab.ai
+    finalUrl: https://storylab.ai/
+    capturedAt: 2026-09-16T18:35:01.021Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: storylab-ai-e1549b53/mu4fxh5m-2e88d425/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52092
+    favicon:
+      path: storylab-ai-e1549b53/mu4fxh5m-2e88d425/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 120
+      height: 120
+      bytes: 1751
+      sourceUrl: https://storylab.ai/wp-content/uploads/2021/08/StoryLab-ai-Apple.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu4fxh5m-2e88d425
+    status: complete
+    exitCode: 0
+    url: https://storylab.ai
+    finalUrl: https://storylab.ai/
+    capturedAt: 2026-09-16T18:35:01.021Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: storylab-ai-e1549b53/mu4fxh5m-2e88d425/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52092
+    favicon:
+      path: storylab-ai-e1549b53/mu4fxh5m-2e88d425/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 120
+      height: 120
+      bytes: 1751
+      sourceUrl: https://storylab.ai/wp-content/uploads/2021/08/StoryLab-ai-Apple.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: StoryLab.ai has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.878Z
+publishedAt: 2026-09-17T03:16:44.567Z

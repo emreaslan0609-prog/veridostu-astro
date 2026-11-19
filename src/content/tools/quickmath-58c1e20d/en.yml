@@ -1,0 +1,62 @@
+locale: en
+name: QuickMath
+slug: quickmath
+summary: Solve algebra equations, simplify expressions, and review worked steps
+  with QuickMath.
+factGroups:
+  - id: features
+    label: Features
+    summary: QuickMath focuses on browser-based algebra calculation and worked results.
+  - id: pricing
+    label: Pricing
+    summary: QuickMath provides free browser access to its calculator.
+  - id: limits
+    label: Limits
+    summary: Supported operations and explanatory depth depend on the submitted
+      expression.
+factLabels:
+  - id: feature-1
+    label: Equation solving
+  - id: feature-2
+    label: Step-by-step work
+  - id: feature-3
+    label: Expression simplification
+  - id: feature-4
+    label: Factoring
+  - id: feature-5
+    label: Graph support
+  - id: feature-6
+    label: Practice access
+pricingPlans:
+  - id: free
+    name: Free
+    description: For browser-based algebra calculations with QuickMath.
+    highlights:
+      - Equation solving
+      - Expression transformations
+      - Browser access
+faq:
+  - id: faq-1
+    question: How does QuickMath handle equation solving?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does QuickMath handle step-by-step work?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does QuickMath handle expression simplification?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does QuickMath handle factoring?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does QuickMath handle graph support?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does QuickMath handle practice access?
+    factIds:
+      - feature-6

@@ -1,0 +1,90 @@
+locale: en
+name: Microsoft Copilot
+slug: microsoft-copilot
+summary: Use Copilot for short questions or the Researcher agent for a
+  structured report with cited sources.
+factGroups:
+  - id: features
+    label: Features
+    summary: Microsoft Copilot answers short questions, while the Researcher agent
+      prepares structured reports with cited sources for eligible Microsoft 365
+      subscriptions.
+  - id: pricing
+    label: Pricing
+    summary: Microsoft offers Copilot Free, Microsoft 365 Personal, Family, Premium,
+      and Pro plans. Researcher appears on Premium and Pro, with higher agentic
+      usage on Pro.
+  - id: limits
+    label: Limits
+    summary: Researcher requires Microsoft 365 Premium or Pro, or qualifying
+      business and enterprise plans with the Copilot add-on. Consumer Copilot
+      Deep Research retired from August 18, 2026.
+factLabels:
+  - id: research
+    label: Researcher reports
+  - id: setup
+    label: Researcher entry point
+  - id: access
+    label: Researcher availability
+  - id: retirement
+    label: Deep Research retirement
+  - id: apps
+    label: Microsoft 365 integration
+  - id: web-and-work-sources
+    label: Web and work sources
+  - id: report-visuals
+    label: Report visuals
+pricingPlans:
+  - id: free
+    name: Copilot Free
+    description: For basic Copilot chat.
+    highlights:
+      - Limited AI access
+  - id: personal
+    name: Microsoft 365 Personal
+    description: For one person using Microsoft 365.
+    billingNote: $99.99/year is also offered.
+    highlights:
+      - Office apps
+      - Higher chat usage
+  - id: family
+    name: Microsoft 365 Family
+    description: For a household using Microsoft 365.
+    billingNote: $129.99/year; AI benefits are for the subscription owner.
+    highlights:
+      - Up to six people
+  - id: premium
+    name: Microsoft 365 Premium
+    description: For Researcher and additional AI usage.
+    billingNote: $199.99/year is also offered.
+    highlights:
+      - Researcher
+      - Limited agentic usage
+  - id: pro
+    name: Microsoft 365 Pro
+    description: For the highest individual AI usage.
+    billingNote: Monthly billing only.
+    highlights:
+      - Researcher
+      - Higher agentic usage
+faq:
+  - id: research
+    question: What does Researcher produce?
+    factIds:
+      - research
+  - id: setup
+    question: Where do I open Researcher?
+    factIds:
+      - setup
+  - id: access
+    question: Which plans include Researcher?
+    factIds:
+      - access
+  - id: retirement
+    question: Is consumer Deep Research still available?
+    factIds:
+      - retirement
+  - id: apps
+    question: Can I use Copilot in Microsoft 365 apps?
+    factIds:
+      - apps

@@ -1,0 +1,172 @@
+id: heygen-8d56c886
+website: https://www.heygen.com
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: scene-script
+    groupId: features
+    key: Scene scripts
+    value: Assign each scene its own script, avatar, voice, and background.
+    source: https://help.heygen.com/en/articles/11381771-how-to-write-scripts-in-the-ai-studio
+    sourceTitle: How to Write Scripts in the AI Studio
+    verifiedAt: 2026-09-15
+  - id: pronunciation
+    groupId: features
+    key: Pronunciation
+    value: Preview speech and correct individual words with phonetic spelling in the
+      script editor.
+    source: https://help.heygen.com/en/articles/11381771-how-to-write-scripts-in-the-ai-studio
+    sourceTitle: How to Write Scripts in the AI Studio
+    verifiedAt: 2026-09-15
+  - id: script-import
+    groupId: features
+    key: Script import
+    value: Import TXT, Excel, or CSV scripts. Imported text adds scenes rather than
+      replacing existing scene text.
+    source: https://help.heygen.com/en/articles/11381771-how-to-write-scripts-in-the-ai-studio
+    sourceTitle: How to Write Scripts in the AI Studio
+    verifiedAt: 2026-09-15
+  - id: free-duration
+    groupId: limits
+    key: Free video length
+    value: Free allows three videos per month, each up to one minute.
+    source: https://www.heygen.com/pricing
+    sourceTitle: Pricing Plans for Creators and Marketers | HeyGen
+    verifiedAt: 2026-09-15
+  - id: export-resolution
+    groupId: features
+    key: Export resolution
+    value: Creator exports at 1080p; Pro adds 4K export.
+    source: https://www.heygen.com/pricing
+    sourceTitle: Pricing Plans for Creators and Marketers | HeyGen
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.heygen.com/pricing
+    sourceTitle: Pricing Plans for Creators and Marketers | HeyGen
+    verifiedAt: 2026-09-15
+  - id: creator
+    price:
+      status: known
+      amount: 29
+      currency: USD
+      billingPeriod: month
+    source: https://www.heygen.com/pricing
+    sourceTitle: Pricing Plans for Creators and Marketers | HeyGen
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 49
+      currency: USD
+      billingPeriod: month
+    source: https://www.heygen.com/pricing
+    sourceTitle: Pricing Plans for Creators and Marketers | HeyGen
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 149
+      currency: USD
+      billingPeriod: month
+    source: https://www.heygen.com/pricing
+    sourceTitle: Pricing Plans for Creators and Marketers | HeyGen
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.heygen.com/pricing
+    sourceTitle: Pricing Plans for Creators and Marketers | HeyGen
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu475hww-d7271eb2
+    status: complete
+    exitCode: 0
+    url: https://www.heygen.com
+    finalUrl: https://www.heygen.com/
+    capturedAt: 2026-09-16T14:29:18.717Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: heygen-8d56c886/mu475hww-d7271eb2/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 104052
+    favicon:
+      path: heygen-8d56c886/mu475hww-d7271eb2/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://www.heygen.com/favicon.ico?favicon.2m321y0geyyfh.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu475hww-d7271eb2
+    status: complete
+    exitCode: 0
+    url: https://www.heygen.com
+    finalUrl: https://www.heygen.com/
+    capturedAt: 2026-09-16T14:29:18.717Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: heygen-8d56c886/mu475hww-d7271eb2/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 104052
+    favicon:
+      path: heygen-8d56c886/mu475hww-d7271eb2/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 15406
+      sourceUrl: https://www.heygen.com/favicon.ico?favicon.2m321y0geyyfh.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: HeyGen has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.652Z
+publishedAt: 2026-09-17T03:16:20.239Z

@@ -1,0 +1,94 @@
+locale: en
+name: Claude
+slug: claude
+summary: Claude works with prompts and uploaded material to draft content,
+  research questions, analyze data, and create downloadable documents and
+  spreadsheets.
+factGroups:
+  - id: features
+    label: Features
+    summary: Claude can analyze uploaded material, search and research the web with
+      citations, and turn prompts into writing, code, visualizations, documents,
+      and spreadsheets.
+  - id: pricing
+    label: Pricing
+    summary: Claude offers Free, Pro, Max, Team, Enterprise, and Education plans;
+      paid tiers add more usage, research access, collaboration, or
+      administrative controls.
+  - id: limits
+    label: Limits
+    summary: Claude limits created or uploaded files to 30 MB each, and file
+      creation and Research consume the same plan usage allowance as chat.
+factLabels:
+  - id: creation
+    label: Create from prompts
+  - id: attachments
+    label: Analyze uploaded material
+  - id: file-creation
+    label: Create editable files
+  - id: research
+    label: Use web search and Research
+  - id: file-limits
+    label: File size and usage
+  - id: research-workflow
+    label: Research with citations
+pricingPlans:
+  - id: free
+    name: Free
+    description: For occasional work.
+    highlights:
+      - Web search
+      - File creation
+  - id: pro
+    name: Pro
+    description: For individual projects.
+    billingNote: $200 billed annually is also offered.
+    highlights:
+      - Research
+      - More usage
+  - id: max
+    name: Max
+    description: For heavy individual use.
+    billingNote: Starting price; choose 5x or 20x Pro usage.
+    highlights:
+      - Higher output limits
+      - Priority access
+  - id: team
+    name: Team
+    description: For shared administration.
+    billingNote: 'Standard: $20/seat/month annually. Premium: $125 monthly or $100
+      annually per seat/month; for 2–150 people.'
+    highlights:
+      - Central billing
+      - Single sign-on
+  - id: enterprise
+    name: Enterprise
+    description: For advanced governance.
+    billingNote: The page lists $20 per seat plus usage at API rates; the seat
+      billing period was not explicit in the retrieved text.
+    highlights:
+      - Audit logs
+      - Custom retention
+  - id: education
+    name: Education
+    description: For university-wide access.
+    highlights:
+      - Students and faculty
+      - Educational features
+faq:
+  - id: file-creation
+    question: Can Claude create downloadable files?
+    factIds:
+      - file-creation
+  - id: research
+    question: Which plans include web search and Research?
+    factIds:
+      - research
+  - id: file-limits
+    question: What file limits apply?
+    factIds:
+      - file-limits
+  - id: research-workflow
+    question: How do I use it for research?
+    factIds:
+      - research-workflow

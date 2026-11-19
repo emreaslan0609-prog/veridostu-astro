@@ -1,0 +1,74 @@
+locale: en
+name: SheetAI
+slug: sheetai
+summary: Run text, extraction, classification, and media-generating AI formulas
+  across rows in Google Sheets.
+factGroups:
+  - id: features
+    label: Features
+    summary: Bulk AI functions inside Google Sheets with hosted or
+      bring-your-own-key execution.
+  - id: pricing
+    label: Pricing
+    summary: Free BYOK, Starter, and Pro subscriptions.
+factLabels:
+  - id: formulas
+    label: AI formulas
+  - id: multimodel
+    label: Multiple model providers
+  - id: classify
+    label: Classification and extraction
+  - id: media
+    label: Media generation
+  - id: byok
+    label: Bring your own key
+  - id: generator
+    label: Formula generator
+pricingPlans:
+  - id: free
+    name: Free
+    description: For unlimited SheetAI calls using your own provider key.
+    highlights:
+      - Unlimited calls through your key
+      - Multiple model providers
+      - Formula generation
+  - id: starter
+    name: Starter
+    description: For light hosted usage without managing API keys.
+    highlights:
+      - About 500 hosted AI runs per month
+      - AI formulas
+      - Email support
+  - id: pro
+    name: Pro
+    description: For higher-volume hosted and bulk media workflows.
+    billingNote: A yearly option is listed at $290 per year.
+    highlights:
+      - Higher hosted AI usage
+      - Bulk classify and summarize
+      - Priority support
+faq:
+  - id: faq-formula
+    question: How does SheetAI process many rows?
+    factIds:
+      - formulas
+  - id: faq-models
+    question: Which AI providers can I use?
+    factIds:
+      - multimodel
+  - id: faq-structured
+    question: Can it classify and extract structured data?
+    factIds:
+      - classify
+  - id: faq-media
+    question: Can SheetAI generate media?
+    factIds:
+      - media
+  - id: faq-byok
+    question: Can I bring my own API key?
+    factIds:
+      - byok
+  - id: faq-generator
+    question: Does it help write formulas?
+    factIds:
+      - generator

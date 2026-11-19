@@ -1,0 +1,73 @@
+locale: en
+name: Felo
+slug: felo
+summary: Research across languages and turn cited findings into a report,
+  presentation, or mind map.
+factGroups:
+  - id: features
+    label: Features
+    summary: Felo researches across languages, cites findings, and turns results
+      into reports, presentations, mind maps, and other structured outputs.
+  - id: pricing
+    label: Pricing
+    summary: Felo lists Standard, Subscription, and Enterprise options. Standard
+      includes 200 daily credits, while Subscription adds 15,000 monthly
+      credits.
+  - id: limits
+    label: Limits
+    summary: Search, Playground, and API calls draw from the same account-credit
+      pool. A request can stop when the shared balance is insufficient.
+factLabels:
+  - id: research
+    label: Research workflow
+  - id: languages
+    label: Cross-language search
+  - id: export
+    label: Research formats
+  - id: credits
+    label: Shared credits
+  - id: custom-allocation
+    label: Custom allocation
+  - id: team-access
+    label: Team access
+pricingPlans:
+  - id: standard
+    name: Standard
+    description: For trying selected tools.
+    highlights:
+      - 200 daily credits
+  - id: subscription
+    name: Subscription
+    description: For a larger shared credit allowance.
+    billingNote: $149.99 billed annually is also offered. Credits are shared across
+      supported Felo products, Playground, and API.
+    highlights:
+      - 15,000 monthly credits
+      - 200 daily credits
+  - id: enterprise
+    name: Enterprise
+    description: For team purchasing and usage.
+    highlights:
+      - Team access
+      - Custom allocation
+faq:
+  - id: research
+    question: How does Felo research a topic?
+    factIds:
+      - research
+  - id: languages
+    question: Can Felo search sources in other languages?
+    factIds:
+      - languages
+  - id: export
+    question: How can I use the output?
+    factIds:
+      - export
+  - id: credits
+    question: Do Felo tools and API calls use the same credits?
+    factIds:
+      - credits
+  - id: question-custom-allocation
+    question: Which plan includes custom allocation?
+    factIds:
+      - custom-allocation

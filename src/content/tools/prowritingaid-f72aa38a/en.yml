@@ -1,0 +1,82 @@
+locale: en
+name: ProWritingAid
+slug: prowritingaid
+summary: An English-language editing assistant with manuscript reports,
+  rewriting tools, critiques, and integrations for common writing apps.
+factGroups:
+  - id: features
+    label: Features
+    summary: ProWritingAid analyzes grammar, style, readability, pacing, repetition,
+      and other manuscript patterns, with rewrites, AI transformations, and
+      chapter critique.
+  - id: pricing
+    label: Pricing
+    summary: ProWritingAid provides Free, Premium, and Premium Pro tiers, with
+      monthly, annual, and lifetime billing choices shown on the pricing page.
+  - id: limits
+    label: Limits
+    summary: Free use has document and AI limits; the higher AI critique and
+      generative allowances are on Premium Pro.
+factLabels:
+  - id: reports
+    label: Writing reports
+  - id: grammar
+    label: Grammar checking
+  - id: rephrase
+    label: Rephrase
+  - id: sparks
+    label: Sparks
+  - id: chapter-critique
+    label: Chapter critique
+  - id: integrations
+    label: Writing integrations
+pricingPlans:
+  - id: free
+    name: Free
+    description: Edit short English passages.
+    billingNote: Free access; usage limits apply.
+    highlights:
+      - Core checks with document and AI limits
+      - No payment required
+      - Includes the core writing workspace
+  - id: premium
+    name: Premium
+    description: Edit complete manuscripts.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - Unlimited word count and full writing reports
+      - USD 30 per month
+      - Includes the core writing workspace
+  - id: premium-pro
+    name: Premium Pro
+    description: Use AI feedback more frequently.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - Higher generative AI and critique allowances
+      - USD 36 per month
+      - Includes the core writing workspace
+faq:
+  - id: question-reports
+    question: How does writing reports work?
+    factIds:
+      - reports
+  - id: question-grammar
+    question: How does grammar checking work?
+    factIds:
+      - grammar
+  - id: question-rephrase
+    question: How does rephrase work?
+    factIds:
+      - rephrase
+  - id: question-sparks
+    question: How does sparks work?
+    factIds:
+      - sparks
+  - id: question-chapter-critique
+    question: How does chapter critique work?
+    factIds:
+      - chapter-critique
+  - id: question-integrations
+    question: How does writing integrations work?
+    factIds:
+      - integrations

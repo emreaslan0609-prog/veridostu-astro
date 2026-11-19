@@ -1,0 +1,163 @@
+id: veryfi-ade63a13
+website: https://www.veryfi.com
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: invoice-data
+    groupId: features
+    key: Invoice extraction
+    value: Extract invoice identifiers, vendor details, line items, taxes, and
+      totals from PDFs and images.
+    source: https://www.veryfi.com/invoice-ocr-api/
+    sourceTitle: Invoices OCR API | Veryfi
+    verifiedAt: 2026-09-15
+  - id: output
+    groupId: features
+    key: JSON output
+    value: The invoice API returns structured JSON and OCR text for downstream
+      processing.
+    source: https://www.veryfi.com/invoice-ocr-api/
+    sourceTitle: Invoices OCR API | Veryfi
+    verifiedAt: 2026-09-15
+  - id: sdk
+    groupId: features
+    key: Developer setup
+    value: Use the API with SDKs and code samples for languages including Python,
+      Node.js, Java, and C#.
+    source: https://www.veryfi.com/invoice-ocr-api/
+    sourceTitle: Invoices OCR API | Veryfi
+    verifiedAt: 2026-09-15
+  - id: transaction-size
+    groupId: limits
+    key: Document length
+    value: A standard API transaction covers one document of up to 15 pages; longer
+      documents require custom configuration.
+    source: https://www.veryfi.com/pricing/
+    sourceTitle: Pricing | Veryfi
+    verifiedAt: 2026-09-15
+  - id: model-training
+    groupId: features
+    key: Model training
+    value: The Growth plan includes model training.
+    source: https://www.veryfi.com/pricing/
+    sourceTitle: Pricing | Veryfi
+    verifiedAt: 2026-09-16
+  - id: api-hub
+    groupId: features
+    key: API Hub
+    value: API Hub is available with the Starter plan.
+    source: https://www.veryfi.com/pricing/
+    sourceTitle: Pricing | Veryfi
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.veryfi.com/pricing/
+    sourceTitle: Pricing | Veryfi
+    verifiedAt: 2026-09-15
+  - id: starter
+    price:
+      status: known
+      amount: 500
+      currency: USD
+      billingPeriod: month
+    source: https://www.veryfi.com/pricing/
+    sourceTitle: Pricing | Veryfi
+    verifiedAt: 2026-09-15
+  - id: growth
+    price:
+      status: custom
+    source: https://www.veryfi.com/pricing/
+    sourceTitle: Pricing | Veryfi
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 6
+assets:
+  candidate:
+    captureId: mu47p30n-ec2463e3
+    status: complete
+    exitCode: 0
+    url: https://www.veryfi.com
+    finalUrl: https://www.veryfi.com/
+    capturedAt: 2026-09-16T14:44:32.526Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: veryfi-ade63a13/mu47p30n-ec2463e3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52550
+    favicon:
+      path: veryfi-ade63a13/mu47p30n-ec2463e3/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 5021
+      sourceUrl: https://cdn.veryfi.com/wp-content/uploads/cropped-veryfi-site-icon-white-bg-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47p30n-ec2463e3
+    status: complete
+    exitCode: 0
+    url: https://www.veryfi.com
+    finalUrl: https://www.veryfi.com/
+    capturedAt: 2026-09-16T14:44:32.526Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: veryfi-ade63a13/mu47p30n-ec2463e3/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52550
+    favicon:
+      path: veryfi-ade63a13/mu47p30n-ec2463e3/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 5021
+      sourceUrl: https://cdn.veryfi.com/wp-content/uploads/cropped-veryfi-site-icon-white-bg-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Veryfi has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.922Z
+publishedAt: 2026-09-17T03:16:48.806Z

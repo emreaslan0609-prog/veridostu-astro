@@ -1,0 +1,92 @@
+locale: en
+name: Adobe Photoshop
+slug: adobe-photoshop
+summary: Edit and composite images with selections, layers, and generative tools
+  that replace selected areas or extend the canvas.
+factGroups:
+  - id: features
+    label: Features
+    summary: Adobe Photoshop combines layer-based image editing with Generative Fill
+      and Generative Expand for adding, replacing, or extending selected areas.
+  - id: pricing
+    label: Pricing
+    summary: Photoshop is sold through single-app, Photography, Firefly Pro, and
+      Creative Cloud Pro plans; included storage and generative credits differ
+      by plan.
+  - id: limits
+    label: Limits
+    summary: The web demo accepts one JPG, JPEG, or PNG file up to 40 MB and 8,000 ×
+      8,000 pixels. These limits do not describe the desktop app.
+factLabels:
+  - id: generative-fill
+    label: Generative Fill
+  - id: generative-layers
+    label: Keep edits on layers
+  - id: reference-image
+    label: Guide an edit visually
+  - id: generative-expand
+    label: Extend the canvas
+  - id: platforms
+    label: Choose a platform
+  - id: web-demo-limit
+    label: Website demo limits
+  - id: generative-access
+    label: Generative access
+pricingPlans:
+  - id: photoshop
+    name: Photoshop
+    description: For editing on desktop, web, and mobile.
+    billingNote: New Zealand price including GST; annual plan billed monthly.
+      Standard price, excluding introductory offers.
+    highlights:
+      - Adobe Express Premium
+      - 100 GB storage
+      - 25 monthly generative credits
+  - id: firefly-pro
+    name: Firefly Pro
+    description: For web and mobile editing with more generative use.
+    billingNote: New Zealand price including GST; annual plan billed monthly.
+      Standard price, excluding introductory offers.
+    highlights:
+      - Photoshop web and mobile
+      - 4,000 monthly generative credits
+      - 100 GB storage
+  - id: photography
+    name: Photography
+    description: For Photoshop and Lightroom workflows.
+    billingNote: New Zealand price including GST; annual plan billed monthly.
+      Standard price, excluding introductory offers.
+    highlights:
+      - Photoshop desktop, web, and mobile
+      - Lightroom
+      - 1 TB storage
+  - id: creative-cloud-pro
+    name: Creative Cloud Pro
+    description: For work across Adobe creative applications.
+    billingNote: New Zealand price including GST; annual plan billed monthly.
+      Standard price, excluding introductory offers.
+    highlights:
+      - Photoshop and 20+ apps
+      - 4,000 monthly generative credits
+      - 100 GB storage
+faq:
+  - id: generative-fill
+    question: Do I have to write a prompt for Generative Fill?
+    factIds:
+      - generative-fill
+  - id: layers
+    question: Does generation overwrite the original image?
+    factIds:
+      - generative-layers
+  - id: reference
+    question: Can I guide a difficult edit with another image?
+    factIds:
+      - reference-image
+  - id: platforms
+    question: Does every listed plan include desktop Photoshop?
+    factIds:
+      - platforms
+  - id: demo
+    question: Does the 40 MB limit apply to desktop Photoshop?
+    factIds:
+      - web-demo-limit

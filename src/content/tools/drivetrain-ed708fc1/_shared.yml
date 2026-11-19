@@ -1,0 +1,151 @@
+id: drivetrain-ed708fc1
+website: https://www.drivetrain.ai
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Financial planning
+    value: Build operating and financial plans from connected business data.
+    source: https://www.drivetrain.ai
+    sourceTitle: Drivetrain official website
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Scenario analysis
+    value: Compare scenarios as assumptions and operating conditions change.
+    source: https://www.drivetrain.ai
+    sourceTitle: Drivetrain official website
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Forecasting
+    value: Maintain rolling forecasts for revenue, expenses, and cash.
+    source: https://www.drivetrain.ai
+    sourceTitle: Drivetrain official website
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Reporting
+    value: Create dashboards and management reports from model outputs.
+    source: https://www.drivetrain.ai
+    sourceTitle: Drivetrain official website
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Data integrations
+    value: Connect accounting, CRM, HR, and warehouse systems.
+    source: https://www.drivetrain.ai
+    sourceTitle: Drivetrain official website
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Collaboration
+    value: Collect inputs and review plans with budget owners.
+    source: https://www.drivetrain.ai
+    sourceTitle: Drivetrain official website
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: business
+    price:
+      status: custom
+    source: https://www.drivetrain.ai/pricing
+    sourceTitle: Drivetrain pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5gv4h3-49ebb547
+    status: complete
+    exitCode: 0
+    url: https://www.drivetrain.ai
+    finalUrl: https://www.drivetrain.ai/
+    capturedAt: 2026-09-17T11:48:57.071Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: drivetrain-ed708fc1/mu5gv4h3-49ebb547/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 61616
+    favicon:
+      path: drivetrain-ed708fc1/mu5gv4h3-49ebb547/favicon.webp
+      format: svg
+      mimeType: image/svg
+      width: 32
+      height: 32
+      bytes: 883
+      sourceUrl: https://cdn.prod.website-files.com/61d81b5dd6d1f64d264edd49/61d81b5dd6d1f6fe6a4edd84_Group%20756.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5gv4h3-49ebb547
+    status: complete
+    exitCode: 0
+    url: https://www.drivetrain.ai
+    finalUrl: https://www.drivetrain.ai/
+    capturedAt: 2026-09-17T11:48:57.071Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: drivetrain-ed708fc1/mu5gv4h3-49ebb547/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 61616
+    favicon:
+      path: drivetrain-ed708fc1/mu5gv4h3-49ebb547/favicon.webp
+      format: svg
+      mimeType: image/svg
+      width: 32
+      height: 32
+      bytes: 883
+      sourceUrl: https://cdn.prod.website-files.com/61d81b5dd6d1f64d264edd49/61d81b5dd6d1f6fe6a4edd84_Group%20756.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Drivetrain has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Drivetrain provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.263Z
+publishedAt: 2026-09-17T13:14:35.050Z

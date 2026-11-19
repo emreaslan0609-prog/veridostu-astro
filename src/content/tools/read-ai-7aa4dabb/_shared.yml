@@ -1,0 +1,200 @@
+id: read-ai-7aa4dabb
+website: https://www.read.ai
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Input
+    value: Zoom, Google Meet and Microsoft Teams calls, plus uploaded audio or video
+      files.
+    source: https://www.read.ai/plans-pricing
+    sourceTitle: Read AI plans and pricing
+    verifiedAt: 2026-09-15
+  - id: capture-setup
+    groupId: features
+    key: Capture setup
+    value: Use Read Assistant in supported meetings, upload recordings, or work
+      through Read's desktop and mobile apps.
+    source: https://www.read.ai/plans-pricing
+    sourceTitle: Read AI plans and pricing
+    verifiedAt: 2026-09-15
+  - id: output-review
+    groupId: features
+    key: Output & review
+    value: Meeting reports include summaries, action items, key points, transcripts
+      and meeting metrics. Higher plans add audio or video playback and
+      highlights.
+    source: https://www.read.ai/meeting-reports
+    sourceTitle: Read AI meeting reports
+    verifiedAt: 2026-09-15
+  - id: platforms-languages
+    groupId: features
+    key: Platforms & languages
+    value: Supports Zoom, Google Meet and Teams, with iOS, Android, Windows and
+      macOS apps. The Free plan lists more than 20 languages.
+    source: https://www.read.ai/plans-pricing
+    sourceTitle: Read AI plans and pricing
+    verifiedAt: 2026-09-15
+  - id: integrations
+    groupId: features
+    key: Integrations
+    value: Pro includes Notion, Salesforce, HubSpot, Jira, Confluence, Zapier and
+      webhooks; Read also lists Slack, API and MCP access.
+    source: https://www.read.ai/plans-pricing
+    sourceTitle: Read AI plans and pricing
+    verifiedAt: 2026-09-15
+  - id: access-cost
+    groupId: pricing
+    key: Access & cost
+    value: Free covers five meetings per month. Pro is $15 per user per month when
+      billed annually and includes unlimited meeting reports and storage.
+    source: https://www.read.ai/plans-pricing
+    sourceTitle: Read AI plans and pricing
+    verifiedAt: 2026-09-15
+  - id: practical-limit
+    groupId: limits
+    key: Practical limit
+    value: Pro includes 100 file-upload credits per month. Audio and video playback
+      require Enterprise, which includes 200 upload credits per month.
+    source: https://www.read.ai/plans-pricing
+    sourceTitle: Read AI plans and pricing
+    verifiedAt: 2026-09-15
+  - id: data-sharing
+    groupId: limits
+    key: Data & sharing
+    value: Workspaces require a paid license for every member and all workspace
+      licenses must use the same plan; there is no admin-only license.
+    source: https://www.read.ai/plans-pricing
+    sourceTitle: Read AI plans and pricing
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.read.ai/plans-pricing
+    sourceTitle: Read AI plans and pricing
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 15
+      currency: USD
+      billingPeriod: user/month
+    source: https://www.read.ai/plans-pricing
+    sourceTitle: Read AI plans and pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: known
+      amount: 22.5
+      currency: USD
+      billingPeriod: user/month
+    source: https://www.read.ai/plans-pricing
+    sourceTitle: Read AI plans and pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise-plus
+    price:
+      status: known
+      amount: 29.75
+      currency: USD
+      billingPeriod: user/month
+    source: https://www.read.ai/plans-pricing
+    sourceTitle: Read AI plans and pricing
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47bg2f-cad543ac
+    status: complete
+    exitCode: 0
+    url: https://www.read.ai
+    finalUrl: https://www.read.ai/
+    capturedAt: 2026-09-16T14:33:56.254Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 5000
+        locale: en-US
+    screenshot:
+      path: read-ai-7aa4dabb/mu47bg2f-cad543ac/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 64760
+    favicon:
+      path: read-ai-7aa4dabb/mu47bg2f-cad543ac/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1750
+      sourceUrl: https://cdn.prod.website-files.com/614e5e239ea0f25fe5b6a797/615f7213c6091b296dd6ebd0_ReadLogomark_32x32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47bg2f-cad543ac
+    status: complete
+    exitCode: 0
+    url: https://www.read.ai
+    finalUrl: https://www.read.ai/
+    capturedAt: 2026-09-16T14:33:56.254Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 5000
+        locale: en-US
+    screenshot:
+      path: read-ai-7aa4dabb/mu47bg2f-cad543ac/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 64760
+    favicon:
+      path: read-ai-7aa4dabb/mu47bg2f-cad543ac/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1750
+      sourceUrl: https://cdn.prod.website-files.com/614e5e239ea0f25fe5b6a797/615f7213c6091b296dd6ebd0_ReadLogomark_32x32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Read AI has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.818Z
+publishedAt: 2026-09-17T03:16:38.964Z

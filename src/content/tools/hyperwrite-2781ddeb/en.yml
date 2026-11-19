@@ -1,0 +1,80 @@
+locale: en
+name: HyperWrite
+slug: hyperwrite
+summary: Draft, revise, and research text with AI writing tools, browser suggestions, citations, and reusable writing personas.
+factGroups:
+  - id: features
+    label: Features
+    summary: HyperWrite supports drafting, revision, research, and in-browser writing assistance.
+  - id: pricing
+    label: Pricing
+    summary: Free access is limited; paid plans increase message allowances, personas, model access, and experimental features.
+  - id: limits
+    label: Limits
+    summary: Monthly AI-message allowances and persona counts differ by plan.
+factLabels:
+  - id: feature-writing-tools
+    label: Writing tools
+  - id: feature-typeahead
+    label: TypeAhead suggestions
+  - id: feature-personas
+    label: Custom personas
+  - id: feature-research
+    label: Real-time research
+  - id: feature-citations
+    label: Citation support
+  - id: feature-extension
+    label: Browser extension
+  - id: limit-message-allowance
+    label: Message allowance
+pricingPlans:
+  - id: free
+    name: Free
+    description: For trying HyperWrite with limited monthly access to its basic AI.
+    highlights:
+      - Limited monthly credits
+      - Basic AI access
+      - Writing tools for initial evaluation
+  - id: premium
+    name: Premium
+    description: For regular writing, research, and TypeAhead assistance.
+    billingNote: An annual option is listed at $16 per month, billed $192 per year.
+    highlights:
+      - 250 AI messages per month
+      - 3 custom personas
+      - Citations and real-time information
+      - Unlimited TypeAheads
+  - id: ultra
+    name: Ultra
+    description: For heavier use and more writing personas.
+    billingNote: An annual option is listed at $29 per month, billed $348 per year.
+    highlights:
+      - Unlimited AI messages
+      - 10 custom personas
+      - First access to experimental features
+      - Unlimited TypeAheads
+faq:
+  - id: faq-tools
+    question: What writing work can HyperWrite assist with?
+    factIds:
+      - feature-writing-tools
+  - id: faq-typeahead
+    question: Does HyperWrite suggest text while I type?
+    factIds:
+      - feature-typeahead
+  - id: faq-personas
+    question: Can HyperWrite follow different writing styles?
+    factIds:
+      - feature-personas
+  - id: faq-research
+    question: Can HyperWrite research current information?
+    factIds:
+      - feature-research
+  - id: faq-citations
+    question: Does HyperWrite support citations?
+    factIds:
+      - feature-citations
+  - id: faq-extension
+    question: Can I use HyperWrite outside its main editor?
+    factIds:
+      - feature-extension

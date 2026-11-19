@@ -1,0 +1,178 @@
+id: writerzen-d8e8ddeb
+website: https://writerzen.net/pricing-smkt
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: serp-analysis
+    groupId: features
+    key: SERP analysis
+    value: Analyze competing search results and page-level topic signals.
+    source: https://writerzen.net
+    sourceTitle: WriterZen official product information
+    verifiedAt: 2026-09-17
+  - id: content-scoring
+    groupId: features
+    key: Content scoring
+    value: Score a draft against documented optimization recommendations.
+    source: https://writerzen.net
+    sourceTitle: WriterZen official product information
+    verifiedAt: 2026-09-17
+  - id: topic-coverage
+    groupId: features
+    key: Topic coverage
+    value: Surface related topics, entities, or terms to consider in a page.
+    source: https://writerzen.net
+    sourceTitle: WriterZen official product information
+    verifiedAt: 2026-09-17
+  - id: content-briefs
+    groupId: features
+    key: Content briefs
+    value: Turn research into an editable brief for writers or editors.
+    source: https://writerzen.net
+    sourceTitle: WriterZen official product information
+    verifiedAt: 2026-09-17
+  - id: draft-optimization
+    groupId: features
+    key: Draft optimization
+    value: Review or revise existing copy inside an optimization workflow.
+    source: https://writerzen.net
+    sourceTitle: WriterZen official product information
+    verifiedAt: 2026-09-17
+  - id: team-workflow
+    groupId: features
+    key: Team workflow
+    value: Support repeat page-review work with projects, sharing, or collaboration.
+    source: https://writerzen.net
+    sourceTitle: WriterZen official product information
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: keyword-research
+    price:
+      status: known
+      amount: 75
+      currency: USD
+      billingPeriod: one-time
+    source: https://writerzen.net/pricing-smkt
+    sourceTitle: WriterZen pricing
+    verifiedAt: 2026-09-17
+  - id: all-in-one-basic
+    price:
+      status: known
+      amount: 150
+      currency: USD
+      billingPeriod: one-time
+    source: https://writerzen.net/pricing-smkt
+    sourceTitle: WriterZen pricing
+    verifiedAt: 2026-09-17
+  - id: all-in-one-advanced
+    price:
+      status: known
+      amount: 225
+      currency: USD
+      billingPeriod: one-time
+    source: https://writerzen.net/pricing-smkt
+    sourceTitle: WriterZen pricing
+    verifiedAt: 2026-09-17
+  - id: custom
+    price:
+      status: custom
+    source: https://writerzen.net/pricing-smkt
+    sourceTitle: WriterZen pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5cuaa4-deb257b8
+    status: complete
+    exitCode: 0
+    url: https://writerzen.net/pricing-smkt
+    finalUrl: https://writerzen.net/pricing-smkt
+    capturedAt: 2026-09-17T09:56:19.479Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: writerzen-d8e8ddeb/mu5cuaa4-deb257b8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 50938
+    favicon:
+      path: writerzen-d8e8ddeb/mu5cuaa4-deb257b8/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 1024
+      height: 1024
+      bytes: 38752
+      sourceUrl: https://writerzen.net/themes/writerzen/img/favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5cuaa4-deb257b8
+    status: complete
+    exitCode: 0
+    url: https://writerzen.net/pricing-smkt
+    finalUrl: https://writerzen.net/pricing-smkt
+    capturedAt: 2026-09-17T09:56:19.479Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 120000
+    screenshot:
+      path: writerzen-d8e8ddeb/mu5cuaa4-deb257b8/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 50938
+    favicon:
+      path: writerzen-d8e8ddeb/mu5cuaa4-deb257b8/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 1024
+      height: 1024
+      bytes: 38752
+      sourceUrl: https://writerzen.net/themes/writerzen/img/favicon.svg
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: WriterZen has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: WriterZen provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.469Z
+publishedAt: 2026-09-17T13:15:03.132Z

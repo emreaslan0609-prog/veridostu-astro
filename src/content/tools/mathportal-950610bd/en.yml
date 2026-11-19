@@ -1,0 +1,62 @@
+locale: en
+name: MathPortal
+slug: mathportal
+summary: Use algebra solvers, polynomial calculators, and graphing tools in the
+  MathPortal website.
+factGroups:
+  - id: features
+    label: Features
+    summary: MathPortal provides browser-based calculators for common algebra
+      operations.
+  - id: pricing
+    label: Pricing
+    summary: MathPortal provides free browser access.
+  - id: limits
+    label: Limits
+    summary: Accepted notation and worked detail depend on the selected calculator.
+factLabels:
+  - id: feature-1
+    label: Equation solvers
+  - id: feature-2
+    label: Expression tools
+  - id: feature-3
+    label: Worked steps
+  - id: feature-4
+    label: Polynomial calculators
+  - id: feature-5
+    label: Graph tools
+  - id: feature-6
+    label: Browser access
+pricingPlans:
+  - id: free
+    name: Free
+    description: For browser-based algebra calculations.
+    highlights:
+      - Equation solvers
+      - Polynomial tools
+      - Browser access
+faq:
+  - id: faq-1
+    question: How does MathPortal handle equation solvers?
+    factIds:
+      - feature-1
+  - id: faq-2
+    question: How does MathPortal handle expression tools?
+    factIds:
+      - feature-2
+  - id: faq-3
+    question: How does MathPortal handle worked steps?
+    factIds:
+      - feature-3
+  - id: faq-4
+    question: How does MathPortal handle polynomial calculators?
+    factIds:
+      - feature-4
+  - id: faq-5
+    question: How does MathPortal handle graph tools?
+    factIds:
+      - feature-5
+  - id: faq-6
+    question: How does MathPortal handle browser access?
+    factIds:
+      - feature-6

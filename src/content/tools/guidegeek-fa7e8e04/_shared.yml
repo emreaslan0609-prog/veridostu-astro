@@ -1,0 +1,131 @@
+id: guidegeek-fa7e8e04
+website: https://guidegeek.com
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: discovery
+    groupId: features
+    key: Travel discovery
+    value: Ask for destination ideas and personalized trip suggestions.
+    source: https://guidegeek.com/
+    sourceTitle: GuideGeek
+    verifiedAt: 2026-09-15
+  - id: comparison
+    groupId: features
+    key: Travel options
+    value: Compare flight, hotel, and activity prices in conversation.
+    source: https://guidegeek.com/
+    sourceTitle: GuideGeek
+    verifiedAt: 2026-09-15
+  - id: channels
+    groupId: features
+    key: Messaging channels
+    value: Use the website or the linked WhatsApp, Instagram, and Messenger
+      conversations.
+    source: https://guidegeek.com/
+    sourceTitle: GuideGeek
+    verifiedAt: 2026-09-15
+  - id: maps
+    groupId: features
+    key: Maps and local tips
+    value: The service provides maps and local travel information.
+    source: https://guidegeek.com/
+    sourceTitle: GuideGeek
+    verifiedAt: 2026-09-15
+pricingPlans: []
+editorialNotes:
+  - id: verification-gap-1
+    text: The public traveler page does not provide a plan inventory or numeric
+      subscription price; access cost remains unverified. The separate
+      branded-agent service is not represented as a traveler plan.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu474ycs-6bc6212a
+    status: complete
+    exitCode: 0
+    url: https://guidegeek.com
+    finalUrl: https://guidegeek.com/
+    capturedAt: 2026-09-16T14:28:53.371Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: guidegeek-fa7e8e04/mu474ycs-6bc6212a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 55786
+    favicon:
+      path: guidegeek-fa7e8e04/mu474ycs-6bc6212a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 48
+      height: 48
+      bytes: 2328
+      sourceUrl: https://guidegeek.com/favicon-48.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu474ycs-6bc6212a
+    status: complete
+    exitCode: 0
+    url: https://guidegeek.com
+    finalUrl: https://guidegeek.com/
+    capturedAt: 2026-09-16T14:28:53.371Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: guidegeek-fa7e8e04/mu474ycs-6bc6212a/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 55786
+    favicon:
+      path: guidegeek-fa7e8e04/mu474ycs-6bc6212a/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 48
+      height: 48
+      bytes: 2328
+      sourceUrl: https://guidegeek.com/favicon-48.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: GuideGeek has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.650Z
+publishedAt: 2026-09-17T03:16:19.798Z

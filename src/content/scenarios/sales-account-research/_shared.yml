@@ -1,0 +1,98 @@
+id: sales-account-research
+sourceRecordId: p1-row-237
+category:
+  primary: Sales
+  secondary: Prospecting
+toolIds:
+  - clay-259e54c4
+  - humantic-ai-faf15596
+  - zoominfo-7a3ed149
+  - chatgpt-516c22c5
+  - demandbase-e8f787da
+  - usergems-3050e8ba
+  - regie-ai-44445677
+  - common-room-ad5062ff
+workflow:
+  status: published
+  revision: 15
+cover:
+  candidates:
+    - candidateId: cover-mu2t1zye-74db53b2
+      src: sales-account-research/cover-mu2t1zye-74db53b2.webp
+      width: 1672
+      height: 941
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen
+        theme: Company research gathered into a sourced account brief
+        createdAt: 2026-09-15T15:06:54.161Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-15T15:07:32.287Z
+    - candidateId: cover-mu3lxm11-78b7a7b7
+      src: sales-account-research/cover-mu3lxm11-78b7a7b7.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Compact company model workshop preparing a sourced account brief with
+          visible unknowns
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T04:35:34.941Z
+    - candidateId: cover-mu3pie7t-ce92ab35
+      src: sales-account-research/cover-mu3pie7t-ce92ab35.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.52
+        y: 0.48
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A sales professional checks public company material and prepares a
+          sourced meeting brief
+        createdAt: 2026-09-16T06:15:24.816024Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T06:15:33.822Z
+    - candidateId: cover-mu496z3m-a948c48d
+      src: sales-account-research/cover-mu496z3m-a948c48d.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen built-in tool
+        theme: Colleagues preparing an evidence-aware account brief
+        createdAt: 2026-09-16T15:26:21.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T15:26:27.347Z
+  selectedCandidateId: cover-mu496z3m-a948c48d
+review:
+  revision: 15
+  seo:
+    status: index
+    rationale: Research an Account Before the First Conversation remains a
+      substantive task guide; this revision adds explicit, schema-backed
+      core-phrase highlighting without changing its search intent.
+  independentValue: Research an Account Before the First Conversation provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.805Z
+publishedAt: 2026-09-16T18:52:01.805Z

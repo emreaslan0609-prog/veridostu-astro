@@ -1,0 +1,106 @@
+locale: en
+name: Surfer
+slug: surfer
+summary: Surfer identifies content gaps, helps draft and optimize pages with AI,
+  and tracks search and AI visibility across a content portfolio.
+factGroups:
+  - id: features
+    label: Features
+    summary: Surfer analyzes competitors and topic gaps, creates outlines, drafts or
+      edits with search guidance, and tracks AI-prompt brand visibility by plan
+      allowance.
+  - id: pricing
+    label: Pricing
+    summary: Surfer offers Discovery, Standard, Pro, Peace of Mind, AI Search
+      Analytics, and Enterprise plans with different content, analysis, prompt,
+      and API access.
+  - id: limits
+    label: Limits
+    summary: MCP is listed with AI Search Analytics, Pro, and Peace of Mind, while
+      Enterprise adds SSO, white-labeling, and custom limits. Confirm MCP
+      availability before planning a connection.
+factLabels:
+  - id: gaps
+    label: Content gaps
+  - id: drafting
+    label: AI content editing
+  - id: tracking
+    label: AI visibility
+  - id: mcp-gate
+    label: MCP access
+  - id: enterprise
+    label: Organization controls
+  - id: team-collaboration
+    label: Team collaboration
+  - id: advanced-serp-analysis
+    label: Advanced SERP analysis
+pricingPlans:
+  - id: ai-search-analytics
+    name: AI Search Analytics
+    description: Monitor brand visibility in AI answers.
+    billingNote: Billed yearly.
+    highlights:
+      - 50 AI prompts refreshed daily
+      - 5 brand spaces
+      - MCP
+  - id: standard
+    name: Standard
+    description: Draft and optimize content with a team.
+    billingNote: Billed yearly.
+    highlights:
+      - 25 AI prompts refreshed weekly
+      - Team collaboration
+      - Content optimization
+  - id: pro
+    name: Pro
+    description: Plan content and investigate gaps.
+    billingNote: Billed yearly.
+    highlights:
+      - Content ideas and coverage gaps
+      - 50 AI prompts refreshed daily
+      - MCP
+  - id: peace-of-mind
+    name: Peace of Mind
+    description: Expand analysis and access.
+    billingNote: Billed yearly; unlimited allowances have conditions on the pricing page.
+    highlights:
+      - 100 AI prompts refreshed daily
+      - Advanced SERP analysis
+      - API access
+  - id: discovery
+    name: Discovery
+    description: Start drafting and optimizing.
+    billingNote: Billed yearly.
+    highlights:
+      - AI SEO guidance
+      - Surfy assistant
+      - 10 tracked pages
+  - id: enterprise
+    name: Enterprise
+    description: Arrange enterprise controls and limits.
+    billingNote: Displayed monthly rate for tailored packages; confirm the final quote.
+    highlights:
+      - SSO
+      - Custom limits
+      - White-label
+faq:
+  - id: gaps
+    question: Can Surfer help identify missing topics?
+    factIds:
+      - gaps
+  - id: drafting
+    question: Can research lead into an outline or edit?
+    factIds:
+      - drafting
+  - id: tracking
+    question: What determines AI visibility tracking allowances?
+    factIds:
+      - tracking
+  - id: question-team-collaboration
+    question: Which plan includes team collaboration?
+    factIds:
+      - team-collaboration
+  - id: question-advanced-serp-analysis
+    question: Which plan includes advanced serp analysis?
+    factIds:
+      - advanced-serp-analysis

@@ -1,0 +1,170 @@
+id: wudpecker-ac174d3f
+website: https://www.wudpecker.io
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: capture
+    groupId: features
+    key: Capture methods
+    value: Uses a notetaker bot for online calls and desktop or phone apps for
+      unlimited in-person recording.
+    source: https://www.wudpecker.io/pricing
+    sourceTitle: Wudpecker Pricing
+    verifiedAt: 2026-09-17
+  - id: platforms
+    groupId: features
+    key: Meeting platforms
+    value: Integrates its notetaker with Google Meet, Zoom, and Microsoft Teams.
+    source: https://www.wudpecker.io/pricing
+    sourceTitle: Wudpecker Pricing
+    verifiedAt: 2026-09-17
+  - id: languages
+    groupId: features
+    key: Languages
+    value: Transcribes 39 languages and chooses the most-spoken language when a
+      meeting mixes languages.
+    source: https://www.wudpecker.io/pricing
+    sourceTitle: Wudpecker Pricing
+    verifiedAt: 2026-09-17
+  - id: ask
+    groupId: features
+    key: Ask AI
+    value: Answers questions about a recording, with limited questions on Free and
+      unlimited questions on paid plans.
+    source: https://www.wudpecker.io/pricing
+    sourceTitle: Wudpecker Pricing
+    verifiedAt: 2026-09-17
+  - id: organize
+    groupId: features
+    key: Notes workspace
+    value: Organizes calls into collections, supports custom templates, and allows
+      editable notes and speaker names.
+    source: https://www.wudpecker.io/pricing
+    sourceTitle: Wudpecker Pricing
+    verifiedAt: 2026-09-17
+  - id: share
+    groupId: features
+    key: Sharing and integrations
+    value: Shares notes by account or view-only link and connects paid workflows to
+      Notion, Slack, and HubSpot.
+    source: https://www.wudpecker.io/pricing
+    sourceTitle: Wudpecker Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.wudpecker.io/pricing
+    sourceTitle: Wudpecker Pricing
+    verifiedAt: 2026-09-17
+  - id: plus
+    price:
+      status: known
+      amount: 19
+      currency: USD
+      billingPeriod: month
+    source: https://www.wudpecker.io/pricing
+    sourceTitle: Wudpecker Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 32
+      currency: USD
+      billingPeriod: month
+    source: https://www.wudpecker.io/pricing
+    sourceTitle: Wudpecker Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5hcnwr-064eb93b
+    status: complete
+    exitCode: 0
+    url: https://www.wudpecker.io
+    finalUrl: https://www.wudpecker.io/
+    capturedAt: 2026-09-17T12:02:35.407Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: wudpecker-ac174d3f/mu5hcnwr-064eb93b/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 60232
+    favicon:
+      path: wudpecker-ac174d3f/mu5hcnwr-064eb93b/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 946
+      sourceUrl: https://cdn.prod.website-files.com/654b8ee7bbe984ebdbd03f23/65fb0d8daddc0c9962c7e4ab_New%20Project%20(10).png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5hcnwr-064eb93b
+    status: complete
+    exitCode: 0
+    url: https://www.wudpecker.io
+    finalUrl: https://www.wudpecker.io/
+    capturedAt: 2026-09-17T12:02:35.407Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: wudpecker-ac174d3f/mu5hcnwr-064eb93b/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 60232
+    favicon:
+      path: wudpecker-ac174d3f/mu5hcnwr-064eb93b/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 946
+      sourceUrl: https://cdn.prod.website-files.com/654b8ee7bbe984ebdbd03f23/65fb0d8daddc0c9962c7e4ab_New%20Project%20(10).png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Wudpecker has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Wudpecker provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.472Z
+publishedAt: 2026-09-17T13:15:03.526Z

@@ -1,0 +1,17 @@
+---
+import ToolProfile from '../../../components/ToolProfile.astro';
+import { contentGraph } from '../../../domain/content-graph';
+import { slugify } from '../../../domain/routes';
+
+export async function getStaticPaths() {
+  const graph = await contentGraph();
+  return graph.tools.map((tool) => ({
+    params: { category: slugify(tool.shared.category), slug: tool.locale.slug },
+    props: { shared: tool.shared, locale: tool.locale, category: tool.shared.category },
+  }));
+}
+
+const { shared, locale, category } = Astro.props;
+---
+
+<ToolProfile shared={shared} locale={locale} category={category} />

@@ -1,0 +1,192 @@
+id: meetgeek-04c4ef77
+website: https://meetgeek.ai
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Input
+    value: Live Zoom, Google Meet and Microsoft Teams calls, plus uploaded audio or
+      video files.
+    source: https://meetgeek.ai/pricing
+    sourceTitle: MeetGeek pricing
+    verifiedAt: 2026-09-15
+  - id: capture-setup
+    groupId: features
+    key: Capture setup
+    value: Record with the MeetGeek bot or use the Chrome extension and desktop app
+      for no-bot capture. Mobile apps support recording and review on the go.
+    source: https://meetgeek.ai/pricing
+    sourceTitle: MeetGeek pricing
+    verifiedAt: 2026-09-15
+  - id: output-review
+    groupId: features
+    key: Output & review
+    value: Produces transcripts, AI summaries, highlights, action items, meeting
+      analytics and searchable chat across meetings.
+    source: https://meetgeek.ai/pricing
+    sourceTitle: MeetGeek pricing
+    verifiedAt: 2026-09-15
+  - id: platforms-languages
+    groupId: features
+    key: Platforms & languages
+    value: Supports Zoom, Google Meet and Teams through bot or no-bot capture, with
+      mobile apps and automatic language detection. MeetGeek advertises more
+      than 100 languages.
+    source: https://meetgeek.ai/
+    sourceTitle: MeetGeek official product
+    verifiedAt: 2026-09-15
+  - id: integrations
+    groupId: features
+    key: Integrations
+    value: Pro includes unlimited integrations plus Zapier, Make and n8n. API and
+      MCP access are also listed.
+    source: https://meetgeek.ai/pricing
+    sourceTitle: MeetGeek pricing
+    verifiedAt: 2026-09-15
+  - id: access-cost
+    groupId: pricing
+    key: Access & cost
+    value: Basic is free with three transcription hours per month. Pro costs $9.99
+      per user per month and includes 20 transcription hours.
+    source: https://meetgeek.ai/pricing
+    sourceTitle: MeetGeek pricing
+    verifiedAt: 2026-09-15
+  - id: practical-limit
+    groupId: limits
+    key: Practical limit
+    value: Basic and Pro meetings are limited to two hours. Basic retains
+      transcripts for three months and audio for one month; Pro retains them for
+      one year and six months respectively.
+    source: https://meetgeek.ai/pricing
+    sourceTitle: MeetGeek pricing
+    verifiedAt: 2026-09-15
+  - id: data-sharing
+    groupId: limits
+    key: Data & sharing
+    value: Business adds team spaces, auto-sharing, comments and private meetings by
+      default. Enterprise adds SSO, SCIM and custom or zero-retention policies.
+    source: https://meetgeek.ai/pricing
+    sourceTitle: MeetGeek pricing
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: basic
+    price:
+      status: free
+    source: https://meetgeek.ai/pricing
+    sourceTitle: MeetGeek pricing
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 9.99
+      currency: USD
+      billingPeriod: user/month
+    source: https://meetgeek.ai/pricing
+    sourceTitle: MeetGeek pricing
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 17
+      currency: USD
+      billingPeriod: user/month
+    source: https://meetgeek.ai/pricing
+    sourceTitle: MeetGeek pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://meetgeek.ai/pricing
+    sourceTitle: MeetGeek pricing
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu476rfa-3d369383
+    status: complete
+    exitCode: 0
+    url: https://meetgeek.ai
+    finalUrl: https://meetgeek.ai/
+    capturedAt: 2026-09-16T14:30:17.713Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: meetgeek-04c4ef77/mu476rfa-3d369383/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52360
+    favicon:
+      path: meetgeek-04c4ef77/mu476rfa-3d369383/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1397
+      sourceUrl: https://cdn.prod.website-files.com/63af97f08f22087ab0e44f0a/63bce5d78d77f2295530d025_MeetGeek%20Favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu476rfa-3d369383
+    status: complete
+    exitCode: 0
+    url: https://meetgeek.ai
+    finalUrl: https://meetgeek.ai/
+    capturedAt: 2026-09-16T14:30:17.713Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: meetgeek-04c4ef77/mu476rfa-3d369383/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52360
+    favicon:
+      path: meetgeek-04c4ef77/mu476rfa-3d369383/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1397
+      sourceUrl: https://cdn.prod.website-files.com/63af97f08f22087ab0e44f0a/63bce5d78d77f2295530d025_MeetGeek%20Favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: MeetGeek has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.726Z
+publishedAt: 2026-09-17T03:16:27.577Z

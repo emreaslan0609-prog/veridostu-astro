@@ -1,0 +1,61 @@
+locale: en
+name: AI Meeting Companion
+slug: ai-meeting-companion
+summary: AI Meeting Companion records meetings within plan quotas, then creates briefs, structured notes, action items, exports, and follow-up workflows.
+factGroups:
+  - {
+      id: features,
+      label: Features,
+      summary: 'Recorded meetings become briefs, structured notes, actions, and follow-ups.',
+    }
+  - {
+      id: pricing,
+      label: Pricing,
+      summary: 'Plans increase meeting count, transcription minutes, duration, and collaboration options.',
+    }
+  - {
+      id: limits,
+      label: Limits,
+      summary: 'Check both monthly transcription minutes and the maximum active recording per meeting.',
+    }
+factLabels:
+  [
+    { id: recording, label: Active recording },
+    { id: briefs, label: Meeting briefs },
+    { id: notes, label: Structured notes },
+    { id: actions, label: AI actions },
+    { id: followup, label: Follow-up automation },
+    { id: workspace, label: Team workspace },
+  ]
+pricingPlans:
+  - {
+      id: free,
+      name: Free,
+      description: 'For occasional short meetings and basic summaries.',
+      highlights: [10 meetings monthly, 300 transcription minutes monthly, 30-minute recording limit],
+    }
+  - {
+      id: beginner,
+      name: Beginner,
+      description: 'For individuals with regular meetings and structured follow-up needs.',
+      highlights: [40 meetings monthly, 1500 transcription minutes monthly, 90-minute recording limit],
+    }
+  - {
+      id: pro,
+      name: Pro,
+      description: 'For high-volume individual use with automation and exports.',
+      highlights: [Unlimited meetings, 6000 transcription minutes monthly, 3-hour recording limit],
+    }
+  - {
+      id: business,
+      name: Business,
+      description: 'For teams that need shared context and reusable templates.',
+      highlights: [20000-minute fair-use allowance, Shared team workspace, Custom templates],
+    }
+faq:
+  - { id: q1, question: How long can a meeting recording run?, factIds: [recording] }
+  - { id: q2, question: Does the Free plan include meeting preparation?, factIds: [briefs] }
+  - { id: q3, question: Can it extract decisions and action items?, factIds: [notes] }
+  - { id: q4, question: Which plan includes the full AI action set?, factIds: [actions] }
+  - { id: q5, question: Can it automate meeting follow-up?, factIds: [followup] }
+  - { id: q6, question: Is there a shared workspace for teams?, factIds: [workspace] }

@@ -1,0 +1,71 @@
+locale: en
+name: PearAI
+slug: pearai
+summary: An open-source AI code editor based on VS Code with inline editing,
+  codebase chat, agent integration, autocomplete, and local or hosted model
+  options.
+factGroups:
+  - id: features
+    label: Features
+    summary: PearAI combines a familiar VS Code base with inline edits,
+      codebase-aware chat, autocomplete, and connections to hosted or local
+      models.
+factLabels:
+  - id: inline-edit
+    label: Inline editing
+  - id: codebase-chat
+    label: Codebase chat
+  - id: autocomplete
+    label: Tab autocomplete
+  - id: vscode-base
+    label: VS Code foundation
+  - id: local-storage
+    label: Local code storage
+  - id: model-options
+    label: Model options
+pricingPlans:
+  - id: open-source
+    name: Open Source
+    description: For developers running the open-source editor with their own API
+      keys or local model providers.
+    highlights:
+      - Open-source editor
+      - Bring your own API key
+      - Local model support
+      - VS Code-based workflow
+  - id: pearai-server
+    name: PearAI Server Subscription
+    description: For developers who want included access to PearAI-hosted models and
+      a monthly credit allowance.
+    billingNote: $15 per month under the official early-access pricing described in
+      the product documentation; extra credits can be purchased separately.
+    highlights:
+      - PearAI-hosted models
+      - Monthly credits
+      - Hosted Claude, GPT, and Gemini options
+      - Credit top-ups
+faq:
+  - id: inline
+    question: Can PearAI edit code inline?
+    factIds:
+      - inline-edit
+  - id: context
+    question: Which context can I add to PearAI chat?
+    factIds:
+      - codebase-chat
+  - id: completion
+    question: Does PearAI support tab autocomplete?
+    factIds:
+      - autocomplete
+  - id: migration
+    question: Is PearAI based on VS Code?
+    factIds:
+      - vscode-base
+  - id: storage
+    question: Where is codebase context stored?
+    factIds:
+      - local-storage
+  - id: models
+    question: Can I use my own API key or a local model?
+    factIds:
+      - model-options

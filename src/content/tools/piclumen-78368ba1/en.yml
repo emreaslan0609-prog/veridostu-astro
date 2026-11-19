@@ -1,0 +1,92 @@
+locale: en
+name: PicLumen
+slug: piclumen
+summary: PicLumen generates and edits images with hosted AI models, Canvas workflows, tiered generation speeds, and plan-based commercial rights.
+factGroups:
+  - id: features
+    label: Features
+    summary: PicLumen combines model-based image creation, editing, Canvas workflows, and lower-priority Relax generation.
+  - id: pricing
+    label: Pricing
+    summary: Five plans vary by monthly Lumens, generation speed, concurrency, Canvas capacity, and licensing.
+  - id: limits
+    label: Limits
+    summary: Model choice, output rights, concurrency, and Relax access depend on the selected plan.
+factLabels:
+  - id: image-models
+    label: Image models
+  - id: image-editing
+    label: Image editing
+  - id: canvas
+    label: Canvas
+  - id: relax-mode
+    label: Relax mode
+  - id: concurrency
+    label: Concurrent work
+  - id: commercial-rights
+    label: Commercial rights
+pricingPlans:
+  - id: lite
+    name: Lite
+    description: Entry plan for lighter personal creation.
+    billingNote: Monthly rate; annual billing is discounted.
+    highlights:
+      - 750 Lumens per month
+      - Limited Relax image generation
+      - Limited commercial license
+  - id: standard
+    name: Standard
+    description: Regular image creation with full commercial licensing.
+    billingNote: Monthly rate; annual billing is discounted.
+    highlights:
+      - 2,500 Lumens per month
+      - Unlimited Relax images with PicLumen models
+      - Two simultaneous tasks
+  - id: pro
+    name: Pro
+    description: Higher-volume image and video work.
+    billingNote: Monthly rate; annual billing is discounted.
+    highlights:
+      - 6,000 Lumens per month
+      - Five simultaneous tasks
+      - Extended commercial rights
+  - id: elite
+    name: Elite
+    description: High-volume individual production.
+    billingNote: Entry Elite monthly rate; selectable Lumen allowances can change the price.
+    highlights:
+      - Hyper generation mode
+      - Ten simultaneous tasks
+      - Partial Lumen rollover on eligible billing
+  - id: enterprise
+    name: Enterprise
+    description: Shared allocation and administration for teams.
+    highlights:
+      - Flexible Lumen allocation
+      - Central billing
+      - Dedicated support
+faq:
+  - id: question-models
+    question: Which image models can PicLumen use?
+    factIds:
+      - image-models
+  - id: question-edit
+    question: Can PicLumen edit existing images?
+    factIds:
+      - image-editing
+  - id: question-canvas
+    question: Does PicLumen include a workflow canvas?
+    factIds:
+      - canvas
+  - id: question-relax
+    question: What happens after monthly Lumens run out?
+    factIds:
+      - relax-mode
+  - id: question-concurrency
+    question: Can PicLumen run several tasks at once?
+    factIds:
+      - concurrency
+  - id: question-commercial
+    question: Can PicLumen outputs be used commercially?
+    factIds:
+      - commercial-rights

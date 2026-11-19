@@ -1,0 +1,77 @@
+locale: en
+name: Artbreeder
+slug: artbreeder
+summary: Artbreeder provides AI image generation and editing tools for creating, refining, and exporting visual artwork.
+factGroups:
+  - id: features
+    label: Features
+    summary: Artbreeder combines prompt-based image creation with editing and output controls for iterative visual work.
+  - id: pricing
+    label: Pricing
+    summary: Plans vary by credits, model access, generation speed, privacy, and output controls.
+  - id: limits
+    label: Limits
+    summary: Model access, credits, resolution, privacy, and concurrency depend on the selected plan.
+factLabels:
+  - id: feature-1
+    label: Mix and branch images
+  - id: feature-2
+    label: Build compositions from shapes,
+  - id: feature-3
+    label: Adjust image genes to
+  - id: feature-4
+    label: Create characters, portraits, landscapes,
+  - id: feature-5
+    label: Download higher-resolution images on
+  - id: feature-6
+    label: Keep creations private with
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Starter access for AI art creation and editing.
+    billingNote: 1,200 credits per year.
+    highlights:
+      - 1,200 credits per year
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: advanced
+    name: Advanced
+    description: Advanced access for AI art creation and editing.
+    billingNote: 3,300 credits per year.
+    highlights:
+      - 3,300 credits per year
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+  - id: champion
+    name: Champion
+    description: Champion access for AI art creation and editing.
+    billingNote: 8,400 credits per year.
+    highlights:
+      - 8,400 credits per year
+      - Access to plan-eligible generation tools
+      - Plan-specific speed, privacy, or concurrency allowances
+faq:
+  - id: question-feature-1
+    question: What can I create with Artbreeder?
+    factIds:
+      - feature-1
+  - id: question-feature-2
+    question: Does Artbreeder support build compositions from shapes, images, and text in collage?
+    factIds:
+      - feature-2
+  - id: question-feature-3
+    question: Does Artbreeder support adjust image genes to explore visual variations?
+    factIds:
+      - feature-3
+  - id: question-feature-4
+    question: Does Artbreeder support create characters, portraits, landscapes, and artwork?
+    factIds:
+      - feature-4
+  - id: question-feature-5
+    question: Does Artbreeder support download higher-resolution images on paid plans?
+    factIds:
+      - feature-5
+  - id: question-feature-6
+    question: Does Artbreeder support keep creations private with paid privacy controls?
+    factIds:
+      - feature-6

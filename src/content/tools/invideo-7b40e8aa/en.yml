@@ -1,0 +1,102 @@
+locale: en
+name: invideo
+slug: invideo
+summary: invideo combines script planning, AI media generation, and a multitrack
+  video editor, with tools for editing uploaded footage and collaborating on a
+  timeline.
+factGroups:
+  - id: features
+    label: Features
+    summary: invideo combines script planning, AI media generation, uploaded-footage
+      editing, and a multitrack timeline for making and revising videos.
+  - id: pricing
+    label: Pricing
+    summary: invideo has Starter, Plus, Max, Team, Scale, and Enterprise plans.
+      Credits, storage, agent access, and per-seat allowances vary across the
+      plans.
+  - id: limits
+    label: Limits
+    summary: Unused subscription credits do not carry into the next month. Starter
+      limits agent and model access, while Plus and Max expand both.
+factLabels:
+  - id: storyboarding
+    label: Storyboarding
+  - id: timeline-editing
+    label: Timeline editing
+  - id: footage-search
+    label: Uploaded footage
+  - id: collaboration
+    label: Collaboration
+  - id: credit-expiry
+    label: Credit rollover
+  - id: model-access
+    label: Model access
+  - id: plan-groups
+    label: Plan groups
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Start with timeline editing.
+    billingNote: Team plans group. Billed annually; monthly billing is $20/seat/month.
+    highlights:
+      - 400 credits per month
+      - 20 GB storage
+      - Limited agent access
+  - id: plus
+    name: Plus
+    description: Access more generation models.
+    billingNote: Team plans group. Billed annually; monthly billing is $60/seat/month.
+    highlights:
+      - 2,000 credits per month
+      - 60 GB storage
+      - Broader agent access
+  - id: max
+    name: Max
+    description: Increase generation capacity.
+    billingNote: Team plans group. Billed annually; monthly billing is
+      $150/seat/month. Price shown is the starting credit tier.
+    highlights:
+      - 5,000-credit starting tier
+      - 200 GB storage
+  - id: team
+    name: Team
+    description: Create with a shared team workspace.
+    billingNote: Business plans group. Billed annually; monthly billing is
+      $79/seat/month. The minimum five-seat annual commitment is $3900/year.
+    highlights:
+      - 1,600 credits per seat per month
+      - 40 GB storage per seat
+      - Minimum 5 seats
+  - id: scale
+    name: Scale
+    description: Increase capacity for a growing creative team.
+    billingNote: Business plans group. Billed annually; monthly billing is
+      $215/seat/month. The minimum five-seat annual commitment is $9000/year.
+    highlights:
+      - 4,000 credits per seat per month
+      - 100 GB storage per seat
+      - Minimum 5 seats
+  - id: enterprise
+    name: Enterprise
+    description: Arrange a workflow for a larger organization.
+    billingNote: A demo is offered; no amount is published on the enterprise page.
+    highlights:
+      - Custom workflow agents
+      - Team collaboration
+faq:
+  - id: start
+    question: Can I plan shots before generating footage?
+    factIds:
+      - storyboarding
+  - id: limits
+    question: Do unused credits roll over?
+    factIds:
+      - credit-expiry
+  - id: footage
+    question: Can I work with footage I already have?
+    factIds:
+      - footage-search
+  - id: team
+    question: Can collaborators edit together?
+    factIds:
+      - collaboration

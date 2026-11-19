@@ -1,0 +1,76 @@
+id: data-csv-analysis
+sourceRecordId: p1-row-369
+category:
+  primary: Data
+  secondary: Data Analysis
+toolIds:
+  - rows-9e1a75e3
+  - sourcetable-bccf1a02
+  - akkio-1690ffbf
+  - quadratic-dd40eeef
+  - ajelix-0dc2f26b
+  - powerdrill-ai-8a23b4d9
+  - better-analyst-c689192f
+  - sheetai-d129a19c
+workflow:
+  status: published
+  revision: 3
+cover:
+  candidates:
+    - candidateId: cover-mu5j6oaa-38d238c0
+      src: data-csv-analysis/cover-mu5j6oaa-38d238c0.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.48
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen built-in tool
+        theme: CSV tables move through a visible verification path into reviewed
+          analytical outputs.
+        createdAt: 2026-09-17T12:52:00.000Z
+        promptVersion: scenario-cover-v2
+        humanPresence: none
+        finalPrompt: 'Create a premium editorial cover image for a software comparison
+          guide about AI-assisted CSV analysis. Square 1:1 composition designed
+          for safe crops at 16:9, 4:3, and 3:2. No people, no hands, no faces,
+          no logos, no brand marks, no letters, no words, no numbers, no
+          watermarks. Show a tactile abstract data-workbench: a crisp field of
+          small spreadsheet-like cells and translucent columns feeding through a
+          precise verification path into a restrained chart and a clean checked
+          output stack. Use deep midnight navy, cool ivory, graphite, muted
+          teal, and one restrained electric-lime accent. Subtle paper grain and
+          frosted acrylic depth, high-end editorial lighting, organized but not
+          sterile. Keep the main visual mass centered with generous edge
+          breathing room; important elements must remain within the central 60%
+          for multi-crop reuse. Avoid literal UI screenshots, floating
+          holograms, neon cyberpunk, excessive glow, busy micro-detail, generic
+          robot imagery, and any readable symbols. The image should communicate
+          source data, transformation, reconciliation, and reviewed findings
+          through visual structure alone.'
+        visualInspection:
+          status: passed
+          checkedAt: 2026-09-17T12:52:30.000Z
+          attempt: 1
+          notes: No people, logos, text, or watermark. The table, verification stage, and
+            output cards remain legible in centered square, 4:3, 3:2, and 16:9
+            crops; generous dark headroom supports responsive framing.
+      review:
+        status: approved
+        reviewedAt: 2026-09-17T12:54:04.780Z
+  selectedCandidateId: cover-mu5j6oaa-38d238c0
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: Best AI Tools for CSV Analysis in 2026 is a complete task guide with
+      eight published Tool choices, original decision guidance, verified
+      references, and no remaining publication gaps.
+  independentValue: Best AI Tools for CSV Analysis in 2026 provides an
+    independently useful, source-backed workflow with eight distinct choices,
+    task-specific comparisons, practical checks, limitations, and a reviewed
+    multi-crop cover.
+  approvedAt: 2026-09-17T13:15:27.146Z
+publishedAt: 2026-09-17T13:15:37.071Z

@@ -1,0 +1,48 @@
+id: design-image-to-image
+sourceRecordId: p1-row-67
+category:
+  primary: Design
+  secondary: Image Generation
+toolIds:
+  - midjourney-f4fe9a3f
+  - adobe-firefly-1ec8d2f8
+  - ideogram-0aea8e66
+  - leonardo-ai-c6274668
+  - recraft-8fac460d
+  - magnific-e7082e14
+  - canva-237372fb
+  - gemini-cb2468ce
+workflow:
+  status: published
+  revision: 5
+cover:
+  candidates:
+    - candidateId: cover-mu46t9jq-0f413924
+      src: design-image-to-image/cover-mu46t9jq-0f413924.webp
+      width: 1916
+      height: 821
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Paired physical prints for a careful image transformation
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T14:20:15.664Z
+  selectedCandidateId: cover-mu46t9jq-0f413924
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: Transform a Source Image without Losing the Brief remains a
+      substantive task guide; this revision adds explicit, schema-backed
+      core-phrase highlighting without changing its search intent.
+  independentValue: Transform a Source Image without Losing the Brief provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.701Z
+publishedAt: 2026-09-16T18:52:01.701Z

@@ -1,0 +1,76 @@
+locale: en
+name: Demandbase
+slug: demandbase
+summary: Demandbase combines account, buying-group, and engagement data with AI
+  prioritization to coordinate sales research and account-based marketing.
+factGroups:
+  - id: features
+    label: Features
+    summary: Demandbase analyzes signals and buying-group activity to prioritize
+      accounts and connects account, engagement, and buying-group data for sales
+      and marketing teams.
+  - id: pricing
+    label: Pricing
+    summary: Demandbase sells the combined Demandbase One platform, plus standalone
+      Advertising and Data options. Demandbase One uses a platform fee with a
+      flat per-user fee, while other packages require a quote.
+  - id: limits
+    label: Limits
+    summary: Demandbase One is sold as a combined Sales and Marketing platform
+      rather than as separate standalone versions.
+factLabels:
+  - id: ai-priority
+    label: Account prioritization
+  - id: account-view
+    label: Shared account context
+  - id: pricing-model
+    label: Platform and user fees
+  - id: packaging
+    label: Combined platform
+  - id: tailored-configuration
+    label: Tailored configuration
+  - id: shared-platform
+    label: Shared platform
+  - id: standalone-advertising-option
+    label: Standalone advertising option
+pricingPlans:
+  - id: demandbase-one
+    name: Demandbase One
+    description: Coordinate sales and marketing around shared accounts.
+    billingNote: Platform fee plus per-user fees; request a tailored quote.
+    highlights:
+      - Shared platform
+      - Tailored configuration
+  - id: advertising
+    name: Advertising
+    description: Start with account advertising.
+    billingNote: Contact the provider for package pricing.
+    highlights:
+      - Standalone advertising option
+  - id: data
+    name: Data
+    description: Connect B2B data and AI insights to existing systems.
+    billingNote: Contact the provider for package pricing.
+    highlights:
+      - Standalone data solution
+faq:
+  - id: ai-priority
+    question: How does AI help prioritize accounts?
+    factIds:
+      - ai-priority
+  - id: account-view
+    question: Can sales and marketing share account context?
+    factIds:
+      - account-view
+  - id: pricing-model
+    question: How is DemandbaseOne pricing structured?
+    factIds:
+      - pricing-model
+  - id: question-tailored-configuration
+    question: Which plan includes tailored configuration?
+    factIds:
+      - tailored-configuration
+  - id: question-shared-platform
+    question: Which plan includes shared platform?
+    factIds:
+      - shared-platform

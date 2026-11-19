@@ -1,0 +1,479 @@
+locale: en
+format: structured
+title: Best AI Tools for Deep Research in 2026
+slug: ai-deep-research
+summary: Compare 8 AI tools for deep research, choose a workable path, and
+  produce a research brief whose claims can be traced to primary sources.
+seo:
+  description: Compare 8 AI tools for deep research. Prepare a bounded question,
+    date range and source requirements, follow a reviewable workflow, and check
+    the result before using it.
+hero:
+  title:
+    - parts:
+        - text: 'Best AI Tools for '
+        - text: Deep Research
+          highlight: true
+        - text: ' in 2026'
+  summary: Compare 8 tools and produce a research brief whose claims can be traced
+    to primary sources.
+  cta:
+    label: Explore the guide
+    target: '#example'
+audience: People who need a research brief whose claims can be traced to primary
+  sources and are prepared to review the evidence, constraints and final output.
+inputPreparation:
+  - Prepare a bounded question, date range and source requirements.
+  - Remove or mask sensitive material that the selected service does not need.
+  - Write down the acceptance checks before generating or analyzing anything.
+primaryApproach:
+  toolIds:
+    - gemini-notebook-07d2df44
+  steps:
+    - Define the task, constraints and required output.
+    - Run a small representative input before committing the full dataset or
+      brief.
+    - Check the result against the original source and acceptance criteria.
+    - Save the reviewed result separately from the generated draft.
+  resultChecks:
+    - The result answers the stated task without adding unsupported facts.
+    - Names, numbers, dates, units and source references match the input.
+    - Uncertainty, missing evidence and manual follow-up remain visible.
+recommendations:
+  - toolId: gemini-notebook-07d2df44
+    choiceReason: Choose this when you want to select the source collection before
+      asking research questions and drafting a cited brief.
+    applicability: A researcher building a reusable notebook from web pages and documents.
+    limitation: HTML imports contain page text, without embedded media or nested
+      pages; paywalled pages are unsupported. Check what was imported before
+      relying on an answer.
+    workflowRole: Build a checked source collection
+    startingCheck: Open the original pages, select the sources to import, and
+      inspect their imported text.
+    comparisonValues:
+      fit:
+        value: Build a checked source collection
+      input:
+        value: A research research question, web URLs, and documents
+        source: https://support.google.com/gemininotebook/answer/16215270?hl=en
+      output:
+        value: Selected sources, cited answers, and research reports
+        source: https://support.google.com/gemininotebook/answer/16215270?hl=en
+      access:
+        value: Standard free; Google AI plans raise limits
+        source: https://support.google.com/gemininotebook/answer/16213268?hl=en
+      review:
+        value: HTML imports contain page text, without embedded media or nested pages;
+          paywalled pages are unsupported. Check what was imported before
+          relying on an answer.
+  - toolId: chatgpt-516c22c5
+    choiceReason: Use when you want to refine the research question and turn the
+      findings into a structured explanation.
+    applicability: A writer who needs research and follow-up drafting together.
+    limitation: Check the report against original pages and distinguish retrieved
+      facts from synthesis.
+    workflowRole: Research to a written brief
+    startingCheck: Confirm Deep Research availability and review the proposed scope.
+    comparisonValues:
+      fit:
+        value: Research to a written brief
+      input:
+        value: A research question, source preferences, and optional files
+        source: https://help.openai.com/en/articles/10500283-deep-research-faq
+      output:
+        value: A multi-source research report
+        source: https://help.openai.com/en/articles/10500283-deep-research-faq
+      access:
+        value: Plan and region limits apply
+        source: https://help.openai.com/en/articles/10500283-deep-research-faq
+      review:
+        value: Check the report against original pages and distinguish retrieved facts
+          from synthesis.
+  - toolId: claude-5502a6be
+    choiceReason: Choose this when your own source documents need to be considered
+      alongside the web.
+    applicability: An analyst building an argument from supplied material.
+    limitation: Research can use the chat allowance faster; connected files require
+      appropriate access.
+    workflowRole: Research with document context
+    startingCheck: Turn on web search, choose Research, and name the sources to include.
+    comparisonValues:
+      fit:
+        value: Research with document context
+      input:
+        value: A research question and relevant file or connected context
+        source: https://support.claude.com/en/articles/11088861-use-research-on-claude
+      output:
+        value: Cited findings from multiple searches
+        source: https://support.claude.com/en/articles/11088861-use-research-on-claude
+      access:
+        value: Research requires a paid Claude plan
+        source: https://support.claude.com/en/articles/11088861-use-research-on-claude
+      review:
+        value: Research can use the chat allowance faster; connected files require
+          appropriate access.
+  - toolId: gemini-cb2468ce
+    choiceReason: Use when you want to inspect the proposed research plan before the
+      report is generated.
+    applicability: A user combining web research questions with selected Google context.
+    limitation: Daily and concurrent limits apply; available sources depend on
+      account access.
+    workflowRole: Review the research plan first
+    startingCheck: Review the search plan and choose whether to include files or
+      connected sources.
+    comparisonValues:
+      fit:
+        value: Review the research plan first
+      input:
+        value: A research question, files, and optional Google sources
+        source: https://support.google.com/gemini/answer/15719111?hl=en
+      output:
+        value: A report based on an editable research plan
+        source: https://support.google.com/gemini/answer/15719111?hl=en
+      access:
+        value: Signed-in users aged 18+; paid plans raise limits
+        source: https://support.google.com/gemini/answer/15719111?hl=en
+      review:
+        value: Daily and concurrent limits apply; available sources depend on account
+          access.
+  - toolId: genspark-3f2102e5
+    choiceReason: Choose this when the research should feed into a document,
+      spreadsheet, or other finished artifact.
+    applicability: A researcher whose handoff includes structured material.
+    limitation: Agent completion does not establish that every claim has adequate evidence.
+    workflowRole: Research with a deliverable
+    startingCheck: Define the required deliverable and require a source table before
+      formatting.
+    comparisonValues:
+      fit:
+        value: Research with a deliverable
+      input:
+        value: A brief, files, and connected context
+        source: https://www.genspark.ai/helpcenter/super-agent
+      output:
+        value: Multi-step research and creation work
+        source: https://www.genspark.ai/helpcenter/super-agent
+      access:
+        value: Free credits; Plus and Pro prices require checkout
+        source: https://www.genspark.ai/helpcenter/membership-plans
+      review:
+        value: Agent completion does not establish that every claim has adequate
+          evidence.
+  - toolId: felo-c449d938
+    choiceReason: Use when relevant sources may be published in several languages
+      and you need one working-language brief.
+    applicability: A researcher comparing international material.
+    limitation: Check original wording for decisive claims; translated summaries can
+      lose qualifications.
+    workflowRole: Research across languages
+    startingCheck: List source languages, target language, and region-specific terms.
+    comparisonValues:
+      fit:
+        value: Research across languages
+      input:
+        value: A topic or research question in your language
+        source: https://felo.ai/tools/research
+      output:
+        value: Cited reports, presentations, and mind maps
+        source: https://felo.ai/tools/research
+      access:
+        value: Free start; shared-credit subscription available
+        source: https://openapi.felo.ai/pricing
+      review:
+        value: Check original wording for decisive claims; translated summaries can lose
+          qualifications.
+  - toolId: notion-e5eefade
+    choiceReason: Use a Notion workspace to organize supplied evidence, connected
+      context and the evolving research brief in one place.
+    applicability: Teams whose sources and working notes already live in Notion or
+      connected work apps.
+    limitation: Workspace synthesis does not replace external source collection.
+      Keep primary links and claim-level notes beside the draft.
+    workflowRole: Organize evidence for a deep-research brief
+    startingCheck: Create a source table with owner, date, URL and claim fields
+      before drafting.
+    comparisonValues:
+      fit:
+        value: Evidence workspace for a deep-research brief
+      input:
+        value: Workspace pages and permitted connected-app context
+        source: https://www.notion.com/help/notion-ai-faqs
+      output:
+        value: Editable research pages and organized evidence
+        source: https://www.notion.com/help/notion-ai-faqs
+      access:
+        value: AI access and allowances vary by plan
+        source: https://www.notion.com/help/notion-ai-faqs
+      review:
+        value: External claims still need primary-source links and manual verification.
+  - toolId: julius-ai-bf4164a4
+    choiceReason: Use when the research research question also requires computing
+      from an attached dataset.
+    applicability: An analyst combining public evidence and a spreadsheet.
+    limitation: A correct calculation can still use an unsuitable source; audit data
+      provenance and interpretation separately.
+    workflowRole: Research that includes calculations
+    startingCheck: Keep web findings and uploaded data labeled by source and date.
+    comparisonValues:
+      fit:
+        value: Research that includes calculations
+      input:
+        value: A research question, documents, and data files
+        source: https://julius.ai/faq/service-description
+      output:
+        value: Cited findings, code-backed analysis, and reports
+        source: https://julius.ai/faq/service-description
+      access:
+        value: Free credits; Plus $20/month
+        source: https://julius.ai/pricing
+      review:
+        value: A correct calculation can still use an unsuitable source; audit data
+          provenance and interpretation separately.
+limitations:
+  - AI output for deep research can be incomplete or confidently wrong; verify
+    it against the original material.
+  - Plan limits, data handling and feature availability can change. Confirm them
+    on the official site before choosing.
+layout: comparison
+blocks:
+  - id: example
+    type: Example
+    variant: before-after
+    title: From a bounded question to a reviewable result.
+    navLabel: Example
+    inputLabel: Fictional research notes
+    inputItems:
+      - speaker: Research question
+        body: When does the Riverside Reading Room open on Saturdays?
+      - speaker: Older announcement
+        body: An archived opening announcement lists Saturday hours of 9:00–17:00.
+      - speaker: Current schedule
+        body: The current official hours page lists Saturday 10:00–16:00.
+      - speaker: Unanswered point
+        body: Neither supplied page says whether holiday Saturdays follow the same
+          schedule.
+    outputLabel: Evidence-led answer
+    results:
+      - type: Scope
+        body: Find regular Saturday hours for this specific venue.
+        supplementary: Keep holiday exceptions as a separate research question.
+        status: confirmed
+      - type: Current schedule
+        body: Regular Saturday hours are 10:00–16:00.
+        supplementary: Use the current official schedule as the source.
+        status: confirmed
+      - type: Conflicting source
+        body: The older 9:00–17:00 announcement is historical.
+        supplementary: Retain it in the notes and explain why it is superseded.
+        status: confirmed
+      - type: Exception
+        body: Holiday Saturday hours are not established.
+        supplementary: Check a dated holiday notice or contact the venue.
+        status: pending
+        pending: Holiday schedule unverified
+    explanation: A research brief should show which source controls the answer and
+      where the available evidence stops. The place and notes in this
+      illustration are fictional.
+    disclosure: Illustrative example, not a product run or measured result.
+  - id: choose
+    type: QuickPicks
+    variant: grouped
+    title: 8 tools. Find your starting point.
+    navLabel: Choose a tool
+    groups:
+      - id: sources
+        title: Find and compare public sources
+        toolIds:
+          - gemini-notebook-07d2df44
+          - felo-c449d938
+          - gemini-cb2468ce
+      - id: brief
+        title: Develop a written brief
+        toolIds:
+          - chatgpt-516c22c5
+          - claude-5502a6be
+          - notion-e5eefade
+      - id: artifact
+        title: Combine research with an artifact
+        toolIds:
+          - genspark-3f2102e5
+          - julius-ai-bf4164a4
+  - id: compare
+    type: ComparisonTable
+    variant: decision
+    title: Compare what changes your decision.
+    navLabel: Compare
+    toolIds:
+      - gemini-notebook-07d2df44
+      - chatgpt-516c22c5
+      - claude-5502a6be
+      - gemini-cb2468ce
+      - genspark-3f2102e5
+      - felo-c449d938
+      - notion-e5eefade
+      - julius-ai-bf4164a4
+    dimensions:
+      - id: fit
+        label: Workflow fit
+      - id: input
+        label: Starting input
+      - id: output
+        label: Working output
+      - id: access
+        label: Access
+      - id: review
+        label: Review needed
+    views:
+      - id: workflow
+        label: Input and output
+        dimensionIds:
+          - fit
+          - input
+          - output
+      - id: limits
+        label: Access and review
+        dimensionIds:
+          - fit
+          - access
+          - review
+    caption: 8 tools for deep research · official sources rechecked September 16, 2026
+  - id: tool-details
+    type: ToolDetails
+    variant: showcase
+    title: A closer look at 8 tools.
+    navLabel: Tool details
+    toolIds:
+      - gemini-notebook-07d2df44
+      - chatgpt-516c22c5
+      - claude-5502a6be
+      - gemini-cb2468ce
+      - genspark-3f2102e5
+      - felo-c449d938
+      - notion-e5eefade
+      - julius-ai-bf4164a4
+  - id: workflow
+    type: Steps
+    variant: editorial
+    title: From a research question to a source-backed brief.
+    navLabel: Workflow
+    items:
+      - heading: Bound the research question
+        body: Name the topic, audience, geography, and time period. Write the answer you
+          need in one sentence and list the terms that may have more than one
+          meaning.
+      - heading: Choose the source collection
+        body: In Gemini Notebook, create a notebook and search the Web from the Sources
+          panel. Start with Fast Research, open promising original pages, and
+          select sources to import. For a broader research question, use Deep
+          Research and review its report and source list before importing them.
+      - heading: Build an evidence table
+        body: For each important claim, record the original URL, publisher, date, exact
+          supporting passage, and any qualification. Label a calculation or
+          inference separately from a statement made by the source.
+      - heading: Resolve disagreement
+        body: Compare dates, definitions, and scope when sources conflict. Follow copied
+          claims back to the original source. If the conflict remains, describe
+          both positions and state what evidence is missing.
+      - heading: Write and audit the brief
+        body: Lead with the answer, then supporting evidence and limitations. Open every
+          decisive citation manually, confirm that it supports the adjacent
+          claim, and record when the brief was checked. Save the source table
+          with the final text.
+  - id: template
+    type: Template
+    variant: review
+    title: Use a bounded research request.
+    navLabel: Template
+    body: >-
+      RESEARCH QUESTION
+
+      [One research question and the decision it supports]
+
+
+      SCOPE
+
+      Geography: [place]
+
+      Time period: [range and cutoff date]
+
+      Audience: [reader]
+
+      Preferred sources: [official documents, original studies, datasets]
+
+      Known sources: [links]
+
+
+      DELIVERABLE
+
+      Start with a short search plan.
+
+      Return a concise answer and an evidence table with:
+
+      claim | original URL | publisher | publication date | supporting passage |
+      qualification.
+
+      Separate reported facts, calculations, and your inferences.
+
+      Trace repeated claims to the original source.
+
+      Explain conflicting sources and note inaccessible evidence.
+
+      Finish with unresolved research questions and the date checked.
+    helperText: Open original pages yourself before relying on a decisive claim.
+      Keep the evidence table with the brief.
+    copy:
+      label: Copy instructions
+      successMessage: Instructions copied.
+    checklist:
+      title: Before sharing the research
+      items:
+        - The answer stays within the chosen geography and date range.
+        - Decisive claims link to original sources that were opened.
+        - Publication dates and event dates are distinguished.
+        - Repeated reports are not counted as independent evidence.
+        - Conflicting evidence and inaccessible sources are explained.
+        - Inferences and remaining research questions are clearly labeled.
+  - id: research-questions
+    type: FAQ
+    variant: flat
+    title: Research questions before starting a research run.
+    navLabel: FAQ
+    items:
+      - question: Does a citation prove an answer is correct?
+        answer: It gives you a place to check. Open the source and verify that its text,
+          date, and scope support the specific claim in the answer.
+      - question: When should I use deep research?
+        answer: Use it for a research question with several subresearch questions or
+          conflicting sources. A narrow fact lookup often needs only a short
+          search and a direct check of the original page.
+      - question: How is Gemini Notebook different from Gemini Apps here?
+        answer: 'Gemini Notebook, formerly NotebookLM, lets you discover, select, and
+          import sources into a reusable notebook before asking cited research
+          questions. The Gemini Apps workflow starts with an editable research
+          plan and produces a report. In Notebook, review source imports
+          carefully: HTML imports omit embedded media and nested pages, and Deep
+          Research is available only to users over 18.'
+      - question: Which option fits multilingual sources?
+        answer: Felo explicitly supports cross-language search and synthesis. Verify
+          important translated passages against the original text, particularly
+          conditions, dates, and technical terms.
+      - question: Where is Deep Research in Microsoft Copilot?
+        answer: The consumer feature retired starting August 18, 2026. Microsoft
+          currently offers Researcher to Microsoft 365 Premium and Pro
+          subscribers and eligible business users. Open it under Agents.
+      - question: Were the reports tested for accuracy here?
+        answer: No. The comparisons use official product documentation. The fictional
+          reading-room example illustrates a source-checking method and is not a
+          measured product result.
+alternatives: []
+cover:
+  alts:
+    cover-mu2t7grq-ec5eb38f: A magnifying glass over source links on paper browser
+      cards beside an evidence notebook.
+    cover-mu3lv99p-a678aed9: A bright evidence table connects original source
+      sheets, conflicting records, and a checked research brief
+    cover-mu3o1e0g-fc11066c: A magnifying glass compares an aged source with a
+      current page beside a clipped evidence ledger on a cobalt archive table
+    cover-mu3pk7k6-b475ecfa: A researcher compares original web sources, a dated
+      report, and citation notes.
+    cover-mu46tc8s-c60ce3c1: An open book and source pages with citation tabs sit on a library table.

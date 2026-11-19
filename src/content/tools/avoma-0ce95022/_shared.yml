@@ -1,0 +1,190 @@
+id: avoma-0ce95022
+website: https://www.avoma.com
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Input
+    value: Live meetings from supported conferencing platforms and dialers.
+    source: https://www.avoma.com/pricing
+    sourceTitle: Avoma pricing
+    verifiedAt: 2026-09-15
+  - id: capture-setup
+    groupId: features
+    key: Capture setup
+    value: Startup includes automatic video recording and unlimited real-time
+      transcription for recorder seats.
+    source: https://www.avoma.com/pricing
+    sourceTitle: Avoma pricing
+    verifiedAt: 2026-09-15
+  - id: output-review
+    groupId: features
+    key: Output & review
+    value: Creates transcripts, summary notes, smart chapters, action items,
+      follow-up email drafts and CRM field updates. Ask Avoma answers questions
+      about a meeting.
+    source: https://www.avoma.com/
+    sourceTitle: Avoma official product
+    verifiedAt: 2026-09-15
+  - id: platforms-languages
+    groupId: features
+    key: Languages & mobile
+    value: Avoma advertises live transcription in more than 75 languages and
+      provides iOS and Android apps.
+    source: https://www.avoma.com/
+    sourceTitle: Avoma official product
+    verifiedAt: 2026-09-15
+  - id: integrations
+    groupId: features
+    key: Integrations
+    value: Connects calendars, conferencing services, dialers, CRM and collaboration
+      tools. Organization adds API access and webhooks.
+    source: https://www.avoma.com/pricing
+    sourceTitle: Avoma pricing
+    verifiedAt: 2026-09-15
+  - id: access-cost
+    groupId: pricing
+    key: Access & cost
+    value: Startup costs $19 per recorder seat per month when billed annually.
+      Viewer and collaborator seats are free, and a 14-day Organization trial is
+      available.
+    source: https://www.avoma.com/pricing
+    sourceTitle: Avoma pricing
+    verifiedAt: 2026-09-15
+  - id: practical-limit
+    groupId: limits
+    key: Practical limit
+    value: Startup supports up to 25 paid recorder seats. Conversation Intelligence
+      and Revenue Intelligence are separately priced add-ons.
+    source: https://www.avoma.com/pricing
+    sourceTitle: Avoma pricing
+    verifiedAt: 2026-09-15
+  - id: data-sharing
+    groupId: limits
+    key: Data & sharing
+    value: Enterprise requires at least ten paid seats and adds team-specific access
+      controls, SSO, retention policies and mutually signed DPAs.
+    source: https://www.avoma.com/pricing
+    sourceTitle: Avoma pricing
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: startup
+    price:
+      status: known
+      amount: 19
+      currency: USD
+      billingPeriod: recorder seat/month
+    source: https://www.avoma.com/pricing
+    sourceTitle: Avoma pricing
+    verifiedAt: 2026-09-15
+  - id: organization
+    price:
+      status: known
+      amount: 29
+      currency: USD
+      billingPeriod: recorder seat/month
+    source: https://www.avoma.com/pricing
+    sourceTitle: Avoma pricing
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: known
+      amount: 39
+      currency: USD
+      billingPeriod: recorder seat/month
+    source: https://www.avoma.com/pricing
+    sourceTitle: Avoma pricing
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu478nk7-3fe4027c
+    status: complete
+    exitCode: 0
+    url: https://www.avoma.com
+    finalUrl: https://www.avoma.com/
+    capturedAt: 2026-09-16T14:31:46.000Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: avoma-0ce95022/mu478nk7-3fe4027c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 76828
+    favicon:
+      path: avoma-0ce95022/mu478nk7-3fe4027c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 2076
+      sourceUrl: https://cdn.prod.website-files.com/5de236b4d41434460ade73ac/5de60e3eb8a0ed66a1aed92b_Avoma-Icon-Color-32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu478nk7-3fe4027c
+    status: complete
+    exitCode: 0
+    url: https://www.avoma.com
+    finalUrl: https://www.avoma.com/
+    capturedAt: 2026-09-16T14:31:46.000Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: avoma-0ce95022/mu478nk7-3fe4027c/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 76828
+    favicon:
+      path: avoma-0ce95022/mu478nk7-3fe4027c/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 2076
+      sourceUrl: https://cdn.prod.website-files.com/5de236b4d41434460ade73ac/5de60e3eb8a0ed66a1aed92b_Avoma-Icon-Color-32.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Avoma has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.506Z
+publishedAt: 2026-09-17T03:16:03.712Z

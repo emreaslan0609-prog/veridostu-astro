@@ -1,0 +1,91 @@
+locale: en
+name: MeetGeek
+slug: meetgeek
+summary: Capture meetings with or without a bot, then review transcripts,
+  summaries, action items and team analytics.
+factGroups:
+  - id: features
+    label: Features
+    summary: MeetGeek captures meetings with or without a bot, then supplies
+      transcripts, summaries, action items, team spaces, analytics, and workflow
+      automation.
+  - id: pricing
+    label: Pricing
+    summary: MeetGeek has Basic, Pro, Business, and Enterprise plans. Transcription
+      hours, retention, integrations, and team controls increase through the
+      tiers.
+  - id: limits
+    label: Limits
+    summary: Basic and Pro meetings are capped at two hours. Basic stores
+      transcripts for three months and audio for one month; Pro extends those
+      windows.
+factLabels:
+  - id: input
+    label: Input
+  - id: capture-setup
+    label: Capture setup
+  - id: output-review
+    label: Output & review
+  - id: platforms-languages
+    label: Platforms & languages
+  - id: integrations
+    label: Integrations
+  - id: access-cost
+    label: Access & cost
+  - id: practical-limit
+    label: Practical limit
+  - id: data-sharing
+    label: Data & sharing
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: For light meeting capture and evaluation.
+    highlights:
+      - Three transcription hours per month
+      - Three months of transcript storage
+      - One month of audio storage
+  - id: pro
+    name: Pro
+    description: For regular individual use and connected workflows.
+    highlights:
+      - 20 transcription hours per month
+      - One year of transcript storage
+      - Unlimited integrations and workflow automation
+  - id: business
+    name: Business
+    description: For frequent meetings and shared team workflows.
+    highlights:
+      - Unlimited transcription and transcript storage
+      - Team spaces, analytics and auto-sharing
+      - Private meetings by default
+  - id: enterprise
+    name: Enterprise
+    description: For organization-wide governance and deployment options.
+    highlights:
+      - SSO and SCIM
+      - Custom or zero-retention policies
+      - On-premise storage options
+faq:
+  - id: capture
+    question: How does MeetGeek capture meetings?
+    factIds:
+      - input
+      - capture-setup
+  - id: output
+    question: What does MeetGeek produce?
+    factIds:
+      - output-review
+  - id: plans
+    question: What do MeetGeek Basic and Pro include?
+    factIds:
+      - access-cost
+      - practical-limit
+  - id: support
+    question: Which platforms, languages and integrations are supported?
+    factIds:
+      - platforms-languages
+      - integrations
+  - id: teams
+    question: What team and enterprise controls are available?
+    factIds:
+      - data-sharing

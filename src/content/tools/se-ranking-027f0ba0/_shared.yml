@@ -1,0 +1,175 @@
+id: se-ranking-027f0ba0
+website: https://seranking.com
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: ai-research
+    groupId: features
+    key: AI-assisted research
+    value: MCP supplies keyword ideas, demand, and trend data to compatible AI
+      assistants.
+    source: https://seranking.com/mcp.html
+    sourceTitle: 'SEO MCP Server: Live SE Ranking Data in Any AI Assistant'
+    verifiedAt: 2026-09-15
+  - id: integration
+    groupId: features
+    key: Hosted connection
+    value: Connect the hosted MCP server to a compatible AI client and authorize
+      access.
+    source: https://seranking.com/mcp.html
+    sourceTitle: 'SEO MCP Server: Live SE Ranking Data in Any AI Assistant'
+    verifiedAt: 2026-09-15
+  - id: keyword-data
+    groupId: features
+    key: Keyword data
+    value: Research workflows can retrieve volume, CPC, competition, difficulty, and
+      trend data.
+    source: https://seranking.com/mcp.html
+    sourceTitle: 'SEO MCP Server: Live SE Ranking Data in Any AI Assistant'
+    verifiedAt: 2026-09-15
+  - id: credits
+    groupId: limits
+    key: MCP allowance
+    value: MCP uses the subscription API credit allowance; standalone pay-as-you-go
+      API access is also offered.
+    source: https://seranking.com/mcp.html
+    sourceTitle: 'SEO MCP Server: Live SE Ranking Data in Any AI Assistant'
+    verifiedAt: 2026-09-15
+  - id: trial
+    groupId: pricing
+    key: Trial access
+    value: A 14-day trial is offered without a credit card.
+    source: https://seranking.com/subscription.html
+    sourceTitle: Subscription - SE Ranking
+    verifiedAt: 2026-09-15
+  - id: full-api-and-advanced-integrations
+    groupId: features
+    key: Full API and advanced integrations
+    value: The Enterprise plan includes full api and advanced integrations.
+    source: https://seranking.com/subscription.html
+    sourceTitle: Subscription - SE Ranking
+    verifiedAt: 2026-09-16
+  - id: custom-limits
+    groupId: features
+    key: Custom limits
+    value: Custom limits is available with the Enterprise plan.
+    source: https://seranking.com/subscription.html
+    sourceTitle: Subscription - SE Ranking
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: core
+    price:
+      status: known
+      amount: 103.2
+      currency: USD
+      billingPeriod: month
+    source: https://seranking.com/subscription.html
+    sourceTitle: Subscription - SE Ranking
+    verifiedAt: 2026-09-15
+  - id: growth
+    price:
+      status: known
+      amount: 223.2
+      currency: USD
+      billingPeriod: month
+    source: https://seranking.com/subscription.html
+    sourceTitle: Subscription - SE Ranking
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://seranking.com/subscription.html
+    sourceTitle: Subscription - SE Ranking
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47b9fk-72a35aab
+    status: complete
+    exitCode: 0
+    url: https://seranking.com
+    finalUrl: https://seranking.com/
+    capturedAt: 2026-09-16T14:33:47.665Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: se-ranking-027f0ba0/mu47b9fk-72a35aab/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 56086
+    favicon:
+      path: se-ranking-027f0ba0/mu47b9fk-72a35aab/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 2761
+      sourceUrl: https://seranking.com/wp-content/uploads/sites/9/2024/09/cropped-Favicon-512%D1%85512-png-1-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47b9fk-72a35aab
+    status: complete
+    exitCode: 0
+    url: https://seranking.com
+    finalUrl: https://seranking.com/
+    capturedAt: 2026-09-16T14:33:47.665Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: se-ranking-027f0ba0/mu47b9fk-72a35aab/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 56086
+    favicon:
+      path: se-ranking-027f0ba0/mu47b9fk-72a35aab/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 192
+      height: 192
+      bytes: 2761
+      sourceUrl: https://seranking.com/wp-content/uploads/sites/9/2024/09/cropped-Favicon-512%D1%85512-png-1-192x192.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: SE Ranking has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.840Z
+publishedAt: 2026-09-17T03:16:41.450Z

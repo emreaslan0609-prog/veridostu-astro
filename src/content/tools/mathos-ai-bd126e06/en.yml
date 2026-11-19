@@ -1,0 +1,78 @@
+locale: en
+name: Mathos AI
+slug: mathos-ai
+summary: A math solver and tutor for typed problems, photos, and PDFs, with
+  hints, worked steps, graphs, and follow-up practice.
+factGroups:
+  - id: features
+    label: Features
+    summary: Mathos AI solves typed, photographed, and PDF math problems with
+      step-by-step explanations, then can turn results into videos, flashcards,
+      quizzes, and graphs.
+  - id: pricing
+    label: Pricing
+    summary: Mathos AI has a Free tier, weekly Basic and Prime subscriptions, and a
+      custom Enterprise plan. Paid plans include a 3-day trial and raise model,
+      input, and output allowances.
+  - id: limits
+    label: Limits
+    summary: Free use limits model, image, and video access. Voice and PDF
+      allowances vary by plan, so regular voice- or document-based study
+      requires a paid tier.
+factLabels:
+  - id: input
+    label: Problem input
+  - id: hints
+    label: Hints and worked steps
+  - id: practice
+    label: Practice materials
+  - id: tutor
+    label: Interactive tutoring
+  - id: limits
+    label: Free access limits
+pricingPlans:
+  - id: free
+    name: Free
+    description: For trying the solver.
+    highlights:
+      - Limited model and image use
+      - Flashcards and quizzes
+  - id: basic
+    name: Basic
+    description: For more problem-solving use.
+    highlights:
+      - Unlimited image input
+      - Limited voice input
+  - id: prime
+    name: Prime
+    description: For higher study allowances.
+    highlights:
+      - Unlimited voice input
+      - Higher PDF and video quotas
+  - id: enterprise
+    name: Enterprise
+    description: For schools and teams.
+    highlights:
+      - Seat management
+      - Custom limits
+faq:
+  - id: input
+    question: How can I enter a problem?
+    factIds:
+      - input
+  - id: hints
+    question: Can I ask for only a hint?
+    factIds:
+      - hints
+  - id: practice
+    question: Can I practice after a solution?
+    factIds:
+      - practice
+  - id: tutor
+    question: How does interactive tutoring work?
+    factIds:
+      - tutor
+  - id: limits
+    question: What limits apply to free use?
+    factIds:
+      - limits

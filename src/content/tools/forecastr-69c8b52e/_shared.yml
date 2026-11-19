@@ -1,0 +1,147 @@
+id: forecastr-69c8b52e
+website: https://forecastr.com
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Financial modeling
+    value: Build connected financial and operating models.
+    source: https://forecastr.com
+    sourceTitle: Forecastr official website
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Budgeting
+    value: Organize annual and periodic budgets.
+    source: https://forecastr.com
+    sourceTitle: Forecastr official website
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Forecasting
+    value: Update forecasts as assumptions and actuals change.
+    source: https://forecastr.com
+    sourceTitle: Forecastr official website
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Scenario planning
+    value: Compare alternative cases and business drivers.
+    source: https://forecastr.com
+    sourceTitle: Forecastr official website
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Reporting
+    value: Turn model results into stakeholder-ready reports.
+    source: https://forecastr.com
+    sourceTitle: Forecastr official website
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Data connections
+    value: Bring finance and operating data into the planning workflow.
+    source: https://forecastr.com
+    sourceTitle: Forecastr official website
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: business
+    price:
+      status: custom
+    source: https://forecastr.com/pricing
+    sourceTitle: Forecastr pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5dw3il-df6b4ad9
+    status: complete
+    exitCode: 0
+    url: https://forecastr.com
+    finalUrl: https://forecastr.com/
+    capturedAt: 2026-09-17T10:25:43.637Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: forecastr-69c8b52e/mu5dw3il-df6b4ad9/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 75460
+    favicon:
+      path: forecastr-69c8b52e/mu5dw3il-df6b4ad9/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 31852
+      sourceUrl: https://cdn.prod.website-files.com/69e2732d15ed327401681ffe/6a862b692eb433794bcae662_path-1.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5dw3il-df6b4ad9
+    status: complete
+    exitCode: 0
+    url: https://forecastr.com
+    finalUrl: https://forecastr.com/
+    capturedAt: 2026-09-17T10:25:43.637Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: forecastr-69c8b52e/mu5dw3il-df6b4ad9/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 75460
+    favicon:
+      path: forecastr-69c8b52e/mu5dw3il-df6b4ad9/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 512
+      height: 512
+      bytes: 31852
+      sourceUrl: https://cdn.prod.website-files.com/69e2732d15ed327401681ffe/6a862b692eb433794bcae662_path-1.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Forecastr has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Forecastr provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.289Z
+publishedAt: 2026-09-17T13:14:38.576Z

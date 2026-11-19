@@ -1,0 +1,181 @@
+id: flair-ai-f9b61df7
+website: https://flair.ai
+category: Design
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: scene-staging
+    groupId: features
+    key: Stage a scene
+    value: Arrange props, backgrounds, and camera angles in the Drag & Drop editor
+      to build a product photoshoot.
+    source: https://flair.ai/resources/faq
+    sourceTitle: Frequently Asked Questions | Flair.ai
+    verifiedAt: 2026-09-15
+  - id: templates
+    groupId: features
+    key: Reuse scene templates
+    value: Combine products with reusable templates and stage scenes with
+      drag-and-drop props.
+    source: https://flair.ai/
+    sourceTitle: AI Product Photo Generator & Editor | Create E-Commerce Images | Flair.ai
+    verifiedAt: 2026-09-15
+  - id: image-editor
+    groupId: features
+    key: Refine generated images
+    value: The separate Image Editor offers Magic Paint, Magic Erase, image
+      variations, canvas extension, and resolution enhancement.
+    source: https://flair.ai/resources/faq
+    sourceTitle: Frequently Asked Questions | Flair.ai
+    verifiedAt: 2026-09-15
+  - id: bulk-generation
+    groupId: features
+    key: Generate in bulk
+    value: Upload clean product images, choose content types, and generate multiple
+      assets in one workflow.
+    source: https://flair.ai/key-features/bulk-content-generation
+    sourceTitle: Bulk Content Generation | Flair.ai
+    verifiedAt: 2026-09-15
+  - id: custom-model-input
+    groupId: limits
+    key: Custom model inputs
+    value: Custom model training requires 6–10 consistent, high-quality images. This
+      is a separate workflow from staging a single product photo.
+    source: https://flair.ai/resources/faq
+    sourceTitle: Frequently Asked Questions | Flair.ai
+    verifiedAt: 2026-09-15
+  - id: negative-prompts
+    groupId: limits
+    key: Prompt restrictions
+    value: Flair does not support negative prompting; describe what the scene should
+      contain.
+    source: https://flair.ai/resources/faq
+    sourceTitle: Frequently Asked Questions | Flair.ai
+    verifiedAt: 2026-09-15
+  - id: credit-rollover
+    groupId: limits
+    key: Credit rollover
+    value: Unused image and model credits do not roll over.
+    source: https://flair.ai/resources/faq
+    sourceTitle: Frequently Asked Questions | Flair.ai
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://flair.ai/pricing
+    sourceTitle: Pricing Plans | AI Photo Editing Software | Flair.ai | Flair.ai
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: unknown
+    source: https://flair.ai/pricing
+    sourceTitle: Pricing Plans | AI Photo Editing Software | Flair.ai | Flair.ai
+    verifiedAt: 2026-09-15
+  - id: pro-plus
+    price:
+      status: unknown
+    source: https://flair.ai/pricing
+    sourceTitle: Pricing Plans | AI Photo Editing Software | Flair.ai | Flair.ai
+    verifiedAt: 2026-09-15
+  - id: scale
+    price:
+      status: unknown
+    source: https://flair.ai/pricing
+    sourceTitle: Pricing Plans | AI Photo Editing Software | Flair.ai | Flair.ai
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://flair.ai/pricing
+    sourceTitle: Pricing Plans | AI Photo Editing Software | Flair.ai | Flair.ai
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu47pvkd-29971796
+    status: complete
+    exitCode: 0
+    url: https://flair.ai
+    finalUrl: https://flair.ai/
+    capturedAt: 2026-09-16T14:45:09.525Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: flair-ai-f9b61df7/mu47pvkd-29971796/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 17232
+    favicon:
+      path: flair-ai-f9b61df7/mu47pvkd-29971796/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 16
+      height: 16
+      bytes: 1150
+      sourceUrl: https://flair.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47pvkd-29971796
+    status: complete
+    exitCode: 0
+    url: https://flair.ai
+    finalUrl: https://flair.ai/
+    capturedAt: 2026-09-16T14:45:09.525Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: flair-ai-f9b61df7/mu47pvkd-29971796/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 17232
+    favicon:
+      path: flair-ai-f9b61df7/mu47pvkd-29971796/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 16
+      height: 16
+      bytes: 1150
+      sourceUrl: https://flair.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Flair.ai has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.602Z
+publishedAt: 2026-09-17T03:16:14.426Z

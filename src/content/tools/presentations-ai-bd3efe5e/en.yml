@@ -1,0 +1,67 @@
+locale: en
+name: Presentations.AI
+slug: presentations-ai
+summary: Turn an outline, document, or URL into a branded slide deck, revise the
+  content and layout, and export an editable PowerPoint file on eligible plans.
+factGroups:
+  - id: features
+    label: Features
+    summary: Presentations.AI turns a prompt, outline, document, URL, or spreadsheet
+      into editable slides, with Brand Sync and post-generation editing.
+  - id: pricing
+    label: Pricing
+    summary: Presentations.AI offers a free Starter plan, Pro at US$20 monthly
+      billed annually, and Gold at US$100 monthly billed annually, with regional
+      pricing differences.
+  - id: limits
+    label: Limits
+    summary: Starter limits decks to 20 slides and 100 credits. High-quality PPTX
+      export requires a paid plan; exported files should be reviewed in their
+      destination software.
+factLabels:
+  - id: source-inputs
+    label: Source inputs
+  - id: editing
+    label: Editing
+  - id: brand-sync
+    label: Website branding
+  - id: powerpoint
+    label: PowerPoint export
+  - id: plan-boundary
+    label: Export eligibility
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Try occasional decks.
+    highlights:
+      - 100 credits
+      - Up to 20 slides
+  - id: pro
+    name: Pro
+    description: Create branded decks regularly.
+    billingNote: US price, billed annually at US$240; regional prices vary.
+    highlights:
+      - 5,000 annual AI credits
+      - PowerPoint export
+      - Tracking and brand customization
+  - id: gold
+    name: Gold
+    description: Use more credits and shared source knowledge.
+    billingNote: US price, billed annually at US$1,200; regional prices vary.
+    highlights:
+      - 50,000 annual AI credits
+      - Advanced brand customization
+      - Shared knowledge base
+faq:
+  - id: inputs
+    question: What can I start with?
+    factIds:
+      - source-inputs
+  - id: editing
+    question: Can I edit the generated slides?
+    factIds:
+      - editing
+  - id: limits
+    question: What should I check before subscribing?
+    factIds:
+      - plan-boundary

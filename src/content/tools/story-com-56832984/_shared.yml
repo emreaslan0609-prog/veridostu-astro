@@ -1,0 +1,192 @@
+id: story-com-56832984
+website: https://story.com
+category: Writing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-story-generator
+    groupId: features
+    key: AI story generation
+    value: Generate stories from a premise with customizable details and characters
+      that can remain consistent across scenes.
+    source: https://www.story.com/ai-stories
+    sourceTitle: Story.com AI Stories
+    verifiedAt: 2026-09-17
+  - id: feature-interactive-choices
+    groupId: features
+    key: Interactive choices
+    value: Build stories with reader choices and continue the narrative through
+      branching decisions.
+    source: https://www.story.com/ai-stories
+    sourceTitle: Story.com AI Stories
+    verifiedAt: 2026-09-17
+  - id: feature-short-stories
+    groupId: features
+    key: Short story generator
+    value: Create compact stories with a premise, narrative arc, ending, and options
+      to continue into longer formats.
+    source: https://www.story.com/ai-stories
+    sourceTitle: Story.com AI Stories
+    verifiedAt: 2026-09-17
+  - id: feature-storybooks
+    groupId: features
+    key: Storybook publishing
+    value: Turn story ideas into illustrated storybooks through the Storybook
+      Publisher workflow.
+    source: https://www.story.com/pricing
+    sourceTitle: Story.com Pricing
+    verifiedAt: 2026-09-17
+  - id: feature-story-video
+    groupId: features
+    key: Story to video
+    value: Convert a written story into an AI video with narration timing, scene
+      planning, visual continuity, and editing paths.
+    source: https://www.story.com/ai-stories
+    sourceTitle: Story.com AI Stories
+    verifiedAt: 2026-09-17
+  - id: feature-free-seed
+    groupId: features
+    key: Free story seed
+    value: Create a complete story seed before using credits for deeper generation
+      and richer media outputs.
+    source: https://www.story.com/free-ai-story-generator
+    sourceTitle: Story.com Free AI Story Generator
+    verifiedAt: 2026-09-17
+  - id: limit-wallet-costs
+    groupId: limits
+    key: Variable generation costs
+    value: Wallet deductions differ by AI model and feature, with the exact cost
+      shown before generation.
+    source: https://www.story.com/pricing
+    sourceTitle: Story.com Pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.story.com/ai-stories
+    sourceTitle: Story.com AI Stories
+    verifiedAt: 2026-09-17
+  - id: wallet-10
+    price:
+      status: known
+      amount: 10
+      currency: USD
+      billingPeriod: one-time
+    source: https://www.story.com/pricing
+    sourceTitle: Story.com Pricing
+    verifiedAt: 2026-09-17
+  - id: wallet-20
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: one-time
+    source: https://www.story.com/pricing
+    sourceTitle: Story.com Pricing
+    verifiedAt: 2026-09-17
+  - id: wallet-50
+    price:
+      status: known
+      amount: 50
+      currency: USD
+      billingPeriod: one-time
+    source: https://www.story.com/pricing
+    sourceTitle: Story.com Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu5nrrno-5aba5e89
+    status: complete
+    exitCode: 0
+    url: https://www.story.com
+    finalUrl: https://www.story.com/
+    capturedAt: 2026-09-17T15:02:17.800Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: story-com-56832984/mu5nrrno-5aba5e89/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 75456
+    favicon:
+      path: story-com-56832984/mu5nrrno-5aba5e89/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 8694
+      sourceUrl: https://www.story.com/images/icons/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5nrrno-5aba5e89
+    status: complete
+    exitCode: 0
+    url: https://www.story.com
+    finalUrl: https://www.story.com/
+    capturedAt: 2026-09-17T15:02:17.800Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: story-com-56832984/mu5nrrno-5aba5e89/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 75456
+    favicon:
+      path: story-com-56832984/mu5nrrno-5aba5e89/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 8694
+      sourceUrl: https://www.story.com/images/icons/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: The page provides a distinct, source-backed Story.com profile
+      covering interactive stories, short fiction, illustrated books,
+      story-to-video workflows, plans, and wallet costs.
+  independentValue: Story.com has product-specific, source-backed guidance that
+    distinguishes its interactive, short-story, storybook, and video creation
+    paths and explains when generation credits and wallet deductions apply.
+  approvedAt: 2026-09-18T02:17:46.102Z
+publishedAt: 2026-09-18T02:17:48.928Z

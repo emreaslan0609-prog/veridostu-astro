@@ -1,0 +1,169 @@
+id: greptile-3f2e8b4d
+website: https://www.greptile.com
+category: Development
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: graph
+    groupId: features
+    key: Repository context
+    value: Builds a graph of repository files, functions, and dependencies for review.
+    source: https://www.greptile.com/
+    sourceTitle: AI Code Review | Greptile | Merge 4X Faster, Catch 3X More Bugs
+    verifiedAt: 2026-09-15
+  - id: review
+    groupId: features
+    key: Pull request analysis
+    value: Review agents inspect changes and their impact beyond the diff.
+    source: https://www.greptile.com/
+    sourceTitle: AI Code Review | Greptile | Merge 4X Faster, Catch 3X More Bugs
+    verifiedAt: 2026-09-15
+  - id: rules
+    groupId: features
+    key: Team context
+    value: Supports plain-language rules and learns coding standards from team pull
+      request comments.
+    source: https://www.greptile.com/
+    sourceTitle: AI Code Review | Greptile | Merge 4X Faster, Catch 3X More Bugs
+    verifiedAt: 2026-09-15
+  - id: credits
+    groupId: pricing
+    key: Review credits
+    value: A standard review uses one credit; a TREX review uses three. Pro includes
+      50 credits per seat and charges $1 for each additional credit.
+    source: https://www.greptile.com/pricing
+    sourceTitle: Greptile Pricing - Free, Pro, and Enterprise Plans
+    verifiedAt: 2026-09-15
+  - id: starter
+    groupId: limits
+    key: Free access limit
+    value: Starter includes 50 credits per month, unlimited repositories, and one
+      active developer.
+    source: https://www.greptile.com/pricing
+    sourceTitle: Greptile Pricing - Free, Pro, and Enterprise Plans
+    verifiedAt: 2026-09-15
+  - id: custom-rules
+    groupId: features
+    key: Custom rules
+    value: The Pro plan includes custom rules.
+    source: https://www.greptile.com/pricing
+    sourceTitle: Greptile Pricing - Free, Pro, and Enterprise Plans
+    verifiedAt: 2026-09-16
+  - id: sso-saml
+    groupId: features
+    key: SSO/SAML
+    value: SSO/SAML is available with the Enterprise plan.
+    source: https://www.greptile.com/pricing
+    sourceTitle: Greptile Pricing - Free, Pro, and Enterprise Plans
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: starter
+    price:
+      status: free
+    source: https://www.greptile.com/pricing
+    sourceTitle: Greptile Pricing - Free, Pro, and Enterprise Plans
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 30
+      currency: USD
+      billingPeriod: month
+    source: https://www.greptile.com/pricing
+    sourceTitle: Greptile Pricing - Free, Pro, and Enterprise Plans
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.greptile.com/pricing
+    sourceTitle: Greptile Pricing - Free, Pro, and Enterprise Plans
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47q9h4-549818f9
+    status: complete
+    exitCode: 0
+    url: https://www.greptile.com
+    finalUrl: https://www.greptile.com/
+    capturedAt: 2026-09-16T14:45:27.550Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: greptile-3f2e8b4d/mu47q9h4-549818f9/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 138308
+    favicon:
+      path: greptile-3f2e8b4d/mu47q9h4-549818f9/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 256
+      height: 256
+      bytes: 114219
+      sourceUrl: https://www.greptile.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47q9h4-549818f9
+    status: complete
+    exitCode: 0
+    url: https://www.greptile.com
+    finalUrl: https://www.greptile.com/
+    capturedAt: 2026-09-16T14:45:27.550Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: greptile-3f2e8b4d/mu47q9h4-549818f9/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 138308
+    favicon:
+      path: greptile-3f2e8b4d/mu47q9h4-549818f9/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 256
+      height: 256
+      bytes: 114219
+      sourceUrl: https://www.greptile.com/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Greptile has product-specific, source-backed summaries for its
+    3 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.647Z
+publishedAt: 2026-09-17T03:16:19.368Z

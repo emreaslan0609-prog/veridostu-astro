@@ -1,0 +1,76 @@
+locale: en
+name: Pendraic
+slug: pendraic
+summary: Pendraic is a long-form fiction workspace with optional bring-your-own-key AI help, continuity review, and manuscript export.
+factGroups:
+  - id: features
+    label: Features
+    summary: Fiction-focused planning, drafting, and revision capabilities.
+  - id: pricing
+    label: Pricing
+    summary: Base plans and the usage limits that affect a full manuscript.
+  - id: limits
+    label: Limits
+    summary: AI allowances, project caps, and export access vary by plan.
+factLabels:
+  - id: long-form
+    label: Long-form projects
+  - id: byok-ai
+    label: Bring-your-own AI
+  - id: rewrite-tools
+    label: Editor actions
+  - id: continuity
+    label: Continuity review
+  - id: assistant-access
+    label: Assistant access
+  - id: export
+    label: Manuscript export
+pricingPlans:
+  - id: free
+    name: Free
+    description: For starting and organizing a single fiction project.
+    highlights:
+      - One active book
+      - Core writing environment
+      - Manuscript export
+  - id: essentials
+    name: Essentials
+    description: For writers managing several books with their own AI account.
+    billingNote: Annual plans cost ten months.
+    highlights:
+      - Up to ten active books
+      - BYOK AI writing help
+      - Voice and continuity reviews
+  - id: premium
+    name: Premium
+    description: For unlimited projects and access through external assistants.
+    billingNote: Annual plans cost ten months.
+    highlights:
+      - Unlimited active books
+      - Use from Claude or ChatGPT
+      - Priority support
+faq:
+  - id: question-1
+    question: How does this tool help plan a novel?
+    factIds:
+      - long-form
+  - id: question-2
+    question: Can it assist with drafting prose?
+    factIds:
+      - byok-ai
+  - id: question-3
+    question: What revision support does it provide?
+    factIds:
+      - rewrite-tools
+  - id: question-4
+    question: How does it handle story context?
+    factIds:
+      - continuity
+  - id: question-5
+    question: Which export options are available?
+    factIds:
+      - assistant-access
+  - id: question-6
+    question: What should I check before choosing a plan?
+    factIds:
+      - export

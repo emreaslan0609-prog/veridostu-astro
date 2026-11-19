@@ -1,0 +1,194 @@
+id: coderabbit-b2e536f5
+website: https://www.coderabbit.ai
+category: Development
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: reviews
+    groupId: features
+    key: Review surfaces
+    value: Runs AI reviews on pull requests and in the CLI, with suggested fixes and
+      follow-up chat.
+    source: https://www.coderabbit.ai/pricing
+    sourceTitle: CodeRabbit Pricing | AI Code Review Plans
+    verifiedAt: 2026-09-15
+  - id: rules
+    groupId: features
+    key: Review configuration
+    value: Supports learnings, MCP connections, and built-in pre-merge checks.
+      Custom checks begin with Team.
+    source: https://www.coderabbit.ai/pricing
+    sourceTitle: CodeRabbit Pricing | AI Code Review Plans
+    verifiedAt: 2026-09-15
+  - id: security
+    groupId: features
+    key: Security review access
+    value: Continuous monitoring and security review of each pull request are
+      included with Advanced and Enterprise.
+    source: https://www.coderabbit.ai/pricing
+    sourceTitle: CodeRabbit Pricing | AI Code Review Plans
+    verifiedAt: 2026-09-15
+  - id: rates
+    groupId: limits
+    key: Hourly review allowances
+    value: Essentials, Team, Advanced, and Enterprise include 5, 8, 10, and 12 PR
+      reviews per developer per hour respectively, subject to the stated policy.
+    source: https://www.coderabbit.ai/pricing
+    sourceTitle: CodeRabbit Pricing | AI Code Review Plans
+    verifiedAt: 2026-09-15
+  - id: overage
+    groupId: pricing
+    key: Optional additional usage
+    value: Eligible reviews beyond the allowance can use paid usage at $0.25 per
+      reviewed file, with a configurable spending cap.
+    source: https://www.coderabbit.ai/pricing
+    sourceTitle: CodeRabbit Pricing | AI Code Review Plans
+    verifiedAt: 2026-09-15
+  - id: custom-pre-merge-checks
+    groupId: features
+    key: Custom pre-merge checks
+    value: The Team plan includes custom pre-merge checks.
+    source: https://www.coderabbit.ai/pricing
+    sourceTitle: CodeRabbit Pricing | AI Code Review Plans
+    verifiedAt: 2026-09-16
+  - id: built-in-checks
+    groupId: features
+    key: Built-in checks
+    value: Built-in checks is available with the Essentials plan.
+    source: https://www.coderabbit.ai/pricing
+    sourceTitle: CodeRabbit Pricing | AI Code Review Plans
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: essentials
+    price:
+      status: known
+      amount: 24
+      currency: USD
+      billingPeriod: month
+    source: https://www.coderabbit.ai/pricing
+    sourceTitle: CodeRabbit Pricing | AI Code Review Plans
+    verifiedAt: 2026-09-15
+  - id: team
+    price:
+      status: known
+      amount: 48
+      currency: USD
+      billingPeriod: month
+    source: https://www.coderabbit.ai/pricing
+    sourceTitle: CodeRabbit Pricing | AI Code Review Plans
+    verifiedAt: 2026-09-15
+  - id: advanced
+    price:
+      status: known
+      amount: 72
+      currency: USD
+      billingPeriod: month
+    source: https://www.coderabbit.ai/pricing
+    sourceTitle: CodeRabbit Pricing | AI Code Review Plans
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.coderabbit.ai/pricing
+    sourceTitle: CodeRabbit Pricing | AI Code Review Plans
+    verifiedAt: 2026-09-15
+  - id: open-source
+    price:
+      status: free
+    source: https://www.coderabbit.ai/pricing
+    sourceTitle: CodeRabbit Pricing | AI Code Review Plans
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: research-gap-1
+    text: Essentials is the renamed Pro plan; Team is the renamed Pro Plus plan.
+      Security Scan and Agent usage are separate add-ons.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu474c31-7fed4858
+    status: complete
+    exitCode: 0
+    url: https://www.coderabbit.ai
+    finalUrl: https://www.coderabbit.ai/
+    capturedAt: 2026-09-16T14:28:24.510Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: coderabbit-b2e536f5/mu474c31-7fed4858/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 54356
+    favicon:
+      path: coderabbit-b2e536f5/mu474c31-7fed4858/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 5360
+      sourceUrl: https://www.coderabbit.ai/favicon.ico?v=4
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu474c31-7fed4858
+    status: complete
+    exitCode: 0
+    url: https://www.coderabbit.ai
+    finalUrl: https://www.coderabbit.ai/
+    capturedAt: 2026-09-16T14:28:24.510Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: coderabbit-b2e536f5/mu474c31-7fed4858/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 54356
+    favicon:
+      path: coderabbit-b2e536f5/mu474c31-7fed4858/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 48
+      height: 48
+      bytes: 5360
+      sourceUrl: https://www.coderabbit.ai/favicon.ico?v=4
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: CodeRabbit has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.542Z
+publishedAt: 2026-09-17T03:16:07.800Z

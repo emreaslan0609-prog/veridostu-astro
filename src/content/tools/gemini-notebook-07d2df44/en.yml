@@ -1,0 +1,86 @@
+locale: en
+name: Gemini Notebook
+slug: gemini-notebook
+summary: Formerly NotebookLM, Gemini Notebook collects web sources and documents
+  into a notebook for cited questions, reports, and learning materials.
+factGroups:
+  - id: features
+    label: Features
+    summary: Gemini Notebook, formerly NotebookLM, collects web sources and
+      documents into a notebook for cited questions, reports, research, and
+      learning materials.
+  - id: pricing
+    label: Pricing
+    summary: Gemini Notebook has a Standard tier, Google AI Plus, Pro, Ultra, and
+      Enterprise options. Paid tiers increase notebook, source, and research
+      capacity.
+  - id: limits
+    label: Limits
+    summary: Web imports contain page text but not embedded media or nested pages,
+      and paywalled pages are unsupported. Deep Research requires users to be
+      over 18.
+factLabels:
+  - id: identity
+    label: Product identity
+  - id: discovery
+    label: Discover web sources
+  - id: input
+    label: Source formats
+  - id: citations
+    label: Source-based answers
+  - id: web-limits
+    label: Website import limits
+  - id: research-limits
+    label: Research access limits
+pricingPlans:
+  - id: standard
+    name: Standard
+    description: For a personal research notebook.
+    highlights:
+      - 50 sources per notebook
+  - id: plus
+    name: Google AI Plus
+    description: For more notebook capacity.
+    highlights:
+      - Higher limits than Standard
+  - id: pro
+    name: Google AI Pro
+    description: For larger research collections.
+    highlights:
+      - More notebook capacity
+  - id: ultra
+    name: Google AI Ultra
+    description: For heavier research use.
+    billingNote: Starting tier; $199.99/month tier also offered.
+    highlights:
+      - Higher source and research limits
+  - id: enterprise
+    name: Gemini Notebook for Enterprise
+    description: For managed Google Cloud access.
+    highlights:
+      - Organization controls
+faq:
+  - id: identity
+    question: Is this the same product as NotebookLM?
+    factIds:
+      - identity
+  - id: discovery
+    question: Can it find sources on the web?
+    factIds:
+      - discovery
+  - id: input
+    question: Which sources can I add?
+    factIds:
+      - input
+  - id: citations
+    question: Does it cite the source material?
+    factIds:
+      - citations
+  - id: web-limits
+    question: What does a web import leave out?
+    factIds:
+      - web-limits
+  - id: research-limits
+    question: What limits apply to Deep Research?
+    factIds:
+      - research-limits

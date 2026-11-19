@@ -1,0 +1,83 @@
+locale: en
+name: DreamGen
+slug: dreamgen
+summary: An AI story generator for guided scenes, persistent world details,
+  role-play, and model-based creative writing.
+factGroups:
+  - id: features
+    label: Features
+    summary: DreamGen supports story-writing and role-play, letting writers define
+      scenarios, characters, style, and instructions before generating or
+      editing prose.
+  - id: pricing
+    label: Pricing
+    summary: DreamGen has a free tier plus Starter, Advanced, and Pro subscriptions.
+      Its advertised monthly plans provide different context windows and credit
+      allowances.
+  - id: limits
+    label: Limits
+    summary: Context windows and monthly and daily credits differ by plan; broader
+      model access is subject to the plan’s credit and fair-use terms.
+factLabels:
+  - id: story-writing
+    label: Story writing
+  - id: world-wiki
+    label: World wiki
+  - id: direction
+    label: Story direction
+  - id: role-play
+    label: Role-play
+  - id: models
+    label: Model selection
+  - id: context
+    label: Context window
+pricingPlans:
+  - id: starter
+    name: Starter
+    description: Write occasionally and test guided stories.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - Entry credit allowance and context access
+      - USD 7.83 per month
+      - Includes the core writing workspace
+  - id: advanced
+    name: Advanced
+    description: Continue several active stories.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - More credits and larger working capacity
+      - USD 19.35 per month
+      - Includes the core writing workspace
+  - id: pro
+    name: Pro
+    description: Support frequent, long-form generation.
+    billingNote: Monthly price shown; annual or lifetime billing may also be available.
+    highlights:
+      - Highest listed credits and model access
+      - USD 48.3 per month
+      - Includes the core writing workspace
+faq:
+  - id: question-story-writing
+    question: How does story writing work?
+    factIds:
+      - story-writing
+  - id: question-world-wiki
+    question: How does world wiki work?
+    factIds:
+      - world-wiki
+  - id: question-direction
+    question: How does story direction work?
+    factIds:
+      - direction
+  - id: question-role-play
+    question: How does role-play work?
+    factIds:
+      - role-play
+  - id: question-models
+    question: How does model selection work?
+    factIds:
+      - models
+  - id: question-context
+    question: How does context window work?
+    factIds:
+      - context

@@ -1,0 +1,151 @@
+id: mathportal-950610bd
+website: https://www.mathportal.org
+category: Education
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Equation solvers
+    value: Use MathPortal solvers for supported algebra equations.
+    source: https://www.mathportal.org
+    sourceTitle: MathPortal Algebra Calculators
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Expression tools
+    value: Enter expressions into dedicated algebra calculators.
+    source: https://www.mathportal.org
+    sourceTitle: MathPortal Algebra Calculators
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Worked steps
+    value: Review available intermediate calculations and results.
+    source: https://www.mathportal.org
+    sourceTitle: MathPortal Algebra Calculators
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Polynomial calculators
+    value: Work with polynomial operations and equations.
+    source: https://www.mathportal.org
+    sourceTitle: MathPortal Algebra Calculators
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Graph tools
+    value: Use graphing tools for supported functions.
+    source: https://www.mathportal.org
+    sourceTitle: MathPortal Algebra Calculators
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: Browser access
+    value: Open the calculators in a standard web browser.
+    source: https://www.mathportal.org
+    sourceTitle: MathPortal Algebra Calculators
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.mathportal.org
+    sourceTitle: MathPortal Algebra Calculators
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5cjhsw-7d9eeabe
+    status: complete
+    exitCode: 0
+    url: https://www.mathportal.org
+    finalUrl: https://www.mathportal.org/
+    capturedAt: 2026-09-17T09:47:56.004Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: mathportal-950610bd/mu5cjhsw-7d9eeabe/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 63204
+    favicon:
+      path: mathportal-950610bd/mu5cjhsw-7d9eeabe/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 352
+      sourceUrl: https://www.mathportal.org/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5cjhsw-7d9eeabe
+    status: complete
+    exitCode: 0
+    url: https://www.mathportal.org
+    finalUrl: https://www.mathportal.org/
+    capturedAt: 2026-09-17T09:47:56.004Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: mathportal-950610bd/mu5cjhsw-7d9eeabe/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 63204
+    favicon:
+      path: mathportal-950610bd/mu5cjhsw-7d9eeabe/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 352
+      sourceUrl: https://www.mathportal.org/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: MathPortal has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: MathPortal provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.351Z
+publishedAt: 2026-09-17T13:14:47.235Z

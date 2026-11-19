@@ -1,0 +1,76 @@
+locale: en
+name: SlidesAI
+slug: slidesai
+summary: Turn notes, text, prompts, or documents into slides, then edit them in
+  the SlidesAI web app, Google Slides, or PowerPoint.
+factGroups:
+  - id: features
+    label: Features
+    summary: SlidesAI converts notes, prompts, or documents into editable
+      presentations in its web app, Google Slides add-on, or PowerPoint add-in,
+      with charts and diagrams.
+  - id: pricing
+    label: Pricing
+    summary: SlidesAI offers free Basic, Pro, and Premium plans. Annual Pro and
+      Premium plans cost US$120 and US$250, respectively.
+  - id: limits
+    label: Limits
+    summary: Input limits are 1,000 characters on Basic, 6,000 on Pro, and 12,000 on
+      Premium. Document upload is limited to Pro and Premium.
+factLabels:
+  - id: source-inputs
+    label: Source inputs
+  - id: editing
+    label: Editing
+  - id: powerpoint
+    label: PowerPoint handoff
+  - id: input-limit
+    label: Input length
+  - id: editable-diagrams
+    label: Editable diagrams
+  - id: live-collaboration
+    label: Live collaboration
+pricingPlans:
+  - id: basic
+    name: Basic
+    description: Try short drafts.
+    highlights:
+      - 12 presentations per year
+      - 120 AI credits per year
+  - id: pro
+    name: Pro
+    description: Generate from longer notes and documents.
+    billingNote: Annual billing; taxes excluded.
+    highlights:
+      - 120 presentations per year
+      - 600 AI credits per year
+      - Document upload
+  - id: premium
+    name: Premium
+    description: Create presentations more often.
+    billingNote: Annual billing; taxes excluded.
+    highlights:
+      - Unlimited presentations
+      - 1,200 AI credits per year
+      - Document upload
+faq:
+  - id: inputs
+    question: What can I start with?
+    factIds:
+      - source-inputs
+  - id: editing
+    question: Can I edit the generated slides?
+    factIds:
+      - editing
+  - id: limits
+    question: What should I check before subscribing?
+    factIds:
+      - input-limit
+  - id: question-editable-diagrams
+    question: Can SlidesAI create editable diagrams?
+    factIds:
+      - editable-diagrams
+  - id: question-live-collaboration
+    question: Can a team collaborate on the slides?
+    factIds:
+      - live-collaboration

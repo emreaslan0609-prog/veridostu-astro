@@ -1,0 +1,177 @@
+id: ai-meeting-companion-90e51270
+website: https://www.aimeetingcompanion.com
+category: Productivity
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: recording
+    groupId: features
+    key: Active recording
+    value: Records live meetings with plan-based monthly minutes and per-meeting
+      duration limits.
+    source: https://www.aimeetingcompanion.com/pricing
+    sourceTitle: Plans and pricing
+    verifiedAt: 2026-09-17
+  - id: briefs
+    groupId: features
+    key: Meeting briefs
+    value: Prepares meeting briefs and a basic summary on the Free plan.
+    source: https://www.aimeetingcompanion.com/pricing
+    sourceTitle: Plans and pricing
+    verifiedAt: 2026-09-17
+  - id: notes
+    groupId: features
+    key: Structured notes
+    value: Paid plans extract decisions and action items and produce clean,
+      formatted meeting notes.
+    source: https://www.aimeetingcompanion.com/pricing
+    sourceTitle: Plans and pricing
+    verifiedAt: 2026-09-17
+  - id: actions
+    groupId: features
+    key: AI actions
+    value: Pro includes all AI actions for working with recorded meetings.
+    source: https://www.aimeetingcompanion.com/pricing
+    sourceTitle: Plans and pricing
+    verifiedAt: 2026-09-17
+  - id: followup
+    groupId: features
+    key: Follow-up automation
+    value: Pro adds automated follow-up workflows and exports for notes and summaries.
+    source: https://www.aimeetingcompanion.com/pricing
+    sourceTitle: Plans and pricing
+    verifiedAt: 2026-09-17
+  - id: workspace
+    groupId: features
+    key: Team workspace
+    value: Business adds a shared team workspace, custom templates, and priority
+      support.
+    source: https://www.aimeetingcompanion.com/pricing
+    sourceTitle: Plans and pricing
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.aimeetingcompanion.com/pricing
+    sourceTitle: Plans and pricing
+    verifiedAt: 2026-09-17
+  - id: beginner
+    price:
+      status: known
+      amount: 9.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.aimeetingcompanion.com/pricing
+    sourceTitle: Plans and pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 17.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.aimeetingcompanion.com/pricing
+    sourceTitle: Plans and pricing
+    verifiedAt: 2026-09-17
+  - id: business
+    price:
+      status: known
+      amount: 29.99
+      currency: USD
+      billingPeriod: month
+    source: https://www.aimeetingcompanion.com/pricing
+    sourceTitle: Plans and pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5hcdqt-acbf48f0
+    status: complete
+    exitCode: 0
+    url: https://www.aimeetingcompanion.com
+    finalUrl: https://www.aimeetingcompanion.com/
+    capturedAt: 2026-09-17T12:02:22.233Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: ai-meeting-companion-90e51270/mu5hcdqt-acbf48f0/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 65002
+    favicon:
+      path: ai-meeting-companion-90e51270/mu5hcdqt-acbf48f0/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 35988
+      sourceUrl: https://www.aimeetingcompanion.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5hcdqt-acbf48f0
+    status: complete
+    exitCode: 0
+    url: https://www.aimeetingcompanion.com
+    finalUrl: https://www.aimeetingcompanion.com/
+    capturedAt: 2026-09-17T12:02:22.233Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: ai-meeting-companion-90e51270/mu5hcdqt-acbf48f0/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 65002
+    favicon:
+      path: ai-meeting-companion-90e51270/mu5hcdqt-acbf48f0/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 35988
+      sourceUrl: https://www.aimeetingcompanion.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: AI Meeting Companion has a complete, independently useful product
+      profile with sourced features, pricing, limitations, FAQ, and relevant
+      scenario relationships.
+  independentValue: AI Meeting Companion provides a source-backed product profile
+    with concrete capabilities, complete base-plan pricing, decision-focused
+    FAQ, and verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.194Z
+publishedAt: 2026-09-17T13:14:27.187Z

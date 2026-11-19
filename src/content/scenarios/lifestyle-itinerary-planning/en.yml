@@ -1,0 +1,427 @@
+locale: en
+format: structured
+title: Best AI Tools for Itinerary Planning in 2026
+slug: ai-itinerary-planning
+summary: Compare 8 AI tools for itinerary planning, choose a workable path, and
+  produce a day-by-day itinerary with realistic travel time and open checks.
+seo:
+  description: Compare 8 AI tools for itinerary planning. Prepare confirmed dates,
+    locations, constraints and reservations, follow a reviewable workflow, and
+    check the result before using it.
+hero:
+  title:
+    - parts:
+        - text: 'Best AI Tools for '
+        - text: Itinerary Planning
+          highlight: true
+        - text: ' in 2026'
+  summary: Compare 8 tools and produce a day-by-day itinerary with realistic
+    travel time and open checks.
+  cta:
+    label: Explore the guide
+    target: '#example'
+audience: People who need a day-by-day itinerary with realistic travel time and
+  open checks and are prepared to review the evidence, constraints and final
+  output.
+inputPreparation:
+  - Prepare confirmed dates, locations, constraints and reservations.
+  - Remove or mask sensitive material that the selected service does not need.
+  - Write down the acceptance checks before generating or analyzing anything.
+primaryApproach:
+  toolIds:
+    - plantrip-4b3348d4
+  steps:
+    - Define the task, constraints and required output.
+    - Run a small representative input before committing the full dataset or
+      brief.
+    - Check the result against the original source and acceptance criteria.
+    - Save the reviewed result separately from the generated draft.
+  resultChecks:
+    - The result answers the stated task without adding unsupported facts.
+    - Names, numbers, dates, units and source references match the input.
+    - Uncertainty, missing evidence and manual follow-up remain visible.
+recommendations:
+  - toolId: plantrip-4b3348d4
+    choiceReason: Plantrip suits a short trip that starts with a written brief and
+      needs a PDF you can carry.
+    applicability: Travelers drafting a city break, road trip, or multi-city route.
+    workflowRole: Brief-to-itinerary planning
+    limitation: Basic allows three generations per month and trips up to 14 days;
+      private itineraries require Plus.
+    startingCheck: Check your trip length and privacy needs before entering the full brief.
+    comparisonValues:
+      fit:
+        value: Short trips and PDFs
+      input:
+        value: Destination, dates, and preferences
+      control:
+        value: Swap days and adjust pace
+      output:
+        value: Itinerary, map, and PDF
+      cost:
+        value: Basic free; Plus and Pro paid
+      boundary:
+        value: Trip length and privacy
+  - toolId: wanderlog-abdcdf60
+    choiceReason: Start with Wanderlog when the map and daily schedule need to stay together.
+    applicability: Travelers organizing places, reservations, and costs.
+    workflowRole: Map-based trip organization
+    limitation: Offline access and route optimization belong to Pro.
+    startingCheck: Confirm which features you need away from mobile data.
+    comparisonValues:
+      fit:
+        value: Map and schedule
+      input:
+        value: Places and reservations
+      control:
+        value: Shared plan and budget
+      output:
+        value: Mapped itinerary
+      cost:
+        value: Free; Pro price unverified
+      boundary:
+        value: Offline access
+  - toolId: gemini-cb2468ce
+    workflowRole: Research options and draft an itinerary
+    choiceReason: Use Deep Research when current web information and supplied
+      constraints need to be combined into a draft plan.
+    applicability: Travelers who want a broad research pass before checking
+      reservations and local details.
+    limitation: Generated travel details are not reservations. Confirm opening
+      hours, transit, prices and availability with primary providers.
+    startingCheck: State confirmed dates, locations, budget, mobility needs and
+      non-negotiable reservations.
+    comparisonValues:
+      fit:
+        value: Research-backed planning
+      input:
+        value: Travel constraints, optional files and web sources
+        source: https://support.google.com/gemini/answer/15719111?hl=en
+      control:
+        value: Revise the research plan before the report
+        source: https://support.google.com/gemini/answer/15719111?hl=en
+      output:
+        value: Draft itinerary with sources
+      cost:
+        value: Free and paid Google AI access
+      boundary:
+        value: Confirm every booking and time-sensitive detail.
+  - toolId: wonderplan-81f48e65
+    choiceReason: Wonderplan suits a straightforward draft that you want to take
+      away as a PDF.
+    applicability: Travelers who want a portable day-by-day document.
+    workflowRole: Editable itinerary draft
+    limitation: An account is required for the planning functions.
+    startingCheck: Check the PDF after changing the itinerary.
+    comparisonValues:
+      fit:
+        value: Portable itinerary
+      input:
+        value: Trip preferences
+      control:
+        value: Reorder and change places
+      output:
+        value: PDF plan
+      cost:
+        value: Free; account required
+      boundary:
+        value: Current opening hours
+  - toolId: guidegeek-fa7e8e04
+    choiceReason: GuideGeek fits travel questions asked in the messaging app you already use.
+    applicability: Travelers researching individual choices in conversation.
+    workflowRole: Conversational travel research
+    limitation: A full pricing and access inventory was not exposed.
+    startingCheck: Confirm the entry point and any access conditions.
+    comparisonValues:
+      fit:
+        value: Chat research
+      input:
+        value: Travel questions
+      control:
+        value: Follow-up conversation
+      output:
+        value: Suggestions and maps
+      cost:
+        value: Pricing unverified
+      boundary:
+        value: Reservation confirmation
+  - toolId: iplan-ai-b7d065ff
+    choiceReason: Use iplan.ai when the first draft should reflect interests,
+      companions, and available time.
+    applicability: Travelers planning through a mobile app.
+    workflowRole: Personalized mobile itinerary
+    limitation: Store purchases do not clearly expose every billing period.
+    startingCheck: Read the purchase terms shown in the app before subscribing.
+    comparisonValues:
+      fit:
+        value: Mobile itinerary
+      input:
+        value: Interests and trip duration
+      control:
+        value: Edit and share
+      output:
+        value: Plan with map directions
+      cost:
+        value: In-app purchase terms vary
+      boundary:
+        value: Billing period
+  - toolId: vacay-dcf50e4a
+    choiceReason: Vacay offers a clear free starting point for a conversational
+      itinerary draft.
+    applicability: Travelers comparing a free assistant with saved-plan features.
+    workflowRole: Chat-based itinerary building
+    limitation: Paid plans are currently limited to US customers.
+    startingCheck: Check your eligibility before relying on Premium features.
+    comparisonValues:
+      fit:
+        value: Chat and saved plans
+      input:
+        value: Travel brief
+      control:
+        value: Refine itinerary in chat
+      output:
+        value: Itinerary
+      cost:
+        value: Free; paid US-only
+      boundary:
+        value: Regional eligibility
+  - toolId: tripomatic-5a0796e1
+    choiceReason: Choose Tripomatic when the itinerary needs several transport modes
+      or navigation-file exports.
+    applicability: Travelers organizing routes, daily stops, and shared plans across devices.
+    workflowRole: Mapped itinerary and route export
+    limitation: AI assistance requires Premium yearly or an eligible legacy AI
+      Upgrade; exports are Premium features.
+    startingCheck: Confirm AI entitlement and the required PDF, GPX, or KML export
+      before subscribing.
+    comparisonValues:
+      fit:
+        value: Routes and navigation files
+      input:
+        value: Destinations and places
+      control:
+        value: Daily schedule and shared edits
+      output:
+        value: Mapped plan; Premium exports
+      cost:
+        value: Free planning; paid AI
+      boundary:
+        value: AI entitlement and export tier
+limitations:
+  - AI output for itinerary planning can be incomplete or confidently wrong;
+    verify it against the original material.
+  - Plan limits, data handling and feature availability can change. Confirm them
+    on the official site before choosing.
+layout: comparison
+blocks:
+  - id: example
+    type: Example
+    variant: before-after
+    title: From confirmed dates to a reviewable result.
+    navLabel: Example
+    inputLabel: Travel brief
+    inputItems:
+      - speaker: Trip
+        body: Two adults, three days in Kyoto, staying near Kyoto Station.
+      - speaker: Pace
+        body: One major area per day; avoid long backtracking.
+      - speaker: Constraint
+        body: Arrival day begins at 15:00 after check-in.
+    outputLabel: Draft to verify
+    results:
+      - type: Arrival day
+        body: Choose one nearby walk and dinner.
+        supplementary: Keep the first afternoon flexible.
+        status: confirmed
+      - type: Full day
+        body: Group nearby places before adding a distant stop.
+        supplementary: Check journeys and opening hours.
+        status: confirmed
+      - type: Bookings
+        body: Keep ticketed visits pending.
+        supplementary: Confirm date, availability, and terms before paying.
+        status: pending
+        pending: Verification needed
+    explanation: This authored example shows how constraints shape a draft. It does
+      not claim that any product produced or verified the itinerary.
+    disclosure: Illustrative example, not a product run or measured result.
+  - id: choose
+    type: QuickPicks
+    variant: grouped
+    title: 8 tools. Find your starting point.
+    navLabel: Choose a tool
+    groups:
+      - id: map
+        title: Keep routes and schedules together
+        toolIds:
+          - wanderlog-abdcdf60
+          - tripomatic-5a0796e1
+          - iplan-ai-b7d065ff
+      - id: draft
+        title: Draft a trip and keep a copy
+        toolIds:
+          - plantrip-4b3348d4
+          - wonderplan-81f48e65
+          - vacay-dcf50e4a
+      - id: chat
+        title: Ask travel questions or get expert help
+        toolIds:
+          - guidegeek-fa7e8e04
+          - gemini-cb2468ce
+  - id: compare
+    type: ComparisonTable
+    variant: decision
+    title: Compare what changes your decision.
+    navLabel: Compare
+    toolIds:
+      - plantrip-4b3348d4
+      - wanderlog-abdcdf60
+      - gemini-cb2468ce
+      - wonderplan-81f48e65
+      - guidegeek-fa7e8e04
+      - iplan-ai-b7d065ff
+      - vacay-dcf50e4a
+      - tripomatic-5a0796e1
+    dimensions:
+      - id: fit
+        label: Use it for
+      - id: input
+        label: Starting material
+      - id: control
+        label: Review and editing
+      - id: output
+        label: Working result
+      - id: cost
+        label: Access
+      - id: boundary
+        label: Check first
+    views:
+      - id: workflow
+        label: Workflow fit
+        dimensionIds:
+          - fit
+          - input
+          - control
+      - id: delivery
+        label: Output and access
+        dimensionIds:
+          - output
+          - cost
+          - boundary
+    caption: 8 tools for itinerary planning · official sources rechecked September
+      16, 2026
+  - id: tool-details
+    type: ToolDetails
+    variant: showcase
+    title: A closer look at 8 tools.
+    navLabel: Tool details
+    toolIds:
+      - plantrip-4b3348d4
+      - wanderlog-abdcdf60
+      - gemini-cb2468ce
+      - wonderplan-81f48e65
+      - guidegeek-fa7e8e04
+      - iplan-ai-b7d065ff
+      - vacay-dcf50e4a
+      - tripomatic-5a0796e1
+    caption: The choices reflect documented workflows, not a tested ranking of
+      itinerary quality.
+  - id: workflow
+    type: Steps
+    variant: editorial
+    title: Build one realistic day before expanding the trip.
+    navLabel: Workflow
+    items:
+      - heading: Write the constraints
+        body: Set dates, accommodation area, daily spending range, must-sees, and a
+          maximum number of major stops. Note arrival and departure time
+          separately.
+      - heading: Draft around a small set of places
+        body: In Wanderlog, collect places and build an editable itinerary. Use its AI
+          assistant for suggestions, then decide which belong in the plan. If
+          you start with a Plantrip draft, manually add the chosen places and
+          dates to Wanderlog.
+      - heading: Check the map and the clock
+        body: Review each day geographically. Verify journey times in a current
+          transport or maps service and leave room for meals and delays.
+      - heading: Verify the bookable details
+        body: Check official venue hours, ticket requirements, and cancellation terms.
+          Record links and the date checked beside the relevant stop.
+      - heading: Keep an offline fallback
+        body: Save essential addresses and confirmed bookings separately. Check the plan
+          you can access without a connection; Wanderlog offline access requires
+          Pro.
+  - id: template
+    type: Template
+    variant: review
+    title: Give the planner a usable trip brief.
+    navLabel: Template
+    body: |-
+      TRIP
+      Destination: [place]
+      Dates and arrival/departure times: [details]
+      Accommodation area: [area]
+      Travelers and pace: [details]
+      Daily budget: [range and currency]
+
+      PRIORITIES
+      Must-see places: [list]
+      Interests: [list]
+      Mobility and food needs: [details]
+
+      PLAN
+      Group nearby stops. Include meals, transfers, and rest.
+      Mark all unverified hours, prices, and bookings.
+      Suggest a weather fallback for each full day.
+      Keep confirmed reservations separate from ideas.
+      For researched claims, include the source link and date checked.
+      Do not label a suggestion as a confirmed reservation.
+    helperText: Use this brief in the chosen itineraryner. If moving between
+      planners, transfer the chosen stops manually and check the map again.
+    copy:
+      label: Copy template
+      successMessage: Template copied.
+    checklist:
+      title: Before you book
+      items:
+        - Arrival and departure days leave enough transfer time.
+        - Each major stop has a current official hours or booking check.
+        - Confirmed reservations are clearly separated from suggestions.
+        - Travel time, meals, and rest fit the day.
+        - The group has essential addresses and a fallback plan.
+  - id: questions
+    type: FAQ
+    variant: flat
+    title: Questions before you start.
+    navLabel: FAQ
+    items:
+      - question: Will the planner book the trip?
+        answer: Treat a generated itinerary as a draft. Booking features vary, and a
+          suggested flight, hotel, or activity is not confirmed until you
+          complete the reservation and receive confirmation.
+      - question: What should I verify first?
+        answer: 'Check the details that would disrupt the day: closures, timed tickets,
+          transfer times, accessibility, and the location of your
+          accommodation.'
+      - question: Can I use a free plan?
+        answer: Several options offer free planning. Offline access, saved plans, and
+          premium assistance can have separate restrictions; compare those needs
+          before subscribing.
+      - question: How do I plan for a group?
+        answer: Agree on pace, budget, and must-sees first. Use shared editing where
+          available, and nominate one person to reconcile changes against
+          confirmed bookings.
+      - question: Should I choose a PDF itinerary or a route-focused planner?
+        answer: Plantrip includes PDF downloads in Basic and suits a portable trip
+          draft. Tripomatic suits a plan that needs several transport modes or
+          GPX/KML exports, with those exports in Premium. Choose the output you
+          need on the trip, then verify that your plan includes it.
+alternatives: []
+cover:
+  alts:
+    cover-mu2t1dg6-55b2a724: A folded city map with three connected pins, a pencil,
+      itinerary cards, and a travel bag.
+    cover-mu3lr84p-844cfb34: A bright miniature city map connecting a station,
+      hotel, landmarks, meal stop, and rest time in a practical route.
+    cover-mu3phhdv-7cb02d63: A traveler compares a phone route with a paper map while planning each day.
+    cover-mu46tdd8-9a038c93: A folded map and day planner are arranged on a sunlit cafe table.

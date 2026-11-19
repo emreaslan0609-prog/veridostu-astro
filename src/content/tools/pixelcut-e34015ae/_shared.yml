@@ -1,0 +1,166 @@
+id: pixelcut-e34015ae
+website: https://www.pixelcut.ai
+category: Design
+factGroups:
+  - id: features
+  - id: limits
+facts:
+  - id: product-studio
+    groupId: features
+    key: Product Studio
+    value: Upload a JPG, PNG, or HEIC product photo, choose a Studio or Lifestyle
+      scene, adjust the angle and background, and generate downloadable
+      variations.
+    source: https://www.pixelcut.ai/ai-product-photography
+    sourceTitle: AI Product Photography Generator | Pixelcut Product Studio
+    verifiedAt: 2026-09-15
+  - id: resolution
+    groupId: features
+    key: Resolution
+    value: Product Studio offers aspect-ratio controls and output resolutions up to
+      4K.
+    source: https://www.pixelcut.ai/ai-product-photography
+    sourceTitle: AI Product Photography Generator | Pixelcut Product Studio
+    verifiedAt: 2026-09-15
+  - id: batch-editing
+    groupId: features
+    key: Batch editing
+    value: Batch tools can remove backgrounds and resize folders of product images;
+      an API is available for automated workflows.
+    source: https://www.pixelcut.ai/ai-product-photography
+    sourceTitle: AI Product Photography Generator | Pixelcut Product Studio
+    verifiedAt: 2026-09-15
+  - id: background-consistency
+    groupId: limits
+    key: Background consistency
+    value: AI Photoshoot backgrounds vary between generations, and the product does
+      not provide a built-in way to reuse an identical generated background.
+    source: https://help.pixelcut.ai/article/50-reuse-ai-background
+    sourceTitle: Can I Reuse the Same AI-Generated Background? - Pixelcut
+    verifiedAt: 2026-09-15
+  - id: access-to-all-ai-models
+    groupId: features
+    key: Access to all AI models
+    value: The Pro plan includes access to all ai models.
+    source: https://www.pixelcut.ai/pricing
+    sourceTitle: Pricing | Get Pixelcut Pro & Compare Free Plans
+    verifiedAt: 2026-09-16
+  - id: watermark-free-exports
+    groupId: features
+    key: Watermark-free exports
+    value: Watermark-free exports is available with the Free plan.
+    source: https://www.pixelcut.ai/pricing
+    sourceTitle: Pricing | Get Pixelcut Pro & Compare Free Plans
+    verifiedAt: 2026-09-16
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.pixelcut.ai/pricing
+    sourceTitle: Pricing | Get Pixelcut Pro & Compare Free Plans
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 8
+      currency: USD
+      billingPeriod: month, billed yearly
+    source: https://www.pixelcut.ai/pricing
+    sourceTitle: Pricing | Get Pixelcut Pro & Compare Free Plans
+    verifiedAt: 2026-09-15
+  - id: business
+    price:
+      status: known
+      amount: 24
+      currency: USD
+      billingPeriod: month, billed yearly
+    source: https://www.pixelcut.ai/pricing
+    sourceTitle: Pricing | Get Pixelcut Pro & Compare Free Plans
+    verifiedAt: 2026-09-15
+workflow:
+  status: published
+  revision: 5
+assets:
+  candidate:
+    captureId: mu47qd7k-4086a2ba
+    status: complete
+    exitCode: 0
+    url: https://www.pixelcut.ai
+    finalUrl: https://www.pixelcut.ai/
+    capturedAt: 2026-09-16T14:45:32.416Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: pixelcut-e34015ae/mu47qd7k-4086a2ba/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62134
+    favicon:
+      path: pixelcut-e34015ae/mu47qd7k-4086a2ba/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 64
+      height: 64
+      bytes: 32038
+      sourceUrl: https://www.pixelcut.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu47qd7k-4086a2ba
+    status: complete
+    exitCode: 0
+    url: https://www.pixelcut.ai
+    finalUrl: https://www.pixelcut.ai/
+    capturedAt: 2026-09-16T14:45:32.416Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: pixelcut-e34015ae/mu47qd7k-4086a2ba/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 62134
+    favicon:
+      path: pixelcut-e34015ae/mu47qd7k-4086a2ba/favicon.webp
+      format: ico
+      mimeType: image/x-icon
+      width: 64
+      height: 64
+      bytes: 32038
+      sourceUrl: https://www.pixelcut.ai/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 5
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Pixelcut has product-specific, source-backed summaries for its
+    2 available decision sections, supplementing the structured facts, plans,
+    and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.793Z
+publishedAt: 2026-09-17T03:16:36.034Z

@@ -1,0 +1,175 @@
+id: rows-9e1a75e3
+website: https://rows.com
+category: Business
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: AI Analyst
+    value: Ask the AI Analyst to build or explain spreadsheet analysis.
+    source: https://rows.com
+    sourceTitle: Rows official website
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Data Tables
+    value: Import connected business data into structured tables.
+    source: https://rows.com
+    sourceTitle: Rows official website
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Integrations
+    value: Connect online services, databases, and APIs.
+    source: https://rows.com
+    sourceTitle: Rows official website
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Automations
+    value: Refresh connected data on a schedule in paid plans.
+    source: https://rows.com
+    sourceTitle: Rows official website
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Charts and embeds
+    value: Turn spreadsheet results into charts and shareable embeds.
+    source: https://rows.com
+    sourceTitle: Rows official website
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: API access
+    value: Use Rows API calls and custom endpoints according to plan limits.
+    source: https://rows.com
+    sourceTitle: Rows official website
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://rows.com/pricing
+    sourceTitle: Rows pricing
+    verifiedAt: 2026-09-17
+  - id: plus
+    price:
+      status: known
+      amount: 8
+      currency: USD
+      billingPeriod: month
+    source: https://rows.com/pricing
+    sourceTitle: Rows pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 79
+      currency: USD
+      billingPeriod: month
+    source: https://rows.com/pricing
+    sourceTitle: Rows pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://rows.com/pricing
+    sourceTitle: Rows pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 3
+assets:
+  candidate:
+    captureId: mu5grvi3-1f0f4727
+    status: complete
+    exitCode: 0
+    url: https://rows.com
+    finalUrl: https://rows.com/product
+    capturedAt: 2026-09-17T11:46:25.471Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: rows-9e1a75e3/mu5grvi3-1f0f4727/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 59136
+    favicon:
+      path: rows-9e1a75e3/mu5grvi3-1f0f4727/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 76
+      height: 76
+      bytes: 545
+      sourceUrl: https://rows.com/favicons/apple-touch-icon.png?v=1
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5grvi3-1f0f4727
+    status: complete
+    exitCode: 0
+    url: https://rows.com
+    finalUrl: https://rows.com/product
+    capturedAt: 2026-09-17T11:46:25.471Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: rows-9e1a75e3/mu5grvi3-1f0f4727/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 59136
+    favicon:
+      path: rows-9e1a75e3/mu5grvi3-1f0f4727/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 76
+      height: 76
+      bytes: 545
+      sourceUrl: https://rows.com/favicons/apple-touch-icon.png?v=1
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: Rows has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Rows provides a source-backed product profile with concrete
+    capabilities, complete base-plan pricing, decision-focused FAQ, and verified
+    official-site assets.
+  approvedAt: 2026-09-17T13:14:15.416Z
+publishedAt: 2026-09-17T13:14:56.333Z

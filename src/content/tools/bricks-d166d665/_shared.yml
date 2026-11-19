@@ -1,0 +1,171 @@
+id: bricks-d166d665
+website: https://www.thebricks.com
+category: Data
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: input
+    groupId: features
+    key: Import data
+    value: Build dashboards from CSV, Excel, or PDF data.
+    source: https://www.thebricks.com/pricing
+    sourceTitle: Pricing | Bricks
+    verifiedAt: 2026-09-15
+  - id: analysis
+    groupId: features
+    key: Edit dashboards
+    value: Customize dashboard elements manually or with natural-language requests.
+    source: https://www.thebricks.com/
+    sourceTitle: Your AI Data Analyst to Create Dashboards and Reports | Bricks
+    verifiedAt: 2026-09-15
+  - id: refresh
+    groupId: features
+    key: Refresh with new data
+    value: Replace source data and regenerate charts while preserving the dashboard
+      layout.
+    source: https://www.thebricks.com/
+    sourceTitle: Your AI Data Analyst to Create Dashboards and Reports | Bricks
+    verifiedAt: 2026-09-15
+  - id: export
+    groupId: features
+    key: Export files
+    value: Premium includes PDF, PPTX, XLSX, and HTML export.
+    source: https://www.thebricks.com/pricing
+    sourceTitle: Pricing | Bricks
+    verifiedAt: 2026-09-15
+  - id: limits
+    groupId: limits
+    key: Monthly AI messages
+    value: After the AI allowance runs out, additional AI requests wait for a reset
+      or upgrade; manual editing remains available.
+    source: https://www.thebricks.com/pricing
+    sourceTitle: Pricing | Bricks
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://www.thebricks.com/pricing
+    sourceTitle: Pricing | Bricks
+    verifiedAt: 2026-09-15
+  - id: premium
+    price:
+      status: known
+      amount: 25
+      currency: USD
+      billingPeriod: user/month
+    source: https://www.thebricks.com/pricing
+    sourceTitle: Pricing | Bricks
+    verifiedAt: 2026-09-15
+  - id: pro
+    price:
+      status: known
+      amount: 100
+      currency: USD
+      billingPeriod: user/month
+    source: https://www.thebricks.com/pricing
+    sourceTitle: Pricing | Bricks
+    verifiedAt: 2026-09-15
+  - id: enterprise
+    price:
+      status: unknown
+    source: https://www.thebricks.com/pricing
+    sourceTitle: Pricing | Bricks
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: pricing-verification
+    text: Pricing cards and FAQ disagree about team size and Premium workspace
+      access. Team entitlements require confirmation; published copy avoids
+      those conflicting quotas.
+    author: Codex
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu479u54-40a16722
+    status: complete
+    exitCode: 0
+    url: https://www.thebricks.com
+    finalUrl: https://www.thebricks.com/
+    capturedAt: 2026-09-16T14:32:41.195Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: bricks-d166d665/mu479u54-40a16722/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 40450
+    favicon:
+      path: bricks-d166d665/mu479u54-40a16722/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 634
+      sourceUrl: https://www.thebricks.com/_next/static/media/favicon.2439fbd4.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu479u54-40a16722
+    status: complete
+    exitCode: 0
+    url: https://www.thebricks.com
+    finalUrl: https://www.thebricks.com/
+    capturedAt: 2026-09-16T14:32:41.195Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+    screenshot:
+      path: bricks-d166d665/mu479u54-40a16722/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 40450
+    favicon:
+      path: bricks-d166d665/mu479u54-40a16722/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 634
+      sourceUrl: https://www.thebricks.com/_next/static/media/favicon.2439fbd4.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Bricks has product-specific, source-backed summaries for its 3
+    available decision sections, supplementing the structured facts, plans, and
+    limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.518Z
+publishedAt: 2026-09-17T03:16:05.040Z

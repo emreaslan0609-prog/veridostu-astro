@@ -1,0 +1,218 @@
+---
+import { directory } from '../../../domain/directory';
+import { categoryPath } from '../../../domain/routes';
+import RebuildLayout from '../../../layouts/RebuildLayout.astro';
+import ScenarioGrid from '../../../components/ScenarioGrid.astro';
+import Icon from '../../../components/Icon.astro';
+import CategoryGeoGuide from '../../../components/CategoryGeoGuide.astro';
+import { getCategoryPresentation } from '../../../domain/category-presentation';
+import { categoryStructuredData } from '../../../domain/category-geo';
+
+export async function getStaticPaths() {
+  const data = await directory();
+  const scenarioSlugs = new Set(data.scenarios.map((scenario) => scenario.locale.slug));
+  const collidingCategory = data.categories.find((category) => scenarioSlugs.has(category.slug));
+  if (collidingCategory) throw new Error(`Scenario slug conflicts with category route: ${collidingCategory.slug}`);
+  return data.categories.map((category) => ({
+    params: { category: category.slug },
+    props: { ...data, category },
+  }));
+}
+
+const { scenarios: all, categories, tools, category } = Astro.props;
+const scenarios = all.filter((item) => item.shared.category.primary === category.name);
+const title = category.name;
+const description = category.description;
+const primaryToolsPath = `/tools/${category.slug}`;
+const site = Astro.site ?? new URL('https://example.com');
+const canonical = new URL(categoryPath(category.name), site);
+const structured = categoryStructuredData({
+  site,
+  canonical,
+  name: category.name,
+  description,
+  mode: 'scenarios',
+  items: scenarios.map((scenario) => ({
+    name: scenario.locale.title,
+    url: `/scenarios/${category.slug}/${scenario.locale.slug}`,
+  })),
+});
+---
+
+<RebuildLayout
+  title={`${title} — aigotools`}
+  description={description}
+  page="category"
+  bodyClass="home-directory"
+  categories={categories}
+  currentCategory={category.slug}
+  scenarioCount={all.length}
+  toolCount={tools.length}
+  canonical={canonical}
+  robots={category.seo === 'index' ? 'index, follow' : 'noindex, follow'}
+  structured={structured}
+>
+  <header class="tools-index-head category-index-head">
+    <span class="eyebrow">
+      <Icon name={getCategoryPresentation(category.name).icon} /> SCENARIO CATEGORY
+    </span>
+    <div class="tools-index-title">
+      <h1>{title}</h1>
+      <a class="category-tools-button" href={primaryToolsPath} title={`Browse ${category.name} AI tools`}>
+        {category.name} Tools <Icon name="arrow" />
+      </a>
+    </div>
+    <p>{description}</p>
+  </header>
+  <ScenarioGrid scenarios={scenarios} {tools} />
+  <CategoryGeoGuide name={category.name} description={description} itemCount={scenarios.length} mode="scenarios" />
+</RebuildLayout>
+
+<style is:global>
+  .tools-index-head {
+    width: 100%;
+    max-width: var(--content-page-width, 1400px);
+    margin: 8px 0 48px;
+  }
+  .category-index-head {
+    margin-bottom: 24px;
+  }
+  .tools-index-head > .eyebrow {
+    color: #9898a1;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 14px;
+    display: flex;
+  }
+  .tools-index-head > .eyebrow .icon {
+    width: 16px;
+    height: 16px;
+  }
+  .tools-index-title {
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 24px;
+    display: flex;
+  }
+  .category-tools-button {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 11px 17px;
+    border: 1px solid #fff;
+    border-radius: 999px;
+    background: #fff;
+    color: #111;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    transition:
+      background-color 0.2s ease,
+      border-color 0.2s ease;
+  }
+  .category-tools-button:hover {
+    border-color: #d8d8dc;
+    background: #d8d8dc;
+  }
+  .category-tools-button .icon {
+    width: 16px;
+    height: 16px;
+  }
+  .category-tools-button[hidden] {
+    display: none;
+  }
+  .tools-index-head h1 {
+    letter-spacing: -2.52px;
+    font-size: 72px;
+    line-height: 1.05;
+  }
+  @media (width<=1100px) {
+    .tools-index-head h1 {
+      font-size: 45px;
+    }
+  }
+  @media (width<=740px) {
+    .tools-index-head h1 {
+      font-size: 40px;
+    }
+  }
+  .tools-index-title > p {
+    color: #777;
+    font-variant-numeric: tabular-nums;
+    flex-shrink: 0;
+    font-size: 14px;
+  }
+  .tools-index-head > p {
+    color: #929292;
+    max-width: 620px;
+    margin: 14px 0 28px;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+  @media (width<=740px) {
+    .tools-index-head {
+      margin: 0 0 32px;
+    }
+  }
+  @media (width<=740px) {
+    .tools-index-title {
+      align-items: end;
+    }
+  }
+  @media (width<=740px) {
+    .tools-index-head h1 {
+      font-size: 40px;
+    }
+  }
+  @media (width<=740px) {
+    .tools-index-head > p {
+      margin: 10px 0 22px;
+      font-size: 14px;
+    }
+  }
+  @media (width<=740px) {
+    .tools-index-title {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 18px;
+    }
+  }
+  @media (width<=740px) {
+    .category-tools-button {
+      min-height: 42px;
+    }
+  }
+</style>
+
+<style is:global>
+  .tools-index-head h1 {
+    font-family: var(--heading);
+    font-size: var(--type-page);
+    font-weight: 700;
+    letter-spacing: -1.68px;
+    line-height: 1.15;
+  }
+  @media (max-width: 1100px) {
+    .tools-index-head h1 {
+      font-size: var(--type-page);
+    }
+  }
+  @media (max-width: 740px) {
+    .tools-index-head h1 {
+      font-size: var(--type-page);
+    }
+  }
+  .tools-index-title > p,
+  .tools-search input,
+  .tools-filter-trigger,
+  .tools-filter-menu button {
+    font-size: var(--type-nav);
+  }
+  .tools-index-title > p,
+  .tools-index-head > p {
+    color: var(--text-muted);
+  }
+</style>

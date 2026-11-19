@@ -1,0 +1,174 @@
+id: outranking-29db4da8
+website: https://www.outranking.io
+category: Marketing
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: briefs
+    groupId: features
+    key: Content briefs
+    value: Create SEO content briefs from search results and topic research.
+    source: https://outranking.io/pricing-plan/
+    sourceTitle: Outranking Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: first-drafts
+    groupId: features
+    key: AI first drafts
+    value: Generate AI-assisted first drafts within plan allowances.
+    source: https://outranking.io/pricing-plan/
+    sourceTitle: Outranking Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: optimization
+    groupId: features
+    key: Page optimization
+    value: Analyze and improve existing pages with AI-assisted optimization.
+    source: https://outranking.io/pricing-plan/
+    sourceTitle: Outranking Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: auto-optimization
+    groupId: features
+    key: Automatic optimization
+    value: Automatically optimize important on-page SEO elements from SERP analysis.
+    source: https://outranking.io/pricing-plan/
+    sourceTitle: Outranking Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: internal-links
+    groupId: features
+    key: Internal linking
+    value: Find and automate semantically relevant internal links.
+    source: https://outranking.io/pricing-plan/
+    sourceTitle: Outranking Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: integrations
+    groupId: features
+    key: Publishing integrations
+    value: Work with WordPress and Google Docs integrations.
+    source: https://outranking.io/pricing-plan/
+    sourceTitle: Outranking Pricing and Plans
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: starter
+    price:
+      status: known
+      amount: 1500
+      currency: USD
+      billingPeriod: month
+    source: https://outranking.io/pricing-plan/
+    sourceTitle: Outranking Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: seo-writer
+    price:
+      status: known
+      amount: 3000
+      currency: USD
+      billingPeriod: month
+    source: https://outranking.io/pricing-plan/
+    sourceTitle: Outranking Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: seo-wizard
+    price:
+      status: known
+      amount: 5000
+      currency: USD
+      billingPeriod: month
+    source: https://outranking.io/pricing-plan/
+    sourceTitle: Outranking Pricing and Plans
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://outranking.io/pricing-plan/
+    sourceTitle: Outranking Pricing and Plans
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5dkwwi-7136902f
+    status: complete
+    exitCode: 0
+    url: https://www.outranking.io
+    finalUrl: https://outranking.io/
+    capturedAt: 2026-09-17T10:17:01.851Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: outranking-29db4da8/mu5dkwwi-7136902f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52948
+    favicon:
+      path: outranking-29db4da8/mu5dkwwi-7136902f/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 192
+      height: 192
+      bytes: 4890
+      sourceUrl: https://outranking.io/wp-content/uploads/cropped-outranking_icon-192x192-1.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5dkwwi-7136902f
+    status: complete
+    exitCode: 0
+    url: https://www.outranking.io
+    finalUrl: https://outranking.io/
+    capturedAt: 2026-09-17T10:17:01.851Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: outranking-29db4da8/mu5dkwwi-7136902f/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 52948
+    favicon:
+      path: outranking-29db4da8/mu5dkwwi-7136902f/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 192
+      height: 192
+      bytes: 4890
+      sourceUrl: https://outranking.io/wp-content/uploads/cropped-outranking_icon-192x192-1.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Outranking has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Outranking provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.377Z
+publishedAt: 2026-09-17T13:14:50.783Z

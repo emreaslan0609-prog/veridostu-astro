@@ -1,0 +1,67 @@
+locale: en
+name: iplan.ai
+slug: iplan-ai
+summary: iplan.ai creates and edits daily itineraries from travel preferences,
+  with approximate visit times, sharing, map directions, and offline trip access
+  in its app.
+factGroups:
+  - id: features
+    label: Features
+    summary: iplan.ai turns travel preferences into editable daily itineraries with
+      visit-time estimates, maps, sharing, directions, and offline access in its
+      app.
+  - id: pricing
+    label: Pricing
+    summary: The US App Store lists Pro Membership and an AI Powered Itinerary
+      Builder as in-app purchases, without a clear billing period in the
+      reviewed listing.
+  - id: limits
+    label: Limits
+    summary: The reviewed listing does not provide a public quota table for the
+      in-app purchases. Confirm current prices and entitlement details in the
+      mobile store before buying.
+factLabels:
+  - id: brief
+    label: Trip preferences
+  - id: editing
+    label: Editable schedule
+  - id: navigation
+    label: Maps and offline plans
+  - id: purchases
+    label: In-app purchases
+  - id: plan-sharing
+    label: Plan sharing
+  - id: offline-navigation
+    label: Offline navigation
+pricingPlans:
+  - id: pro-membership
+    name: Pro Membership
+    description: Paid app membership.
+    highlights:
+      - In-app purchase
+  - id: ai-powered-itinerary-builder
+    name: AI Powered Itinerary Builder
+    description: AI itinerary creation purchase.
+    highlights:
+      - In-app purchase
+faq:
+  - id: question-brief
+    question: Which traveler preferences can I set?
+    factIds:
+      - brief
+  - id: question-editing
+    question: Can I change and share the schedule?
+    factIds:
+      - editing
+  - id: question-navigation
+    question: Can I use maps and plans offline?
+    factIds:
+      - navigation
+  - id: question-purchases
+    question: Are the in-app purchase billing periods clear?
+    factIds:
+      - purchases
+  - id: question-plan-sharing
+    question: Can I share an itinerary?
+    factIds:
+      - plan-sharing

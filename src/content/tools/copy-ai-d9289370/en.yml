@@ -1,0 +1,96 @@
+locale: en
+name: Copy.ai
+slug: copy-ai
+summary: Build and run AI-assisted writing workflows for drafts, research, reusable prompts, and team content production.
+factGroups:
+  - id: features
+    label: Features
+    summary: Copy.ai combines chat, model access, research, and reusable workflows in a shared writing workspace.
+  - id: pricing
+    label: Pricing
+    summary: Plans scale from a five-seat chat workspace to workflow-credit packages and custom enterprise deployments.
+  - id: limits
+    label: Limits
+    summary: Workflow runs consume credits according to their computational complexity, while enterprise scope requires a sales conversation.
+factLabels:
+  - id: feature-chat
+    label: Multi-model chat
+  - id: feature-projects
+    label: Chat projects
+  - id: feature-workflows
+    label: Custom workflows
+  - id: feature-research
+    label: Web research
+  - id: feature-integrations
+    label: System integrations
+  - id: feature-bulk-runs
+    label: Bulk workflow runs
+  - id: limit-credits
+    label: Workflow credit use
+pricingPlans:
+  - id: chat
+    name: Chat
+    description: For small teams drafting and researching in a shared AI chat workspace.
+    billingNote: Month-to-month price; an annual option is listed at $24 per month, billed $288 per year.
+    highlights:
+      - 5 seats
+      - Unlimited words in Chat
+      - Unlimited chat projects
+      - Access to supported OpenAI, Anthropic, and Gemini models
+  - id: growth
+    name: Growth
+    description: For businesses running repeatable AI workflows across a larger team.
+    billingNote: Listed as $12,000 billed annually.
+    highlights:
+      - 75 seats
+      - 20,000 workflow credits per month
+      - Unlimited words in Chat
+  - id: expansion
+    name: Expansion
+    description: For organizations expanding workflow automation across departments.
+    billingNote: Listed as $24,000 billed annually.
+    highlights:
+      - 150 seats
+      - 45,000 workflow credits per month
+      - Unlimited words in Chat
+  - id: scale
+    name: Scale
+    description: For organizations deploying high-volume generative AI workflows.
+    billingNote: Listed as $36,000 billed annually.
+    highlights:
+      - 200 seats
+      - 75,000 workflow credits per month
+      - Unlimited words in Chat
+  - id: enterprise
+    name: Enterprise
+    description: For organizations that need guided implementation, security controls, integrations, and dedicated support.
+    highlights:
+      - Guided implementation
+      - API access and bulk workflow runs
+      - 20+ integrations
+      - Dedicated account and support team
+faq:
+  - id: faq-models
+    question: Which AI models can Copy.ai Chat use?
+    factIds:
+      - feature-chat
+  - id: faq-projects
+    question: Can a team organize work into separate projects?
+    factIds:
+      - feature-projects
+  - id: faq-workflows
+    question: What does a Copy.ai workflow do?
+    factIds:
+      - feature-workflows
+  - id: faq-research
+    question: Can workflows research websites before drafting?
+    factIds:
+      - feature-research
+  - id: faq-integrations
+    question: Does Copy.ai provide API and integration access?
+    factIds:
+      - feature-integrations
+  - id: faq-credits
+    question: How are workflow credits consumed?
+    factIds:
+      - limit-credits

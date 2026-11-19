@@ -1,0 +1,93 @@
+locale: en
+name: Content Harmony
+slug: content-harmony
+summary: Content Harmony supports on-page SEO research, content scoring, topic coverage, briefs, and repeat optimization workflows.
+factGroups:
+  - { id: features, label: Features, summary: On-page research and optimization capabilities. }
+  - { id: pricing, label: Pricing, summary: Current official base-plan inventory. }
+  - id: limits
+    label: Limits
+    summary: Projects, reports, users, credits, and tracked pages vary by plan.
+factLabels:
+  - { id: serp-analysis, label: SERP analysis }
+  - { id: content-scoring, label: Content scoring }
+  - { id: topic-coverage, label: Topic coverage }
+  - { id: content-briefs, label: Content briefs }
+  - { id: draft-optimization, label: Draft optimization }
+  - { id: team-workflow, label: Team workflow }
+pricingPlans:
+  - id: standard-5
+    name: Standard 5
+    description: Plan for a defined level of on-page SEO work.
+    billingNote: Check the official page for billing terms, allowances, and current discounts.
+    highlights:
+      - On-page analysis access
+      - Plan-based report or page capacity
+      - Content optimization workflow
+  - id: standard-12
+    name: Standard 12
+    description: Plan for a defined level of on-page SEO work.
+    billingNote: Check the official page for billing terms, allowances, and current discounts.
+    highlights:
+      - On-page analysis access
+      - Plan-based report or page capacity
+      - Content optimization workflow
+  - id: standard-25
+    name: Standard 25
+    description: Plan for a defined level of on-page SEO work.
+    billingNote: Check the official page for billing terms, allowances, and current discounts.
+    highlights:
+      - On-page analysis access
+      - Plan-based report or page capacity
+      - Content optimization workflow
+  - id: standard-50
+    name: Standard 50
+    description: Plan for a defined level of on-page SEO work.
+    billingNote: Check the official page for billing terms, allowances, and current discounts.
+    highlights:
+      - On-page analysis access
+      - Plan-based report or page capacity
+      - Content optimization workflow
+  - id: standard-100
+    name: Standard 100
+    description: Plan for a defined level of on-page SEO work.
+    billingNote: Check the official page for billing terms, allowances, and current discounts.
+    highlights:
+      - On-page analysis access
+      - Plan-based report or page capacity
+      - Content optimization workflow
+  - id: standard-150
+    name: Standard 150
+    description: Plan for a defined level of on-page SEO work.
+    billingNote: Check the official page for billing terms, allowances, and current discounts.
+    highlights:
+      - On-page analysis access
+      - Plan-based report or page capacity
+      - Content optimization workflow
+  - id: enterprise
+    name: Enterprise
+    description: Plan for a defined level of on-page SEO work.
+    billingNote: Check the official page for billing terms, allowances, and current discounts.
+    highlights:
+      - On-page analysis access
+      - Plan-based report or page capacity
+      - Content optimization workflow
+faq:
+  - id: question-1
+    question: Can it analyze competing pages?
+    factIds: [serp-analysis]
+  - id: question-2
+    question: Does it score page content?
+    factIds: [content-scoring]
+  - id: question-3
+    question: Can it identify topic gaps?
+    factIds: [topic-coverage]
+  - id: question-4
+    question: Does it create content briefs?
+    factIds: [content-briefs]
+  - id: question-5
+    question: Can it optimize an existing draft?
+    factIds: [draft-optimization]
+  - id: question-6
+    question: Does it support repeat team workflows?
+    factIds: [team-workflow]

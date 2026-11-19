@@ -1,0 +1,41 @@
+locale: en
+name: Krisp
+slug: krisp
+summary: Krisp records and transcribes meetings while improving call audio, then produces searchable notes, action items, and follow-up answers.
+factGroups:
+  - { id: features, label: Features, summary: 'Capture, transcription, notes, and voice-processing capabilities.' }
+  - {
+      id: pricing,
+      label: Pricing,
+      summary: 'Meeting Assistant plans differ by controls, integrations, storage, and voice features.',
+    }
+  - { id: limits, label: Limits, summary: 'Check storage and accent-conversion allowances before choosing a plan.' }
+factLabels:
+  - { id: capture, label: Meeting capture }
+  - { id: notes, label: AI notes }
+  - { id: chat, label: Meeting chat }
+  - { id: clarity, label: Voice clarity }
+  - { id: languages, label: Languages }
+  - { id: integrations, label: Integrations }
+pricingPlans:
+  - id: core
+    name: Core
+    description: For individuals and small teams that need unlimited meeting capture and notes.
+    billingNote: $8 per user per month when billed annually.
+    highlights: [Unlimited transcription and recording, Unlimited AI notes and action items, 10 GB storage]
+  - id: advanced
+    name: Advanced
+    description: For teams needing deeper admin controls and advanced business integrations.
+    billingNote: $15 per user per month when billed annually.
+    highlights: [Everything in Core, Salesforce and ConnectWise integrations, 60 GB storage]
+  - id: enterprise
+    name: Enterprise
+    description: For organization-wide deployment with security, reporting, and private-processing options.
+    highlights: [SSO and SCIM, Advanced security reports, Unlimited storage]
+faq:
+  - { id: q1, question: Can Krisp record meetings without a visible bot?, factIds: [capture] }
+  - { id: q2, question: What does Krisp produce after a meeting?, factIds: [notes] }
+  - { id: q3, question: Can I ask questions about a saved meeting?, factIds: [chat] }
+  - { id: q4, question: Does Krisp also clean up call audio?, factIds: [clarity] }
+  - { id: q5, question: Does Krisp support multilingual meetings?, factIds: [languages] }
+  - { id: q6, question: Which workflow integrations are available?, factIds: [integrations] }

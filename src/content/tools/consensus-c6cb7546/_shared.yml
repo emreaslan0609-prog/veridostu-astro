@@ -1,0 +1,183 @@
+id: consensus-c6cb7546
+website: https://consensus.app
+category: Research
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-1
+    groupId: features
+    key: Academic search
+    value: Search published scientific papers with natural-language questions.
+    source: https://consensus.app/home/features/
+    sourceTitle: Consensus Features
+    verifiedAt: 2026-09-17
+  - id: feature-2
+    groupId: features
+    key: Cited answers
+    value: Answers link to the papers used so readers can inspect the evidence.
+    source: https://consensus.app/home/features/
+    sourceTitle: Consensus Features
+    verifiedAt: 2026-09-17
+  - id: feature-3
+    groupId: features
+    key: Study snapshots
+    value: Study Snapshots surface study design and key paper details.
+    source: https://consensus.app/home/features/
+    sourceTitle: Consensus Features
+    verifiedAt: 2026-09-17
+  - id: feature-4
+    groupId: features
+    key: Deep reviews
+    value: Deep reviews synthesize a broader set of papers for a research question.
+    source: https://consensus.app/home/features/
+    sourceTitle: Consensus Features
+    verifiedAt: 2026-09-17
+  - id: feature-5
+    groupId: features
+    key: Research filters
+    value: Filter results by study design, country, publication date, and other
+      paper metadata.
+    source: https://consensus.app/home/features/
+    sourceTitle: Consensus Features
+    verifiedAt: 2026-09-17
+  - id: feature-6
+    groupId: features
+    key: API and MCP
+    value: Connect Consensus search to external applications through its API and MCP
+      server.
+    source: https://consensus.app/home/features/
+    sourceTitle: Consensus Features
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://help.consensus.app/en/articles/10087865-subscription-plans
+    sourceTitle: Consensus Pricing
+    verifiedAt: 2026-09-17
+  - id: pro
+    price:
+      status: known
+      amount: 20
+      currency: USD
+      billingPeriod: month
+    source: https://help.consensus.app/en/articles/10087865-subscription-plans
+    sourceTitle: Consensus Pricing
+    verifiedAt: 2026-09-17
+  - id: deep
+    price:
+      status: known
+      amount: 65
+      currency: USD
+      billingPeriod: month
+    source: https://help.consensus.app/en/articles/10087865-subscription-plans
+    sourceTitle: Consensus Pricing
+    verifiedAt: 2026-09-17
+  - id: teams
+    price:
+      status: custom
+    source: https://help.consensus.app/en/articles/10087865-subscription-plans
+    sourceTitle: Consensus Pricing
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://help.consensus.app/en/articles/10087865-subscription-plans
+    sourceTitle: Consensus Pricing
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5b1zq2-daacebc9
+    status: complete
+    exitCode: 0
+    url: https://consensus.app
+    finalUrl: https://consensus.app/
+    capturedAt: 2026-09-17T09:06:19.814Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: consensus-c6cb7546/mu5b1zq2-daacebc9/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 27354
+    favicon:
+      path: consensus-c6cb7546/mu5b1zq2-daacebc9/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 442
+      sourceUrl: https://consensus.app/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5b1zq2-daacebc9
+    status: complete
+    exitCode: 0
+    url: https://consensus.app
+    finalUrl: https://consensus.app/
+    capturedAt: 2026-09-17T09:06:19.814Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        headed: true
+        delay: 60000
+        timeout: 60000
+    screenshot:
+      path: consensus-c6cb7546/mu5b1zq2-daacebc9/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 27354
+    favicon:
+      path: consensus-c6cb7546/mu5b1zq2-daacebc9/favicon.webp
+      format: webp
+      mimeType: image/webp
+      width: 16
+      height: 16
+      bytes: 442
+      sourceUrl: https://consensus.app/favicon.ico
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: Consensus has a complete, independently useful product profile with
+      sourced features, pricing, limitations, FAQ, and relevant scenario
+      relationships.
+  independentValue: Consensus provides a source-backed product profile with
+    concrete capabilities, complete base-plan pricing, decision-focused FAQ, and
+    verified official-site assets.
+  approvedAt: 2026-09-17T13:14:15.237Z
+publishedAt: 2026-09-17T13:14:31.513Z

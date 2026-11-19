@@ -1,0 +1,70 @@
+id: marketing-on-page-seo
+sourceRecordId: p1-row-170
+category:
+  primary: Marketing
+  secondary: SEO
+toolIds:
+  - dashword-54ff4228
+  - writerzen-d8e8ddeb
+  - content-harmony-aca766ff
+  - marketmuse-cb078aaa
+  - rankability-f87e4f55
+  - outranking-29db4da8
+  - seobility-5a203b83
+  - sitechecker-647848e1
+workflow:
+  status: published
+  revision: 3
+cover:
+  candidates:
+    - candidateId: cover-mu5e05fl-a5dbdb3e
+      src: marketing-on-page-seo/cover-mu5e05fl-a5dbdb3e.webp
+      width: 1660
+      height: 948
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.52
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A printed webpage proof being inspected for on-page SEO improvements
+        createdAt: 2026-09-17T10:27:00.000Z
+        promptVersion: scenario-cover-v2
+        humanPresence: none
+        finalPrompt: 'Create a premium editorial still life for AI-assisted on-page SEO:
+          a bright strategy desk with one large printed page proof clipped to a
+          slim board at center, abstract gray lines and content blocks with no
+          readable words, a magnifying glass over one section, and three
+          removable colored page flags. Refined realistic editorial photography,
+          crisp optimistic daylight, warm white, graphite, cobalt, lime, and
+          pale aqua. Keep the proof and magnifying glass inside the central 55%
+          for centered square and 16:9 crops. No people, hands, faces,
+          silhouettes, screens, browser UI, logos, brands, readable text,
+          numbers, icons, labeled charts, diagrams, robots, holograms, or
+          watermark.'
+        visualInspection:
+          status: passed
+          checkedAt: 2026-09-17T10:27:30.000Z
+          attempt: 1
+          notes: No people, faces, bodies, hands, silhouettes, screens, logos, or readable
+            text are present. The clipboard proof and magnifying glass remain
+            the clear subject in both centered square and 16:9 crops; peripheral
+            stationery can crop without weakening the concept.
+      review:
+        status: approved
+        reviewedAt: 2026-09-17T10:29:03.053Z
+  selectedCandidateId: cover-mu5e05fl-a5dbdb3e
+review:
+  revision: 3
+  seo:
+    status: index
+    rationale: Best AI Tools for on Page SEO in 2026 is a complete task guide with
+      eight published Tool choices, original decision guidance, verified
+      references, and no remaining publication gaps.
+  independentValue: Best AI Tools for on Page SEO in 2026 provides an
+    independently useful, source-backed workflow with eight distinct choices,
+    task-specific comparisons, practical checks, limitations, and a reviewed
+    multi-crop cover.
+  approvedAt: 2026-09-17T13:15:27.062Z
+publishedAt: 2026-09-17T13:15:35.357Z

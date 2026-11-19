@@ -1,0 +1,99 @@
+id: data-spreadsheet-analysis
+sourceRecordId: p1-row-370
+category:
+  primary: Data
+  secondary: Data Analysis
+toolIds:
+  - julius-ai-bf4164a4
+  - bricks-d166d665
+  - numerous-ai-bf9d761e
+  - gptexcel-53bcb240
+  - genspark-3f2102e5
+  - chatgpt-516c22c5
+  - claude-5502a6be
+  - gemini-cb2468ce
+workflow:
+  status: published
+  revision: 12
+cover:
+  candidates:
+    - candidateId: cover-mu2t7ga8-f2f6fed9
+      src: data-spreadsheet-analysis/cover-mu2t7ga8-f2f6fed9.webp
+      width: 1672
+      height: 941
+      aspectRatio: 16:9
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI ImageGen
+        theme: Inspecting missing spreadsheet data before accepting a chart
+        createdAt: 2026-09-15T15:09:01.650Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-15T15:11:53.163Z
+    - candidateId: cover-mu3lbn8o-64c6c3a4
+      src: data-spreadsheet-analysis/cover-mu3lbn8o-64c6c3a4.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Compact data quality workbench checking spreadsheet anomalies before a
+          verified result
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T04:18:19.325Z
+    - candidateId: cover-mu3nzg15-b1088df7
+      src: data-spreadsheet-analysis/cover-mu3nzg15-b1088df7.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A tactile data grid keeps a missing value visible while neighboring cells
+          resolve into a checked result.
+        createdAt: 2026-09-16T12:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T05:32:55.823Z
+    - candidateId: cover-mu3pk987-142f267e
+      src: data-spreadsheet-analysis/cover-mu3pk987-142f267e.webp
+      width: 1254
+      height: 1254
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.51
+        y: 0.48
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: A real analyst verifies an anomalous spreadsheet cell against a printed
+          record and manual calculation
+        createdAt: 2026-09-16T08:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T06:17:07.520Z
+  selectedCandidateId: cover-mu3pk987-142f267e
+review:
+  revision: 12
+  seo:
+    status: index
+    rationale: Analyze a Spreadsheet and Check the Result remains a substantive task
+      guide; this revision adds explicit, schema-backed core-phrase highlighting
+      without changing its search intent.
+  independentValue: Analyze a Spreadsheet and Check the Result provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.696Z
+publishedAt: 2026-09-16T18:52:01.696Z

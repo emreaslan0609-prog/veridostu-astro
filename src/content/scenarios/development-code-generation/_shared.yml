@@ -1,0 +1,48 @@
+id: development-code-generation
+sourceRecordId: p1-row-313
+category:
+  primary: Development
+  secondary: Coding
+toolIds:
+  - coderabbit-b2e536f5
+  - qodo-5a261388
+  - claude-5502a6be
+  - sourcery-0f55cf9d
+  - github-copilot-561b4078
+  - bito-1f9a6f14
+  - snyk-793b9d60
+  - sonarqube-server-34009b1e
+workflow:
+  status: published
+  revision: 6
+cover:
+  candidates:
+    - candidateId: cover-mu46tbgl-236732cd
+      src: development-code-generation/cover-mu46tbgl-236732cd.webp
+      width: 1672
+      height: 941
+      aspectRatio: 1:1
+      focalPoint:
+        x: 0.5
+        y: 0.5
+      provenance:
+        kind: generated
+        generator: OpenAI image_gen built-in tool
+        theme: Developer desk with code context and a visible test check
+        createdAt: 2026-09-16T00:00:00.000Z
+      review:
+        status: approved
+        reviewedAt: 2026-09-16T14:20:18.068Z
+  selectedCandidateId: cover-mu46tbgl-236732cd
+review:
+  revision: 6
+  seo:
+    status: index
+    rationale: Generate Code against a Testable Specification remains a substantive
+      task guide; this revision adds explicit, schema-backed core-phrase
+      highlighting without changing its search intent.
+  independentValue: Generate Code against a Testable Specification provides
+    independently useful, source-backed task guidance, tool comparison, workflow
+    steps, checks, and limitations.
+  approvedAt: 2026-09-16T18:52:01.711Z
+publishedAt: 2026-09-16T18:52:01.711Z

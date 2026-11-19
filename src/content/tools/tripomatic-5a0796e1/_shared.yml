@@ -1,0 +1,173 @@
+id: tripomatic-5a0796e1
+website: https://tripomatic.com
+category: Lifestyle
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: planning
+    groupId: features
+    key: Daily itinerary
+    value: Add destinations and places to a day-by-day itinerary, adjust the
+      schedule, and attach notes.
+    source: https://tripomatic.com/en
+    sourceTitle: Travel Planner and Itinerary Maker - Tripomatic
+    verifiedAt: 2026-09-15
+  - id: ai-assistant
+    groupId: features
+    key: AI suggestions
+    value: The AI assistant suggests places and activities, answers destination
+      questions, and helps organize the itinerary.
+    source: https://support.tripomatic.com/tripomatic-26/faq-ai-assistant.html
+    sourceTitle: What Is the AI Assistant and How Do I Use It?
+    verifiedAt: 2026-09-15
+  - id: routing
+    groupId: features
+    key: Travel routes
+    value: Choose walking, public transit, car, bike, or hiking routes when
+      arranging stops.
+    source: https://tripomatic.com/en
+    sourceTitle: Travel Planner and Itinerary Maker - Tripomatic
+    verifiedAt: 2026-09-15
+  - id: exports
+    groupId: features
+    key: Premium exports
+    value: Premium exports trips as PDF, GPX for navigation, or KML for Google Earth.
+    source: https://support.tripomatic.com/sygic-travel-premium/what-advantages-does-sygic-travel-premium-give-me.html
+    sourceTitle: What advantages does Tripomatic Premium give me?
+    verifiedAt: 2026-09-15
+  - id: sharing
+    groupId: features
+    key: Shared planning
+    value: Share a trip with view-only or editing permission. Trips can be used
+      across web, iOS, and Android.
+    source: https://tripomatic.com/en
+    sourceTitle: Travel Planner and Itinerary Maker - Tripomatic
+    verifiedAt: 2026-09-15
+  - id: ai-access
+    groupId: limits
+    key: AI subscription
+    value: AI access requires an active Premium yearly subscription. Earlier
+      lifetime Premium purchases require a separate AI Upgrade for AI features.
+    source: https://support.tripomatic.com/tripomatic-26/faq-ai-assistant.html
+    sourceTitle: What Is the AI Assistant and How Do I Use It?
+    verifiedAt: 2026-09-15
+  - id: offline
+    groupId: limits
+    key: Offline maps
+    value: Premium supports offline map downloads and walking navigation in the
+      mobile app.
+    source: https://apps.apple.com/us/app/tripomatic-trip-planner-maps/id519058033
+    sourceTitle: Tripomatic Trip Planner & Maps - App Store
+    verifiedAt: 2026-09-15
+pricingPlans:
+  - id: free
+    price:
+      status: free
+    source: https://apps.apple.com/us/app/tripomatic-trip-planner-maps/id519058033
+    sourceTitle: Tripomatic Trip Planner & Maps - App Store
+    verifiedAt: 2026-09-15
+  - id: tripomatic-premium
+    price:
+      status: known
+      amount: 23.99
+      currency: USD
+      billingPeriod: year
+    source: https://apps.apple.com/us/app/tripomatic-trip-planner-maps/id519058033
+    sourceTitle: Tripomatic Trip Planner & Maps - App Store
+    verifiedAt: 2026-09-15
+editorialNotes:
+  - id: verification-gap-1
+    text: Prices are the US App Store purchase list, not a verified web checkout
+      quote. AI Assistant Upgrade is a separate $19.99 listing with no exposed
+      billing period; it is not included in the base Premium price. Current
+      trial duration and free quotas remain unverified.
+    author: aigotools editorial
+workflow:
+  status: published
+  revision: 4
+assets:
+  candidate:
+    captureId: mu477db8-ae388a61
+    status: complete
+    exitCode: 0
+    url: https://tripomatic.com
+    finalUrl: https://tripomatic.com/zh
+    capturedAt: 2026-09-16T14:30:46.058Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: tripomatic-5a0796e1/mu477db8-ae388a61/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 68218
+    favicon:
+      path: tripomatic-5a0796e1/mu477db8-ae388a61/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 2598
+      sourceUrl: https://tripomatic.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu477db8-ae388a61
+    status: complete
+    exitCode: 0
+    url: https://tripomatic.com
+    finalUrl: https://tripomatic.com/zh
+    capturedAt: 2026-09-16T14:30:46.058Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+    screenshot:
+      path: tripomatic-5a0796e1/mu477db8-ae388a61/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 68218
+    favicon:
+      path: tripomatic-5a0796e1/mu477db8-ae388a61/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 180
+      height: 180
+      bytes: 2598
+      sourceUrl: https://tripomatic.com/apple-touch-icon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 4
+  seo:
+    status: index
+    rationale: This is a distinct, source-backed product profile with direct answers
+      for features, pricing context, and practical limits.
+  independentValue: Tripomatic has product-specific, source-backed summaries for
+    its 3 available decision sections, supplementing the structured facts,
+    plans, and limitations on its profile.
+  approvedAt: 2026-09-17T03:15:40.909Z
+publishedAt: 2026-09-17T03:16:47.515Z

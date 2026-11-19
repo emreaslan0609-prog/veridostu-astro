@@ -1,0 +1,91 @@
+locale: en
+name: NovelAI
+slug: novelai
+summary: A private AI storytelling service with text generation, lore controls,
+  image generation, and configurable models.
+factGroups:
+  - id: features
+    label: Features
+    summary: NovelAI combines a browser editor with selectable text models,
+      persistent story context, Lorebook entries, and Anlas-based image
+      generation.
+  - id: pricing
+    label: Pricing
+    summary: NovelAI offers a limited Paper trial and Tablet, Scroll, and Opus
+      subscriptions at US$10, US$15, and US$25 per month.
+  - id: limits
+    label: Limits
+    summary: Trial access is limited, and image generation uses Anlas credits.
+      NovelAI Diffusion V5 can impose usage limits even where earlier image
+      models remain unlimited.
+factLabels:
+  - id: text-generation
+    label: Text generation
+  - id: editor
+    label: Story editor
+  - id: lorebook
+    label: Lorebook
+  - id: memory
+    label: Memory
+  - id: authors-note
+    label: Author's Note
+  - id: image-generation
+    label: Image generation
+pricingPlans:
+  - id: paper
+    name: Paper
+    description: Test text and image generation before subscribing.
+    billingNote: Free access; usage limits apply.
+    highlights:
+      - Free trial with limited text generations
+      - No payment required
+      - Includes the core writing workspace
+  - id: tablet
+    name: Tablet
+    description: Core paid storytelling access.
+    billingNote: Monthly price shown; annual billing may reduce the effective monthly cost.
+    highlights:
+      - Unlimited text generation on supported models
+      - USD 10 per month
+      - Includes the core writing workspace
+  - id: scroll
+    name: Scroll
+    description: Longer story continuity.
+    billingNote: Monthly price shown; annual billing may reduce the effective monthly cost.
+    highlights:
+      - Larger context than Tablet
+      - USD 15 per month
+      - Includes the core writing workspace
+  - id: opus
+    name: Opus
+    description: Highest-capacity text and image use.
+    billingNote: Monthly price shown; annual billing may reduce the effective monthly cost.
+    highlights:
+      - Largest context and monthly Anlas
+      - USD 25 per month
+      - Includes the core writing workspace
+faq:
+  - id: question-text-generation
+    question: How does text generation work?
+    factIds:
+      - text-generation
+  - id: question-editor
+    question: How does story editor work?
+    factIds:
+      - editor
+  - id: question-lorebook
+    question: How does lorebook work?
+    factIds:
+      - lorebook
+  - id: question-memory
+    question: How does memory work?
+    factIds:
+      - memory
+  - id: question-authors-note
+    question: How does author's note work?
+    factIds:
+      - authors-note
+  - id: question-image-generation
+    question: How does image generation work?
+    factIds:
+      - image-generation

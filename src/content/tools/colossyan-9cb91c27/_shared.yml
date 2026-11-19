@@ -1,0 +1,174 @@
+id: colossyan-9cb91c27
+website: https://www.colossyan.com
+category: Media
+factGroups:
+  - id: features
+  - id: pricing
+  - id: limits
+facts:
+  - id: feature-avatars
+    groupId: features
+    key: AI avatar library
+    value: Use a library of more than 300 AI avatars and create custom avatars and
+      cloned voices within plan allowances.
+    source: https://www.colossyan.com/pricing/
+    sourceTitle: Pricing — Colossyan
+    verifiedAt: 2026-09-17
+  - id: feature-multilingual
+    groupId: features
+    key: Multilingual video
+    value: Translate avatar narration, on-screen text, and interactive elements
+      across more than 120 languages with lip sync.
+    source: https://www.colossyan.com/pricing/
+    sourceTitle: Pricing — Colossyan
+    verifiedAt: 2026-09-17
+  - id: feature-multiple-avatars
+    groupId: features
+    key: Multiple avatars
+    value: Place multiple avatars in one video to create conversational scenes.
+    source: https://www.colossyan.com/pricing/
+    sourceTitle: Pricing — Colossyan
+    verifiedAt: 2026-09-17
+  - id: feature-interactive
+    groupId: features
+    key: Interactive videos
+    value: Add quizzes and branching scenarios to videos, with plan-specific monthly
+      limits.
+    source: https://www.colossyan.com/pricing/
+    sourceTitle: Pricing — Colossyan
+    verifiedAt: 2026-09-17
+  - id: feature-courses
+    groupId: features
+    key: Course creation
+    value: Build training courses around AI-generated video content and share them
+      with unlimited viewers.
+    source: https://www.colossyan.com/pricing/
+    sourceTitle: Pricing — Colossyan
+    verifiedAt: 2026-09-17
+  - id: feature-scorm
+    groupId: features
+    key: SCORM export
+    value: Export SCORM packages for compatible learning management systems on
+      Professional and Enterprise plans.
+    source: https://www.colossyan.com/pricing/
+    sourceTitle: Pricing — Colossyan
+    verifiedAt: 2026-09-17
+  - id: limit-rollover
+    groupId: limits
+    key: Minute rollover
+    value: Unused video minutes do not roll over at the end of a billing period.
+    source: https://www.colossyan.com/pricing
+    sourceTitle: Pricing — Colossyan
+    verifiedAt: 2026-09-17
+pricingPlans:
+  - id: starter
+    price:
+      status: free
+    source: https://www.colossyan.com/pricing/
+    sourceTitle: Pricing — Colossyan
+    verifiedAt: 2026-09-17
+  - id: professional
+    price:
+      status: known
+      amount: 59
+      currency: USD
+      billingPeriod: month
+    source: https://www.colossyan.com/pricing/
+    sourceTitle: Pricing — Colossyan
+    verifiedAt: 2026-09-17
+  - id: enterprise
+    price:
+      status: custom
+    source: https://www.colossyan.com/pricing
+    sourceTitle: Pricing — Colossyan
+    verifiedAt: 2026-09-17
+workflow:
+  status: published
+  revision: 2
+assets:
+  candidate:
+    captureId: mu5o3oh0-f5fa91f7
+    status: complete
+    exitCode: 0
+    url: https://www.colossyan.com
+    finalUrl: https://www.colossyan.com/
+    capturedAt: 2026-09-17T15:11:33.544Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: colossyan-9cb91c27/mu5o3oh0-f5fa91f7/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49118
+    favicon:
+      path: colossyan-9cb91c27/mu5o3oh0-f5fa91f7/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1358
+      sourceUrl: https://lp-assets.colossyan.com/website-images/images/images/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+  approved:
+    captureId: mu5o3oh0-f5fa91f7
+    status: complete
+    exitCode: 0
+    url: https://www.colossyan.com
+    finalUrl: https://www.colossyan.com/
+    capturedAt: 2026-09-17T15:11:33.544Z
+    cli:
+      package: '@junpenn/screenshot-cli'
+      version: 0.1.2
+      command: capture
+      params:
+        format: webp
+        width: 1600
+        height: 900
+        clean: true
+        delay: 60000
+    screenshot:
+      path: colossyan-9cb91c27/mu5o3oh0-f5fa91f7/screenshot.webp
+      format: webp
+      mimeType: image/webp
+      width: 1600
+      height: 900
+      bytes: 49118
+    favicon:
+      path: colossyan-9cb91c27/mu5o3oh0-f5fa91f7/favicon.webp
+      format: png
+      mimeType: image/png
+      width: 32
+      height: 32
+      bytes: 1358
+      sourceUrl: https://lp-assets.colossyan.com/website-images/images/images/favicon.png
+    errors: []
+    visualReview:
+      status: pending
+      note: Check for blank, error, login, interstitial, or obstructed pages before
+        approval.
+review:
+  revision: 2
+  seo:
+    status: index
+    rationale: The page provides a distinct, source-backed Colossyan profile
+      covering avatar creation, multilingual delivery, interactive training,
+      SCORM export, pricing, and usage limits.
+  independentValue: Colossyan has product-specific, source-backed guidance that
+    connects its avatar video, translation, interaction, course, and LMS
+    capabilities to concrete plan allowances and limitations.
+  approvedAt: 2026-09-18T02:17:46.062Z
+publishedAt: 2026-09-18T02:17:46.533Z
