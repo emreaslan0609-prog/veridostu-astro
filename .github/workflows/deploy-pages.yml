@@ -27,8 +27,8 @@ jobs:
       - run: bun install --frozen-lockfile
       - name: Build static site
         env:
-          PUBLIC_SITE_URL: https://emreaslan0609-prog.github.io
-          PUBLIC_BASE_PATH: /veridostu-astro
+          PUBLIC_SITE_URL: https://veridostu.com
+          PUBLIC_BASE_PATH: /
         run: bun run build
       - run: touch dist/.nojekyll
       - uses: actions/configure-pages@v5
