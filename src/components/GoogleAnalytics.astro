@@ -1,29 +1,35 @@
 ---
-const measurementId = import.meta.env.PUBLIC_GA_ID;
-const enabled =
-  Boolean(measurementId) &&
-  import.meta.env.PROD &&
-  process.env.CONTENT_PREVIEW !== 'true' &&
-  process.env.ASTROBOOK !== 'true';
+const enabled = import.meta.env.PROD && process.env.CONTENT_PREVIEW !== 'true' && process.env.ASTROBOOK !== 'true';
 ---
-
-{enabled && (
-  <>
-    <script
-      is:inline
-      async
-      src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`}
-      data-google-analytics
-    ></script>
-    <script is:inline define:vars={{ measurementId }}>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        // Google Tag expects its command queue entries to be Arguments objects.
-        // eslint-disable-next-line prefer-rest-params
-        window.dataLayer.push(arguments);
-      }
-      gtag('js', new Date());
-      gtag('config', measurementId);
-    </script>
-  </>
-)}
+{enabled && <script is:inline>
+(function () {
+  if (!['veridostu.com','tools.veridostu.com'].includes(location.hostname) || window.__vdAnalytics) return;
+  window.__vdAnalytics = true;
+  var id = 'G-V9M2G4CCDV', key = 'vd_analytics_consent';
+  function read() { try { return localStorage.getItem(key); } catch (_) { return null; } }
+  function save(v) { try { localStorage.setItem(key,v); } catch (_) {} }
+  function start() {
+    if (window.__vdAnalyticsLoaded) return;
+    window.__vdAnalyticsLoaded = true;
+    window['ga-disable-' + id] = false;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+    window.gtag('js',new Date());
+    window.gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false});
+    var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id='+id; document.head.appendChild(s);
+  }
+  function ui() {
+    var panel=document.createElement('section');
+    panel.setAttribute('aria-label','Analitik çerez tercihleri');
+    panel.style.cssText='position:fixed;bottom:76px;right:16px;left:auto;max-width:min(360px,calc(100vw - 32px));padding:16px;background:#202024;color:#fff;border:1px solid #666;border-radius:12px;z-index:2147483646;font:14px/1.5 system-ui;box-sizing:border-box';
+    var msg=document.createElement('p');msg.textContent='Site kullanımını ölçmek için isteğe bağlı Google Analytics çerezleri kullanıyoruz. Kabul etmeden analitik başlatılmaz.';panel.appendChild(msg);
+    var toggle=document.createElement('button');toggle.type='button';toggle.textContent='Çerez tercihleri';toggle.style.cssText='position:fixed;bottom:8px;left:50%;transform:translateX(-50%);z-index:2147483646;background:#202024;color:white;border:1px solid #666;border-radius:6px;padding:5px 10px;font:12px system-ui';
+    function choice(v) { save(v);panel.hidden=true;if(v==='yes')start();else {window['ga-disable-'+id]=true;if(window.gtag)window.gtag('consent','update',{analytics_storage:'denied'});document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^_ga(?:_|$)/.test(n)){['',';domain=veridostu.com',';domain='+location.hostname].forEach(function(d){document.cookie=n+'=;Max-Age=0;path=/'+d;});}});if(window.__vdAnalyticsLoaded)location.reload();} }
+    [['Kabul et','yes'],['Reddet','no']].forEach(function(pair){var b=document.createElement('button');b.type='button';b.textContent=pair[0];b.style.cssText='margin:4px;padding:8px 12px;border:1px solid #aaa;border-radius:6px;background:#333;color:#fff;cursor:pointer';b.onclick=function(){choice(pair[1]);};panel.appendChild(b);});
+    toggle.onclick=function(){panel.hidden=!panel.hidden;};panel.hidden=read()!==null;document.body.appendChild(panel);document.body.appendChild(toggle);
+  }
+  if(read()==='yes')start();
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ui,{once:true});else ui();
+})();
+</script>}
