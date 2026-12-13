@@ -1,0 +1,37 @@
+---
+import Layout from '../layouts/VeridostuLayout.astro';
+import Explorer from '../components/CatalogueExplorer.astro';
+import { snapshotDates } from '../domain/catalogue';
+---
+
+<Layout
+  title="Yapay zekâ modelleri ve API maliyetleri"
+  description="OpenRouter kaynaklı model kayıtlarında bağlam uzunluğu, girdi türleri ve milyon token başına API fiyatlarını karşılaştırın."
+  active="/modeller"
+>
+  <header class="hero">
+    <p class="eyebrow">Geliştiriciler için</p>
+    <h1>
+      Aynı iş. <em>Farklı modeller.</em>
+    </h1>
+    <p class="intro">Bağlam uzunluğunu, sağlayıcıları ve token maliyetlerini ihtiyacına göre karşılaştır.</p>
+  </header>
+  <p class="notice">
+    Kaynak: <a href="https://openrouter.ai/models">OpenRouter</a> · Veri anlık görüntüsü:{' '}
+    {snapshotDates.models.slice(0, 10)}. Fiyatlar 1 milyon token başına USD cinsindedir; ChatGPT gibi ürün
+    aboneliklerinden ayrıdır. Sağlayıcı yönlendirmesi, indirimler ve ek ücretler toplam maliyeti değiştirebilir.
+  </p>
+  <Explorer kind="models" title="Modelleri karşılaştır" />
+  <section class="editorial">
+    <h2>Token maliyeti nasıl hesaplanır?</h2>
+    <p>
+      Yaklaşık maliyet = (girdi tokenı / 1.000.000 × girdi fiyatı) + (çıktı tokenı / 1.000.000 × çıktı fiyatı). Örneğin
+      girdi fiyatı 1 USD, çıktı fiyatı 4 USD olan varsayımsal bir modelde 100.000 girdi ve 20.000 çıktı tokenı yaklaşık
+      0,18 USD tutar. Bu örnek gerçek bir model teklifi değildir.
+    </p>
+    <p>
+      Bağlam uzunluğu, tek istekte işlenebilen içeriğin sınırını anlamaya yardımcı olur; kalite puanı değildir. Ücretsiz
+      sürümlerde kota ve erişim koşulları bulunabilir. Kayıtlar bağımsız performans testi içermez.
+    </p>
+  </section>
+</Layout>

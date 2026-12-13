@@ -17,3 +17,6 @@ package-lock.json
 test-results/
 playwright-report/
 bun.lock
+
+# Preserve the original imported MIT notice verbatim
+src/data/ai-toolbox-license.md

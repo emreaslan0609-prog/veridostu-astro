@@ -65,49 +65,49 @@ test('the meeting example travels from content collection to the official route 
       env: { ...process.env, CONTENT_PREVIEW: 'true' },
       stdio: 'pipe',
     });
-    const page = readFileSync(join(output, 'scenarios/productivity/ai-meeting-notes.html'), 'utf8');
+    const page = readFileSync(join(output, 'scenarios/productivity/ai-meeting-notes/index.html'), 'utf8');
     assert.match(page, /data-structured-scenario-renderer/);
     assert.match(page, /data-structured-scenario-block="example"/);
     assert.match(page, /Maya/);
-    assert.match(page, /Calendar date needs confirmation/);
+    assert.match(page, /Takvim tarihinin onaylanması gerekiyor/);
     assert.ok(page.indexOf('href="#example"') < page.indexOf('href="#choose"'));
     assert.ok(page.indexOf('href="#choose"') < page.indexOf('href="#compare"'));
     assert.doesNotMatch(page, /href="#optional-handoff"/);
     assert.doesNotMatch(page, /href="#consent"/);
     assert.doesNotMatch(page, /href="#sources"/);
     assert.match(page, /class="meeting-sources" id="sources"/);
-    assert.match(page, /Official product pages used to support the comparison above/);
+    assert.match(page, /Yukarıdaki karşılaştırmayı desteklemek için kullanılan resmi ürün sayfaları/);
     assert.doesNotMatch(page, />Source <svg/);
     assert.match(page, /<a class="meeting-tool-detail"[^>]+href="\/tools\/[^"]+"/);
     assert.doesNotMatch(page, /data-tool-href=/);
     assert.ok(page.indexOf('class="meeting-sources"') < page.indexOf('class="meeting-related"'));
 
-    const writingPage = readFileSync(join(output, 'scenarios/writing/ai-fiction-writing.html'), 'utf8');
+    const writingPage = readFileSync(join(output, 'scenarios/writing/ai-fiction-writing/index.html'), 'utf8');
     const relatedStart = writingPage.indexOf('class="meeting-related"');
     const relatedEnd = writingPage.indexOf('</section>', relatedStart);
     const relatedMarkup = writingPage.slice(relatedStart, relatedEnd);
-    assert.match(relatedMarkup, /More in Writing/);
+    assert.match(relatedMarkup, /Yazı alanındaki diğer rehberler/);
     assert.equal([...relatedMarkup.matchAll(/topic-card-related/g)].length, 2);
     assert.equal([...relatedMarkup.matchAll(/data-card-shape="landscape"/g)].length, 2);
     const relatedHrefs = [...relatedMarkup.matchAll(/href="(\/scenarios\/[^"]+)"/g)].map((match) => match[1]);
     assert.equal(relatedHrefs.length, 2);
     assert.ok(relatedHrefs.every((href) => href.startsWith('/scenarios/writing/')));
 
-    const financialPage = readFileSync(join(output, 'scenarios/business/ai-financial-analysis.html'), 'utf8');
-    assert.match(financialPage, /<title>Best AI Tools for Financial Analysis in 2026 — aigotools<\/title>/);
-    assert.match(financialPage, /class="scenario-title-highlight">Financial Analysis<\/span>/);
+    const financialPage = readFileSync(join(output, 'scenarios/business/ai-financial-analysis/index.html'), 'utf8');
+    assert.match(financialPage, /<title>Finansal Analiz için Yapay Zekâ Araçları — VeriDostu<\/title>/);
+    assert.match(financialPage, /class="scenario-title-highlight">Finansal Analiz<\/span>/);
 
     const homePage = readFileSync(join(output, 'index.html'), 'utf8');
     const financialCardStart = homePage.indexOf('data-guide="business-financial-analysis"');
     const financialCardEnd = homePage.indexOf('</article>', financialCardStart);
     const financialCard = homePage.slice(financialCardStart, financialCardEnd);
-    assert.match(financialCard, /<h2>Financial Analysis<\/h2>/);
+    assert.match(financialCard, /<h2>Finansal Analiz<\/h2>/);
     assert.match(financialCard, /class="topic-tool-marks"/);
     assert.match(financialCard, /aria-label="Julius AI"/);
-    assert.match(financialCard, /data-pagefind-meta="title">Best AI Tools for Financial Analysis in 2026<\/span>/);
+    assert.match(financialCard, /data-pagefind-meta="title">Finansal Analiz için Yapay Zekâ Araçları<\/span>/);
     assert.doesNotMatch(financialCard, /8 tools compared/);
 
-    const toolPage = readFileSync(join(output, 'tools/data/julius-ai.html'), 'utf8');
+    const toolPage = readFileSync(join(output, 'tools/data/julius-ai/index.html'), 'utf8');
     const scenariosStart = toolPage.indexOf('class="profile-scenarios"');
     const scenariosEnd = toolPage.indexOf('</section>', scenariosStart);
     const scenariosMarkup = toolPage.slice(scenariosStart, scenariosEnd);

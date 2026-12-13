@@ -85,12 +85,12 @@ function setSidebarState(state: SidebarState, { save = false } = {}) {
   document.documentElement.dataset.sidebarState = state;
   const expanded = state === 'expanded';
   sidebarToggle?.setAttribute('aria-expanded', String(expanded));
-  sidebarToggle?.setAttribute('aria-label', expanded ? 'Collapse navigation' : 'Expand navigation');
-  if (sidebarToggle) sidebarToggle.title = expanded ? 'Collapse navigation' : 'Expand navigation';
+  sidebarToggle?.setAttribute('aria-label', expanded ? 'Menüyü daralt' : 'Menüyü genişlet');
+  if (sidebarToggle) sidebarToggle.title = expanded ? 'Menüyü daralt' : 'Menüyü genişlet';
   all<HTMLElement>('#site-nav .nav-item').forEach((item) =>
     referTooltip(item, item.querySelector('span')?.textContent?.trim(), expanded),
   );
-  referTooltip(sidebarToggle, expanded ? 'Collapse navigation' : 'Expand navigation', expanded);
+  referTooltip(sidebarToggle, expanded ? 'Menüyü daralt' : 'Menüyü genişlet', expanded);
   if (expanded) hideSidebarTooltip();
   if (save)
     try {
@@ -117,7 +117,7 @@ let shellWasInert = false;
 function closeMenu({ restoreFocus = false } = {}) {
   document.body.classList.remove('nav-open');
   menuToggle?.setAttribute('aria-expanded', 'false');
-  menuToggle?.setAttribute('aria-label', 'Open navigation');
+  menuToggle?.setAttribute('aria-label', 'Menüyü aç');
   scrim?.setAttribute('aria-hidden', 'true');
   if (mobileSidebar.matches && siteNav) siteNav.inert = true;
   if (pageShell) pageShell.inert = shellWasInert;
@@ -129,7 +129,7 @@ function openMenu() {
   if (siteNav) siteNav.inert = false;
   document.body.classList.add('nav-open');
   menuToggle?.setAttribute('aria-expanded', 'true');
-  menuToggle?.setAttribute('aria-label', 'Close navigation');
+  menuToggle?.setAttribute('aria-label', 'Menüyü kapat');
   scrim?.setAttribute('aria-hidden', 'false');
 }
 function syncSidebarBreakpoint() {

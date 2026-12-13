@@ -27,7 +27,7 @@ const pagefind = (): AstroIntegration => ({
   hooks: {
     'astro:build:done': async ({ dir, logger }) => {
       const output = fileURLToPath(dir);
-      const created = await createIndex({ rootSelector: '[data-pagefind-body]', forceLanguage: 'en', verbose: false });
+      const created = await createIndex({ rootSelector: '[data-pagefind-body]', verbose: false });
       const index = created.index;
       if (!index) throw new Error(`Pagefind initialization failed: ${created.errors.join('; ')}`);
 
@@ -35,7 +35,8 @@ const pagefind = (): AstroIntegration => ({
       for (const sourcePath of files) {
         const content = await readFile(join(output, sourcePath), 'utf8');
         if (!content.includes('data-pagefind-body')) continue;
-        const url = sourcePath === 'index.html' ? '/' : `/${sourcePath.replace(/\.html$/, '')}`;
+        const relative = sourcePath === 'index.html' ? '' : sourcePath.replace(/(?:\/index)?\.html$/, '');
+        const url = `${(process.env.PUBLIC_BASE_PATH || '/').replace(/\/$/, '')}/${relative}${relative && !relative.endsWith('/') ? '/' : ''}`;
         const indexed = await index.addHTMLFile({ sourcePath, url, content });
         if (indexed.errors.length)
           throw new Error(`Pagefind indexing failed for ${sourcePath}: ${indexed.errors.join('; ')}`);
@@ -87,11 +88,12 @@ export default defineConfig({
     .slice(0, 12)}`,
   output: 'static',
   build: {
-    format: 'file',
+    format: 'directory',
     inlineStylesheets: 'always',
   },
-  trailingSlash: 'never',
-  site: process.env.PUBLIC_SITE_URL ?? 'https://example.com',
+  trailingSlash: 'always',
+  site: process.env.PUBLIC_SITE_URL ?? 'https://veridostu.com',
+  base: process.env.PUBLIC_BASE_PATH || '/',
   publicDir: process.env.PUBLIC_DIR,
   markdown: { syntaxHighlight: false },
   vite: {

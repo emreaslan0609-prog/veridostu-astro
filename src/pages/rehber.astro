@@ -1,0 +1,46 @@
+---
+import Layout from '../layouts/VeridostuLayout.astro';
+const sections = [
+  [
+    '1. Önce işi tarif edin',
+    '“En iyi yapay zekâ hangisi?” yerine, “Türkçe toplantı notlarını eylem listesine dönüştürmek istiyorum” gibi somut bir hedef belirleyin. Girdinizin metin, ses, görsel veya tablo olması araç seçimini değiştirir. Beklediğiniz çıktıyı ve bir sonucun ne zaman yeterli sayılacağını baştan yazın.',
+  ],
+  [
+    '2. Aynı örnekle karşılaştırın',
+    'İki veya üç araca kişisel veri içermeyen aynı örneği verin. Örneğin aynı kısa toplantı metninden sorumlu kişi, yapılacak iş ve son tarih çıkarmalarını isteyin. Atlanan görevleri ve uydurulan ayrıntıları sayın. Bir aracın daha uzun yanıt vermesi, daha doğru olduğu anlamına gelmez. Katalogdaki kısa tanıtımlar böyle bir testin yerine geçmez.',
+  ],
+  [
+    '3. Toplam maliyeti hesaplayın',
+    'Abonelikte kullanıcı sayısını, aylık kotayı ve yıllık ödeme taahhüdünü kontrol edin. API kullanımında girdi ve çıktı tokenları ayrı ücretlenebilir; model sayfamız bu iki değeri ayrı gösterir. Ücretsiz planın limiti, deneme süresi ve ticari kullanım koşulları farklı olabilir. Küçük bir pilotla gerçek kullanımınızı ölçmeden uzun vadeli taahhüde girmeyin.',
+  ],
+  [
+    '4. Verinizin nereye gittiğini öğrenin',
+    'Sağlayıcının veri saklama, model eğitimi, silme ve dışa aktarma koşullarını okuyun. İş belgeleri için kurumunuzun kurallarını kontrol edin. Hassas veriyi içermeyen bir örnekle başlamak, hem aracı hem de gerekli iş akışını değerlendirmenizi sağlar. “Yerel çalışır” veya “kurumsal” gibi bir etiketin tek başına bütün gizlilik sorularını yanıtladığını varsaymayın.',
+  ],
+  [
+    '5. Çıktıyı doğrulayın',
+    'Araştırma çıktısındaki bağlantıları açın ve kaynağın söylenen iddiayı desteklediğini kontrol edin. Kod çıktısını uygun testlerle doğrulayın. Görsel ve ses üretiminde kullanım haklarını inceleyin. Sağlık, hukuk ve finans gibi yüksek etkili alanlarda üretilen yanıtı tek karar kaynağı yapmayın.',
+  ],
+  [
+    'Katalogdan nasıl yararlanabilirsiniz?',
+    'Ana sayfada ihtiyacınızı arayın ve kategoriyi daraltın. Ürün bağlantısından güncel özelliklere bakın. Model sayfası API seçeneklerini, fiyat sayfası ise ürün aboneliklerini gösterir; bu iki maliyet türünü aynı ürün fiyatı gibi karşılaştırmayın. Kaynak tarihini kontrol ettikten sonra kendi örneğinizle kısa bir deneme yapın.',
+  ],
+];
+---
+
+<Layout
+  title="Yapay zekâ aracı nasıl seçilir?"
+  description="Yapay zekâ aracı seçerken görev, veri gizliliği, fiyat, kullanım kotası ve çıktı kalitesini değerlendirmek için Türkçe rehber."
+  active="/rehber"
+>
+  <article class="prose">
+    <p class="eyebrow">VeriDostu</p>
+    <h1>Yapay zekâ aracı nasıl seçilir?</h1>
+    {sections.map(([heading, text]) => (
+      <section>
+        <h2>{heading}</h2>
+        <p>{text}</p>
+      </section>
+    ))}
+  </article>
+</Layout>

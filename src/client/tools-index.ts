@@ -1,3 +1,4 @@
+import { sitePath } from '../domain/site';
 import { categoryPath, normalizeToolPath, toolCategoryPath } from '../domain/routes';
 import { loadSearchIndex, warmSearchIndexAfterLoad } from './search-index';
 
@@ -35,9 +36,9 @@ function createCard(tool: Tool) {
   card.className = 'all-tool-card';
   const href = normalizeToolPath(tool.slug, tool.categorySlug ?? 'all');
   const url = new URL(href, window.location.origin);
-  if (url.pathname !== '/') url.pathname = url.pathname.replace(/\/+$/, '');
+  url.pathname = sitePath(url.pathname);
   card.href = `${url.pathname}${url.search}${url.hash}`;
-  card.title = `View ${tool.name} details`;
+  card.title = `${tool.name} ayrıntılarını görüntüle`;
   icon.className = 'tool-index-icon';
   if (tool.icon) {
     const image = document.createElement('img');
@@ -45,7 +46,7 @@ function createCard(tool: Tool) {
     image.src = tool.icon;
     image.width = 40;
     image.height = 40;
-    image.alt = `${tool.name} logo`;
+    image.alt = `${tool.name} logosu`;
     image.loading = 'lazy';
     image.fetchPriority = 'low';
     image.decoding = 'async';
@@ -130,21 +131,23 @@ function initToolsIndex() {
     const hasMore = shown < total;
     filter.dataset.active = String(Boolean(category));
     const categoryName = selected.querySelector('span')?.textContent ?? '';
-    const iconPath = category ? `/tools/${category}` : '/tools';
+    const iconPath = sitePath(category ? `/tools/${category}` : '/tools').replace(/\/$/, '');
     const iconSource = [...document.querySelectorAll<HTMLAnchorElement>('#site-nav a.nav-item')]
       .find((anchor) => new URL(anchor.href).pathname.replace(/\/$/, '') === iconPath)
       ?.querySelector<SVGElement>('.icon');
     categoryLabel.textContent = categoryName;
     if (iconSource) eyebrowIcon.replaceChildren(iconSource.cloneNode(true));
-    eyebrowLabel.textContent = category ? 'TOOL CATEGORY' : 'TOOL DIRECTORY';
+    eyebrowLabel.textContent = category ? 'ARAÇ KATEGORİSİ' : 'ARAÇ DİZİNİ';
     categoryOptions.forEach((item) => item.setAttribute('aria-selected', String(item === selected)));
-    title.textContent = category ? `${categoryName} tools` : 'All tools.';
+    title.textContent = category ? `${categoryName} araçları` : 'Tüm araçlar.';
     scenariosLink.hidden = !category;
     scenariosLink.href = category ? categoryPath(category) : '/';
-    scenariosLabel.textContent = category ? `${categoryName} Scenarios` : '';
+    scenariosLabel.textContent = category ? `${categoryName} senaryoları` : '';
     document.querySelectorAll<HTMLAnchorElement>('#site-nav a.nav-item').forEach((link) => {
       const href = new URL(link.href).pathname.replace(/\/+$/, '') || '/';
-      const active = category ? href === toolCategoryPath(category) : href === '/tools';
+      const active = category
+        ? href === toolCategoryPath(category).replace(/\/$/, '')
+        : href === sitePath('/tools').replace(/\/$/, '');
       link.classList.toggle('active', active);
       if (active) link.setAttribute('aria-current', 'page');
       else link.removeAttribute('aria-current');
@@ -152,15 +155,15 @@ function initToolsIndex() {
     empty.hidden = total !== 0;
     loadMore.hidden = !hasMore;
     loadMoreButton.hidden = !hasMore;
-    if (hasMore) loadMoreButton.textContent = `Load ${Math.min(pageSize, total - shown)} more tools`;
-    loadStatus.textContent = announce ? `Showing ${shown} of ${total} tools` : '';
+    if (hasMore) loadMoreButton.textContent = `${Math.min(pageSize, total - shown)} araç daha göster`;
+    loadStatus.textContent = announce ? `${total} araçtan ${shown} tanesi gösteriliyor` : '';
   }
 
   async function fetchBrowsePage(nextPage: number) {
     request?.abort();
     request = new AbortController();
     const scope = category || 'all';
-    const response = await fetch(`/tool-data/${scope}/${nextPage}`, { signal: request.signal });
+    const response = await fetch(sitePath(`/tool-data/${scope}/${nextPage}`), { signal: request.signal });
     if (!response.ok) throw new Error('Unable to load tools');
     return response.json() as Promise<ToolPage>;
   }
@@ -178,7 +181,7 @@ function initToolsIndex() {
         resultData.forEach((result) =>
           grid.append(
             createCard({
-              name: result.meta.title ?? 'Untitled',
+              name: result.meta.title ?? 'Başlıksız',
               slug: result.url,
               summary: result.plain_excerpt ?? '',
               icon: result.meta.image,
@@ -194,7 +197,7 @@ function initToolsIndex() {
       updateControls(true);
     } catch (error) {
       if (!(error instanceof DOMException && error.name === 'AbortError'))
-        loadStatus.textContent = 'Unable to load more tools. Try again.';
+        loadStatus.textContent = 'Diğer araçlar yüklenemedi. Yeniden deneyin.';
     } finally {
       loading = false;
       loadMoreButton.disabled = false;
@@ -228,7 +231,7 @@ function initToolsIndex() {
     }
     loading = true;
     grid.replaceChildren();
-    loadStatus.textContent = 'Searching tools…';
+    loadStatus.textContent = 'Araçlar aranıyor…';
     try {
       const api = await loadSearchIndex<PagefindApi>();
       const options: { filters: Record<string, string> } = { filters: { kind: 'tool' } };
@@ -241,7 +244,7 @@ function initToolsIndex() {
       first.forEach((result) =>
         grid.append(
           createCard({
-            name: result.meta.title ?? 'Untitled',
+            name: result.meta.title ?? 'Başlıksız',
             slug: result.url,
             summary: result.plain_excerpt ?? '',
             icon: result.meta.image,
@@ -252,7 +255,7 @@ function initToolsIndex() {
     } catch {
       searchResults = [];
       total = 0;
-      loadStatus.textContent = 'Search is unavailable. Try again.';
+      loadStatus.textContent = 'Arama şu anda kullanılamıyor. Yeniden deneyin.';
     } finally {
       loading = false;
       updateControls();

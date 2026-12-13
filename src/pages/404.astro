@@ -1,0 +1,21 @@
+---
+import Layout from '../layouts/VeridostuLayout.astro';
+import { sitePath } from '../domain/site';
+---
+
+<Layout
+  title="Sayfa bulunamadı"
+  description="Aradığınız sayfa taşınmış veya kaldırılmış olabilir. VeriDostu ana sayfasından araçları ve rehberleri keşfedebilirsiniz."
+  robots="noindex, follow"
+>
+  <article class="prose">
+    <p class="eyebrow">404</p>
+    <h1>Bu sayfayı bulamadık.</h1>
+    <p>
+      Bağlantı değişmiş veya sayfa kaldırılmış olabilir. Aradığınız araca ya da rehbere ana sayfadan ulaşabilirsiniz.
+    </p>
+    <a class="button" href={sitePath('/')}>
+      Ana sayfaya dön →
+    </a>
+  </article>
+</Layout>

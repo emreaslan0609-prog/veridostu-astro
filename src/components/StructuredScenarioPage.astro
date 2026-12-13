@@ -47,7 +47,7 @@ const formatPriceBadge = (plan: SharedTool['pricingPlans'][number]) => {
   if (plan.price.status === 'custom') return 'Custom pricing';
   if (plan.price.status === 'unknown') return 'Price unverified';
 
-  const amount = new Intl.NumberFormat('en-US', {
+  const amount = new Intl.NumberFormat('tr-TR', {
     style: 'currency',
     currency: plan.price.currency,
     currencyDisplay: 'narrowSymbol',

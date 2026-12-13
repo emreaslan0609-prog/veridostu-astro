@@ -1,0 +1,31 @@
+---
+import Layout from '../../layouts/VeridostuLayout.astro';
+import catalogue from '../../data/catalogue.json';
+import { sitePath } from '../../domain/site';
+const groups = [...new Set(catalogue.map((t) => t.category))];
+---
+
+<Layout
+  title="Tüm araçlar — metin dizini"
+  description="Türkçe yapay zekâ araçları kataloğundaki tüm kayıtların kategorilere göre bağlantı dizini."
+  robots="noindex, follow"
+>
+  <article class="prose">
+    <h1>Tüm araçlar</h1>
+    <p>JavaScript kullanmadan bütün katalog kayıtlarına buradan ulaşabilirsiniz.</p>
+    {groups.map((group) => (
+      <section>
+        <h2>{group}</h2>
+        <ul>
+          {catalogue
+            .filter((t) => t.category === group)
+            .map((t) => (
+              <li>
+                <a href={sitePath('/araclar/' + t.id)}>{t.name}</a> — {t.description}
+              </li>
+            ))}
+        </ul>
+      </section>
+    ))}
+  </article>
+</Layout>

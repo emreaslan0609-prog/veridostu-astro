@@ -1,3 +1,4 @@
+import { sitePath } from './site';
 const defaultBaseUrl = '/content-assets';
 
 const localAssetUrls = import.meta.glob<string>('../content-assets/**/*.{avif,gif,ico,jpeg,jpg,png,svg,webp}', {
@@ -12,5 +13,6 @@ export function contentAssetUrl(path?: string) {
   const localUrl = localAssetUrls[`../content-assets/${path}`];
   if (localUrl) return localUrl;
   const baseUrl = (import.meta.env.PUBLIC_CDN_BASE_URL || defaultBaseUrl).replace(/\/$/, '');
-  return `${baseUrl}/${path}`;
+  const url = `${baseUrl}/${path}`;
+  return import.meta.env.PUBLIC_CDN_BASE_URL ? url : sitePath(url);
 }

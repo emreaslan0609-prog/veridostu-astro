@@ -21,19 +21,22 @@ test('Astro exposes English candidates on canonical routes only in preview build
   try {
     const previewOut = join(work, 'preview');
     build(previewOut, true);
-    const previewPage = join(previewOut, 'tools/research/example-research-tool.html');
+    const previewPage = join(previewOut, 'tools/research/example-research-tool/index.html');
     assert.equal(existsSync(previewPage), true);
     assert.match(readFileSync(previewPage, 'utf8'), /Example Research Tool/);
     assert.match(
-      readFileSync(join(previewOut, 'preview/tools/example-research-tool.html'), 'utf8'),
-      /\/tools\/research\/example-research-tool(?:["<]|$)/,
+      readFileSync(join(previewOut, 'preview/tools/example-research-tool/index.html'), 'utf8'),
+      /\/tools\/research\/example-research-tool(?:\/["<]|$)/,
     );
-    assert.equal(existsSync(join(previewOut, 'zh-CN', 'preview', 'tools', 'example-research-tool.html')), false);
+    assert.equal(
+      existsSync(join(previewOut, 'zh-CN', 'preview', 'tools', 'example-research-tool', 'index.html')),
+      false,
+    );
 
     const productionOut = join(work, 'production');
     build(productionOut, false);
-    assert.equal(existsSync(join(productionOut, 'tools/research/example-research-tool.html')), false);
-    assert.equal(existsSync(join(productionOut, 'preview/tools/example-research-tool.html')), false);
+    assert.equal(existsSync(join(productionOut, 'tools/research/example-research-tool/index.html')), false);
+    assert.equal(existsSync(join(productionOut, 'preview/tools/example-research-tool/index.html')), false);
   } finally {
     rmSync(work, { recursive: true, force: true });
   }

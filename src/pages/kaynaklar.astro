@@ -1,0 +1,48 @@
+---
+import Layout from '../layouts/VeridostuLayout.astro';
+import { sitePath } from '../domain/site';
+---
+
+<Layout
+  title="Veri kaynakları ve lisanslar"
+  description="VeriDostu'nun araç kataloğu, model ve fiyat verilerinin kaynakları, lisansları ve aktarımla yapılan değişiklikler."
+>
+  <article class="prose">
+    <h1>Kaynaklar ve lisanslar</h1>
+    <h2>Araç kataloğu</h2>
+    <p>
+      <a href="https://github.com/Darkwebnew/ai-toolbox">AI Toolbox</a> — MIT lisanslı kaynak katalog. VeriDostu Hugo
+      sürümündeki 812 Türkçe kısa açıklama ve 34 kategorilik düzen Astro’ya aktarıldı. Kaynak fiyat etiketleri bağımsız
+      bir güncel fiyat kontrolü olarak sunulmaz.
+    </p>
+    <p>
+      Diğer önceki kaynak adayları: <a href="https://github.com/tioraicom/ai-tools-dataset">AI Tools Dataset</a>,{' '}
+      <a href="https://github.com/abhinavjagan/thereisanaiforthat">There Is An AI For That deposu</a> ve{' '}
+      <a href="https://github.com/f/prompts.chat">prompts.chat</a>. Bu Astro sürümünün Türkçe kataloğuna bunlardan yeni
+      veri aktarımı yapılmadı; içerik ve lisans kontrolü ayrı bir aktarım gerektirir.
+    </p>
+    <h2>Model verileri</h2>
+    <p>
+      <a href="https://openrouter.ai/api/v1/models">OpenRouter model API’si</a> kaynaklı Hugo anlık görüntüsü aktarıldı.
+      Milyon token başına girdi ve çıktı fiyatları korunur. Bunlar bir model sağlayıcısının her kanaldaki doğrudan satış
+      fiyatı olarak yorumlanmamalıdır.
+    </p>
+    <h2>Abonelik fiyatları</h2>
+    <p>
+      Data: <a href="https://agipicks.com/data/">AGIPicks</a>,{' '}
+      <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Kaynak{' '}
+      <a href="https://agipicks.com/data/tools.json">tools.json</a> dosyasıdır. Plan adları ve birim açıklamaları Hugo
+      sürümünde Türkçeleştirildi; kaynak para birimi ve kontrol tarihleri korunarak Astro’ya aktarıldı. Görünümde TL
+      tahmini kullanılmaz. Fiyatlar sağlayıcının güncel teklifini garanti etmez.
+    </p>
+    <h2>Astro altyapısı ve rehber arşivi</h2>
+    <p>
+      <a href="https://github.com/emreaslan0609-prog/veridostu-astro">VeriDostu Astro</a>, AIGOTOOLS topluluk sürümü
+      üzerine kuruludur. Orijinal MIT lisansı ve üçüncü taraf bildirimleri depoda korunmuştur. İngilizce rehberler ve
+      ürün profilleri kaynak içerik olarak saklanır; Türkçe editoryal kontrolden geçmeden indekse açılmaz.
+    </p>
+    <p>
+      <a href={sitePath('/')}>Senaryo rehberlerini görüntüle →</a>
+    </p>
+  </article>
+</Layout>

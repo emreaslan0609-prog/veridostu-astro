@@ -1,0 +1,22 @@
+---
+import { absoluteSiteUrl, sitePath } from '../domain/site';
+const target = sitePath(Astro.props.target);
+---
+
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Yönlendiriliyorsunuz — VeriDostu</title>
+    <meta name="robots" content="noindex, follow" />
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+    <link rel="canonical" href={absoluteSiteUrl(target, Astro.site)} />
+  </head>
+  <body>
+    <p>Sayfanın yeni adresine yönlendiriliyorsunuz.</p>
+    <p>
+      <a href={target}>Devam etmek için buraya tıklayın.</a>
+    </p>
+  </body>
+</html>

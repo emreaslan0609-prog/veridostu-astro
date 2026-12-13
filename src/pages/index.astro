@@ -4,7 +4,7 @@ import { cardImageUrl, cardImageWidths, cardImageSizes } from '../domain/card-im
 import RebuildLayout from '../layouts/RebuildLayout.astro';
 import ScenarioGrid from '../components/ScenarioGrid.astro';
 import Icon from '../components/Icon.astro';
-import doodleUrl from '../assets/brand/hero-doodles.webp';
+import doodleUrl from '../assets/brand/hero-doodles-tr.webp';
 import { contentAssetUrl } from '../domain/content-assets';
 import { directory } from '../domain/directory';
 import { visibleStatus } from '../domain/routes';
@@ -78,12 +78,12 @@ const pageDescription =
 type EditorialQuestion = { question: string; answer: string; points?: string[]; note?: string };
 const editorialQuestions: EditorialQuestion[] = [
   {
-    question: 'What is aigotools?',
+    question: 'VeriDostu nedir?',
     answer:
       'aigotools is an editorial directory for choosing AI tools by task. Start with the outcome you need, compare the relevant scenario guides, then open a tool profile for sourced product facts, pricing details, and limitations.',
   },
   {
-    question: 'How does aigotools check AI tools?',
+    question: 'VeriDostu araç bilgilerini nasıl sunar?',
     answer:
       'aigotools checks AI tools against official vendor pages and records when each source was reviewed. We keep sourced product facts separate from our judgment about where a tool fits, and build each published scenario around a defined task rather than a general popularity ranking.',
   },
@@ -133,11 +133,12 @@ const structured = {
 ---
 
 <RebuildLayout
-  title="Best AI Tools by Use Case — aigotools"
+  title="İşinize uygun yapay zekâ araçları — VeriDostu"
   description={pageDescription}
   canonical={new URL('/', Astro.site)}
   robots="index, follow"
   page="home"
+  archive={false}
   bodyClass="home-directory"
   categories={categories}
   scenarioCount={scenarios.length}
@@ -155,20 +156,22 @@ const structured = {
       <span class="eyebrow">{hero.eyebrow}</span>
       <h1 class="hero-heading" aria-label={hero.title || `Find AI tools for ${heroWords.join(', ')}`}>
         <span aria-hidden="true">
-          <span class="hero-heading-lead">Find AI tools</span>{' '}
+          <span class="hero-heading-lead">Yapay zekâ araçları</span>{' '}
           <span class="hero-heading-task">
-            for{' '}
             <span class="hero-word-track">
               {heroWords.map((word, index) => (
                 <span class:list={['hero-word', { 'is-active': index === 0 }]} data-hero-word={word}>
                   {word}
                 </span>
               ))}
-            </span>
+            </span>{' '}
+            için
           </span>
         </span>
       </h1>
-      <p class="hero-description">{hero.summary}</p>
+      <p class="hero-description">
+        İhtiyacınızdan başlayın; araçların özelliklerini, fiyatlarını ve sınırlarını karşılaştırın.
+      </p>
       <button
         class="directory-search command-search-trigger"
         id="home-search-trigger"
@@ -204,15 +207,15 @@ const structured = {
   <article class="home-editorial" aria-labelledby="home-editorial-heading">
     <header class="home-editorial-header">
       <p class="eyebrow">A PRACTICAL GUIDE</p>
-      <h2 id="home-editorial-heading">How to use aigotools</h2>
+      <h2 id="home-editorial-heading">VeriDostu nasıl kullanılır?</h2>
       <p>
-        Use aigotools by choosing your task first. A scenario guide narrows the field, while each tool profile shows the
-        evidence behind product facts and the limits that may affect your decision.
+        VeriDostu’yu kullanmaya ihtiyacınızı belirleyerek başlayın. A scenario guide narrows the field, while each tool
+        profile shows the evidence behind product facts and the limits that may affect your decision.
       </p>
       <p class="home-editorial-byline">
         By{' '}
-        <a href="/about" rel="author" title="About the aigotools editorial team">
-          aigotools editorial team
+        <a href="/about" rel="author" title="About the VeriDostu içerik ekibi">
+          VeriDostu içerik ekibi
         </a>{' '}
         · Updated <time datetime={modifiedAt}>September 17, 2026</time>
       </p>

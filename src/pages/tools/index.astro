@@ -54,7 +54,9 @@ const structured = selectedCategory
   robots={
     selectedCategory && home?.status === 'approved' && selectedHomeCategory?.seo === 'index'
       ? 'index, follow'
-      : 'noindex, follow'
+      : !selectedCategory
+        ? 'index, follow'
+        : 'noindex, follow'
   }
   structured={structured}
   page="tools"

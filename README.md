@@ -1,3 +1,11 @@
+# VeriDostu Astro
+
+Mevcut Astro tasarımını koruyan Türkçe yapay zekâ keşif platformu. Senaryo rehberleri, ürün profilleri, Diğer araçlar kataloğu, model ve fiyat kayıtları. Kurulum, testler, çeviri bakımı ve dağıtım: [VeriDostu çalışma notları](docs/VERIDOSTU.md).
+
+Aşağıdaki bölüm kaynak AIGOTOOLS projesinin belgelendirmesidir. Özgün lisans ve kaynak bildirimleri korunur.
+
+---
+
 <div align="center">
 <h1 align="center">
   <img src="public/aigotools-logo.svg" alt="AIGOTOOLS Logo" width="40" height="40" align="top" /> AIGOTOOLS Astro

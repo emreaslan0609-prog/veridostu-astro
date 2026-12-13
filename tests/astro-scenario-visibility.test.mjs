@@ -51,7 +51,7 @@ test('production homepage does not link to candidate Scenarios without a generat
 
     const homepage = readFileSync(join(outDir, 'index.html'), 'utf8');
     assert.doesNotMatch(homepage, /Candidate Scenario Must Stay Private|candidate-scenario/);
-    assert.equal(existsSync(join(outDir, 'scenarios/research/candidate-scenario.html')), false);
+    assert.equal(existsSync(join(outDir, 'scenarios/research/candidate-scenario/index.html')), false);
   } finally {
     rmSync(work, { recursive: true, force: true });
   }

@@ -1,0 +1,20 @@
+---
+import RebuildLayout from './RebuildLayout.astro';
+import '../styles/veridostu.css';
+import { absoluteSiteUrl } from '../domain/site';
+const { title, description, robots = 'index, follow', structured } = Astro.props;
+---
+
+<RebuildLayout
+  title={`${title} — VeriDostu`}
+  description={description}
+  robots={robots}
+  canonical={absoluteSiteUrl(Astro.url.pathname, Astro.site)}
+  language="tr"
+  archive={false}
+  page="information"
+  bodyClass="home-directory native-content"
+  structured={structured}
+>
+  <slot />
+</RebuildLayout>

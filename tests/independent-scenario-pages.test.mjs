@@ -29,16 +29,16 @@ test('Scenario content collection and operator workflow reject retired page form
   assert.equal(packageJson.dependencies['remark-frontmatter'], undefined);
 });
 
-test('retired content preview routes redirect to formal English routes', () => {
+test('retired content preview routes use a Turkish base-aware redirect', () => {
   const scenarios = readFileSync('src/pages/preview/scenarios/[slug].astro', 'utf8');
   const tools = readFileSync('src/pages/preview/tools/[slug].astro', 'utf8');
-  assert.match(scenarios, /Astro\.redirect\(scenarioPath\(Astro\.props\.category, Astro\.params\.slug!\), 301\)/);
-  assert.match(tools, /Astro\.redirect\(toolPath\(Astro\.props\.category, Astro\.params\.slug!\), 301\)/);
+  assert.match(scenarios, /<Redirect target=\{sitePath\(scenarioPath\(/);
+  assert.match(tools, /<Redirect target=\{sitePath\(toolPath\(/);
 });
 
 test('robots is generated from the deployment site and points to the sitemap', () => {
   const source = readFileSync('src/pages/robots.txt.ts', 'utf8');
   assert.match(source, /User-agent: \*/);
   assert.match(source, /Allow: \//);
-  assert.match(source, /new URL\('\/sitemap\.xml'/);
+  assert.match(source, /absoluteSiteUrl\('\/sitemap\.xml'/);
 });

@@ -1,20 +1,39 @@
 ---
-import InformationPage from '../components/InformationPage.astro';
+import Layout from '../layouts/VeridostuLayout.astro';
 const sections = [
-  {
-    heading: 'Contact',
-    paragraphs: [
-      'This is an open-source directory preview. The operator must add their own contact details before accepting enquiries.',
-    ],
-  },
+  [
+    'Bize ulaşın',
+    'Araç ekleme önerisi, içerik düzeltmesi veya genel sorularınız için bilgi@veridostu.com adresine yazabilirsiniz. E-posta bağlantısı, cihazınızdaki e-posta uygulamasını açar; sitede otomatik kayıt veya ödeme yapılmaz.',
+  ],
+  [
+    'Düzeltme talebinde ne olmalı?',
+    'İlgili VeriDostu sayfasının adresini, hatalı olduğunu düşündüğünüz bilgiyi ve düzeltmeyi destekleyen resmi ürün bağlantısını ekleyin. Öneriler değerlendirilir; gönderim, listeye alınma veya belirli sürede yanıt garantisi vermez.',
+  ],
+  [
+    'Bir ürünle ilgili destek',
+    'VeriDostu, listelenen ürünlerin geliştiricisi değildir. Hesap, abonelik, iade ve teknik destek için ilgili ürünün resmi destek kanallarını kullanın. Bize şifre, API anahtarı, ödeme kartı bilgisi veya hassas belge göndermeyin.',
+  ],
 ];
 ---
 
-<InformationPage
-  title="Contact"
-  description="Information about this open-source directory demo and its configuration."
-  intro="Open-source preview"
-  published="2026-11-18"
-  updated="2026-11-18"
-  sections={sections}
-/>
+<Layout
+  title="İletişim"
+  description="VeriDostu araç kayıtları, içerik düzeltmeleri ve genel sorularınız için iletişim bilgileri."
+  active=""
+>
+  <article class="prose">
+    <p class="eyebrow">VeriDostu</p>
+    <h1>İletişim</h1>
+    {sections.map(([heading, text]) => (
+      <section>
+        <h2>{heading}</h2>
+        <p>{text}</p>
+      </section>
+    ))}
+    <p>
+      <a class="button" href="mailto:bilgi@veridostu.com">
+        E-posta gönder ↗
+      </a>
+    </p>
+  </article>
+</Layout>

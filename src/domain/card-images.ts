@@ -1,3 +1,4 @@
+import { sitePath } from './site';
 import manifest from '../../cdn-assets.json';
 
 export const cardImageSizes = '(max-width: 740px) 100vw, (max-width: 1100px) 50vw, 33vw';
@@ -11,6 +12,6 @@ export const cardImagePath = (path: string, width: number) =>
 
 export function cardImageUrl(path: string | undefined, width: number) {
   return path && !import.meta.env.PUBLIC_CDN_BASE_URL && bundledPaths.has(path)
-    ? cardImagePath(path, width)
+    ? sitePath(cardImagePath(path, width))
     : undefined;
 }

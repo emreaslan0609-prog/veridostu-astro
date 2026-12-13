@@ -138,7 +138,7 @@ test('operator creates and revises structured content before rendering it on for
     );
     assert.equal(checkedTool.saved, false);
     assert.equal(checkedTool.validation.schema, 'valid');
-    assert.equal(checkedTool.route, '/tools/research/editor-tool');
+    assert.equal(checkedTool.route, '/tools/research/editor-tool/');
     assert.equal(existsSync(join(toolRoot, checkedTool.id)), false);
 
     const createdTool = JSON.parse(content(['tool', 'create', '--input', createToolInput, '--content-root', toolRoot]));
@@ -183,7 +183,7 @@ test('operator creates and revises structured content before rendering it on for
       ]),
     );
     assert.equal(checkedScenario.saved, false);
-    assert.equal(checkedScenario.route, '/scenarios/productivity/checked-meeting-actions');
+    assert.equal(checkedScenario.route, '/scenarios/productivity/checked-meeting-actions/');
     assert.ok(checkedScenario.validation.publicationGaps.includes('approved-cover'));
     assert.equal(existsSync(join(scenarioRoot, checkedScenario.id)), false);
 
@@ -242,8 +242,8 @@ test('operator creates and revises structured content before rendering it on for
         toolRoot,
       ]),
     );
-    assert.equal(rendered.route, '/scenarios/productivity/checked-meeting-actions');
-    assert.equal(rendered.output, join(output, 'scenarios/productivity/checked-meeting-actions.html'));
+    assert.equal(rendered.route, '/scenarios/productivity/checked-meeting-actions/');
+    assert.equal(rendered.output, join(output, 'scenarios/productivity/checked-meeting-actions/index.html'));
     const scenarioHtml = readFileSync(rendered.output, 'utf8');
     assert.match(scenarioHtml, /Turn meeting notes into/);
     assert.match(scenarioHtml, /Common questions/);
@@ -264,7 +264,7 @@ test('operator creates and revises structured content before rendering it on for
         scenarioRoot,
       ]),
     );
-    assert.equal(renderedTool.route, '/tools/research/editor-tool');
+    assert.equal(renderedTool.route, '/tools/research/editor-tool/');
     assert.match(readFileSync(renderedTool.output, 'utf8'), /Can I review the draft\?/);
   } finally {
     rmSync(work, { recursive: true, force: true });

@@ -1,3 +1,4 @@
+import { sitePath } from '../domain/site';
 import { categoryPath, isScenarioPath, isToolPath, matchToolPath } from '../domain/routes';
 
 type HomeState = { seed: number; query: string; draft: string; category: string; scrollX: number; scrollY: number };
@@ -327,13 +328,13 @@ function initNavigation() {
     backdrop.type = 'button';
     backdrop.className = 'scene-route-backdrop';
     backdrop.dataset.sheetBackdrop = '';
-    backdrop.setAttribute('aria-label', `Close ${current?.kind ?? 'detail'}`);
+    backdrop.setAttribute('aria-label', 'Ayrıntıları kapat');
     closeControl = sheetClose();
     layer = document.createElement('div');
     layer.className = 'scene-route';
     layer.setAttribute('role', 'dialog');
     layer.setAttribute('aria-modal', 'true');
-    layer.setAttribute('aria-label', current?.kind === 'tool' ? 'Tool details' : 'Scenario details');
+    layer.setAttribute('aria-label', current?.kind === 'tool' ? 'Araç ayrıntıları' : 'Senaryo ayrıntıları');
     bindSwipeDismiss(layer);
     document.body.append(backdrop, layer, closeControl);
     lockBase();
@@ -343,7 +344,7 @@ function initNavigation() {
     button.type = 'button';
     button.className = 'scene-route-close';
     button.dataset.sheetClose = '';
-    button.setAttribute('aria-label', `Close ${current?.kind ?? 'detail'}`);
+    button.setAttribute('aria-label', 'Ayrıntıları kapat');
     button.innerHTML =
       '<span aria-hidden="true"></span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m6 6 8 8m0-8-8 8"/></svg>';
     return button;
@@ -612,7 +613,7 @@ function initNavigation() {
       layer.removeAttribute('aria-busy');
       const error = document.createElement('main');
       error.className = 'scene-route-error';
-      error.innerHTML = `<h1>This ${entry.kind} could not load.</h1><p>Your place is saved.</p><button type="button" data-route-retry>Try again</button><a href="${entry.kind === 'tool' ? '/tools' : '/'}" title="Go back to the ${entry.kind === 'tool' ? 'tool directory' : 'scenario directory'}" data-route-back>Go back</a>`;
+      error.innerHTML = `<h1>Sayfa yüklenemedi.</h1><p>Kaldığınız yer korunuyor.</p><button type="button" data-route-retry>Yeniden dene</button><a href="${sitePath(entry.kind === 'tool' ? '/tools' : '/')}" data-route-back>Geri dön</a>`;
       mount(error);
     }
   }
@@ -636,7 +637,7 @@ function initNavigation() {
       const loading = document.createElement('div');
       loading.className = 'scene-route-loading';
       loading.setAttribute('role', 'status');
-      loading.textContent = entry.kind === 'tool' ? 'Opening tool…' : 'Opening scenario…';
+      loading.textContent = entry.kind === 'tool' ? 'Araç açılıyor…' : 'Senaryo açılıyor…';
       if (entry.cover) loading.style.backgroundImage = entry.cover;
       mount(loading);
       activeLayer.setAttribute('aria-busy', 'true');

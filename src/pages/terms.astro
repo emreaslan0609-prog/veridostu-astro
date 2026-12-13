@@ -1,20 +1,38 @@
 ---
-import InformationPage from '../components/InformationPage.astro';
+import Layout from '../layouts/VeridostuLayout.astro';
 const sections = [
-  {
-    heading: 'Terms',
-    paragraphs: [
-      'This preview includes the original AIGOTOOLS tool profiles and guides. Product information reflects the recorded review dates. It does not provide paid submissions, endorsements, or commercial services. The operator must publish terms appropriate to their own deployment.',
-    ],
-  },
+  [
+    'Bilgilerin kapsamı',
+    'VeriDostu keşif ve karşılaştırma amacıyla bilgi sunar. Ürünlerin özellikleri, erişilebilirliği ve fiyatları kaynak kaydından sonra değişmiş olabilir. Kayıtların eksiksiz veya her zaman güncel olduğu taahhüt edilmez. Satın alma veya kullanım kararı öncesinde sağlayıcının resmi koşullarını doğrulayın.',
+  ],
+  [
+    'Dış hizmetler',
+    'Listelenen araçlar bağımsız sağlayıcıların hizmetleridir. Abonelik, ödeme, veri yükleme ve çıktı kullanımı bu sağlayıcıların sözleşmelerine tabidir. İlgili markalar hak sahiplerine aittir. Bir ürünün katalogda yer alması, VeriDostu ile ortaklık ilişkisi kurulduğu anlamına gelmez.',
+  ],
+  [
+    'İçerik ve lisanslar',
+    'Kod ve veri kaynakları aynı lisansa sahip olmayabilir. Yeniden kullanımda Kaynaklar sayfasındaki proje lisanslarını ve atıf koşullarını inceleyin. Marka işaretleri ve üçüncü taraf görselleri, kodun MIT lisansı kapsamında otomatik olarak lisanslanmış sayılmaz.',
+  ],
+  [
+    'Sorumlu kullanım',
+    'Siteyi hizmeti aksatmak, yetkisiz erişim sağlamak veya başkalarının haklarını ihlal etmek için kullanmayın. Hata ve hak sahipliği bildirimleri için bilgi@veridostu.com adresine ulaşabilirsiniz.',
+  ],
 ];
 ---
 
-<InformationPage
-  title="Terms"
-  description="Information about this open-source directory demo and its configuration."
-  intro="Open-source preview"
-  published="2026-11-18"
-  updated="2026-11-18"
-  sections={sections}
-/>
+<Layout
+  title="Kullanım koşulları"
+  description="VeriDostu katalog bilgilerinin kapsamı, dış hizmetler ve veri kaynaklarının kullanım koşulları."
+  active=""
+>
+  <article class="prose">
+    <p class="eyebrow">VeriDostu</p>
+    <h1>Kullanım koşulları</h1>
+    {sections.map(([heading, text]) => (
+      <section>
+        <h2>{heading}</h2>
+        <p>{text}</p>
+      </section>
+    ))}
+  </article>
+</Layout>

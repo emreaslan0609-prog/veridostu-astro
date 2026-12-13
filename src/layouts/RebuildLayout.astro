@@ -1,11 +1,10 @@
 ---
-import { getImage } from 'astro:assets';
 import { directory } from '../domain/directory';
 import Icon from '../components/Icon.astro';
 import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 import CommandSearch from '../components/CommandSearch.astro';
 import markUrl from '../assets/brand/aigotools-mark-02.png';
-import wordmarkUrl from '../assets/brand/aigotools-wordmark.svg';
+import wordmarkUrl from '../assets/brand/veridostu-wordmark.svg';
 import { getCategoryPresentation } from '../domain/category-presentation';
 import { categoryPath } from '../domain/routes';
 import { fitMetaDescription } from '../domain/seo';
@@ -13,6 +12,8 @@ import { fitMetaDescription } from '../domain/seo';
 type Category = { name: string; slug: string; count: number };
 let {
   title,
+  language = 'tr',
+  archive = true,
   description,
   canonical,
   robots = 'noindex, follow',
@@ -22,13 +23,14 @@ let {
   currentCategory,
   structured,
   searchScope,
-  socialImage,
   preloadImage,
   preloadImageSrcset,
   preloadImageSizes,
   socialImageAlt = 'aigotools — AI tools organized by real-world use case',
 } = Astro.props as {
   title: string;
+  language?: string;
+  archive?: boolean;
   description: string;
   canonical?: URL | string;
   robots?: string;
@@ -44,6 +46,10 @@ let {
   preloadImageSizes?: string;
   socialImageAlt?: string;
 };
+// Source-language archive stays accessible while Turkish editorial review is pending.
+// Short imported records declare noindex themselves; sourced published guides retain their review status.
+void archive;
+title = title.replace(/aigotools/gi, 'VeriDostu');
 description = fitMetaDescription(description);
 const home = page === 'home';
 const usesContentCdn = Boolean(import.meta.env.PUBLIC_CDN_BASE_URL);
@@ -55,9 +61,9 @@ const toolsNavigationActive = page === 'product' || (page === 'tools' && !curren
 const navigationData = await directory();
 categories = navigationData.categories;
 const categoryIcon = (name: string) => getCategoryPresentation(name).icon;
-const navigationMark = await getImage({ src: markUrl, width: 192, height: 192, format: 'webp', quality: 82 });
+const navigationMark = { src: markUrl.src };
 const canonicalUrl = canonical ? new URL(canonical, Astro.site).href : undefined;
-const socialImageUrl = new URL(socialImage ?? markUrl.src, Astro.site).href;
+const socialImageUrl = new URL('/veridostu-social.png', Astro.site).href;
 const preloadImageUrl = preloadImage instanceof URL ? preloadImage.href : preloadImage;
 const entityStructured = {
   '@context': 'https://schema.org',
@@ -65,14 +71,14 @@ const entityStructured = {
     {
       '@type': 'Organization',
       '@id': new URL('/#organization', Astro.site).href,
-      name: 'aigotools',
+      name: 'VeriDostu',
       url: new URL('/', Astro.site).href,
       logo: new URL(navigationMark.src, Astro.site).href,
     },
     {
       '@type': 'WebSite',
       '@id': new URL('/#website', Astro.site).href,
-      name: 'aigotools',
+      name: 'VeriDostu',
       url: new URL('/', Astro.site).href,
       publisher: { '@id': new URL('/#organization', Astro.site).href },
     },
@@ -81,7 +87,7 @@ const entityStructured = {
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={language}>
   <head>
     <GoogleAnalytics />
     <meta charset="utf-8" />
@@ -110,7 +116,7 @@ const entityStructured = {
       />
     )}
     {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
-    <meta property="og:site_name" content="aigotools" />
+    <meta property="og:site_name" content="VeriDostu" />
     <meta property="og:type" content={page === 'scenario' ? 'article' : 'website'} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -152,14 +158,14 @@ const entityStructured = {
       Skip to content
     </a>
     <header class="mobile-header">
-      <a class="brand" href="/" aria-label="aigotools home" title="Go to the aigotools homepage">
-        <span class="sr-only">aigotools home</span>
+      <a class="brand" href="/" aria-label="VeriDostu home" title="Go to the VeriDostu homepage">
+        <span class="sr-only">VeriDostu home</span>
         <img
           class="brand-nav-icon"
           src={navigationMark.src}
           width="96"
           height="96"
-          alt="aigotools logo"
+          alt="VeriDostu logo"
           loading="lazy"
           fetchpriority="low"
           decoding="async"
@@ -169,7 +175,7 @@ const entityStructured = {
           src={wordmarkUrl.src}
           width="720"
           height="240"
-          alt="aigotools"
+          alt="VeriDostu"
           loading="lazy"
           fetchpriority="low"
           decoding="async"
@@ -188,14 +194,14 @@ const entityStructured = {
     </header>
     <div class="nav-scrim" id="nav-scrim" aria-hidden="true"></div>
     <aside class="sidebar" id="site-nav">
-      <a class="brand" href="/" aria-label="aigotools home" title="Go to the aigotools homepage">
-        <span class="sr-only">aigotools home</span>
+      <a class="brand" href="/" aria-label="VeriDostu home" title="Go to the VeriDostu homepage">
+        <span class="sr-only">VeriDostu home</span>
         <img
           class="brand-nav-icon"
           src={navigationMark.src}
           width="96"
           height="96"
-          alt="aigotools logo"
+          alt="VeriDostu logo"
           loading="lazy"
           fetchpriority="low"
           decoding="async"
@@ -205,7 +211,7 @@ const entityStructured = {
           src={wordmarkUrl.src}
           width="720"
           height="240"
-          alt="aigotools"
+          alt="VeriDostu"
           loading="lazy"
           fetchpriority="low"
           decoding="async"
@@ -213,7 +219,7 @@ const entityStructured = {
       </a>
       <nav class="scenario-navigation" aria-label="Main navigation">
         <div class="navigation-group">
-          <p class="eyebrow nav-label">EXPLORE</p>
+          <p class="eyebrow nav-label">KEŞFET</p>
           <a
             class:list={['nav-item', { active: home }]}
             href="/"
@@ -221,7 +227,7 @@ const entityStructured = {
             aria-current={home ? 'page' : undefined}
           >
             <Icon name="grid" />
-            <span>Scenarios</span>
+            <span>Senaryolar</span>
           </a>
           <a
             class:list={['nav-item', { active: toolsNavigationActive }]}
@@ -230,11 +236,29 @@ const entityStructured = {
             aria-current={toolsNavigationActive ? 'page' : undefined}
           >
             <Icon name="book" />
-            <span>Tools</span>
+            <span>Araçlar</span>
           </a>
         </div>
         <div class="navigation-group">
-          <p class="eyebrow nav-label">CATEGORIES</p>
+          <a class="nav-item" href="/araclar">
+            <Icon name="book" />
+            <span>Diğer araçlar</span>
+          </a>
+          <a class="nav-item" href="/modeller">
+            <Icon name="grid" />
+            <span>Modeller</span>
+          </a>
+          <a class="nav-item" href="/fiyatlar">
+            <Icon name="book" />
+            <span>Fiyatlar</span>
+          </a>
+          <a class="nav-item" href="https://tools.veridostu.com/">
+            <Icon name="arrow" />
+            <span>Ücretsiz araçlar</span>
+          </a>
+        </div>
+        <div class="navigation-group">
+          <p class="eyebrow nav-label">KATEGORİLER</p>
           {categories.map((category) => (
             <a
               class:list={['nav-item', { active: currentCategory === category.slug }]}
@@ -282,14 +306,14 @@ const entityStructured = {
           <Icon name="close" />
         </button>
       </form>
-      <p class="partnership-eyebrow">WORK WITH AIGOTOOLS</p>
+      <p class="partnership-eyebrow">VERIDOSTU</p>
       <p id="partnership-title" class="partnership-title">
         Partnerships
       </p>
-      <p class="partnership-intro">This is the open-source AIGOTOOLS directory.</p>
+      <p class="partnership-intro">VeriDostu ile iletişime geçin.</p>
       <p>
-        This edition includes the original tool and workflow library. This local preview does not accept submissions or
-        payments.
+        Araç önerileri, bilgi düzeltmeleri ve iş birliği talepleriniz için bize yazabilirsiniz. Öneriler
+        değerlendirilir; gönderim, listelenme veya belirli sürede yanıt garantisi vermez.
       </p>
       <div class="partnership-contacts">
         <a href="/contact">
@@ -302,14 +326,14 @@ const entityStructured = {
       <header class="topbar">
         <span>Your task. Your path. Your tools.</span>
         <div>
-          <span class="edition">THE SEPTEMBER COLLECTION</span>
+          <span class="edition">VERIDOSTU</span>
         </div>
       </header>
       <main id="main">
         <slot />
       </main>
       <footer>
-        <span>© 2026 aigotools</span>
+        <span>© {new Date().getFullYear()} VeriDostu</span>
         <nav class="footer-links" aria-label="Company and legal">
           <a href="/about" title="About aigotools" aria-current={currentPath === '/about' ? 'page' : undefined}>
             About
@@ -331,13 +355,14 @@ const entityStructured = {
           >
             Terms
           </a>
+          <a href="/kaynaklar">Kaynaklar</a>
+          <a href="/rehber">Seçim rehberi</a>
         </nav>
         <p>Find your thing. Then go do it.</p>
       </footer>
     </div>
     {searchScope && <CommandSearch scope={searchScope} />}
-    <!-- impeccable-live-start -->
-    <!-- impeccable-live-end -->
+
     <script>
       import '../client/shell';
 
@@ -352,6 +377,28 @@ const entityStructured = {
 </html>
 
 <style is:global>
+  @font-face {
+    font-family: 'Newsreader';
+    font-style: italic;
+    font-weight: 500;
+    font-display: swap;
+    src: url(/fonts/newsreader-latin-ext-500-italic.woff2) format('woff2');
+    unicode-range:
+      U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+      U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+
+  @font-face {
+    font-family: 'Manrope';
+    font-style: normal;
+    font-weight: 200 800;
+    font-display: swap;
+    src: url(/fonts/manrope-latin-ext-variable.woff2) format('woff2');
+    unicode-range:
+      U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+      U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+
   .home-directory .topbar {
     display: none;
   }

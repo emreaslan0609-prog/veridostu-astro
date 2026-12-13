@@ -24,7 +24,7 @@ const { scope = 'all' } = Astro.props as { scope?: 'all' | 'tool' };
         type="search"
         role="combobox"
         autocomplete="off"
-        placeholder={scope === 'tool' ? 'Search tools' : 'Search scenarios and tools'}
+        placeholder={scope === 'tool' ? 'Araçlarda ara' : 'Senaryolarda ve araçlarda ara'}
         aria-autocomplete="list"
         aria-expanded="false"
         aria-controls="command-search-results"
@@ -46,7 +46,7 @@ const { scope = 'all' } = Astro.props as { scope?: 'all' | 'tool' };
             <path d="M29 38h18M38 29v18" />
           </svg>
         </div>
-        <h2 data-command-search-empty-title>{scope === 'tool' ? 'Search tools' : 'Search scenarios and tools'}</h2>
+        <h2 data-command-search-empty-title>{scope === 'tool' ? 'Araçlarda ara' : 'Senaryolarda ve araçlarda ara'}</h2>
         <p data-command-search-empty-copy>Start typing to find what you need.</p>
       </div>
       <div class="command-search-error" data-command-search-error hidden>
@@ -71,6 +71,7 @@ const { scope = 'all' } = Astro.props as { scope?: 'all' | 'tool' };
 </dialog>
 
 <script>
+  import { sitePath } from '../domain/site';
   import { loadSearchIndex, warmSearchIndexAfterLoad } from '../client/search-index';
 
   type PagefindData = {
@@ -111,7 +112,7 @@ const { scope = 'all' } = Astro.props as { scope?: 'all' | 'tool' };
 
     const routeHref = (value: string) => {
       const url = new URL(value, window.location.origin);
-      if (url.pathname !== '/') url.pathname = url.pathname.replace(/\/+$/, '');
+      url.pathname = sitePath(url.pathname);
       return `${url.pathname}${url.search}${url.hash}`;
     };
 
@@ -182,7 +183,7 @@ const { scope = 'all' } = Astro.props as { scope?: 'all' | 'tool' };
       if (data.meta.kind === 'Scenario' && Number.isFinite(cardRatio) && cardRatio > 0) {
         link.style.aspectRatio = String(cardRatio);
       }
-      title.textContent = data.meta.title ?? 'Untitled';
+      title.textContent = data.meta.title ?? 'Başlıksız';
       excerpt.textContent = data.plain_excerpt ?? '';
       visual.className = `command-search-visual command-search-visual-${data.meta.kind === 'Scenario' ? 'scenario' : 'tool'}`;
       if (data.meta.image) {
@@ -215,14 +216,14 @@ const { scope = 'all' } = Astro.props as { scope?: 'all' | 'tool' };
       empty.hidden = true;
       error.hidden = true;
       if (!query) {
-        status.textContent = 'Start typing to search.';
-        emptyTitle.textContent = scope === 'tool' ? 'Search tools' : 'Search scenarios and tools';
-        emptyCopy.textContent = 'Start typing to find what you need.';
+        status.textContent = 'Aramak için yazmaya başlayın.';
+        emptyTitle.textContent = scope === 'tool' ? 'Araçlarda ara' : 'Senaryolarda ve araçlarda ara';
+        emptyCopy.textContent = 'İhtiyacınızı bulmak için yazmaya başlayın.';
         empty.hidden = false;
         scheduleScrollFades();
         return;
       }
-      status.textContent = 'Searching…';
+      status.textContent = 'Aranıyor…';
       try {
         const pagefind = await load();
         const response = await pagefind.search(query, options);
@@ -245,7 +246,7 @@ const { scope = 'all' } = Astro.props as { scope?: 'all' | 'tool' };
             section.className = `command-search-group-${group.toLowerCase()}`;
             if (group === 'Tool') {
               const heading = document.createElement('h2');
-              heading.textContent = 'Tools';
+              heading.textContent = 'Araçlar';
               section.append(heading);
             }
             section.append(...matches.map(renderResult));
@@ -256,10 +257,10 @@ const { scope = 'all' } = Astro.props as { scope?: 'all' | 'tool' };
           section.append(...loaded.map(renderResult));
           results.append(section);
         }
-        status.textContent = `${loaded.length} result${loaded.length === 1 ? '' : 's'}`;
+        status.textContent = `${loaded.length} sonuç`;
         dialog.removeAttribute('data-loading');
-        emptyTitle.textContent = 'No matches';
-        emptyCopy.textContent = 'Try a broader task or product name.';
+        emptyTitle.textContent = 'Sonuç bulunamadı';
+        emptyCopy.textContent = 'Daha genel bir ihtiyaç veya ürün adı deneyin.';
         empty.hidden = loaded.length !== 0;
         input.setAttribute('aria-expanded', String(loaded.length > 0));
         if (loaded.length) setActive(0);
@@ -274,12 +275,12 @@ const { scope = 'all' } = Astro.props as { scope?: 'all' | 'tool' };
     const schedule = () => {
       requestId += 1;
       const hasQuery = Boolean(input.value.trim());
-      status.textContent = hasQuery ? 'Searching.' : 'Start typing to search.';
+      status.textContent = hasQuery ? 'Aranıyor.' : 'Aramak için yazmaya başlayın.';
       dialog.toggleAttribute('data-loading', hasQuery);
       empty.hidden = hasQuery;
       if (!hasQuery) {
-        emptyTitle.textContent = scope === 'tool' ? 'Search tools' : 'Search scenarios and tools';
-        emptyCopy.textContent = 'Start typing to find what you need.';
+        emptyTitle.textContent = scope === 'tool' ? 'Araçlarda ara' : 'Senaryolarda ve araçlarda ara';
+        emptyCopy.textContent = 'İhtiyacınızı bulmak için yazmaya başlayın.';
       }
       window.clearTimeout(timer);
       load()

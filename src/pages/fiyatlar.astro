@@ -1,0 +1,43 @@
+---
+import Layout from '../layouts/VeridostuLayout.astro';
+import Explorer from '../components/CatalogueExplorer.astro';
+import { snapshotDates } from '../domain/catalogue';
+---
+
+<Layout
+  title="Yapay zekâ araçlarının plan ve fiyatları"
+  description="AI araçlarının aylık ve yıllık abonelik fiyatlarını, ücretsiz plan durumunu ve kaynak kontrol tarihlerini inceleyin."
+  active="/fiyatlar"
+>
+  <header class="hero">
+    <p class="eyebrow">Bütçene göre keşfet</p>
+    <h1>
+      Aracı seçmeden önce,
+      <br />
+      <em>planı anla.</em>
+    </h1>
+    <p class="intro">
+      Aylık ödeme ile yıllık taahhüdü karıştırma. Kaynak tarihini ve paket koşullarını birlikte incele.
+    </p>
+  </header>
+  <p class="notice">
+    Veri: <a href="https://agipicks.com/data/">AGIPicks</a> ·{' '}
+    <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Anlık görüntü: {snapshotDates.prices}. Her
+    karttaki kontrol tarihi farklı olabilir. Tutarlar sağlayıcının para birimindedir; vergiler ve güncel kampanyalar
+    dahil olmayabilir. “Belirtilmemiş” sıfır fiyat anlamına gelmez. Plan adları ve birim açıklamaları
+    Türkçeleştirilmiştir.
+  </p>
+  <Explorer kind="prices" title="Plan ve fiyat kayıtları" />
+  <section class="editorial">
+    <h2>Yıllık ödemede aylık fiyat ne demek?</h2>
+    <p>
+      Bir paket yıllık ödemede aylık 10 USD olarak gösteriliyorsa, 12 aylık ücret peşin tahsil edilebilir. İptal ve iade
+      koşulları sağlayıcıya bağlıdır. Kullanıcı başına, çıktı başına veya kredi bazlı fiyatlar aynı maliyeti ifade
+      etmez; karttaki birim açıklamasını kontrol et.
+    </p>
+    <p>
+      Kur dönüşümünü satın alma tutarı olarak sunmuyoruz. Banka kuru, vergi ve işlem ücretleri nedeniyle TL karşılığı
+      değişebilir. Satın almadan önce bağlantıdaki kaynağı ve ürünün resmi fiyat sayfasını doğrula.
+    </p>
+  </section>
+</Layout>

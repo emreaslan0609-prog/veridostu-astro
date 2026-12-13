@@ -336,7 +336,13 @@ async function preview() {
     env: { ...process.env, CONTENT_ROOT: root, CONTENT_PREVIEW: 'true' },
     stdio: ['ignore', 'ignore', 'pipe'],
   });
-  const page = join(output, 'tools', current.shared.category, `${current.locale.slug}.html`);
+  const page = join(
+    output,
+    'tools',
+    current.shared.category.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+    current.locale.slug,
+    'index.html',
+  );
   process.stdout.write(JSON.stringify({ id, output: page }));
 }
 
@@ -1231,7 +1237,7 @@ async function previewScenario() {
       recursive: true,
     });
   const route = scenarioPath(current.shared.category.primary, current.locale.slug);
-  process.stdout.write(JSON.stringify({ id, output: `${join(output, ...route.slice(1).split('/'))}.html` }));
+  process.stdout.write(JSON.stringify({ id, output: join(output, ...route.slice(1).split('/'), 'index.html') }));
 }
 
 async function buildFormalRoute(kind: 'tool' | 'scenario') {
@@ -1269,7 +1275,7 @@ async function buildFormalRoute(kind: 'tool' | 'scenario') {
   writeResult({
     id,
     route,
-    output: `${join(output, ...route.slice(1).split('/'))}.html`,
+    output: join(output, ...route.slice(1).split('/'), 'index.html'),
     validation: { schema: 'valid', references: 'valid', publicationGaps },
   });
 }

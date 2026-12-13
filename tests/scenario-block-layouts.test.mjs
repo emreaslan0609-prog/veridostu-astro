@@ -158,7 +158,7 @@ test('registered comparison and decision blocks render ordered tools and an actu
       '--output',
       output,
     ]);
-    const html = readFileSync(join(output, 'scenarios/work/choose-meeting-workflow.html'), 'utf8');
+    const html = readFileSync(join(output, 'scenarios/work/choose-meeting-workflow/index.html'), 'utf8');
     assert.match(html, /data-layout="comparison"/);
     assert.ok(html.indexOf('href="#quick-picks"') < html.indexOf('href="#compare"'));
     assert.match(html, /<table/);
@@ -178,7 +178,7 @@ test('registered comparison and decision blocks render ordered tools and an actu
     await page.setViewport({ width: 375, height: 740 });
     await page.goto(`http://127.0.0.1:${port}/scenarios/work/choose-meeting-workflow/`);
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
-    await page.focus('nav[aria-label="On this page"] a');
+    await page.focus('nav[aria-label="Bu sayfada"] a');
     await page.keyboard.press('Enter');
     assert.equal(await page.evaluate(() => location.hash), '#quick-picks');
   } finally {
@@ -303,7 +303,7 @@ test('a decision layout keeps long English and an empty optional region readable
       '--output',
       output,
     ]);
-    const html = readFileSync(join(output, 'scenarios/work/decision-layout.html'), 'utf8');
+    const html = readFileSync(join(output, 'scenarios/work/decision-layout/index.html'), 'utf8');
     assert.match(html, /data-layout="decision"/);
     assert.match(html, /Do not include confidential/);
     assert.match(html, /Confirm the source is permitted/);

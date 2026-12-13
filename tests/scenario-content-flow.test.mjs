@@ -152,13 +152,16 @@ test('operator can create and render a structured scenario with two referenced t
       '--output',
       previewRoot,
     ]);
-    const page = readFileSync(join(previewRoot, 'scenarios/productivity/meeting-notes-to-action-list.html'), 'utf8');
+    const page = readFileSync(
+      join(previewRoot, 'scenarios/productivity/meeting-notes-to-action-list/index.html'),
+      'utf8',
+    );
     assert.match(page, /Turn meeting notes into an action list/);
     assert.match(page, /Confirm the notes are complete/);
     assert.match(page, /First Tool/);
     assert.match(page, /Second Tool/);
     assert.match(page, /name="robots" content="noindex, follow"/);
-    assert.equal(existsSync(join(previewRoot, 'scenarios/productivity/meeting-notes-to-action-list.html')), true);
+    assert.equal(existsSync(join(previewRoot, 'scenarios/productivity/meeting-notes-to-action-list/index.html')), true);
   } finally {
     rmSync(work, { recursive: true, force: true });
   }

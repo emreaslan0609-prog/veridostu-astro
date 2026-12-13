@@ -1,4 +1,4 @@
-name: Deploy AIGOTOOLS preview to GitHub Pages
+name: Deploy VeriDostu preview to GitHub Pages
 on:
   push:
     branches: [main]
@@ -28,28 +28,9 @@ jobs:
       - name: Build static site
         env:
           PUBLIC_SITE_URL: https://emreaslan0609-prog.github.io
+          PUBLIC_BASE_PATH: /veridostu-astro
         run: bun run build
-      - name: Adapt generated site to GitHub Pages project path
-        run: |
-          python3 - <<'PY'
-          import re
-          from pathlib import Path
-          base = '/veridostu-astro'
-          for path in Path('dist').rglob('*.html'):
-              source = path.read_text('utf-8')
-              source = re.sub(r'(?i)(?P<attr>\b(?:href|src|poster|action)=["\'])/(?!(?:/|veridostu-astro(?:/|["\'])))', lambda m: m.group('attr') + base + '/', source)
-              source = source.replace('https://emreaslan0609-prog.github.io/', 'https://emreaslan0609-prog.github.io' + base + '/')
-              path.write_text(source, 'utf-8')
-          # GitHub Pages does not support rewrites from /path to /path.html.
-          # Supply directory-style index.html copies for every generated HTML route.
-          for path in list(Path('dist').rglob('*.html')):
-              if path.name == 'index.html':
-                  continue
-              target = path.with_suffix('') / 'index.html'
-              target.parent.mkdir(parents=True, exist_ok=True)
-              target.write_bytes(path.read_bytes())
-          Path('dist/.nojekyll').touch()
-          PY
+      - run: touch dist/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

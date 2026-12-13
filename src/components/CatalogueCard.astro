@@ -1,0 +1,35 @@
+---
+import type { CatalogueCard } from '../domain/catalogue';
+const { card } = Astro.props as { card: CatalogueCard };
+---
+
+<article class="card">
+  <div class="card-top">
+    <span class="monogram" aria-hidden="true">
+      {card.icon && (
+        <img
+          src={card.icon}
+          width="40"
+          height="40"
+          alt=""
+          loading="lazy"
+          decoding="async"
+          referrerpolicy="no-referrer"
+          data-catalogue-logo
+        />
+      )}
+      <span hidden={Boolean(card.icon)}>{card.name[0]?.toLocaleUpperCase('tr')}</span>
+    </span>
+    <div>
+      <h3>{card.name}</h3>
+      <div class="category">{card.category}</div>
+    </div>
+  </div>
+  <p>{card.description}</p>
+  <div class="card-bottom">
+    <span class="tag">{card.tag}</span>
+    <a href={card.url} rel={card.url.startsWith('http') ? 'noopener noreferrer' : undefined}>
+      {card.label}
+    </a>
+  </div>
+</article>

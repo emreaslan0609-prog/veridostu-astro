@@ -1,21 +1,21 @@
 {
-  "name": "aigotools-astro-community",
+  "name": "veridostu-astro",
   "version": "0.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "precomponents": "bun run search:local",
-    "components": "ASTROBOOK=true CONTENT_PREVIEW=true astro dev --ignore-lock --host 127.0.0.1 --port 4322",
-    "search:local": "CONTENT_PREVIEW=true astro build --outDir .local-search/site",
-    "predev": "bun run search:local",
-    "dev": "astro dev",
-    "build": "astro check && astro build",
-    "preview": "astro preview",
-    "lint": "bun run lint:code && bun run lint:styles && bun run lint:seo",
+    "precomponents": "npm run search:local",
+    "components": "ASTROBOOK=true CONTENT_PREVIEW=true ASTRO_TELEMETRY_DISABLED=1 astro dev --ignore-lock --host 127.0.0.1 --port 4322",
+    "search:local": "CONTENT_PREVIEW=true ASTRO_TELEMETRY_DISABLED=1 astro build --outDir .local-search/site",
+    "predev": "npm run search:local",
+    "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro check && ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
+    "lint": "npm run lint:code && npm run lint:styles && npm run lint:seo",
     "lint:code": "eslint .",
-    "lint:seo": "CONTENT_PREVIEW=false astro build --outDir .local-seo/site && tsx scripts/seo-lint.ts --site .local-seo/site",
+    "lint:seo": "CONTENT_PREVIEW=false ASTRO_TELEMETRY_DISABLED=1 astro build --outDir .local-seo/site && python3 scripts/veridostu/verify_build.py .local-seo/site",
     "lint:styles": "stylelint \"src/**/*.css\" --allow-empty-input",
-    "lint:fix": "bun run lint:code -- --fix && bun run lint:styles -- --fix",
+    "lint:fix": "npm run lint:code -- --fix && npm run lint:styles -- --fix",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "format:content": "prettier --write \"src/content/**/*.{yml,yaml}\"",
@@ -24,7 +24,8 @@
     "assets:cdn": "tsx scripts/cdn-assets.ts",
     "release": "tsx scripts/release.ts",
     "scale": "tsx scripts/scale-benchmark.ts",
-    "test": "node --test --test-concurrency=1 tests/*.test.mjs"
+    "test": "node --import tsx --test --test-concurrency=1 tests/*.test.mjs",
+    "test:veridostu": "node --import tsx --test tests/veridostu*.test.mjs"
   },
   "engines": {
     "node": ">=22.12"
@@ -33,6 +34,7 @@
     "@astrojs/markdown-remark": "^7.3.1",
     "astro": "7.3.2",
     "motion": "^13.2.0",
+    "parse5": "7.3.0",
     "sharp": "0.35.4",
     "yaml": "2.9.0",
     "zod": "4.6.2"

@@ -65,7 +65,7 @@ const directSummary = summaryAfterName
 const factLabel = (fact: (typeof shared.facts)[number]) => localizedFactLabels.get(fact.id!)!;
 const formatCurrency = (plan: (typeof pricingPlans)[number]) => {
   if (plan.price.status !== 'known') return undefined;
-  return new Intl.NumberFormat('en-US', {
+  return new Intl.NumberFormat('tr-TR', {
     style: 'currency',
     currency: plan.price.currency,
     currencyDisplay: 'narrowSymbol',

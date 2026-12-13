@@ -1,0 +1,199 @@
+---
+import { catalogueCards } from '../domain/catalogue';
+import { sitePath } from '../domain/site';
+import CatalogueCard from './CatalogueCard.astro';
+const { kind = 'tools', title = 'Araçları keşfet' } = Astro.props;
+const cards = catalogueCards(kind);
+const groups = [...new Set(cards.map((t) => t.category))].sort((a, b) => a.localeCompare(b, 'tr'));
+---
+
+<section class="explorer" data-explorer data-src={sitePath(`/data/${kind}-cards.json`)} aria-label={title}>
+  <div class="searchbar">
+    <label
+      for="catalogue-search"
+      class="sr-only"
+      style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden"
+    >
+      Katalogda ara
+    </label>
+    <input
+      id="catalogue-search"
+      type="search"
+      placeholder={
+        kind === 'models'
+          ? 'Model veya sağlayıcı ara…'
+          : kind === 'prices'
+            ? 'Araç veya plan ara…'
+            : 'Bir araç, ihtiyaç veya kategori ara…'
+      }
+      autocomplete="off"
+    />
+    <label for="catalogue-group" hidden>
+      Kategori
+    </label>
+    <select id="catalogue-group" aria-label="Kategoriyi filtrele">
+      <option value="">Tüm kategoriler</option>
+      {groups.map((g) => (
+        <option value={g}>{g}</option>
+      ))}
+    </select>
+  </div>
+  <div class="section-head">
+    <h2>{title}</h2>
+    <span data-result role="status" aria-live="polite">
+      {cards.length} sonuç
+    </span>
+  </div>
+  <div class="grid" data-grid>
+    {cards.slice(0, 24).map((card) => (
+      <CatalogueCard card={card} />
+    ))}
+  </div>
+  <p class="empty" data-empty hidden>
+    Eşleşen kayıt bulunamadı. Farklı bir kelime deneyin.
+  </p>
+  <div class="pager">
+    <button data-prev disabled>
+      ← Önceki
+    </button>
+    <span data-page>1 / {Math.ceil(cards.length / 24)}</span>
+    <button data-next>Sonraki →</button>
+  </div>
+  <p class="quiet" data-load-error role="alert" hidden>
+    Katalog yüklenemedi. Bağlantınızı kontrol edip sayfayı yenileyin.
+  </p>
+  <noscript>
+    <p class="notice">
+      İlk 24 kayıt gösteriliyor. Arama, filtreleme ve diğer kayıtlar için JavaScript'i etkinleştirin. Araçların tamamına{' '}
+      <a href={sitePath('/araclar/dizin')}>metin dizininden</a> de ulaşabilirsiniz.
+    </p>
+  </noscript>
+</section>
+<script>
+  import type { CatalogueCard } from '../domain/catalogue';
+  document.addEventListener(
+    'error',
+    (event) => {
+      const image = event.target;
+      if (image instanceof HTMLImageElement && image.hasAttribute('data-catalogue-logo')) {
+        image.hidden = true;
+        const fallback = image.nextElementSibling;
+        if (fallback instanceof HTMLElement) fallback.hidden = false;
+      }
+    },
+    true,
+  );
+  for (const explorer of document.querySelectorAll<HTMLElement>('[data-explorer]')) {
+    const input = explorer.querySelector<HTMLInputElement>('input')!;
+    const select = explorer.querySelector<HTMLSelectElement>('select')!;
+    const grid = explorer.querySelector<HTMLElement>('[data-grid]')!;
+    const prev = explorer.querySelector<HTMLButtonElement>('[data-prev]')!;
+    const next = explorer.querySelector<HTMLButtonElement>('[data-next]')!;
+    let cards: CatalogueCard[] | undefined;
+    let page = 0;
+    let request: Promise<void> | undefined;
+    const normalize = (s: string) =>
+      s
+        .toLocaleLowerCase('tr')
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/ı/g, 'i');
+    const element = (tag: string, className: string, text = '') => {
+      const el = document.createElement(tag);
+      el.className = className;
+      el.textContent = text;
+      return el;
+    };
+    const render = () => {
+      if (!cards) return;
+      const query = normalize(input.value.trim());
+      const filtered = cards.filter(
+        (c) =>
+          (!select.value || c.category === select.value) &&
+          normalize(`${c.name} ${c.category} ${c.description} ${c.tag}`).includes(query),
+      );
+      const pages = Math.max(1, Math.ceil(filtered.length / 24));
+      page = Math.max(0, Math.min(page, pages - 1));
+      grid.replaceChildren(
+        ...filtered.slice(page * 24, (page + 1) * 24).map((c) => {
+          const article = element('article', 'card');
+          const top = element('div', 'card-top');
+          const initial = element('span', 'monogram', c.name[0]?.toLocaleUpperCase('tr'));
+          initial.setAttribute('aria-hidden', 'true');
+          if (c.icon) {
+            const image = document.createElement('img');
+            image.src = c.icon;
+            image.width = 40;
+            image.height = 40;
+            image.alt = '';
+            image.loading = 'lazy';
+            image.decoding = 'async';
+            image.referrerPolicy = 'no-referrer';
+            image.addEventListener(
+              'error',
+              () => {
+                image.remove();
+                initial.textContent = c.name[0]?.toLocaleUpperCase('tr') || '?';
+              },
+              { once: true },
+            );
+            initial.replaceChildren(image);
+          }
+
+          const head = element('div', '');
+          head.append(element('h3', '', c.name), element('div', 'category', c.category));
+          top.append(initial, head);
+          const bottom = element('div', 'card-bottom');
+          const link = element('a', '', c.label) as HTMLAnchorElement;
+          const parsed = new URL(c.url, location.href);
+          if (!['https:', 'http:'].includes(parsed.protocol)) throw new Error('Invalid catalogue URL');
+          link.href = c.url;
+          if (parsed.origin !== location.origin) link.rel = 'noopener noreferrer';
+          bottom.append(element('span', 'tag', c.tag), link);
+          article.append(top, element('p', '', c.description), bottom);
+          return article;
+        }),
+      );
+      explorer.querySelector('[data-result]')!.textContent = `${filtered.length} sonuç`;
+      explorer.querySelector('[data-page]')!.textContent = `${page + 1} / ${pages}`;
+      (explorer.querySelector('[data-empty]') as HTMLElement).hidden = filtered.length > 0;
+      prev.disabled = page === 0;
+      next.disabled = page >= pages - 1;
+    };
+    const load = () =>
+      (request ??= (async () => {
+        try {
+          const response = await fetch(explorer.dataset.src!);
+          if (!response.ok) throw new Error('Catalogue fetch failed');
+          cards = await response.json();
+          render();
+        } catch {
+          (explorer.querySelector('[data-load-error]') as HTMLElement).hidden = false;
+          request = undefined;
+        }
+      })());
+    const update = () => {
+      page = 0;
+      if (cards) render();
+      else void load();
+    };
+    input.addEventListener('input', update);
+    select.addEventListener('change', update);
+    prev.addEventListener('click', async () => {
+      await load();
+      if (cards) {
+        page--;
+        render();
+        grid.scrollIntoView({ block: 'start' });
+      }
+    });
+    next.addEventListener('click', async () => {
+      await load();
+      if (cards) {
+        page++;
+        render();
+        grid.scrollIntoView({ block: 'start' });
+      }
+    });
+  }
+</script>

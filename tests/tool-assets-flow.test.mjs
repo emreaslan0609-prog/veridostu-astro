@@ -98,7 +98,7 @@ test('locked screenshot CLI registers and reuses verified candidate assets in As
       ]),
     );
     assert.equal(checkedSelection.saved, false);
-    assert.equal(checkedSelection.route, '/tools/research/controlled-tool');
+    assert.equal(checkedSelection.route, '/tools/research/controlled-tool/');
     const selected = JSON.parse(
       content([
         'tool',
@@ -130,7 +130,7 @@ test('locked screenshot CLI registers and reuses verified candidate assets in As
       '--output',
       previewRoot,
     ]);
-    const page = readFileSync(join(previewRoot, 'tools/research/controlled-tool.html'), 'utf8');
+    const page = readFileSync(join(previewRoot, 'tools/research/controlled-tool/index.html'), 'utf8');
     assert.match(page, /\/content-assets\/tools\//);
   } finally {
     server.close();

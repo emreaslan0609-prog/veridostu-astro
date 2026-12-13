@@ -1,20 +1,38 @@
 ---
-import InformationPage from '../components/InformationPage.astro';
+import Layout from '../layouts/VeridostuLayout.astro';
 const sections = [
-  {
-    heading: 'Privacy',
-    paragraphs: [
-      'This demo has no accounts, forms, or analytics enabled by default. Search runs in your browser. Your hosting provider may keep access logs. Replace this page with a policy describing your deployment before launch.',
-    ],
-  },
+  [
+    'Bu sürümde işlenen bilgiler',
+    'VeriDostu’yu kullanmak için hesap açmanız gerekmez. Arama ve kategori filtreleri tarayıcınızda çalışır; arama sözcükleriniz bir arama sunucusuna gönderilmez. Bu sürümde reklam veya analitik takip kodu kullanılmaz. Menü görünümü gibi tercihler, yalnızca cihazınızdaki yerel depolamada tutulabilir.',
+  ],
+  [
+    'Barındırma ve bağlantılar',
+    'Siteyi sunan barındırma sağlayıcısı güvenlik ve işletim amacıyla IP adresi, istenen sayfa, tarayıcı bilgisi ve erişim zamanı gibi teknik kayıtları işleyebilir. Dış ürün bağlantısına tıkladığınızda ilgili sitenin gizlilik ve çerez koşulları geçerli olur. Ücretsiz araçlar alt alanı ayrı bir uygulamadır; burada belirtilen davranışlar o uygulama adına verilmiş bir taahhüt değildir.',
+  ],
+  [
+    'E-posta ve kişisel veriler',
+    'E-posta ile iletişim kurarsanız gönderdiğiniz adres ve mesaj, talebinizi değerlendirmek için e-posta hizmetinde işlenir. Kişisel verilerinizle ilgili talepleriniz için bilgi@veridostu.com adresine başvurabilirsiniz. Gereksiz kişisel veri paylaşmayın.',
+  ],
+  [
+    'Üçüncü taraf logoları',
+    'Diğer araçlar bölümündeki ürün logoları Google’ın favicon hizmetinden yüklenir. Bu sırada tarayıcınız Google sunucularına teknik bir istek gönderir; IP adresiniz ve tarayıcı bilgileri bu hizmet tarafından işlenebilir. Arama metniniz bu logo isteğine eklenmez. Logo görsellerinde yönlendiren sayfa bilgisinin gönderilmemesi için no-referrer ilkesi kullanılır.',
+  ],
 ];
 ---
 
-<InformationPage
-  title="Privacy"
-  description="Information about this open-source directory demo and its configuration."
-  intro="Open-source preview"
-  published="2026-11-18"
-  updated="2026-11-18"
-  sections={sections}
-/>
+<Layout
+  title="Gizlilik"
+  description="VeriDostu’nun yerel tarayıcı işlemleri, dış bağlantılar ve e-posta iletişimi hakkındaki gizlilik açıklaması."
+  active=""
+>
+  <article class="prose">
+    <p class="eyebrow">VeriDostu</p>
+    <h1>Gizlilik</h1>
+    {sections.map(([heading, text]) => (
+      <section>
+        <h2>{heading}</h2>
+        <p>{text}</p>
+      </section>
+    ))}
+  </article>
+</Layout>

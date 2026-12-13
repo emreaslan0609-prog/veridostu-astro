@@ -90,4 +90,5 @@ categories:
         description: Plan and draft factual content from clear briefs and source notes.
 locale: en
 revision: 2
-status: candidate
+status: approved
+approvedRevision: 2

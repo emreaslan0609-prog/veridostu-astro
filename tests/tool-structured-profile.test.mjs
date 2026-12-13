@@ -146,16 +146,16 @@ test('structured tool records render explicit fact groups and ordered FAQ on the
     );
 
     build(contentRoot, outDir);
-    const html = readFileSync(join(outDir, 'tools/research/granola.html'), 'utf8');
+    const html = readFileSync(join(outDir, 'tools/research/granola/index.html'), 'utf8');
 
-    assert.match(html, /Features/);
+    assert.match(html, /Özellikler/);
     assert.match(html, /Granola turns meeting audio and typed notes into enhanced notes and action items\./);
     assert.match(html, /Granola limits meeting history on the Basic plan\./);
-    assert.match(html, />Basic</);
-    assert.match(html, />Free</);
-    assert.match(html, />Business</);
+    assert.match(html, />Temel</);
+    assert.match(html, />Ücretsiz</);
+    assert.match(html, />İş dünyası</);
     assert.match(html, /\$14/);
-    assert.match(html, /Unlimited note history/);
+    assert.match(html, /Sınırsız not geçmişi/);
     assert.doesNotMatch(html, /Plan notes/);
     assert.match(html, /Meeting history/);
     assert.match(html, /What does Granola use and produce\?/);
@@ -210,10 +210,10 @@ test('a structured tool with optional content missing renders useful fallbacks w
     );
 
     build(contentRoot, outDir);
-    const html = readFileSync(join(outDir, 'tools/research/sparse-tool.html'), 'utf8');
+    const html = readFileSync(join(outDir, 'tools/research/sparse-tool/index.html'), 'utf8');
 
-    assert.match(html, /A usable website screenshot is not available yet\./);
-    assert.match(html, /Exact pricing is not verified\./);
+    assert.match(html, /Henüz kullanılabilir bir web sitesi ekran görüntüsü/);
+    assert.match(html, /Kesin fiyatlandırma doğrulanmadı/);
     assert.match(html, />Platform</);
     assert.doesNotMatch(html, /href="#faq"/);
     assert.doesNotMatch(html, /<section class="profile-section" id="faq">/);
