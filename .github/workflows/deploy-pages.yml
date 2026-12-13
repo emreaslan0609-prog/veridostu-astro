@@ -1,0 +1,58 @@
+name: Deploy AIGOTOOLS preview to GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: '1.4.4'
+      - run: bun install --frozen-lockfile
+      - name: Build static site
+        env:
+          PUBLIC_SITE_URL: https://emreaslan0609-prog.github.io
+        run: bun run build
+      - name: Adapt generated site to GitHub Pages project path
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          base = '/veridostu-astro'
+          for path in Path('dist').rglob('*.html'):
+              source = path.read_text('utf-8')
+              source = re.sub(r'(?i)(?P<attr>\b(?:href|src|poster|action)=["\'])/(?!(?:/|veridostu-astro(?:/|["\'])))', lambda m: m.group('attr') + base + '/', source)
+              source = source.replace('https://emreaslan0609-prog.github.io/', 'https://emreaslan0609-prog.github.io' + base + '/')
+              path.write_text(source, 'utf-8')
+          # GitHub Pages does not support rewrites from /path to /path.html.
+          # Supply directory-style index.html copies for every generated HTML route.
+          for path in list(Path('dist').rglob('*.html')):
+              if path.name == 'index.html':
+                  continue
+              target = path.with_suffix('') / 'index.html'
+              target.parent.mkdir(parents=True, exist_ok=True)
+              target.write_bytes(path.read_bytes())
+          Path('dist/.nojekyll').touch()
+          PY
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4
